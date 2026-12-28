@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1100" viewBox="0 0 720 1100" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1100" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1080" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="30" font-weight="700" fill="#2a2723">玉米如何托起一座城</text>
+<text x="40" y="96" font-size="19" fill="#5c554a">奥尔梅克的因果链 · 每一步都有人付出代价（右侧）</text>
+<g>
+<rect x="40" y="140" width="380" height="68" rx="6" fill="#fffdf8" stroke="#a8874a" stroke-width="2"/>
+<text x="58" y="168" font-size="19" font-weight="700" fill="#8a6a24">玉米驯化</text>
+<text x="58" y="194" font-size="17" fill="#5c554a">约九千年前起，巴尔萨斯河谷</text>
+<path d="M 230 208 L 230 226" stroke="#2a2723" stroke-width="2"/><path d="M 224 224 L 236 224 L 230 232 Z" fill="#2a2723"/>
+<rect x="40" y="232" width="380" height="68" rx="6" fill="#fffdf8" stroke="#a8874a" stroke-width="2"/>
+<text x="58" y="260" font-size="19" font-weight="700" fill="#8a6a24">碱水与石磨</text>
+<text x="58" y="286" font-size="17" fill="#5c554a">释放烟酸，玉米成为可靠主食</text>
+<path d="M 230 300 L 230 318" stroke="#2a2723" stroke-width="2"/><path d="M 224 316 L 236 316 L 230 324 Z" fill="#2a2723"/>
+<rect x="40" y="324" width="380" height="68" rx="6" fill="#fffdf8" stroke="#a8874a" stroke-width="2"/>
+<text x="58" y="352" font-size="19" font-weight="700" fill="#8a6a24">人口密度上升</text>
+<text x="58" y="378" font-size="17" fill="#5c554a">河漫滩与火耕养出数千到一万余人</text>
+<path d="M 230 392 L 230 410" stroke="#2a2723" stroke-width="2"/><path d="M 224 408 L 236 408 L 230 416 Z" fill="#2a2723"/>
+<rect x="40" y="416" width="380" height="68" rx="6" fill="#f1f6f3" stroke="#3d6b5e" stroke-width="2"/>
+<text x="58" y="444" font-size="19" font-weight="700" fill="#2f5649">剩余产品与专业分工</text>
+<text x="58" y="470" font-size="17" fill="#5c554a">祭司、石匠与搬运工不必种地</text>
+<path d="M 230 484 L 230 502" stroke="#2a2723" stroke-width="2"/><path d="M 224 500 L 236 500 L 230 508 Z" fill="#2a2723"/>
+<rect x="40" y="508" width="380" height="68" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="2"/>
+<text x="58" y="536" font-size="19" font-weight="700" fill="#b5322b">祭司—统治者与土台</text>
+<text x="58" y="562" font-size="17" fill="#5c554a">调度人力、修排水沟、接收粮食</text>
+<path d="M 230 576 L 230 594" stroke="#2a2723" stroke-width="2"/><path d="M 224 592 L 236 592 L 230 600 Z" fill="#2a2723"/>
+<rect x="40" y="600" width="380" height="68" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="2"/>
+<text x="58" y="628" font-size="19" font-weight="700" fill="#b5322b">巨石头像</text>
+<text x="58" y="654" font-size="17" fill="#5c554a">共十七尊，最重超过二十八吨</text>
+<path d="M 230 668 L 230 686" stroke="#2a2723" stroke-width="2"/><path d="M 224 684 L 236 684 L 230 692 Z" fill="#2a2723"/>
+<rect x="40" y="692" width="380" height="68" rx="6" fill="#f1f6f3" stroke="#3d6b5e" stroke-width="2"/>
+<text x="58" y="720" font-size="19" font-weight="700" fill="#2f5649">远距离交换</text>
+<text x="58" y="746" font-size="17" fill="#5c554a">翡翠来自六百公里外，图像随之扩散</text>
+<path d="M 230 760 L 230 778" stroke="#2a2723" stroke-width="2"/><path d="M 224 776 L 236 776 L 230 784 Z" fill="#2a2723"/>
+<rect x="40" y="784" width="380" height="68" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="2"/>
+<text x="58" y="812" font-size="19" font-weight="700" fill="#b5322b">中心依赖外部输入</text>
+<text x="58" y="838" font-size="17" fill="#5c554a">河改道、冲突与火山让它在约前1000年衰落</text>
+</g>
+<text x="450" y="400" font-size="20" font-weight="700" fill="#b5322b">谁在付出代价</text>
+<g stroke="#b5322b" stroke-width="2" stroke-dasharray="5 5">
+<line x1="420" y1="450" x2="450" y2="450"/><line x1="420" y1="542" x2="450" y2="542"/>
+<line x1="420" y1="634" x2="450" y2="634"/><line x1="420" y1="726" x2="450" y2="726"/>
+<line x1="420" y1="818" x2="450" y2="818"/>
+</g>
+<g>
+<rect x="450" y="416" width="230" height="68" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="1.5"/>
+<text x="466" y="444" font-size="19" font-weight="700" fill="#2a2723">农人</text>
+<text x="466" y="470" font-size="17" fill="#5c554a">火耕轮垦，地力易衰</text>
+<rect x="450" y="508" width="230" height="68" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="1.5"/>
+<text x="466" y="536" font-size="19" font-weight="700" fill="#2a2723">被抽调的劳力</text>
+<text x="466" y="562" font-size="17" fill="#5c554a">修土台与排水沟</text>
+<rect x="450" y="600" width="230" height="68" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="1.5"/>
+<text x="466" y="628" font-size="19" font-weight="700" fill="#2a2723">搬运工</text>
+<text x="466" y="654" font-size="17" fill="#5c554a">在泥里拖二十多吨的石头</text>
+<rect x="450" y="692" width="230" height="68" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="1.5"/>
+<text x="466" y="720" font-size="19" font-weight="700" fill="#2a2723">周边聚落</text>
+<text x="466" y="746" font-size="17" fill="#5c554a">用原料与粮食换成品</text>
+<rect x="450" y="784" width="230" height="68" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="1.5"/>
+<text x="466" y="812" font-size="19" font-weight="700" fill="#2a2723">中心区居民</text>
+<text x="466" y="838" font-size="17" fill="#5c554a">河改道后失去生计</text>
+</g>
+<rect x="40" y="880" width="640" height="104" rx="6" fill="#fffdf8" stroke="#2a2723" stroke-width="2"/>
+<text x="60" y="912" font-size="20" font-weight="700" fill="#2a2723">结果与遗产</text>
+<text x="60" y="942" font-size="17" fill="#2a2723">约前1000年圣洛伦索衰落，拉文塔接替；约前400年主要中心被放弃。</text>
+<text x="60" y="968" font-size="17" fill="#2a2723">交换网络没有断：玉米、球赛与美洲虎图像继续向整个中美洲扩散。</text>
+<text x="40" y="1040" font-size="17" fill="#8a8175">示意图 · 据遗址规模、器物分布与年代学研究绘制</text>
+</svg>

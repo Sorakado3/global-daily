@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1180" viewBox="0 0 720 1180" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1180" fill="#f6f1e3"/><rect x="10" y="10" width="700" height="1160" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="30" font-weight="700" fill="#2a2723">孔雀王朝的起落：约前321—前185</text>
+<text x="40" y="96" font-size="18" fill="#5c554a">朱红：建国与战争　暗金：疆土与外交　青：制度与教化　灰：承续与终结</text>
+<line x1="150" y1="140" x2="150" y2="1080" stroke="#2a2723" stroke-width="3"/>
+<g font-size="20" font-weight="700" fill="#2a2723" text-anchor="end"><text x="132" y="166">约前321</text><text x="132" y="244">约前305</text><text x="132" y="322">约前302</text><text x="132" y="400">约前297</text><text x="132" y="478">约前268</text><text x="132" y="556">约前261</text><text x="132" y="634">约前257</text><text x="132" y="712">灌顶13年</text><text x="132" y="790">约前250</text><text x="132" y="868">前232</text><text x="132" y="946">约前224</text><text x="132" y="1024">前185</text></g>
+<circle cx="150" cy="160" r="9" fill="#b5322b"/>
+<rect x="176" y="130" width="490" height="62" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="2"/>
+<text x="194" y="156" font-size="19" font-weight="700" fill="#b5322b">旃陀罗笈多推翻难丹王朝</text>
+<text x="194" y="180" font-size="17" fill="#5c554a">考底利耶辅佐，夺下华氏城</text>
+<circle cx="150" cy="238" r="9" fill="#a8874a"/>
+<rect x="176" y="208" width="490" height="62" rx="6" fill="#fffdf8" stroke="#a8874a" stroke-width="2"/>
+<text x="194" y="234" font-size="19" font-weight="700" fill="#8a6a24">与塞琉古一世缔约</text>
+<text x="194" y="258" font-size="17" fill="#5c554a">得阿拉霍西亚等地，送出五百头战象</text>
+<circle cx="150" cy="316" r="9" fill="#8a8175"/>
+<rect x="176" y="286" width="490" height="62" rx="6" fill="#fffdf8" stroke="#8a8175" stroke-width="2"/>
+<text x="194" y="312" font-size="19" font-weight="700" fill="#8a8175">麦加斯梯尼出使华氏城</text>
+<text x="194" y="336" font-size="17" fill="#5c554a">《印度志》成为希腊世界了解南亚的底本</text>
+<circle cx="150" cy="394" r="9" fill="#a8874a"/>
+<rect x="176" y="364" width="490" height="62" rx="6" fill="#fffdf8" stroke="#a8874a" stroke-width="2"/>
+<text x="194" y="390" font-size="19" font-weight="700" fill="#8a6a24">宾头沙罗继位</text>
+<text x="194" y="414" font-size="17" fill="#5c554a">向南扩张到德干高原，希腊文称其「杀敌者」</text>
+<circle cx="150" cy="472" r="9" fill="#b5322b"/>
+<rect x="176" y="442" width="490" height="62" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="2"/>
+<text x="194" y="468" font-size="19" font-weight="700" fill="#b5322b">阿育王灌顶</text>
+<text x="194" y="492" font-size="17" fill="#5c554a">灌顶第八年发动卡林加战争</text>
+<circle cx="150" cy="550" r="9" fill="#b5322b"/>
+<rect x="176" y="520" width="490" height="62" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="2"/>
+<text x="194" y="546" font-size="19" font-weight="700" fill="#b5322b">卡林加战争</text>
+<text x="194" y="570" font-size="17" fill="#5c554a">敕令自称十五万人被移送、十万人被杀</text>
+<circle cx="150" cy="628" r="9" fill="#3d6b5e"/>
+<rect x="176" y="598" width="490" height="62" rx="6" fill="#fffdf8" stroke="#3d6b5e" stroke-width="2"/>
+<text x="194" y="624" font-size="19" font-weight="700" fill="#3d6b5e">摩崖敕令陆续刻石</text>
+<text x="194" y="648" font-size="17" fill="#5c554a">疗院、水井、路旁的树与宗教宽容写进岩石</text>
+<circle cx="150" cy="706" r="9" fill="#3d6b5e"/>
+<rect x="176" y="676" width="490" height="62" rx="6" fill="#fffdf8" stroke="#3d6b5e" stroke-width="2"/>
+<text x="194" y="702" font-size="19" font-weight="700" fill="#3d6b5e">设立「法大官」</text>
+<text x="194" y="726" font-size="17" fill="#5c554a">在各宗派与族群之间推行法度</text>
+<circle cx="150" cy="784" r="9" fill="#3d6b5e"/>
+<rect x="176" y="754" width="490" height="62" rx="6" fill="#fffdf8" stroke="#3d6b5e" stroke-width="2"/>
+<text x="194" y="780" font-size="19" font-weight="700" fill="#3d6b5e">僧团与使团出海</text>
+<text x="194" y="804" font-size="17" fill="#5c554a">敕令点名五位希腊化国王，摩哂陀赴锡兰</text>
+<circle cx="150" cy="862" r="9" fill="#8a8175"/>
+<rect x="176" y="832" width="490" height="62" rx="6" fill="#fffdf8" stroke="#8a8175" stroke-width="2"/>
+<text x="194" y="858" font-size="19" font-weight="700" fill="#8a8175">阿育王去世</text>
+<text x="194" y="882" font-size="17" fill="#5c554a">帝国在他死后开始分裂</text>
+<circle cx="150" cy="940" r="9" fill="#8a8175"/>
+<rect x="176" y="910" width="490" height="62" rx="6" fill="#fffdf8" stroke="#8a8175" stroke-width="2"/>
+<text x="194" y="936" font-size="19" font-weight="700" fill="#8a8175">达沙拉塔献窟</text>
+<text x="194" y="960" font-size="17" fill="#5c554a">把纳加尔朱尼石窟献给生活派教徒</text>
+<circle cx="150" cy="1018" r="9" fill="#b5322b"/>
+<rect x="176" y="988" width="490" height="62" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="2"/>
+<text x="194" y="1014" font-size="19" font-weight="700" fill="#b5322b">普希亚密多罗政变</text>
+<text x="194" y="1038" font-size="17" fill="#5c554a">推翻末帝布里哈德拉塔，巽伽王朝开始</text>
+<text x="40" y="1136" font-size="17" fill="#8a8175">示意图 · 据阿育王敕令、希腊文残篇与后世编年史绘制，年份多为约数</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="30" font-weight="700" fill="#2a2723">从一粒野草到一座城</text>
+<text x="40" y="96" font-size="19" fill="#5c554a">约前9000至前400年 · 农业（暗金）· 符号（青）· 权力中心（朱红）</text>
+<line x1="180" y1="140" x2="180" y2="920" stroke="#2a2723" stroke-width="3"/>
+<g font-size="20" font-weight="700" fill="#2a2723" text-anchor="end">
+<text x="162" y="176">约前9000</text><text x="162" y="254">约前3000</text><text x="162" y="332">约前1600</text>
+<text x="162" y="410">前1600—1200</text><text x="162" y="488">约前1400</text><text x="162" y="566">约前1200</text>
+<text x="162" y="644">约前1000</text><text x="162" y="722">约前900</text><text x="162" y="800">前1000—400</text>
+<text x="162" y="878">约前400</text>
+</g>
+<circle cx="180" cy="170" r="9" fill="#a8874a"/>
+<rect x="206" y="140" width="460" height="60" rx="6" fill="#fffdf8" stroke="#a8874a" stroke-width="2"/>
+<text x="224" y="168" font-size="19" font-weight="700" fill="#8a6a24">巴尔萨斯河谷 · 驯化玉米</text>
+<text x="224" y="190" font-size="17" fill="#5c554a">岩洞石器上的淀粉粒与植硅体给出最早证据</text>
+<circle cx="180" cy="248" r="9" fill="#a8874a"/>
+<rect x="206" y="218" width="460" height="60" rx="6" fill="#fffdf8" stroke="#a8874a" stroke-width="2"/>
+<text x="224" y="246" font-size="19" font-weight="700" fill="#8a6a24">玉米向外扩散</text>
+<text x="224" y="268" font-size="17" fill="#5c554a">已出现在南美西岸，此后陆续传向北美东部</text>
+<circle cx="180" cy="326" r="9" fill="#3d6b5e"/>
+<rect x="206" y="296" width="460" height="60" rx="6" fill="#f1f6f3" stroke="#3d6b5e" stroke-width="2"/>
+<text x="224" y="324" font-size="19" font-weight="700" fill="#2f5649">帕索·德拉阿马达 · 最早的球场</text>
+<text x="224" y="346" font-size="17" fill="#5c554a">恰帕斯，距今约三千六百年</text>
+<circle cx="180" cy="404" r="9" fill="#3d6b5e"/>
+<rect x="206" y="374" width="460" height="60" rx="6" fill="#f1f6f3" stroke="#3d6b5e" stroke-width="2"/>
+<text x="224" y="402" font-size="19" font-weight="700" fill="#2f5649">埃尔马纳蒂 · 木像与橡胶球</text>
+<text x="224" y="424" font-size="17" fill="#5c554a">沼泽里的献祭遗存，保存了木雕</text>
+<circle cx="180" cy="482" r="9" fill="#b5322b"/>
+<rect x="206" y="452" width="460" height="60" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="2"/>
+<text x="224" y="480" font-size="19" font-weight="700" fill="#b5322b">圣洛伦索成为主要中心</text>
+<text x="224" y="502" font-size="17" fill="#5c554a">土台、排水沟与贵族墓葬出现</text>
+<circle cx="180" cy="560" r="9" fill="#b5322b"/>
+<rect x="206" y="530" width="460" height="60" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="2"/>
+<text x="224" y="558" font-size="19" font-weight="700" fill="#b5322b">第一批巨石头像</text>
+<text x="224" y="580" font-size="17" fill="#5c554a">单块玄武岩，最重的一尊超过二十八吨</text>
+<circle cx="180" cy="638" r="9" fill="#b5322b"/>
+<rect x="206" y="608" width="460" height="60" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="2"/>
+<text x="224" y="636" font-size="19" font-weight="700" fill="#b5322b">圣洛伦索衰落 · 拉文塔接替</text>
+<text x="224" y="658" font-size="17" fill="#5c554a">河改道、内部冲突与火山活动各有说法</text>
+<circle cx="180" cy="716" r="9" fill="#3d6b5e"/>
+<rect x="206" y="686" width="460" height="60" rx="6" fill="#f1f6f3" stroke="#3d6b5e" stroke-width="2"/>
+<text x="224" y="714" font-size="19" font-weight="700" fill="#2f5649">卡斯卡哈尔石块 · 六十二个符号</text>
+<text x="224" y="736" font-size="17" fill="#5c554a">2006年发表时被称为新大陆最古老的文字</text>
+<circle cx="180" cy="794" r="9" fill="#a8874a"/>
+<rect x="206" y="764" width="460" height="60" rx="6" fill="#fffdf8" stroke="#a8874a" stroke-width="2"/>
+<text x="224" y="792" font-size="19" font-weight="700" fill="#8a6a24">纳克贝 · 埃尔米拉多尔</text>
+<text x="224" y="814" font-size="17" fill="#5c554a">危地马拉低地造出前古典期的大型建筑</text>
+<circle cx="180" cy="872" r="9" fill="#b5322b"/>
+<rect x="206" y="842" width="460" height="60" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="2"/>
+<text x="224" y="870" font-size="19" font-weight="700" fill="#b5322b">奥尔梅克主要中心被放弃</text>
+<text x="224" y="892" font-size="17" fill="#5c554a">核心区人口骤减，东部低地长期荒疏</text>
+<text x="40" y="960" font-size="17" fill="#8a8175">示意图 · 据考古年代学、碳十四与陶器序列绘制</text>
+</svg>

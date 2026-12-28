@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1160" viewBox="0 0 720 1160" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1160" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1140" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">从公元前2500年到公元前200年</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">三条线并排 · 年份多来自测年与语言学推算</text>
+<path d="M40,120 L680,120" stroke="#d9cfb8" stroke-width="1.5"/>
+<rect x="45" y="126" width="12" height="12" fill="#a8874a"/>
+<text x="62" y="137" font-size="17" fill="#5c554a">尼罗河上游 · 库施</text>
+<rect x="200" y="126" width="12" height="12" fill="#b5322b"/>
+<text x="217" y="137" font-size="17" fill="#5c554a">西非 · 诺克与冶铁</text>
+<rect x="380" y="126" width="12" height="12" fill="#3d6b5e"/>
+<text x="397" y="137" font-size="17" fill="#5c554a">班图语族</text>
+<path d="M265,150 L265,1010" stroke="#d9cfb8" stroke-width="2"/>
+<g font-size="19" font-weight="700">
+<text x="45" y="180" fill="#a8874a">约前2500年</text>
+<text x="45" y="252" fill="#b5322b">约前2500—前2000年</text>
+<text x="45" y="324" fill="#b5322b">约前2000年</text>
+<text x="45" y="396" fill="#b5322b">约前1500年</text>
+<text x="45" y="468" fill="#3d6b5e">约前1500—前1000年</text>
+<text x="45" y="540" fill="#a8874a">约前1077年</text>
+<text x="45" y="612" fill="#b5322b">约前1000年</text>
+<text x="45" y="684" fill="#b5322b">约前800—前400年</text>
+<text x="45" y="756" fill="#a8874a">约前590年</text>
+<text x="45" y="828" fill="#3d6b5e">约前500年</text>
+<text x="45" y="900" fill="#3d6b5e">约前500年</text>
+<text x="45" y="972" fill="#b5322b">约前500—前200年</text>
+</g>
+<g>
+<circle cx="265" cy="174" r="6" fill="#a8874a"/>
+<circle cx="265" cy="246" r="6" fill="#b5322b"/>
+<circle cx="265" cy="318" r="6" fill="#b5322b"/>
+<circle cx="265" cy="390" r="6" fill="#b5322b"/>
+<circle cx="265" cy="462" r="6" fill="#3d6b5e"/>
+<circle cx="265" cy="534" r="6" fill="#a8874a"/>
+<circle cx="265" cy="606" r="6" fill="#b5322b"/>
+<circle cx="265" cy="678" r="6" fill="#b5322b"/>
+<circle cx="265" cy="750" r="6" fill="#a8874a"/>
+<circle cx="265" cy="822" r="6" fill="#3d6b5e"/>
+<circle cx="265" cy="894" r="6" fill="#3d6b5e"/>
+<circle cx="265" cy="966" r="6" fill="#b5322b"/>
+</g>
+<g font-size="20" font-weight="700" fill="#2a2723">
+<text x="290" y="180">凯尔马聚落兴起</text>
+<text x="290" y="252">萨赫勒驯化珍珠粟</text>
+<text x="290" y="324">高粱被驯化</text>
+<text x="290" y="396">诺克最早的聚落与陶器</text>
+<text x="290" y="468">原始班图语分化</text>
+<text x="290" y="540">埃及新王国结束</text>
+<text x="290" y="612">本课的时间锚点</text>
+<text x="290" y="684">塔鲁加冶铁炉的碳十四年代</text>
+<text x="290" y="756">库施迁都麦罗埃</text>
+<text x="290" y="828">班图西支抵安哥拉中部</text>
+<text x="290" y="900">班图东支抵维多利亚湖西岸</text>
+<text x="290" y="972">诺克陶塑鼎盛</text>
+</g>
+<g font-size="17" fill="#5c554a">
+<text x="290" y="206">尼罗河上游，后来发展成库施王国</text>
+<text x="290" y="278">耐旱、生长期短，适合三个月的雨季</text>
+<text x="290" y="350">一说在尼罗河上游，一说在西部草原</text>
+<text x="290" y="422">尼日利亚中部乔斯高原一带</text>
+<text x="290" y="494">喀麦隆高地与尼日利亚东部草原</text>
+<text x="290" y="566">第三中间期开始，努比亚人后来一度统治埃及</text>
+<text x="290" y="638">乔斯高原上的人已在烧陶、整地</text>
+<text x="290" y="710">炉址木炭；更早的说法推到前1000年</text>
+<text x="290" y="782">冶铁成为规模化产业，塞斯称之为「非洲的伯明翰」</text>
+<text x="290" y="854">沿大西洋沿岸或顺刚果河水系南下</text>
+<text x="290" y="926">沿雨林北缘或乌班吉河东行，乌雷韦陶器同时出现</text>
+<text x="290" y="998">三角眼、繁复发式，尺寸接近真人</text>
+</g>
+<rect x="40" y="1030" width="640" height="90" fill="#fffdf8" stroke="#b5322b" stroke-width="1.5"/>
+<text x="60" y="1060" font-size="19" font-weight="700" fill="#b5322b">铁器年代争议</text>
+<text x="60" y="1086" font-size="17" fill="#5c554a">前1000年说：依据被水流与采矿扰动的砂砾层样本</text>
+<text x="60" y="1110" font-size="17" fill="#5c554a">前500年说：依据塔鲁加封闭层位的炉址与碳十四</text>
+<text x="40" y="1142" font-size="17" fill="#8a8175">示意图 · 据碳十四、热释光测年与语言学年代绘制</text>
+</svg>

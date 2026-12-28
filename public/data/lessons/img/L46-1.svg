@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1150" viewBox="0 0 720 1150" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1150" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1130" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="30" font-weight="700" fill="#2a2723">奥尔梅克的核心区与它的远方</text>
+<text x="40" y="96" font-size="19" fill="#5c554a">墨西哥湾南岸 · 节点按经纬度摆放，非等比地图 · 编号见下表</text>
+<rect x="40" y="125" width="640" height="430" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M 40 125 L 560 125 L 560 160 Q 520 185 470 195 Q 400 205 354 219 Q 300 195 250 185 Q 150 170 40 165 Z" fill="#dde8ee" stroke="#3b6a8f" stroke-width="2"/>
+<text x="110" y="160" font-size="20" fill="#3b6a8f">墨西哥湾</text>
+<text x="672" y="150" font-size="18" fill="#8a8175" text-anchor="end">尤卡坦半岛</text>
+<path d="M 40 300 Q 200 380 300 405 Q 420 460 520 505 Q 600 530 680 548 L 680 555 L 40 555 Z" fill="#dde8ee" stroke="#3b6a8f" stroke-width="2"/>
+<text x="80" y="505" font-size="20" fill="#3b6a8f">太平洋</text>
+<ellipse cx="335" cy="228" rx="82" ry="32" fill="#f3e2d8" stroke="#b5322b" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="335" y="292" font-size="17" font-weight="700" fill="#b5322b" text-anchor="middle">奥尔梅克核心区</text>
+<path d="M 392 345 Q 372 290 352 219" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<text x="400" y="352" font-size="17" fill="#3b6a8f">科阿察科阿尔科斯河</text>
+<path d="M 322 186 Q 318 220 333 247" fill="none" stroke="#b5322b" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M 634 440 Q 480 385 333 247" fill="none" stroke="#a8874a" stroke-width="3" stroke-dasharray="9 6"/>
+<path d="M 79 244 Q 200 300 333 247" fill="none" stroke="#3d6b5e" stroke-width="3" stroke-dasharray="3 6"/>
+<g fill="#2a2723">
+<circle cx="333" cy="247" r="14"/><circle cx="374" cy="223" r="14"/><circle cx="286" cy="200" r="14"/><circle cx="322" cy="186" r="14"/>
+<circle cx="79" cy="244" r="14"/><circle cx="463" cy="449" r="14"/><circle cx="634" cy="440" r="14"/><circle cx="606" cy="258" r="14"/>
+</g>
+<g font-size="17" font-weight="700" fill="#f6f1e3" text-anchor="middle">
+<text x="333" y="253">1</text><text x="374" y="229">2</text><text x="286" y="206">3</text><text x="322" y="192">4</text>
+<text x="79" y="250">5</text><text x="463" y="455">6</text><text x="634" y="446">7</text><text x="606" y="264">8</text>
+</g>
+<line x1="40" y1="590" x2="80" y2="590" stroke="#b5322b" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="88" y="596" font-size="17" fill="#2a2723">玄武岩运输</text>
+<line x1="220" y1="590" x2="260" y2="590" stroke="#a8874a" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="268" y="596" font-size="17" fill="#2a2723">翡翠与交换</text>
+<line x1="400" y1="590" x2="440" y2="590" stroke="#3d6b5e" stroke-width="3" stroke-dasharray="3 6"/>
+<text x="448" y="596" font-size="17" fill="#2a2723">玉米与农业</text>
+<g font-size="19" font-weight="700" fill="#2a2723">
+<text x="74" y="652">1 圣洛伦索</text><text x="74" y="684">2 拉文塔</text><text x="74" y="716">3 特雷斯萨波特斯</text><text x="74" y="748">4 图斯特拉山</text>
+<text x="74" y="780">5 巴尔萨斯河谷</text><text x="74" y="812">6 帕索·德拉阿马达</text><text x="74" y="844">7 莫塔瓜河谷</text><text x="74" y="876">8 纳克贝</text>
+</g>
+<g font-size="17" fill="#5c554a">
+<text x="262" y="652">奥尔梅克第一个中心，约前1400—前1000</text>
+<text x="262" y="684">约前900—前400，祭坛、玉器与马赛克</text>
+<text x="262" y="716">巨石头像与纪年石碑</text>
+<text x="262" y="748">火山群，玄武岩采石场</text>
+<text x="262" y="780">玉米野生祖先与最早驯化证据</text>
+<text x="262" y="812">恰帕斯，美洲已知最早的球场</text>
+<text x="262" y="844">翡翠矿，1954年确认为玉矿</text>
+<text x="262" y="876">与埃尔米拉多尔：危地马拉低地的早期城市</text>
+</g>
+<rect x="40" y="905" width="640" height="180" fill="#fffdf8" stroke="#a8874a" stroke-width="2"/>
+<text x="60" y="938" font-size="20" font-weight="700" fill="#8a6a24">从圣洛伦索出发 · 距离与运输</text>
+<g font-size="17" fill="#2a2723">
+<text x="60" y="972">到图斯特拉山采石场：约六十公里，一说更远；雨季走水路，旱季用滚木拖</text>
+<text x="60" y="1004">到拉文塔：约八十公里，中间隔着雨林与沼泽</text>
+<text x="60" y="1036">到莫塔瓜河谷的翡翠矿：直线六百多公里</text>
+<text x="60" y="1068">到海湾约六十公里；到帕索·德拉阿马达球场约四百公里</text>
+</g>
+<text x="40" y="1120" font-size="17" fill="#8a8175">示意图 · 据考古遗址位置、岩石学与玉器成分分析绘制</text>
+</svg>

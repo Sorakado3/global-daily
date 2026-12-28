@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1150" viewBox="0 0 720 1150" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1150" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1130" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">恒河平原的舞台</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">五河、俱卢人刹特拉与两期陶器文化 · 方位示意，非等比地图</text>
+<rect x="40" y="125" width="640" height="645" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M 40 125 L 680 125 L 680 215 Q 560 240 440 222 Q 300 200 40 245 Z" fill="#e9e2cf" stroke="none"/>
+<text x="360" y="172" font-size="20" fill="#8a8175" text-anchor="middle">喜马拉雅山南麓</text>
+<ellipse cx="455" cy="440" rx="115" ry="80" fill="#a8874a" fill-opacity="0.16" stroke="#a8874a" stroke-width="2" stroke-dasharray="8 6"/>
+<ellipse cx="595" cy="565" rx="95" ry="100" fill="#3b6a8f" fill-opacity="0.12" stroke="#3b6a8f" stroke-width="2" stroke-dasharray="8 6"/>
+<path d="M 150 215 Q 140 330 135 450 Q 130 600 150 768" fill="none" stroke="#3b6a8f" stroke-width="3.5"/>
+<path d="M 265 215 Q 240 300 225 400" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<path d="M 300 218 Q 265 320 245 430" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<path d="M 335 232 Q 300 340 285 450" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<path d="M 370 258 Q 325 370 300 465" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<path d="M 300 465 Q 250 492 190 500 Q 160 504 138 500" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<path d="M 400 320 Q 385 420 365 510" fill="none" stroke="#3b6a8f" stroke-width="3" stroke-dasharray="9 6"/>
+<path d="M 435 330 Q 425 420 410 500" fill="none" stroke="#3b6a8f" stroke-width="3" stroke-dasharray="9 6"/>
+<path d="M 425 235 Q 455 330 490 420 Q 530 510 575 552 Q 620 583 680 598" fill="none" stroke="#3b6a8f" stroke-width="3.5"/>
+<path d="M 470 330 Q 480 430 505 505 Q 520 535 562 550" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<path d="M 120 232 L 300 330" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="10 7"/>
+<path d="M 300 330 l -18 -3 l 5 15 z" fill="#b5322b"/>
+<text x="128" y="216" font-size="19" font-weight="700" fill="#b5322b">雅利安语族进入方向</text>
+<text x="58" y="612" font-size="19" fill="#3b6a8f">印度河</text>
+<text x="322" y="302" font-size="19" fill="#3b6a8f">拉维河</text>
+<text x="338" y="502" font-size="19" fill="#3b6a8f" text-anchor="end">萨拉斯瓦蒂河</text>
+<text x="530" y="374" font-size="19" fill="#3b6a8f">亚穆纳河</text>
+<text x="650" y="546" font-size="19" fill="#3b6a8f" text-anchor="end">恒河</text>
+<text x="95" y="748" font-size="20" fill="#3b6a8f" text-anchor="middle">阿拉伯海</text>
+<text x="620" y="748" font-size="20" fill="#3b6a8f" text-anchor="middle">孟加拉湾</text>
+<circle cx="385" cy="395" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="385" y="374" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">俱卢人刹特拉</text>
+<circle cx="465" cy="425" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="480" y="421" font-size="24" font-weight="700" fill="#2a2723">哈斯蒂纳普尔</text>
+<circle cx="505" cy="480" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="490" y="487" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">阿特兰吉凯拉</text>
+<circle cx="565" cy="520" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="565" y="549" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">坎皮利亚</text>
+<circle cx="600" cy="452" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="614" y="459" font-size="22" font-weight="700" fill="#2a2723">憍萨罗</text>
+<circle cx="612" cy="572" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="612" y="603" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">卡希</text>
+<circle cx="660" cy="620" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="680" y="653" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">摩揭陀</text>
+<circle cx="300" cy="700" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="316" y="707" font-size="22" font-weight="700" fill="#2a2723">乌贾因</text>
+<text x="40" y="806" font-size="20" font-weight="700" fill="#8a8175">图例</text>
+<line x1="40" y1="836" x2="88" y2="836" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="10 7"/>
+<text x="104" y="843" font-size="19" fill="#2a2723">说印度—雅利安语的人群自西北进入的方向（示意）</text>
+<rect x="40" y="866" width="48" height="20" fill="#a8874a" fill-opacity="0.18" stroke="#a8874a" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="104" y="883" font-size="19" fill="#2a2723">灰白陶文化（约前1200—前600年）分布带</text>
+<rect x="40" y="906" width="48" height="20" fill="#3b6a8f" fill-opacity="0.14" stroke="#3b6a8f" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="104" y="923" font-size="19" fill="#2a2723">黑彩陶文化（约前700—前200年）分布带</text>
+<circle cx="64" cy="956" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="104" y="963" font-size="19" fill="#2a2723">考古遗址与早期王国都城</text>
+<line x1="40" y1="996" x2="88" y2="996" stroke="#3b6a8f" stroke-width="3.5"/>
+<text x="104" y="1003" font-size="19" fill="#2a2723">常年河流</text>
+<line x1="40" y1="1036" x2="88" y2="1036" stroke="#3b6a8f" stroke-width="3.5" stroke-dasharray="9 6"/>
+<text x="104" y="1043" font-size="19" fill="#2a2723">季节性河道（萨拉斯瓦蒂、德里沙德瓦蒂）</text>
+<text x="40" y="1100" font-size="17" fill="#8a8175">示意图 · 据恒河平原考古遗址分布与吠陀地理描述绘制</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1200" viewBox="0 0 720 1200" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1200" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1180" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">文本、考古与思想三条线</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">从《梨俱吠陀》到阿育王法敕 · 年份为学界通行估计</text>
+<line x1="80" y1="150" x2="80" y2="1078" stroke="#8a8175" stroke-width="2.5"/>
+<circle cx="80" cy="167" r="9" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="110" y="175" font-size="24" font-weight="700" fill="#2a2723">约前1500—前1200</text>
+<text x="110" y="207" font-size="20" fill="#5c554a">《梨俱吠陀》1028首赞歌在旁遮普成形</text>
+<circle cx="80" cy="239" r="9" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="110" y="247" font-size="24" font-weight="700" fill="#2a2723">约前1200—前900</text>
+<text x="110" y="279" font-size="20" fill="#5c554a">《沙摩》《夜柔》《阿闼婆》三吠陀与梵书</text>
+<circle cx="80" cy="311" r="9" fill="#a8874a" stroke="#f6f1e3" stroke-width="2"/>
+<text x="110" y="319" font-size="24" font-weight="700" fill="#2a2723">约前1200—前800</text>
+<text x="110" y="351" font-size="20" fill="#5c554a">灰白陶文化扩散；阿特兰吉凯拉出铁器</text>
+<circle cx="80" cy="383" r="9" fill="#a8874a" stroke="#f6f1e3" stroke-width="2"/>
+<text x="110" y="391" font-size="24" font-weight="700" fill="#2a2723">约前1100—前800</text>
+<text x="110" y="423" font-size="20" fill="#5c554a">哈斯蒂纳普尔第二期：早期灰白陶与洪水层</text>
+<circle cx="80" cy="455" r="9" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="110" y="463" font-size="24" font-weight="700" fill="#2a2723">约前1000前后</text>
+<text x="110" y="495" font-size="20" fill="#5c554a">十王之战：苏达斯在帕鲁什尼河击溃联军</text>
+<circle cx="80" cy="527" r="9" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="110" y="535" font-size="24" font-weight="700" fill="#2a2723">约前1000—前900</text>
+<text x="110" y="567" font-size="20" fill="#5c554a">俱卢之野战争成为世代讲述的记忆</text>
+<circle cx="80" cy="599" r="9" fill="#a8874a" stroke="#f6f1e3" stroke-width="2"/>
+<text x="110" y="607" font-size="24" font-weight="700" fill="#2a2723">约前900—前800</text>
+<text x="110" y="639" font-size="20" fill="#5c554a">俱卢与般遮罗成为恒河上游两个中心</text>
+<circle cx="80" cy="671" r="9" fill="#3d6b5e" stroke="#f6f1e3" stroke-width="2"/>
+<text x="110" y="679" font-size="24" font-weight="700" fill="#2a2723">约前800—前500</text>
+<text x="110" y="711" font-size="20" fill="#5c554a">早期奥义书：自我、梵、业与解脱</text>
+<circle cx="80" cy="743" r="9" fill="#3d6b5e" stroke="#f6f1e3" stroke-width="2"/>
+<text x="110" y="751" font-size="24" font-weight="700" fill="#2a2723">约前800—前500</text>
+<text x="110" y="783" font-size="20" fill="#5c554a">沙门思潮：苦行与对祭祀权威的怀疑</text>
+<circle cx="80" cy="815" r="9" fill="#a8874a" stroke="#f6f1e3" stroke-width="2"/>
+<text x="110" y="823" font-size="24" font-weight="700" fill="#2a2723">约前700—前200</text>
+<text x="110" y="855" font-size="20" fill="#5c554a">黑彩陶文化；恒河中游出现真正的城市</text>
+<circle cx="80" cy="887" r="9" fill="#a8874a" stroke="#f6f1e3" stroke-width="2"/>
+<text x="110" y="895" font-size="24" font-weight="700" fill="#2a2723">约前600</text>
+<text x="110" y="927" font-size="20" fill="#5c554a">十六大国并立</text>
+<circle cx="80" cy="959" r="9" fill="#3d6b5e" stroke="#f6f1e3" stroke-width="2"/>
+<text x="110" y="967" font-size="24" font-weight="700" fill="#2a2723">约前5世纪</text>
+<text x="110" y="999" font-size="20" fill="#5c554a">佛陀与耆那教的大雄传道</text>
+<circle cx="80" cy="1031" r="9" fill="#a8874a" stroke="#f6f1e3" stroke-width="2"/>
+<text x="110" y="1039" font-size="24" font-weight="700" fill="#2a2723">约前260前后</text>
+<text x="110" y="1071" font-size="20" fill="#5c554a">阿育王法敕用婆罗米字母刻写</text>
+<circle cx="52" cy="1108" r="9" fill="#b5322b"/><text x="70" y="1115" font-size="20" fill="#2a2723">文本传统</text>
+<circle cx="222" cy="1108" r="9" fill="#a8874a"/><text x="240" y="1115" font-size="20" fill="#2a2723">考古地层</text>
+<circle cx="392" cy="1108" r="9" fill="#3d6b5e"/><text x="410" y="1115" font-size="20" fill="#2a2723">思想与宗教</text>
+<text x="40" y="1162" font-size="17" fill="#8a8175">示意图 · 据吠陀文献分期与恒河平原考古年代学绘制</text>
+</svg>

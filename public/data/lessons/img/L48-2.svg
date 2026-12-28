@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">从崩溃到被掳：关键年份</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">前1200至前586年 · 黎凡特海岸的两条亡国线</text>
+<line x1="200" y1="160" x2="200" y2="890" stroke="#a8874a" stroke-width="3"/>
+<circle cx="200" cy="175" r="8" fill="#2a2723"/>
+<text x="180" y="183" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约前1200</text>
+<text x="230" y="171" font-size="20" fill="#2a2723">青铜时代崩溃，乌加里特被毁</text>
+<text x="230" y="197" font-size="20" fill="#5c554a">海岸城邦各自独立发展</text>
+<circle cx="200" cy="243" r="8" fill="#2a2723"/>
+<text x="180" y="251" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约前1100</text>
+<text x="230" y="239" font-size="20" fill="#2a2723">传统说法：推罗人建加的斯</text>
+<text x="230" y="265" font-size="20" fill="#5c554a">考古年代晚至前9世纪末</text>
+<circle cx="200" cy="311" r="8" fill="#a8874a"/>
+<text x="180" y="319" font-size="24" font-weight="700" fill="#a8874a" text-anchor="end">约前1050</text>
+<text x="230" y="307" font-size="20" fill="#2a2723">腓尼基字母定型</text>
+<text x="230" y="333" font-size="20" fill="#5c554a">二十二个辅音符号，从右往左写</text>
+<circle cx="200" cy="379" r="8" fill="#2a2723"/>
+<text x="180" y="387" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约前1000</text>
+<text x="230" y="375" font-size="20" fill="#2a2723">阿希拉姆石棺铭文；大卫定都</text>
+<text x="230" y="401" font-size="20" fill="#5c554a">耶路撒冷成为王都</text>
+<circle cx="200" cy="447" r="8" fill="#2a2723"/>
+<text x="180" y="455" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">前960至930</text>
+<text x="230" y="443" font-size="20" fill="#2a2723">所罗门在位，圣殿建成</text>
+<text x="230" y="469" font-size="20" fill="#5c554a">据《希伯来圣经》记载</text>
+<circle cx="200" cy="515" r="8" fill="#2a2723"/>
+<text x="180" y="523" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约前930</text>
+<text x="230" y="511" font-size="20" fill="#2a2723">王国分裂</text>
+<text x="230" y="537" font-size="20" fill="#5c554a">北方以色列，南方犹大</text>
+<circle cx="200" cy="583" r="8" fill="#3d6b5e"/>
+<text x="180" y="591" font-size="24" font-weight="700" fill="#3d6b5e" text-anchor="end">约前840</text>
+<text x="230" y="579" font-size="20" fill="#2a2723">摩押王米沙立碑</text>
+<text x="230" y="605" font-size="20" fill="#5c554a">1868年出土，现藏卢浮宫</text>
+<circle cx="200" cy="651" r="8" fill="#a8874a"/>
+<text x="180" y="659" font-size="24" font-weight="700" fill="#a8874a" text-anchor="end">约前814</text>
+<text x="230" y="647" font-size="20" fill="#2a2723">推罗人建迦太基（传统年代）</text>
+<text x="230" y="673" font-size="20" fill="#5c554a">考古居住层约前8世纪中后期</text>
+<circle cx="200" cy="719" r="8" fill="#a8874a"/>
+<text x="180" y="727" font-size="24" font-weight="700" fill="#a8874a" text-anchor="end">约前800</text>
+<text x="230" y="715" font-size="20" fill="#2a2723">希腊人借用字母并添元音</text>
+<text x="230" y="741" font-size="20" fill="#5c554a">荷马史诗由此可被写下</text>
+<rect x="218" y="762" width="460" height="120" fill="#f7e4e0" stroke="#b5322b" stroke-width="1.5"/>
+<circle cx="200" cy="787" r="9" fill="#b5322b"/>
+<text x="180" y="795" font-size="24" font-weight="700" fill="#b5322b" text-anchor="end">前722</text>
+<text x="230" y="783" font-size="20" font-weight="700" fill="#b5322b">亚述陷撒马利亚，以色列亡</text>
+<text x="230" y="809" font-size="20" fill="#5c554a">人口被迁往米底与亚述各地</text>
+<circle cx="200" cy="855" r="9" fill="#b5322b"/>
+<text x="180" y="863" font-size="24" font-weight="700" fill="#b5322b" text-anchor="end">前586</text>
+<text x="230" y="851" font-size="20" font-weight="700" fill="#b5322b">巴比伦陷耶路撒冷，圣殿被焚</text>
+<text x="230" y="877" font-size="20" fill="#5c554a">犹大亡，律法书在流散中成形</text>
+<text x="40" y="940" font-size="18" fill="#8a8175">朱红：亡国节点 · 暗金：字母与殖民 · 青：碑铭证据</text>
+<text x="40" y="972" font-size="17" fill="#8a8175">示意图 · 据腓尼基与以色列考古年代学绘制</text>
+</svg>

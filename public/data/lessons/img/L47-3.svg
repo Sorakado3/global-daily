@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1160" viewBox="0 0 720 1160" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1160" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1140" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">铁斧、森林与人口</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">自上而下读一条因果链 · 下半部分是链上的两条交换链</text>
+<g fill="#fffdf8" stroke="#2a2723" stroke-width="1.5">
+<rect x="60" y="140" width="600" height="62"/>
+<rect x="60" y="222" width="600" height="62"/>
+<rect x="60" y="304" width="600" height="62"/>
+<rect x="60" y="386" width="600" height="62"/>
+<rect x="60" y="468" width="600" height="62"/>
+</g>
+<g font-size="21" font-weight="700" fill="#2a2723">
+<text x="80" y="166">铁斧</text>
+<text x="80" y="248">开垦林地</text>
+<text x="80" y="330">薯蓣与油棕园扩大</text>
+<text x="80" y="412">人口增长</text>
+<text x="80" y="494">更多开垦与迁村</text>
+</g>
+<g font-size="17" fill="#5c554a">
+<text x="80" y="190">一把铁斧的效率远高于石器与火</text>
+<text x="80" y="272">一个旱季就能清出成片的雨林</text>
+<text x="80" y="354">一块地连做两年，再休耕多年</text>
+<text x="80" y="436">同样的劳动能养活更多的人</text>
+<text x="80" y="518">地力耗尽后向下一片林地转移，链条回到第一步</text>
+</g>
+<g stroke="#b5322b" stroke-width="3" fill="#b5322b">
+<path d="M360,205 L360,214" fill="none"/>
+<path d="M360,220 L354,211 L366,211 Z" stroke="none"/>
+<path d="M360,287 L360,296" fill="none"/>
+<path d="M360,302 L354,293 L366,293 Z" stroke="none"/>
+<path d="M360,369 L360,378" fill="none"/>
+<path d="M360,384 L354,375 L366,375 Z" stroke="none"/>
+<path d="M360,451 L360,460" fill="none"/>
+<path d="M360,466 L354,457 L366,457 Z" stroke="none"/>
+</g>
+<text x="40" y="580" font-size="24" font-weight="700" fill="#b5322b">代价：谁在付账</text>
+<g fill="#fffdf8" stroke="#d9cfb8" stroke-width="1.5">
+<rect x="60" y="600" width="290" height="84"/>
+<rect x="370" y="600" width="290" height="84"/>
+<rect x="60" y="690" width="290" height="84"/>
+<rect x="370" y="690" width="290" height="84"/>
+</g>
+<g font-size="19" font-weight="700" fill="#2a2723">
+<text x="76" y="626">土壤变薄</text>
+<text x="386" y="626">疾病环境</text>
+<text x="76" y="716">家畜受限</text>
+<text x="386" y="716">冲突与迁村</text>
+</g>
+<g font-size="17" fill="#5c554a">
+<text x="76" y="650">休耕周期被压缩，</text>
+<text x="76" y="670">水土流失出现</text>
+<text x="386" y="650">林冠被砍开，按蚊孳生，</text>
+<text x="386" y="670">疟疾的传播条件随之改变</text>
+<text x="76" y="740">采采蝇与锥虫让牛</text>
+<text x="76" y="760">难以进入林缘</text>
+<text x="386" y="740">聚落接触变密，</text>
+<text x="386" y="760">交换与冲突一起变多</text>
+</g>
+<text x="40" y="822" font-size="24" font-weight="700" fill="#3d6b5e">相遇：两条交换链</text>
+<g fill="#efe7d2" stroke="#2a2723" stroke-width="1.5">
+<rect x="60" y="840" width="190" height="60"/>
+<rect x="470" y="840" width="190" height="60"/>
+<rect x="60" y="920" width="190" height="60"/>
+<rect x="470" y="920" width="190" height="60"/>
+</g>
+<g font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">
+<text x="155" y="877">班图农民</text>
+<text x="565" y="877">俾格米狩猎采集者</text>
+<text x="155" y="957">班图农民</text>
+<text x="565" y="957">科伊桑牧人</text>
+</g>
+<g stroke="#2a2723" stroke-width="2" fill="#2a2723">
+<path d="M258,858 L460,858" fill="none"/>
+<path d="M466,858 L456,853 L456,863 Z" stroke="none"/>
+<path d="M462,884 L270,884" fill="none"/>
+<path d="M262,884 L272,879 L272,889 Z" stroke="none"/>
+<path d="M258,938 L460,938" fill="none"/>
+<path d="M466,938 L456,933 L456,943 Z" stroke="none"/>
+<path d="M462,964 L270,964" fill="none"/>
+<path d="M262,964 L272,959 L272,969 Z" stroke="none"/>
+</g>
+<g font-size="17" fill="#5c554a" text-anchor="middle">
+<text x="360" y="851">铁器 · 陶器 · 薯蓣 · 油</text>
+<text x="360" y="903">野味 · 蜂蜜 · 象牙 · 林木知识</text>
+<text x="360" y="931">谷物 · 铁器 · 陶器</text>
+<text x="360" y="983">牛羊 · 奶 · 皮革</text>
+</g>
+<g font-size="17" fill="#5c554a">
+<text x="60" y="1014">相遇的时间不同：雨林里约前1000—前500年，南部非洲约公元初到5世纪。</text>
+<text x="60" y="1040">古DNA显示班图语人群的母系成分里，有相当比例来自俾格米人。</text>
+<text x="60" y="1066">陶器风格可以模仿，语言可以转用，所以这三条链不等于三个民族。</text>
+</g>
+<text x="40" y="1142" font-size="17" fill="#8a8175">示意图 · 据考古、植物考古与古DNA研究绘制</text>
+</svg>

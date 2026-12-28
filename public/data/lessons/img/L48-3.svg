@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1150" viewBox="0 0 720 1150" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1150" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1130" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">二十二个辅音字母的来历与去向</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">从西奈矿工到希腊与阿拉米 · 符号跟着商路走</text>
+<rect x="40" y="130" width="640" height="100" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="168" font-size="24" font-weight="700" fill="#2a2723">埃及圣书体</text>
+<text x="60" y="204" font-size="19" fill="#5c554a">已有二十多个辅音符号，但整套文字仍需数百个符号</text>
+<line x1="360" y1="232" x2="360" y2="266" stroke="#a8874a" stroke-width="3"/>
+<path d="M 352 262 l 8 12 l 8 -12 z" fill="#a8874a"/>
+<rect x="40" y="270" width="640" height="120" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="308" font-size="24" font-weight="700" fill="#2a2723">原始西奈字母（约前19世纪）</text>
+<text x="60" y="344" font-size="19" fill="#5c554a">西奈铜矿与绿松石矿的闪米特矿工，借埃及符号记自己的语言</text>
+<text x="60" y="372" font-size="19" fill="#5c554a">塞拉比特·埃尔·凯德姆出土，1905年由皮特里发掘</text>
+<line x1="360" y1="392" x2="360" y2="426" stroke="#a8874a" stroke-width="3"/>
+<path d="M 352 422 l 8 12 l 8 -12 z" fill="#a8874a"/>
+<rect x="40" y="430" width="640" height="120" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="468" font-size="24" font-weight="700" fill="#2a2723">乌加里特楔形字母（约前15世纪）</text>
+<text x="60" y="504" font-size="19" fill="#5c554a">叙利亚海岸，约三十个楔形符号压印在泥板上</text>
+<text x="60" y="532" font-size="19" fill="#5c554a">字母顺序已与后世的希伯来、希腊字母一致</text>
+<line x1="360" y1="552" x2="360" y2="586" stroke="#b5322b" stroke-width="3"/>
+<path d="M 352 582 l 8 12 l 8 -12 z" fill="#b5322b"/>
+<rect x="40" y="590" width="640" height="210" fill="#fbf7ec" stroke="#b5322b" stroke-width="2.5"/>
+<text x="60" y="630" font-size="26" font-weight="700" fill="#b5322b">腓尼基字母（约前1050年定型）</text>
+<text x="60" y="664" font-size="19" fill="#2a2723">二十二个辅音符号，从右往左写，不记元音</text>
+<text x="60" y="694" font-size="19" fill="#5c554a">学完二十二个符号就能写，商人带着它走遍地中海</text>
+<g stroke="#2a2723" stroke-width="3" fill="none">
+<path d="M 80 748 l 12 -26 l 24 26 M 80 748 l 36 -26"/>
+<path d="M 200 722 l 0 26 l 30 0 l 0 -26 M 200 748 l -8 10"/>
+<path d="M 320 748 l 14 -28 l 12 28"/>
+</g>
+<text x="64" y="782" font-size="18" fill="#2a2723">aleph 牛头 → A</text>
+<text x="212" y="782" font-size="18" fill="#2a2723">bet 房子 → B</text>
+<text x="352" y="782" font-size="18" fill="#2a2723">gimel 驼峰 → C</text>
+<path d="M 360 804 L 190 838" stroke="#a8874a" stroke-width="3" fill="none"/>
+<path d="M 360 804 L 530 838" stroke="#a8874a" stroke-width="3" fill="none"/>
+<path d="M 182 834 l 16 2 l -8 12 z" fill="#a8874a"/>
+<path d="M 522 834 l 16 2 l -8 12 z" fill="#a8874a"/>
+<rect x="40" y="850" width="300" height="170" fill="#fbf7ec" stroke="#3b6a8f" stroke-width="2"/>
+<text x="58" y="888" font-size="22" font-weight="700" fill="#3b6a8f">向西 · 希腊字母</text>
+<text x="58" y="920" font-size="19" fill="#5c554a">约前800年借符号，添元音</text>
+<text x="58" y="950" font-size="19" fill="#5c554a">→ 拉丁字母</text>
+<text x="58" y="980" font-size="19" fill="#5c554a">→ 西里尔字母</text>
+<rect x="380" y="850" width="300" height="170" fill="#fbf7ec" stroke="#3d6b5e" stroke-width="2"/>
+<text x="398" y="888" font-size="22" font-weight="700" fill="#3d6b5e">向东 · 阿拉米字母</text>
+<text x="398" y="920" font-size="19" fill="#5c554a">→ 希伯来方形字母</text>
+<text x="398" y="950" font-size="19" fill="#5c554a">→ 叙利亚、纳巴泰字母</text>
+<text x="398" y="980" font-size="19" fill="#5c554a">→ 阿拉伯字母</text>
+<text x="40" y="1070" font-size="18" fill="#8a8175">同一批符号向西生出希腊与拉丁，向东生出希伯来与阿拉伯</text>
+<text x="40" y="1108" font-size="17" fill="#8a8175">示意图 · 据字母文字史与近东考古铭文绘制</text>
+</svg>

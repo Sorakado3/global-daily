@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1080" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1060" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">从一首诗到一套法律</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">《原人歌》的宇宙论 → 四瓦尔纳 → 三道闸门 → 不可接触者</text>
+<rect x="40" y="125" width="640" height="118" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="160" font-size="24" font-weight="700" fill="#b5322b">第一步 · 一首诗里的宇宙论</text>
+<text x="60" y="192" font-size="19" fill="#2a2723">《梨俱吠陀》第10卷第90首《原人歌》：众神以原人为祭品</text>
+<text x="60" y="222" font-size="19" fill="#2a2723">口→婆罗门　臂→刹帝利　腿→吠舍　脚→首陀罗</text>
+<line x1="360" y1="243" x2="360" y2="272" stroke="#8a8175" stroke-width="2.5"/>
+<path d="M 360 272 l -7 -12 l 14 0 z" fill="#8a8175"/>
+<text x="95" y="302" font-size="20" font-weight="700" fill="#8a8175">第二步 · 四个部位变成四个等级</text>
+<line x1="62" y1="332" x2="62" y2="738" stroke="#3d6b5e" stroke-width="3"/>
+<path d="M 62 738 l -7 -13 l 14 0 z" fill="#3d6b5e"/>
+<text x="62" y="328" font-size="19" font-weight="700" fill="#3d6b5e" text-anchor="middle">洁净</text>
+<text x="62" y="766" font-size="19" font-weight="700" fill="#3d6b5e" text-anchor="middle">不洁</text>
+<rect x="95" y="335" width="320" height="88" fill="#f3ead2" stroke="#a8874a" stroke-width="2"/>
+<text x="110" y="372" font-size="24" font-weight="700" fill="#2a2723">婆罗门 · 口</text>
+<text x="110" y="404" font-size="19" fill="#5c554a">祭司 · 掌握吠陀与祭祀</text>
+<rect x="95" y="435" width="320" height="88" fill="#f0e6cf" stroke="#a8874a" stroke-width="2"/>
+<text x="110" y="472" font-size="24" font-weight="700" fill="#2a2723">刹帝利 · 臂</text>
+<text x="110" y="504" font-size="19" fill="#5c554a">王与战士 · 掌握武力与贡赋</text>
+<rect x="95" y="535" width="320" height="88" fill="#ede2cc" stroke="#a8874a" stroke-width="2"/>
+<text x="110" y="572" font-size="24" font-weight="700" fill="#2a2723">吠舍 · 腿</text>
+<text x="110" y="604" font-size="19" fill="#5c554a">农人、牧人、商人 · 纳税服役</text>
+<rect x="95" y="635" width="320" height="88" fill="#eadfc8" stroke="#a8874a" stroke-width="2"/>
+<text x="110" y="672" font-size="24" font-weight="700" fill="#2a2723">首陀罗 · 脚</text>
+<text x="110" y="704" font-size="19" fill="#5c554a">劳动者与被征服者 · 服役</text>
+<rect x="440" y="335" width="240" height="88" fill="#fbf7ec" stroke="#b5322b" stroke-width="2"/>
+<text x="455" y="372" font-size="22" font-weight="700" fill="#b5322b">闸门一 · 通婚禁令</text>
+<text x="455" y="404" font-size="18" fill="#2a2723">只能在本集团内嫁娶</text>
+<line x1="440" y1="379" x2="422" y2="379" stroke="#b5322b" stroke-width="2.5"/>
+<path d="M 422 379 l 11 -7 l 0 14 z" fill="#b5322b"/>
+<rect x="440" y="435" width="240" height="88" fill="#fbf7ec" stroke="#b5322b" stroke-width="2"/>
+<text x="455" y="472" font-size="22" font-weight="700" fill="#b5322b">闸门二 · 职业世袭</text>
+<text x="455" y="504" font-size="18" fill="#2a2723">子女继承父亲的活计</text>
+<line x1="440" y1="479" x2="422" y2="479" stroke="#b5322b" stroke-width="2.5"/>
+<path d="M 422 479 l 11 -7 l 0 14 z" fill="#b5322b"/>
+<rect x="440" y="535" width="240" height="88" fill="#fbf7ec" stroke="#b5322b" stroke-width="2"/>
+<text x="455" y="572" font-size="22" font-weight="700" fill="#b5322b">闸门三 · 食物与洁净</text>
+<text x="455" y="604" font-size="18" fill="#2a2723">共餐、共井、影子都算污染</text>
+<line x1="440" y1="579" x2="422" y2="579" stroke="#b5322b" stroke-width="2.5"/>
+<path d="M 422 579 l 11 -7 l 0 14 z" fill="#b5322b"/>
+<rect x="440" y="635" width="240" height="88" fill="#f0ead8" stroke="#8a8175" stroke-width="2"/>
+<text x="455" y="668" font-size="19" font-weight="700" fill="#2a2723">三道闸门合上之后</text>
+<text x="455" y="700" font-size="19" fill="#2a2723">标签就变成了法律</text>
+<line x1="40" y1="752" x2="680" y2="752" stroke="#b5322b" stroke-width="3" stroke-dasharray="12 8"/>
+<rect x="95" y="770" width="585" height="112" fill="#f7e9e4" stroke="#b5322b" stroke-width="2"/>
+<text x="115" y="806" font-size="24" font-weight="700" fill="#b5322b">不可接触者 · 旃陀罗</text>
+<text x="115" y="838" font-size="19" fill="#2a2723">法论的规定：住村外、搬尸体、守火葬场、不得共井共餐</text>
+<text x="115" y="866" font-size="18" fill="#5c554a">《梨俱吠陀》里几乎不见「旃陀罗」，后期吠陀与法论才大量使用</text>
+<rect x="40" y="898" width="640" height="106" fill="#eef3ef" stroke="#3d6b5e" stroke-width="2"/>
+<text x="60" y="934" font-size="22" font-weight="700" fill="#3d6b5e">例外 · 流动并没有完全消失</text>
+<text x="60" y="966" font-size="19" fill="#2a2723">改行、致富、被高等级承认 →「梵化」；失势的婆罗门也会下沉</text>
+<text x="60" y="992" font-size="19" fill="#2a2723">例外被写进史诗与法论，恰恰因为它稀少</text>
+<text x="40" y="1044" font-size="17" fill="#8a8175">示意图 · 据《原人歌》《大森林奥义书》与法论文本归纳绘制</text>
+</svg>

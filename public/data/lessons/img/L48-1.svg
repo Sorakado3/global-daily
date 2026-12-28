@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1160" viewBox="0 0 720 1160" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1160" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1140" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">腓尼基的航路与殖民地</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">三个母城、三条航线与海峡外的终点 · 节点按方位摆放，非等比地图</text>
+<rect x="40" y="120" width="640" height="640" fill="#e6eef1" stroke="#d9cfb8" stroke-width="1.5"/>
+<polygon points="60,215 150,200 178,250 165,318 110,335 65,300" fill="#f6f1e3" stroke="#8a8175" stroke-width="2"/>
+<polygon points="335,180 378,175 394,250 374,312 352,316 340,265" fill="#f6f1e3" stroke="#8a8175" stroke-width="2"/>
+<polygon points="468,232 512,232 522,300 496,332 468,300" fill="#f6f1e3" stroke="#8a8175" stroke-width="2"/>
+<polygon points="524,178 652,172 658,256 562,266 524,240" fill="#f6f1e3" stroke="#8a8175" stroke-width="2"/>
+<ellipse cx="606" cy="300" rx="24" ry="10" fill="#f6f1e3" stroke="#8a8175" stroke-width="2"/>
+<ellipse cx="492" cy="368" rx="30" ry="9" fill="#f6f1e3" stroke="#8a8175" stroke-width="2"/>
+<polygon points="348,352 382,348 388,384 354,390" fill="#f6f1e3" stroke="#8a8175" stroke-width="2"/>
+<ellipse cx="306" cy="346" rx="14" ry="22" fill="#f6f1e3" stroke="#8a8175" stroke-width="2"/>
+<ellipse cx="236" cy="330" rx="17" ry="9" fill="#f6f1e3" stroke="#8a8175" stroke-width="2"/>
+<circle cx="404" cy="406" r="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="2"/>
+<polygon points="655,248 680,248 680,545 655,545 645,430 650,330" fill="#f6f1e3" stroke="#8a8175" stroke-width="2"/>
+<polygon points="40,545 90,485 180,455 250,448 300,452 330,440 362,456 430,482 520,506 600,520 680,525 680,760 40,760" fill="#f6f1e3" stroke="#8a8175" stroke-width="2"/>
+<text x="120" y="270" font-size="19" fill="#8a8175" text-anchor="middle">伊比利亚</text>
+<text x="362" y="215" font-size="19" fill="#8a8175" text-anchor="middle">意大利</text>
+<text x="492" y="262" font-size="19" fill="#8a8175" text-anchor="middle">希腊</text>
+<text x="590" y="215" font-size="19" fill="#8a8175" text-anchor="middle">小亚细亚</text>
+<text x="200" y="640" font-size="22" fill="#8a8175" text-anchor="middle">北 非</text>
+<polyline points="664,300 606,300 492,368 496,318" fill="none" stroke="#b5322b" stroke-width="3" stroke-dasharray="9 6"/>
+<polyline points="606,300 492,368 404,406 366,378 330,438" fill="none" stroke="#b5322b" stroke-width="3" stroke-dasharray="9 6"/>
+<polyline points="404,406 306,346 236,330 74,322" fill="none" stroke="#b5322b" stroke-width="3" stroke-dasharray="9 6"/>
+<circle cx="664" cy="300" r="9" fill="#b5322b" stroke="#b5322b" stroke-width="2"/>
+<text x="650" y="292" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">腓尼基母城</text>
+<circle cx="660" cy="352" r="8" fill="#3d6b5e" stroke="#3d6b5e" stroke-width="2"/>
+<text x="646" y="360" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">耶路撒冷</text>
+<circle cx="330" cy="438" r="8" fill="#a8874a" stroke="#a8874a" stroke-width="2"/>
+<text x="316" y="432" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">迦太基</text>
+<text x="316" y="454" font-size="17" fill="#5c554a" text-anchor="end">约前814年</text>
+<circle cx="74" cy="322" r="8" fill="#a8874a" stroke="#a8874a" stroke-width="2"/>
+<text x="86" y="312" font-size="22" font-weight="700" fill="#2a2723">加的斯</text>
+<text x="60" y="360" font-size="17" fill="#5c554a">银矿 · 约前1100年</text>
+<circle cx="606" cy="300" r="6" fill="#a8874a"/>
+<text x="606" y="328" font-size="17" fill="#5c554a" text-anchor="middle">塞浦路斯</text>
+<text x="492" y="396" font-size="17" fill="#5c554a" text-anchor="middle">克里特</text>
+<text x="424" y="412" font-size="17" fill="#5c554a">马耳他</text>
+<text x="366" y="404" font-size="17" fill="#5c554a" text-anchor="middle">西西里</text>
+<text x="306" y="386" font-size="17" fill="#5c554a" text-anchor="middle">撒丁</text>
+<text x="236" y="306" font-size="17" fill="#5c554a" text-anchor="middle">巴利阿里</text>
+<text x="140" y="700" font-size="19" fill="#3b6a8f">地中海</text>
+<text x="70" y="180" font-size="19" fill="#3b6a8f">大西洋</text>
+<rect x="40" y="780" width="640" height="250" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="58" y="814" font-size="22" font-weight="700" fill="#2a2723">黎凡特海岸（放大）· 自北向南</text>
+<rect x="40" y="830" width="230" height="200" fill="#e6eef1"/>
+<path d="M 270 830 L 270 1030" stroke="#8a8175" stroke-width="2" fill="none"/>
+<polygon points="330,836 452,836 470,900 340,900" fill="#efe6cf" stroke="#a8874a" stroke-width="1.5"/>
+<text x="476" y="874" font-size="17" fill="#a8874a">黎巴嫩山 · 雪松</text>
+<circle cx="270" cy="868" r="8" fill="#b5322b"/>
+<text x="286" y="875" font-size="22" font-weight="700" fill="#2a2723">比布鲁斯</text>
+<circle cx="270" cy="908" r="8" fill="#b5322b"/>
+<text x="286" y="915" font-size="22" font-weight="700" fill="#2a2723">西顿</text>
+<circle cx="270" cy="948" r="8" fill="#b5322b"/>
+<text x="286" y="955" font-size="22" font-weight="700" fill="#2a2723">推罗</text>
+<text x="330" y="982" font-size="17" fill="#5c554a">推罗城建于离岸岛礁，堤道相连</text>
+<circle cx="392" cy="935" r="7" fill="#3d6b5e"/>
+<text x="404" y="942" font-size="20" font-weight="700" fill="#2a2723">撒马利亚</text>
+<circle cx="430" cy="1005" r="7" fill="#3d6b5e"/>
+<text x="442" y="1012" font-size="20" font-weight="700" fill="#2a2723">耶路撒冷</text>
+<text x="58" y="1005" font-size="19" fill="#3b6a8f">地中海</text>
+<circle cx="60" cy="1075" r="8" fill="#b5322b"/>
+<text x="76" y="1082" font-size="20" fill="#2a2723">母城</text>
+<circle cx="180" cy="1075" r="8" fill="#a8874a"/>
+<text x="196" y="1082" font-size="20" fill="#2a2723">殖民地</text>
+<circle cx="320" cy="1075" r="8" fill="#3d6b5e"/>
+<text x="336" y="1082" font-size="20" fill="#2a2723">王国都城</text>
+<line x1="480" y1="1075" x2="520" y2="1075" stroke="#b5322b" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="530" y="1082" font-size="20" fill="#2a2723">航线</text>
+<text x="40" y="1130" font-size="17" fill="#8a8175">示意图 · 据腓尼基殖民与地中海航路研究绘制</text>
+</svg>

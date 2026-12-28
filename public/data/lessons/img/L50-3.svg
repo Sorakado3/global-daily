@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1180" viewBox="0 0 720 1180" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1180" fill="#f6f1e3"/><rect x="10" y="10" width="700" height="1160" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="30" font-weight="700" fill="#2a2723">萨拉纳特石柱：柱身、柱头与铭文</text>
+<text x="40" y="96" font-size="19" fill="#5c554a">孔雀式抛光砂岩柱 · 线描示意，非等比</text>
+<line x1="110" y1="1040" x2="110" y2="212" stroke="#8a8175" stroke-width="2"/>
+<line x1="100" y1="1040" x2="120" y2="1040" stroke="#8a8175" stroke-width="2"/>
+<line x1="100" y1="212" x2="120" y2="212" stroke="#8a8175" stroke-width="2"/>
+<text x="44" y="196" font-size="17" fill="#8a8175">约十二至十五米</text>
+<line x1="120" y1="1040" x2="275" y2="1040" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M 160 1040 L 230 1040 L 212 430 L 178 430 Z" fill="#e8dcc0" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M 172 1020 L 186 440" fill="none" stroke="#fffdf8" stroke-width="4" opacity="0.7"/>
+<rect x="186" y="690" width="18" height="90" fill="none" stroke="#b5322b" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M 178 430 C 170 400, 150 380, 150 345 L 240 345 C 240 380, 220 400, 212 430 Z" fill="#e2d3ae" stroke="#2a2723" stroke-width="2.5"/>
+<rect x="176" y="418" width="38" height="14" fill="#d9c79a" stroke="#2a2723" stroke-width="2"/>
+<rect x="148" y="310" width="94" height="32" fill="#dccfae" stroke="#2a2723" stroke-width="2.5"/>
+<circle cx="195" cy="326" r="11" fill="none" stroke="#b5322b" stroke-width="2"/>
+<circle cx="162" cy="326" r="4" fill="#2a2723"/><circle cx="178" cy="326" r="4" fill="#2a2723"/>
+<circle cx="212" cy="326" r="4" fill="#2a2723"/><circle cx="228" cy="326" r="4" fill="#2a2723"/>
+<ellipse cx="160" cy="278" rx="20" ry="34" fill="#d9c79a" stroke="#2a2723" stroke-width="2.5"/>
+<circle cx="150" cy="240" r="13" fill="#d9c79a" stroke="#2a2723" stroke-width="2.5"/>
+<ellipse cx="230" cy="278" rx="20" ry="34" fill="#d9c79a" stroke="#2a2723" stroke-width="2.5"/>
+<circle cx="240" cy="240" r="13" fill="#d9c79a" stroke="#2a2723" stroke-width="2.5"/>
+<rect x="178" y="236" width="34" height="76" rx="8" fill="#dccfae" stroke="#2a2723" stroke-width="2.5"/>
+<circle cx="195" cy="226" r="16" fill="#dccfae" stroke="#2a2723" stroke-width="2.5"/>
+<line x1="255" y1="240" x2="340" y2="252" stroke="#8a8175" stroke-width="2"/>
+<line x1="242" y1="326" x2="340" y2="352" stroke="#8a8175" stroke-width="2"/>
+<line x1="240" y1="382" x2="340" y2="452" stroke="#8a8175" stroke-width="2"/>
+<line x1="204" y1="735" x2="340" y2="702" stroke="#8a8175" stroke-width="2"/>
+<line x1="232" y1="950" x2="340" y2="942" stroke="#8a8175" stroke-width="2"/>
+<text x="350" y="252" font-size="24" font-weight="700" fill="#2a2723">四狮</text>
+<text x="350" y="280" font-size="17" fill="#5c554a">背靠背立于柱顶，</text>
+<text x="350" y="304" font-size="17" fill="#5c554a">象征法轮转于四方</text>
+<text x="350" y="352" font-size="24" font-weight="700" fill="#2a2723">圆盘</text>
+<text x="350" y="380" font-size="17" fill="#5c554a">刻象、牛、马、狮</text>
+<text x="350" y="404" font-size="17" fill="#5c554a">与二十四辐法轮</text>
+<text x="350" y="452" font-size="24" font-weight="700" fill="#2a2723">钟形柱头</text>
+<text x="350" y="480" font-size="17" fill="#5c554a">覆莲形，与柱身分体凿成</text>
+<text x="350" y="702" font-size="24" font-weight="700" fill="#b5322b">铭文</text>
+<text x="350" y="730" font-size="17" fill="#5c554a">刻在柱身，婆罗米文</text>
+<text x="350" y="754" font-size="17" fill="#5c554a">普拉克里特语，本柱只剩残片</text>
+<text x="350" y="942" font-size="24" font-weight="700" fill="#2a2723">柱身</text>
+<text x="350" y="970" font-size="17" fill="#5c554a">砂岩，表面经孔雀式抛光</text>
+<text x="350" y="994" font-size="17" fill="#5c554a">重可达数十吨，靠人力与滚木运输</text>
+<text x="40" y="1100" font-size="17" fill="#8a8175">示意图 · 据鹿野苑考古博物馆藏萨拉纳特狮子柱头与阿育王石柱形制绘制</text>
+<text x="40" y="1136" font-size="17" fill="#8a8175">柱头现存鹿野苑考古博物馆，1950年起作为印度国徽图案</text>
+</svg>

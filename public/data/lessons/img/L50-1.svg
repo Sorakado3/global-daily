@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1180" viewBox="0 0 720 1180" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1180" fill="#f6f1e3"/><rect x="10" y="10" width="700" height="1160" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="30" font-weight="700" fill="#2a2723">孔雀帝国：疆域、据点与远行路线</text>
+<text x="40" y="96" font-size="19" fill="#5c554a">约前250年 · 示意，非等比地图</text>
+<rect x="40" y="120" width="640" height="600" fill="#eae3d0" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M 105 265 L 200 235 L 270 205 L 330 215 L 400 225 L 480 235 L 560 255 L 575 300 L 560 350 L 548 405 L 520 470 L 490 540 L 455 620 L 410 560 L 370 480 L 330 420 L 290 400 L 250 395 L 215 380 L 190 350 L 150 330 L 110 320 Z" fill="#f4eedc" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M 150 250 L 480 236 L 560 258 L 575 300 L 560 350 L 548 405 L 500 470 L 440 470 L 360 430 L 300 402 L 215 376 L 160 330 Z" fill="#dfe9d6" stroke="#3d6b5e" stroke-width="1.5"/>
+<path d="M 95 258 L 175 238 L 195 300 L 150 330 L 108 318 Z" fill="#f0e2c0" stroke="#a8874a" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M 330 232 Q 420 250 500 262 T 572 292" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<path d="M 238 215 L 202 270 L 182 332" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<ellipse cx="505" cy="655" rx="26" ry="34" fill="#efe7d2" stroke="#2a2723" stroke-width="2"/>
+<text x="352" y="196" font-size="17" fill="#8a8175">喜马拉雅</text>
+<text x="86" y="470" font-size="17" fill="#8a8175">阿拉伯海</text>
+<text x="576" y="470" font-size="17" fill="#8a8175">孟加拉湾</text>
+<text x="400" y="704" font-size="17" fill="#8a8175">印度洋</text>
+<text x="356" y="492" font-size="17" fill="#3d6b5e">德干高原</text>
+<text x="336" y="248" font-size="17" font-weight="700" fill="#3b6a8f">恒河</text>
+<text x="196" y="306" font-size="17" font-weight="700" fill="#3b6a8f">印度河</text>
+<path d="M 60 300 L 120 264 L 245 242 L 448 298" fill="none" stroke="#8a8175" stroke-width="3" stroke-dasharray="7 5"/>
+<path d="M 440 296 l -10 -1 l 5 9 z" fill="#8a8175"/>
+<path d="M 462 312 L 522 430 L 506 628" fill="none" stroke="#b5322b" stroke-width="3" stroke-dasharray="8 5"/>
+<path d="M 506 630 l -6 -9 l 11 1 z" fill="#b5322b"/>
+<path d="M 130 205 L 70 205" stroke="#a8874a" stroke-width="3" fill="none"/>
+<path d="M 68 205 l 10 -5 l 0 10 z" fill="#a8874a"/>
+<text x="52" y="190" font-size="17" fill="#8a6a24">致希腊化诸王</text>
+<g font-size="16" font-weight="700" text-anchor="middle" fill="#fffdf8">
+<circle cx="455" cy="300" r="14" fill="#b5322b"/><text x="455" y="306">1</text>
+<circle cx="245" cy="240" r="14" fill="#b5322b"/><text x="245" y="246">2</text>
+<circle cx="335" cy="375" r="14" fill="#b5322b"/><text x="335" y="381">3</text>
+<circle cx="548" cy="405" r="14" fill="#b5322b"/><text x="548" y="411">4</text>
+<circle cx="120" cy="262" r="14" fill="#a8874a"/><text x="120" y="268">5</text>
+<circle cx="505" cy="655" r="14" fill="#3d6b5e"/><text x="505" y="661">6</text>
+</g>
+<text x="474" y="290" font-size="17" font-weight="700" fill="#b5322b">华氏城</text>
+<text x="266" y="232" font-size="17" font-weight="700" fill="#b5322b">呾叉始罗</text>
+<text x="356" y="372" font-size="17" font-weight="700" fill="#b5322b">乌贾因</text>
+<text x="468" y="428" font-size="17" font-weight="700" fill="#b5322b">卡林加</text>
+<text x="142" y="256" font-size="17" font-weight="700" fill="#8a6a24">坎大哈</text>
+<text x="538" y="650" font-size="17" font-weight="700" fill="#3d6b5e">锡兰</text>
+<text x="40" y="772" font-size="24" font-weight="700" fill="#2a2723">图例</text>
+<rect x="40" y="792" width="34" height="22" fill="#dfe9d6" stroke="#3d6b5e" stroke-width="1.5"/>
+<text x="88" y="810" font-size="20" fill="#2a2723">孔雀帝国控制区（约前250年，示意）</text>
+<rect x="40" y="832" width="34" height="22" fill="#f0e2c0" stroke="#a8874a" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="88" y="850" font-size="20" fill="#2a2723">约前305年自塞琉古一世取得的三郡</text>
+<line x1="40" y1="882" x2="74" y2="882" stroke="#8a8175" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="88" y="890" font-size="20" fill="#2a2723">麦加斯梯尼使节路线（自西北入境）</text>
+<line x1="40" y1="922" x2="74" y2="922" stroke="#b5322b" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="88" y="930" font-size="20" fill="#2a2723">僧团与使团路线（往锡兰）</text>
+<text x="40" y="980" font-size="19" fill="#5c554a">1 华氏城（都城）　2 呾叉始罗　3 乌贾因</text>
+<text x="40" y="1010" font-size="19" fill="#5c554a">4 卡林加　5 坎大哈　6 锡兰（阿努拉德普勒）</text>
+<text x="40" y="1056" font-size="17" fill="#8a8175">注：德干以南的朱罗、潘地亚与锡兰只作为邻邦出现在敕令里</text>
+<text x="40" y="1084" font-size="17" fill="#8a8175">注：北界止于喜马拉雅南麓，西界一度越过印度河</text>
+<text x="40" y="1136" font-size="17" fill="#8a8175">示意图 · 据阿育王敕令分布与通行历史地图绘制，非等比</text>
+</svg>
