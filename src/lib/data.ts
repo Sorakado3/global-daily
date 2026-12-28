@@ -135,6 +135,8 @@ export interface ArticleImage {
   url?: string;
   caption?: string;
   credit?: string;
+  /** 插在正文第几块之后（0 起）；缺省时均匀分布到正文中 */
+  after?: number;
 }
 
 export interface BookRef {

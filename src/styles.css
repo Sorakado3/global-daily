@@ -1800,7 +1800,8 @@ input[type="range"].blend::-moz-range-thumb {
 .full-kicker { font-size: 9.5px; font-weight: 800; letter-spacing: 0.3em; color: var(--seal); margin-bottom: 12px; }
 .full-block + .full-block { margin-top: 18px; }
 .full-block h4 { margin: 0 0 6px; font-family: var(--serif); font-size: 14.5px; font-weight: 800; color: var(--ink); line-height: 1.5; letter-spacing: 0.02em; }
-.full-block p { margin: 0; font-size: 13.5px; line-height: 2; color: var(--ink-2); text-align: justify; }
+.full-block p { margin: 0; font-size: 14px; line-height: 1.95; color: var(--ink-2); text-align: justify; }
+.full-block p + p { margin-top: 12px; }
 .full-block p.dropcap::first-letter {
   float: left;
   font-family: var(--serif);
@@ -2398,7 +2399,23 @@ html[data-fx="off"] .masthead-mist path { opacity: 1; animation: none; }
 /* ============================================================
    v5：悬浮关闭按钮 / 延伸阅读 / 参考资料 / 长文进阶版排版
    ============================================================ */
-.sheet-summary { white-space: pre-line; }
+.sheet-summary { white-space: normal; display: flex; flex-direction: column; gap: 10px; text-align: left; }
+.sheet-summary > p { margin: 0; text-align: justify; }
+.sheet-summary > h4.sum-h {
+  margin: 8px 0 0;
+  padding-left: 9px;
+  border-left: 2px solid var(--fx, var(--seal));
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 15.5px;
+  line-height: 1.5;
+  color: var(--ink);
+  letter-spacing: 0.01em;
+  text-align: left;
+}
+.sheet-summary > h4.sum-h:first-child { margin-top: 0; }
+.article-figure-inline { margin: 18px 0 22px; }
+.article-figure-inline .article-img-wrap { box-shadow: 0 14px 28px -18px rgba(28, 26, 23, 0.55); }
 
 .sheet-sticky-close {
   position: sticky;

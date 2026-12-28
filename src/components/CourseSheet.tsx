@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { Fragment, useEffect, useState } from 'react';
 import {
   ChevronDown,
   ChevronLeft,
@@ -8,7 +8,7 @@ import {
   VolumeX,
   X,
 } from 'lucide-react';
-import type { FullArticle, Lane, Lesson } from '../lib/data';
+import type { ArticleImage, FullArticle, Lane, Lesson } from '../lib/data';
 import { assetUrl, formatYear, loadArticle, summaryOf } from '../lib/data';
 import type { Level } from '../lib/store';
 import { useSpeech, type ScriptLine } from '../lib/speech';
@@ -18,6 +18,89 @@ import { fxMeta, lessonFx } from '../lib/civFx';
 import './sheet-motion.css';
 
 type FullState = FullArticle | 'loading' | 'error' | null;
+
+/** 句子切分：保留句末标点与其后的收尾引号 */
+function splitSentences(text: string): string[] {
+  const m = text.match(/[^。！？!?]+[。！？!?]+[”’」』）)\]]*|[^。！？!?]+$/g);
+  return m ? m.map((s) => s.trim()).filter(Boolean) : [text];
+}
+
+/** 把一大段拆成 2–4 句的小段（每段约 130 字内），避免手机上整屏都是字 */
+function paragraphsOf(text: string, maxLen = 130): string[] {
+  const clean = text.replace(/\s+/g, ' ').trim();
+  if (!clean) return [];
+  if (clean.length <= maxLen) return [clean];
+  const sentences: string[] = [];
+  for (const s of splitSentences(clean)) {
+    if (s.length <= maxLen * 1.5) {
+      sentences.push(s);
+      continue;
+    }
+    // 单句过长：先按分号断，仍过长再按逗号贪心切
+    for (const semi of s.match(/[^；;]+[；;]?/g) || [s]) {
+      if (semi.length <= maxLen * 1.5) {
+        sentences.push(semi);
+        continue;
+      }
+      let buf = '';
+      for (const seg of semi.match(/[^，,]+[，,]?/g) || [semi]) {
+        if (buf && buf.length + seg.length > maxLen) {
+          sentences.push(buf);
+          buf = seg;
+        } else buf += seg;
+      }
+      if (buf) sentences.push(buf);
+    }
+  }
+  const out: string[] = [];
+  let cur = '';
+  for (const s of sentences) {
+    if (cur && cur.length + s.length > maxLen) {
+      out.push(cur);
+      cur = s;
+    } else cur += s;
+  }
+  if (cur) out.push(cur);
+  if (
+    out.length > 1 &&
+    out[out.length - 1].length < 28 &&
+    out[out.length - 2].length + out[out.length - 1].length <= maxLen * 1.4
+  ) {
+    out[out.length - 2] += out[out.length - 1];
+    out.pop();
+  }
+  return out;
+}
+
+/** 进阶版长文按行渲染：短行且不带句末标点的视为小标题并加粗，长段落自动拆段 */
+function SummaryText({ text }: { text: string }) {
+  const lines = text
+    .split(/\n+/)
+    .map((l) => l.trim())
+    .filter(Boolean);
+  if (lines.length <= 1) {
+    return (
+      <>
+        {paragraphsOf(lines[0] ?? '').map((p, i) => (
+          <p key={i}>{p}</p>
+        ))}
+      </>
+    );
+  }
+  return (
+    <>
+      {lines.map((line, i) => {
+        const isHeading =
+          line.length <= 34 && !/[。！？；，、：.!?;,:]["”’」）)]*$/.test(line);
+        return isHeading ? (
+          <h4 className="sum-h" key={i}>{line}</h4>
+        ) : (
+          paragraphsOf(line).map((p, j) => <p key={`${i}-${j}`}>{p}</p>)
+        );
+      })}
+    </>
+  );
+}
 
 interface Props {
   course: Lesson;
@@ -60,6 +143,20 @@ export default function CourseSheet({
   }, [course.id]);
 
   const headline = summaryOf(course, level);
+  /** 图片按 after（0 起的块序号）插到对应段落之后；未指定则均匀分布 */
+  const placedImages: Record<number, { img: ArticleImage; idx: number }[]> = {};
+  if (full && full !== 'loading' && full !== 'error' && full.images?.length) {
+    const n = full.blocks.length;
+    full.images.forEach((img, idx) => {
+      if (!(img.src ?? img.dataUrl ?? img.url)) return;
+      let pos =
+        typeof img.after === 'number'
+          ? Math.round(img.after)
+          : Math.round(((idx + 1) * n) / (full.images.length + 1)) - 1;
+      pos = Math.max(0, Math.min(n - 1, pos));
+      (placedImages[pos] ??= []).push({ img, idx });
+    });
+  }
   const lines: ScriptLine[] = fullOpen && full && full !== 'loading' && full !== 'error'
     ? [
         ...full.blocks.map((b, i) => ({ id: `b${i}`, text: `${b.h}。${b.p}` })),
@@ -199,9 +296,9 @@ export default function CourseSheet({
             </div>
           </header>
 
-          <p key={`${course.id}-${level}`} className="sheet-summary fade-anim">
-            {headline}
-          </p>
+          <div key={`${course.id}-${level}`} className="sheet-summary fade-anim">
+            <SummaryText text={headline} />
+          </div>
 
           {course.dimensions.length > 0 && (
             <div className="sheet-tags">
@@ -245,21 +342,25 @@ export default function CourseSheet({
                 <>
                   <div className="full-kicker">THE FULL STORY · {course.title}</div>
                   {full.blocks.map((b, i) => (
-                    <div
-                      key={`${course.id}-b${i}`}
-                      className={`full-block${speakBlock === i ? ' is-speaking' : ''}`}
-                    >
-                      <h4>{b.h}</h4>
-                      <p className={i === 0 ? 'dropcap' : undefined}>{b.p}</p>
-                    </div>
-                  ))}
-                  {full.images.length > 0 && (
-                    <div className="full-images">
-                      {full.images.map((img, i) => {
+                    <Fragment key={`${course.id}-b${i}`}>
+                      <div
+                        className={`full-block${speakBlock === i ? ' is-speaking' : ''}`}
+                      >
+                        <h4>{b.h}</h4>
+                        {paragraphsOf(b.p).map((para, pi) => (
+                          <p key={pi} className={i === 0 && pi === 0 ? 'dropcap' : undefined}>
+                            {para}
+                          </p>
+                        ))}
+                      </div>
+                      {(placedImages[i] ?? []).map(({ img, idx }) => {
                         const raw = img.src ?? img.dataUrl ?? img.url;
                         if (!raw) return null;
                         return (
-                          <figure className="article-figure" key={i}>
+                          <figure
+                            className="article-figure article-figure-inline"
+                            key={`${course.id}-fig-${idx}`}
+                          >
                             <div className="article-img-wrap">
                               <img
                                 src={assetUrl(raw)}
@@ -277,8 +378,8 @@ export default function CourseSheet({
                           </figure>
                         );
                       })}
-                    </div>
-                  )}
+                    </Fragment>
+                  ))}
                   {full.thought && (
                     <div className={`thought-box${speakThought ? ' is-speaking' : ''}`}>
                       <span className="eyebrow">课后思考</span>
