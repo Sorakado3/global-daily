@@ -134,6 +134,19 @@ export interface ArticleImage {
   dataUrl?: string;
   url?: string;
   caption?: string;
+  credit?: string;
+}
+
+export interface BookRef {
+  title: string;
+  author?: string;
+  note?: string;
+  level?: string;
+}
+
+export interface SourceRef {
+  title: string;
+  url?: string;
 }
 
 export interface FullArticle {
@@ -142,6 +155,8 @@ export interface FullArticle {
   blocks: ArticleBlock[];
   images: ArticleImage[];
   thought: string;
+  books?: BookRef[];
+  sources?: SourceRef[];
 }
 
 export interface LessonsIndex {

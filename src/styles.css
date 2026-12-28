@@ -2393,3 +2393,65 @@ html[data-fx="off"] .masthead-mist path { opacity: 1; animation: none; }
 @media (max-width: 380px) {
   .continue-card .continue-orrery { width: 118px; height: 118px; right: -26px; }
 }
+
+
+/* ============================================================
+   v5：悬浮关闭按钮 / 延伸阅读 / 参考资料 / 长文进阶版排版
+   ============================================================ */
+.sheet-summary { white-space: pre-line; }
+
+.sheet-sticky-close {
+  position: sticky;
+  top: 10px;
+  z-index: 12;
+  display: flex;
+  justify-content: flex-end;
+  height: 0;
+  pointer-events: none;
+}
+.sheet-sticky-close .sheet-close {
+  pointer-events: auto;
+  width: 38px;
+  height: 38px;
+  background: color-mix(in srgb, #fbf8f1 94%, transparent);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border-color: rgba(28, 26, 23, 0.2);
+  box-shadow: 0 8px 20px -8px rgba(28, 26, 23, 0.45);
+}
+.sheet-sticky-close .sheet-close:active { transform: scale(0.94); }
+.sheet-head-row { padding-right: 44px; }
+.sheet-meta { padding-right: 46px; }
+
+.img-credit { color: var(--ink-3, #8a8273); font-size: 11px; }
+
+.book-box, .source-box {
+  margin-top: 18px;
+  padding: 16px 16px 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(255, 252, 245, 0.9), rgba(250, 246, 237, 0.6));
+}
+.book-box { border-left: 3px solid var(--fx, var(--seal, #b5322b)); }
+.source-box { border-left: 3px solid var(--ink-3, #8a8273); }
+.book-box > .eyebrow, .source-box > .eyebrow { display: block; margin-bottom: 10px; }
+.book-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.book-item { padding-bottom: 12px; border-bottom: 1px dashed var(--line); }
+.book-item:last-child { padding-bottom: 0; border-bottom: 0; }
+.book-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
+.book-level {
+  flex: none;
+  font-size: 10px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--fx, #b5322b) 42%, transparent);
+  color: color-mix(in srgb, var(--fx, #b5322b) 82%, #2a2723);
+  background: color-mix(in srgb, var(--fx-soft, #f3e4df) 45%, #fffdf8);
+  white-space: nowrap;
+}
+.book-title { font-family: var(--serif); font-size: 14.5px; color: var(--ink); font-weight: 700; }
+.book-author { font-size: 11.5px; color: var(--ink-3); }
+.book-note { margin: 5px 0 0; font-size: 12.5px; line-height: 1.8; color: var(--ink-2); }
+.source-list { margin: 0; padding-left: 18px; display: grid; gap: 5px; font-size: 12px; line-height: 1.7; color: var(--ink-2); }
+.source-list a { color: var(--ink-2); text-decoration: underline; text-decoration-color: rgba(28, 26, 23, 0.28); text-underline-offset: 3px; }
+.source-list a:hover { color: var(--seal); }

@@ -142,6 +142,11 @@ export default function CourseSheet({
           <i />
         </div>
         <div className="sheet-inner" key={course.id}>
+          <div className="sheet-sticky-close">
+            <button type="button" className="sheet-close" aria-label="关闭" onClick={requestClose}>
+              <X size={18} />
+            </button>
+          </div>
           <header className="sheet-head">
             <CivMotif fx={fx.key} className="sheet-motif" />
             <div className="sheet-meta">
@@ -152,9 +157,6 @@ export default function CourseSheet({
             </div>
             <div className="sheet-head-row">
               <h2 className="sheet-title">{course.title}</h2>
-              <button type="button" className="sheet-close" aria-label="关闭" onClick={requestClose}>
-                <X size={18} />
-              </button>
             </div>
             <div className="sheet-tools">
               <div className="seg" role="tablist" aria-label="阅读难度">
@@ -174,7 +176,7 @@ export default function CourseSheet({
                 </button>
               </div>
               <span className="level-hint">
-                {level === 'intro' ? '3 分钟读懂' : '历史脉络与因果'}
+                {level === 'intro' ? '3 分钟读懂' : '深度长文 · 约 6 分钟'}
               </span>
               <span className="spacer" />
               <button
@@ -266,7 +268,12 @@ export default function CourseSheet({
                                 decoding="async"
                               />
                             </div>
-                            {img.caption && <figcaption>{img.caption}</figcaption>}
+                            {(img.caption || img.credit) && (
+                              <figcaption>
+                                {img.caption}
+                                {img.credit && <span className="img-credit"> · {img.credit}</span>}
+                              </figcaption>
+                            )}
                           </figure>
                         );
                       })}
@@ -276,6 +283,41 @@ export default function CourseSheet({
                     <div className={`thought-box${speakThought ? ' is-speaking' : ''}`}>
                       <span className="eyebrow">课后思考</span>
                       <p>{full.thought}</p>
+                    </div>
+                  )}
+                  {full.books && full.books.length > 0 && (
+                    <div className="book-box">
+                      <span className="eyebrow">延伸阅读 · 想深入可以读这些</span>
+                      <ul className="book-list">
+                        {full.books.map((b, i) => (
+                          <li className="book-item" key={`${course.id}-book-${i}`}>
+                            <div className="book-head">
+                              {b.level && <span className="book-level">{b.level}</span>}
+                              <b className="book-title">《{b.title}》</b>
+                              {b.author && <span className="book-author">{b.author}</span>}
+                            </div>
+                            {b.note && <p className="book-note">{b.note}</p>}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                  {full.sources && full.sources.length > 0 && (
+                    <div className="source-box">
+                      <span className="eyebrow">参考资料与出处</span>
+                      <ul className="source-list">
+                        {full.sources.map((src, i) => (
+                          <li key={`${course.id}-src-${i}`}>
+                            {src.url ? (
+                              <a href={src.url} target="_blank" rel="noopener noreferrer">
+                                {src.title}
+                              </a>
+                            ) : (
+                              src.title
+                            )}
+                          </li>
+                        ))}
+                      </ul>
                     </div>
                   )}
                 </>
