@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1300" viewBox="0 0 720 1300" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1300" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1280" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="30" font-weight="700" fill="#2a2622">古王国：王朝与金字塔的序列</text>
+<text x="40" y="96" font-size="18" fill="#5c554a">约公元前3100年—前2181年 · 节点按时间排列</text>
+<line x1="110" y1="150" x2="110" y2="950" stroke="#2a2622" stroke-width="2.5"/>
+<circle cx="110" cy="170" r="10" fill="#a83a2c" stroke="#a83a2c" stroke-width="3"/>
+<text x="150" y="170" font-size="20" font-weight="700" fill="#a83a2c">约前3100年</text>
+<text x="150" y="196" font-size="18" fill="#5c554a">纳尔迈统一上下埃及，定都孟菲斯（白墙）</text>
+<circle cx="110" cy="265" r="8" fill="#f6f1e3" stroke="#2a2622" stroke-width="3"/>
+<text x="150" y="265" font-size="20" font-weight="700" fill="#2a2622">约前2686年</text>
+<text x="150" y="291" font-size="18" fill="#5c554a">第三王朝：左塞尔在萨卡拉建阶梯金字塔</text>
+<circle cx="110" cy="360" r="8" fill="#f6f1e3" stroke="#2a2622" stroke-width="3"/>
+<text x="150" y="360" font-size="20" font-weight="700" fill="#8a6a2f">约前2613年</text>
+<text x="150" y="386" font-size="18" fill="#5c554a">第四王朝：斯奈夫鲁建梅杜姆、弯曲、红金字塔</text>
+<circle cx="110" cy="455" r="10" fill="#a83a2c" stroke="#a83a2c" stroke-width="3"/>
+<text x="150" y="455" font-size="20" font-weight="700" fill="#a83a2c">约前2560年</text>
+<text x="150" y="481" font-size="18" fill="#5c554a">胡夫大金字塔落成，原高约146.6米</text>
+<circle cx="110" cy="550" r="8" fill="#f6f1e3" stroke="#8a6a2f" stroke-width="3"/>
+<text x="150" y="550" font-size="20" font-weight="700" fill="#8a6a2f">约前2530年</text>
+<text x="150" y="576" font-size="18" fill="#5c554a">哈夫拉金字塔与狮身人面像</text>
+<circle cx="110" cy="645" r="8" fill="#f6f1e3" stroke="#8a6a2f" stroke-width="3"/>
+<text x="150" y="645" font-size="20" font-weight="700" fill="#8a6a2f">约前2510年</text>
+<text x="150" y="671" font-size="18" fill="#5c554a">孟卡拉金字塔，吉萨三塔格局定型</text>
+<circle cx="110" cy="740" r="8" fill="#f6f1e3" stroke="#2f5d62" stroke-width="3"/>
+<text x="150" y="740" font-size="20" font-weight="700" fill="#2f5d62">约前2494年</text>
+<text x="150" y="766" font-size="18" fill="#5c554a">第五王朝：萨胡拉远征蓬特，乌纳斯刻铭文</text>
+<circle cx="110" cy="835" r="8" fill="#f6f1e3" stroke="#2f5d62" stroke-width="3"/>
+<text x="150" y="835" font-size="20" font-weight="700" fill="#2f5d62">约前2345年</text>
+<text x="150" y="861" font-size="18" fill="#5c554a">第六王朝：州长世袭，中央财政吃紧</text>
+<circle cx="110" cy="930" r="10" fill="#a83a2c" stroke="#a83a2c" stroke-width="3"/>
+<text x="150" y="930" font-size="20" font-weight="700" fill="#a83a2c">约前2181年</text>
+<text x="150" y="956" font-size="18" fill="#5c554a">古王国终结，进入第一中间期</text>
+<line x1="40" y1="1000" x2="680" y2="1000" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="40" y="1040" font-size="22" font-weight="700" fill="#2a2622">主要金字塔建成高度对比（米）</text>
+<text x="40" y="1087" font-size="18" fill="#2a2622">红金字塔</text>
+<rect x="200" y="1070" width="262" height="22" fill="#8a6a2f"/>
+<text x="472" y="1087" font-size="18" fill="#5c554a">约105米</text>
+<text x="40" y="1127" font-size="18" fill="#2a2622">胡夫大金字塔</text>
+<rect x="200" y="1110" width="366" height="22" fill="#a83a2c"/>
+<text x="576" y="1127" font-size="18" fill="#5c554a">约146.6米</text>
+<text x="40" y="1167" font-size="18" fill="#2a2622">哈夫拉金字塔</text>
+<rect x="200" y="1150" width="359" height="22" fill="#2f5d62"/>
+<text x="569" y="1167" font-size="18" fill="#5c554a">约143.5米</text>
+<text x="40" y="1207" font-size="18" fill="#2a2622">孟卡拉金字塔</text>
+<rect x="200" y="1190" width="162" height="22" fill="#2f5d62"/>
+<text x="372" y="1207" font-size="18" fill="#5c554a">约65米</text>
+<text x="40" y="1255" font-size="18" fill="#8a8273">示意图：年代取通行说法，各家年表有出入；红金字塔为斯奈夫鲁所建</text>
+</svg>

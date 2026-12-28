@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1050" viewBox="0 0 720 1050" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1050" fill="#f6f1e3"/><rect x="10" y="10" width="700" height="1030" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="66" font-size="30" font-weight="700" fill="#2a2622">早期交换网络</text>
+<text x="40" y="104" font-size="20" fill="#5c554a">黑曜石 · 青金石 · 海贝 · 铜</text>
+<rect x="40" y="140" width="640" height="520" fill="#efe8d6" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M 300 210 L 330 300" stroke="#8a6a2f" stroke-width="3" fill="none"/><path d="M 328 296 l -10 -6 l 10 -4 z" fill="#8a6a2f"/>
+<path d="M 250 340 L 200 400" stroke="#8a6a2f" stroke-width="3" fill="none"/><path d="M 204 398 l 2 -12 l 8 8 z" fill="#8a6a2f"/>
+<path d="M 300 340 L 330 400" stroke="#8a6a2f" stroke-width="3" fill="none"/><path d="M 329 396 l -8 -8 l 10 -2 z" fill="#8a6a2f"/>
+<path d="M 520 270 L 430 380" stroke="#a83a2c" stroke-width="3" fill="none"/><path d="M 432 378 l -2 -12 l 10 6 z" fill="#a83a2c"/>
+<path d="M 540 300 L 470 400" stroke="#a83a2c" stroke-width="3" fill="none"/><path d="M 472 398 l -2 -12 l 10 6 z" fill="#a83a2c"/>
+<path d="M 380 480 L 440 520" stroke="#2f5d62" stroke-width="3" fill="none"/><path d="M 438 519 l -11 -4 l 8 -7 z" fill="#2f5d62"/>
+<path d="M 520 560 L 470 520" stroke="#2f5d62" stroke-width="3" fill="none"/><path d="M 472 521 l 10 -4 l -3 10 z" fill="#2f5d62"/>
+<circle cx="300" cy="190" r="12" fill="#8a6a2f"/><text x="320" y="197" font-size="19" fill="#2a2622">安纳托利亚</text>
+<circle cx="240" cy="350" r="12" fill="#8a6a2f"/><text x="150" y="357" font-size="19" fill="#2a2622">黎凡特</text>
+<circle cx="340" cy="420" r="12" fill="#a83a2c"/><text x="358" y="427" font-size="19" fill="#2a2622">两河 · 乌鲁克</text>
+<circle cx="180" cy="420" r="12" fill="#a83a2c"/><text x="110" y="427" font-size="19" fill="#2a2622">埃及</text>
+<circle cx="530" cy="250" r="12" fill="#2f5d62"/><text x="548" y="257" font-size="19" fill="#2a2622">巴达赫尚</text>
+<circle cx="540" cy="570" r="12" fill="#2f5d62"/><text x="558" y="577" font-size="19" fill="#2a2622">印度河</text>
+<circle cx="380" cy="500" r="12" fill="#2a2622"/><text x="396" y="507" font-size="19" fill="#2a2622">伊朗高原</text>
+<text x="60" y="620" font-size="19" fill="#5c554a">箭头表示物资流向</text>
+<rect x="40" y="690" width="640" height="230" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="730" font-size="22" font-weight="700" fill="#2a2622">四类物资</text>
+<line x1="62" y1="770" x2="122" y2="770" stroke="#8a6a2f" stroke-width="4"/><text x="138" y="777" font-size="20" fill="#2a2622">黑曜石 · 火山玻璃</text>
+<line x1="62" y1="815" x2="122" y2="815" stroke="#a83a2c" stroke-width="4"/><text x="138" y="822" font-size="20" fill="#2a2622">青金石 · 染料与饰物</text>
+<line x1="62" y1="860" x2="122" y2="860" stroke="#2f5d62" stroke-width="4"/><text x="138" y="867" font-size="20" fill="#2a2622">海贝 · 印章与珠串</text>
+<text x="40" y="990" font-size="18" fill="#8a8175">示意图 · 位置为示意，非等比地图</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="1120" viewBox="0 0 400 1120" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="400" height="1120" fill="#f6f1e3"/><rect x="10" y="10" width="380" height="1100" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="66" font-size="30" font-weight="700" fill="#2a2622">从一粒麦子到第一座城</text>
+<text x="40" y="104" font-size="20" fill="#5c554a">约前9600—前2600年</text>
+<line x1="160" y1="170" x2="160" y2="960" stroke="#2a2622" stroke-width="3"/>
+<g>
+<circle cx="160" cy="200" r="11" fill="#8a6a2f"/><text x="36" y="208" font-size="22" font-weight="700" fill="#8a6a2f">约前9600</text><text x="192" y="208" font-size="22" fill="#2a2622">采集野生麦</text>
+<circle cx="160" cy="320" r="11" fill="#2f5d62"/><text x="36" y="328" font-size="22" font-weight="700" fill="#2f5d62">约前9000</text><text x="192" y="328" font-size="22" fill="#2a2622">长江水稻</text>
+<circle cx="160" cy="440" r="11" fill="#8a6a2f"/><text x="36" y="448" font-size="22" font-weight="700" fill="#8a6a2f">约前8000</text><text x="192" y="448" font-size="22" fill="#2a2622">耶利哥石墙</text>
+<circle cx="160" cy="560" r="11" fill="#2f5d62"/><text x="36" y="568" font-size="22" font-weight="700" fill="#2f5d62">约前5000</text><text x="192" y="568" font-size="22" fill="#2a2622">仰韶彩陶</text>
+<circle cx="160" cy="680" r="11" fill="#a83a2c"/><text x="36" y="688" font-size="22" font-weight="700" fill="#a83a2c">约前3500</text><text x="192" y="688" font-size="22" fill="#2a2622">乌鲁克扩张</text>
+<circle cx="160" cy="800" r="11" fill="#a83a2c"/><text x="36" y="808" font-size="22" font-weight="700" fill="#a83a2c">约前3250</text><text x="192" y="808" font-size="22" fill="#2a2622">象形符号</text>
+<circle cx="160" cy="920" r="11" fill="#2a2622"/><text x="36" y="928" font-size="22" font-weight="700" fill="#2a2622">约前2600</text><text x="192" y="928" font-size="22" fill="#2a2622">哈拉帕</text>
+</g>
+<rect x="40" y="990" width="320" height="1" fill="#d9cfb8"/>
+<text x="40" y="1040" font-size="18" fill="#8a8175">示意图 · 色点区分区域，年代为估计</text>
+</svg>

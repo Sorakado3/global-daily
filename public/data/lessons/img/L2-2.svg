@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1200" viewBox="0 0 720 1200" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1200" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1180" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="30" font-weight="700" fill="#2a2622">苏美尔城邦的社会分层</text>
+<text x="40" y="96" font-size="18" fill="#5c554a">从恩西到奴隶</text>
+<path d="M 185 180 L 245 180 L 285 290 L 145 290 Z" fill="#a83a2c"/>
+<path d="M 145 290 L 285 290 L 320 400 L 110 400 Z" fill="#8a6a2f"/>
+<path d="M 110 400 L 320 400 L 355 510 L 75 510 Z" fill="#2f5d62"/>
+<path d="M 75 510 L 355 510 L 390 620 L 40 620 Z" fill="#5c554a"/>
+<line x1="265" y1="235" x2="410" y2="235" stroke="#2a2622" stroke-width="2"/>
+<line x1="303" y1="345" x2="410" y2="345" stroke="#2a2622" stroke-width="2"/>
+<line x1="337" y1="455" x2="410" y2="455" stroke="#2a2622" stroke-width="2"/>
+<line x1="372" y1="565" x2="410" y2="565" stroke="#2a2622" stroke-width="2"/>
+<text x="420" y="243" font-size="20" font-weight="700" fill="#2a2622">卢加尔／恩西</text>
+<text x="420" y="353" font-size="20" font-weight="700" fill="#2a2622">祭司 · 努班达 · 书吏</text>
+<text x="420" y="463" font-size="20" font-weight="700" fill="#2a2622">工匠 · 农夫 · 牧人</text>
+<text x="420" y="573" font-size="20" font-weight="700" fill="#2a2622">依附劳动者与奴隶</text>
+<rect x="40" y="670" width="640" height="450" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="714" font-size="22" font-weight="700" fill="#2a2622">再分配：粮从哪来往哪去</text>
+<rect x="200" y="750" width="320" height="60" fill="#efe6d2" stroke="#8a6a2f" stroke-width="2"/>
+<text x="360" y="788" font-size="20" text-anchor="middle" fill="#2a2622">农户与工匠</text>
+<line x1="360" y1="810" x2="360" y2="852" stroke="#2a2622" stroke-width="3"/>
+<path d="M 352 848 L 360 862 L 368 848 Z" fill="#2a2622"/>
+<text x="380" y="842" font-size="18" fill="#2a2622">纳粮与劳役</text>
+<rect x="200" y="862" width="320" height="60" fill="#f7e3dc" stroke="#a83a2c" stroke-width="2"/>
+<text x="360" y="900" font-size="20" text-anchor="middle" fill="#2a2622">神庙与王宫仓库</text>
+<line x1="360" y1="922" x2="360" y2="964" stroke="#2a2622" stroke-width="3"/>
+<path d="M 352 960 L 360 974 L 368 960 Z" fill="#2a2622"/>
+<text x="380" y="954" font-size="18" fill="#2a2622">按身份配给</text>
+<rect x="200" y="974" width="320" height="60" fill="#efe6d2" stroke="#8a6a2f" stroke-width="2"/>
+<text x="360" y="1012" font-size="20" text-anchor="middle" fill="#2a2622">口粮与祭品</text>
+<text x="62" y="1080" font-size="20" font-weight="700" fill="#8a6a2f">等级写在每一份口粮单上</text>
+</svg>

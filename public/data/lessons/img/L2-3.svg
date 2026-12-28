@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1100" viewBox="0 0 720 1100" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1100" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1080" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="30" font-weight="700" fill="#2a2622">从记账符号到楔形文字</text>
+<text x="40" y="96" font-size="18" fill="#5c554a">约前3400—前2900年 · 示意</text>
+<line x1="120" y1="170" x2="120" y2="850" stroke="#2a2622" stroke-width="3"/>
+<path d="M 112 846 L 120 862 L 128 846 Z" fill="#2a2622"/>
+<circle cx="120" cy="220" r="13" fill="#a83a2c"/>
+<text x="170" y="228" font-size="22" font-weight="700" fill="#2a2622">约前3400年</text>
+<text x="170" y="262" font-size="20" fill="#5c554a">数字与实物符号</text>
+<rect x="350" y="180" width="300" height="110" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<path d="M 380 268 L 398 228 L 416 268 Z" fill="none" stroke="#2a2622" stroke-width="3"/>
+<path d="M 384 240 q -16 -8 -14 -24" fill="none" stroke="#2a2622" stroke-width="3"/>
+<path d="M 412 240 q 16 -8 14 -24" fill="none" stroke="#2a2622" stroke-width="3"/>
+<circle cx="460" cy="240" r="9" fill="none" stroke="#8a6a2f" stroke-width="3"/>
+<circle cx="488" cy="240" r="9" fill="none" stroke="#8a6a2f" stroke-width="3"/>
+<circle cx="516" cy="240" r="9" fill="none" stroke="#8a6a2f" stroke-width="3"/>
+<path d="M 560 215 h 44 l -8 58 h -28 z" fill="none" stroke="#2f5d62" stroke-width="3"/>
+<circle cx="120" cy="480" r="13" fill="#8a6a2f"/>
+<text x="170" y="488" font-size="22" font-weight="700" fill="#2a2622">约前3200年</text>
+<text x="170" y="522" font-size="20" fill="#5c554a">符号开始记音</text>
+<rect x="350" y="440" width="300" height="110" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<path d="M 380 528 L 396 498 L 412 528" fill="none" stroke="#2a2622" stroke-width="3"/>
+<path d="M 452 492 L 480 500 L 452 508 Z" fill="#8a6a2f"/>
+<line x1="480" y1="500" x2="510" y2="500" stroke="#8a6a2f" stroke-width="4"/>
+<path d="M 552 470 h 36 l -6 50 h -24 z" fill="none" stroke="#2f5d62" stroke-width="3"/>
+<circle cx="120" cy="740" r="13" fill="#2f5d62"/>
+<text x="170" y="748" font-size="22" font-weight="700" fill="#2a2622">约前2900年</text>
+<text x="170" y="782" font-size="20" fill="#5c554a">楔形笔画成形</text>
+<rect x="350" y="700" width="300" height="110" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<polygon points="380,735 410,743 380,751" fill="#2a2622"/>
+<line x1="410" y1="743" x2="445" y2="743" stroke="#2a2622" stroke-width="4"/>
+<polygon points="470,735 500,743 470,751" fill="#a83a2c"/>
+<line x1="500" y1="743" x2="535" y2="743" stroke="#a83a2c" stroke-width="4"/>
+<polygon points="575,725 583,755 591,725" fill="#2f5d62"/>
+<line x1="583" y1="755" x2="583" y2="795" stroke="#2f5d62" stroke-width="4"/>
+<polygon points="380,775 410,783 380,791" fill="#2a2622"/>
+<line x1="410" y1="783" x2="470" y2="783" stroke="#2a2622" stroke-width="4"/>
+<rect x="40" y="880" width="640" height="180" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="928" font-size="22" font-weight="700" fill="#2a2622">符号从上千个精简到数百个</text>
+<text x="62" y="972" font-size="18" fill="#5c554a">芦苇笔压出楔形，音节与语法逐步成形</text>
+<text x="62" y="1008" font-size="18" fill="#5c554a">同一套符号后来书写阿卡德语、赫梯语</text>
+</svg>

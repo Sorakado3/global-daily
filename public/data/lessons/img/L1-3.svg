@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1100" viewBox="0 0 720 1100" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1100" fill="#f6f1e3"/><rect x="10" y="10" width="700" height="1080" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="66" font-size="30" font-weight="700" fill="#2a2622">早期城邦的社会分层</text>
+<text x="40" y="104" font-size="20" fill="#5c554a">以乌鲁克等神庙城市为例</text>
+<path d="M250 200 L306 330 L194 330 Z" fill="#a83a2c"/>
+<path d="M194 330 L306 330 L360 460 L140 460 Z" fill="#8a6a2f"/>
+<path d="M140 460 L360 460 L414 590 L86 590 Z" fill="#2f5d62"/>
+<path d="M86 590 L414 590 L468 720 L32 720 Z" fill="#5c554a"/>
+<text x="250" y="324" font-size="21" font-weight="700" text-anchor="middle" fill="#fffdf8">祭司与王</text>
+<text x="250" y="404" font-size="22" font-weight="700" text-anchor="middle" fill="#fffdf8">书吏与工匠</text>
+<text x="250" y="534" font-size="22" font-weight="700" text-anchor="middle" fill="#fffdf8">农民与牧人</text>
+<text x="250" y="664" font-size="22" font-weight="700" text-anchor="middle" fill="#fffdf8">战俘与债务奴</text>
+<line x1="306" y1="265" x2="500" y2="265" stroke="#2a2622" stroke-width="2"/><text x="510" y="272" font-size="19" fill="#2a2622">墓葬随葬品差异</text>
+<line x1="333" y1="395" x2="500" y2="395" stroke="#2a2622" stroke-width="2"/><text x="510" y="402" font-size="19" fill="#2a2622">泥板账簿与印章</text>
+<line x1="387" y1="525" x2="500" y2="525" stroke="#2a2622" stroke-width="2"/><text x="510" y="532" font-size="19" fill="#2a2622">粮仓与贡赋记录</text>
+<line x1="441" y1="655" x2="500" y2="655" stroke="#2a2622" stroke-width="2"/><text x="510" y="662" font-size="19" fill="#2a2622">箭镞与战俘遗存</text>
+<text x="40" y="800" font-size="22" font-weight="700" fill="#2a2622">剩余的三条去路</text>
+<rect x="40" y="840" width="130" height="90" fill="#fffdf8" stroke="#2a2622" stroke-width="2.5"/><text x="105" y="894" font-size="22" font-weight="700" text-anchor="middle" fill="#2a2622">剩余</text>
+<line x1="170" y1="885" x2="210" y2="885" stroke="#2a2622" stroke-width="3"/><path d="M214 885 l -12 -6 l 0 12 z" fill="#2a2622"/>
+<rect x="220" y="840" width="140" height="90" fill="#fbf0e8" stroke="#a83a2c" stroke-width="2.5"/><text x="290" y="894" font-size="22" font-weight="700" text-anchor="middle" fill="#a83a2c">祭祀</text>
+<rect x="380" y="840" width="140" height="90" fill="#f4eede" stroke="#8a6a2f" stroke-width="2.5"/><text x="450" y="894" font-size="22" font-weight="700" text-anchor="middle" fill="#8a6a2f">军备</text>
+<rect x="540" y="840" width="140" height="90" fill="#eaf0ee" stroke="#2f5d62" stroke-width="2.5"/><text x="610" y="894" font-size="20" font-weight="700" text-anchor="middle" fill="#2f5d62">公共工程</text>
+<text x="40" y="1030" font-size="18" fill="#8a8175">示意图 · 层宽不代表人数比例</text>
+</svg>

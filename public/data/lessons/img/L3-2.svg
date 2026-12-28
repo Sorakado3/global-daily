@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1120" viewBox="0 0 720 1120" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1120" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1100" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="30" font-weight="700" fill="#2a2622">吉萨大金字塔：一条补给线</text>
+<text x="40" y="96" font-size="18" fill="#5c554a">从采石场到塔顶 · 七个环节缺一不可</text>
+<rect x="90" y="140" width="540" height="90" fill="#fffdf8" stroke="#2a2622" stroke-width="2.5"/>
+<text x="118" y="178" font-size="24" font-weight="700" fill="#2a2622">石料：就近开采</text>
+<text x="118" y="210" font-size="18" fill="#5c554a">外壳用图拉白石灰岩，墓室用阿斯旺花岗岩</text>
+<line x1="360" y1="230" x2="360" y2="256" stroke="#2a2622" stroke-width="3.5"/><path d="M360 266 l -7 -14 l 14 0 z" fill="#2a2622"/>
+<rect x="90" y="266" width="540" height="90" fill="#fffdf8" stroke="#2a2622" stroke-width="2.5"/>
+<text x="118" y="304" font-size="24" font-weight="700" fill="#2f5d62">水运：顺尼罗河而下</text>
+<text x="118" y="336" font-size="18" fill="#5c554a">梅勒日记记下从图拉到「胡夫之港」的航次</text>
+<line x1="360" y1="356" x2="360" y2="382" stroke="#2a2622" stroke-width="3.5"/><path d="M360 392 l -7 -14 l 14 0 z" fill="#2a2622"/>
+<rect x="90" y="392" width="540" height="90" fill="#fffdf8" stroke="#2a2622" stroke-width="2.5"/>
+<text x="118" y="430" font-size="24" font-weight="700" fill="#2f5d62">拖运：洒水沙道上的木橇</text>
+<text x="118" y="462" font-size="18" fill="#5c554a">水让沙面变硬，摩擦力下降，一队人拉一块</text>
+<line x1="360" y1="482" x2="360" y2="508" stroke="#2a2622" stroke-width="3.5"/><path d="M360 518 l -7 -14 l 14 0 z" fill="#2a2622"/>
+<rect x="90" y="518" width="540" height="90" fill="#fbf0e8" stroke="#a83a2c" stroke-width="2.5"/>
+<text x="118" y="556" font-size="24" font-weight="700" fill="#a83a2c">抬升：夯土斜坡层层上推</text>
+<text x="118" y="588" font-size="18" fill="#5c554a">直线坡、螺旋坡、内部坡道，至今仍无定论</text>
+<line x1="360" y1="608" x2="360" y2="634" stroke="#2a2622" stroke-width="3.5"/><path d="M360 644 l -7 -14 l 14 0 z" fill="#2a2622"/>
+<rect x="90" y="644" width="540" height="90" fill="#fffdf8" stroke="#2a2622" stroke-width="2.5"/>
+<text x="118" y="682" font-size="24" font-weight="700" fill="#8a6a2f">垒砌：约230万块石料</text>
+<text x="118" y="714" font-size="18" fill="#5c554a">原高约146.6米，四边正对东西南北</text>
+<line x1="360" y1="734" x2="360" y2="760" stroke="#2a2622" stroke-width="3.5"/><path d="M360 770 l -7 -14 l 14 0 z" fill="#2a2622"/>
+<rect x="90" y="770" width="540" height="90" fill="#fffdf8" stroke="#8a6a2f" stroke-width="2.5"/>
+<text x="118" y="808" font-size="24" font-weight="700" fill="#8a6a2f">供给：工人村的口粮</text>
+<text x="118" y="840" font-size="18" fill="#5c554a">面包、啤酒、鱼与牛羊肉，骨折者得到治疗</text>
+<line x1="360" y1="860" x2="360" y2="886" stroke="#2a2622" stroke-width="3.5"/><path d="M360 896 l -7 -14 l 14 0 z" fill="#2a2622"/>
+<rect x="90" y="896" width="540" height="90" fill="#fbf0e8" stroke="#a83a2c" stroke-width="2.5"/>
+<text x="118" y="934" font-size="24" font-weight="700" fill="#a83a2c">记录：书吏的账本</text>
+<text x="118" y="966" font-size="18" fill="#5c554a">队名刻在石上：「胡夫之友」是其中一支</text>
+<text x="40" y="1040" font-size="18" fill="#8a8273">示意图：环节按工序排列，非等比；每一环都同时需要人、粮与账</text>
+</svg>
