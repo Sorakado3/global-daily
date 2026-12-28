@@ -263,7 +263,7 @@ function buildPrompt(ctx) {
     '  "timeline_entry": {',
     '    "id": "' + ctx.idPattern + '",',
     '    "year": -2024,',
-    '    "lane": "eurasia",',
+    '    "lane": "europe",',
     '    "period": "modern",',
     '    "title": "课程标题（不含时间标注）",',
     '    "summary": "一句话概括",',

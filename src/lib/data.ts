@@ -19,6 +19,8 @@ export interface Lesson {
   period: string;
   lesson: number;
   title: string;
+  /** 可选：手工指定文明滤镜（覆盖按朝代/地域自动判断） */
+  fx?: string;
   summary: string;
   intro: string;
   advanced: string;

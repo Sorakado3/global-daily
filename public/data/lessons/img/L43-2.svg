@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1200" viewBox="0 0 720 1200" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1200" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1180" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="30" font-weight="700" fill="#2a2723">萨珊波斯大事年表</text>
+<text x="40" y="96" font-size="18" fill="#5c554a">224年建国至651年灭亡 · 朱红为战争与亡国，暗金为制度与宗教</text>
+<line x1="360" y1="140" x2="360" y2="1040" stroke="#2a2723" stroke-width="2.5"/>
+<circle cx="360" cy="175" r="9" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="335" y="182" font-size="24" font-weight="700" fill="#b5322b" text-anchor="end">224</text>
+<text x="335" y="208" font-size="19" fill="#2a2723" text-anchor="end">霍尔木兹德甘之战，灭安息</text>
+<text x="335" y="232" font-size="17" fill="#5c554a" text-anchor="end">阿尔达希尔击败阿尔达班四世</text>
+<circle cx="360" cy="251" r="9" fill="#a8874a" stroke="#a8874a" stroke-width="3"/>
+<text x="385" y="258" font-size="24" font-weight="700" fill="#a8874a">226</text>
+<text x="385" y="284" font-size="19" fill="#2a2723">泰西封加冕「万王之王」</text>
+<text x="385" y="308" font-size="17" fill="#5c554a">萨珊正式立国</text>
+<circle cx="360" cy="327" r="9" fill="#a8874a" stroke="#a8874a" stroke-width="3"/>
+<text x="335" y="334" font-size="24" font-weight="700" fill="#a8874a" text-anchor="end">约240</text>
+<text x="335" y="360" font-size="19" fill="#2a2723" text-anchor="end">沙普尔一世即位</text>
+<text x="335" y="384" font-size="17" fill="#5c554a" text-anchor="end">三语铭文开始刻上岩壁</text>
+<circle cx="360" cy="403" r="9" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="385" y="410" font-size="24" font-weight="700" fill="#b5322b">260</text>
+<text x="385" y="436" font-size="19" fill="#2a2723">埃德萨之战，瓦勒良被俘</text>
+<text x="385" y="460" font-size="17" fill="#5c554a">罗马战俘修筑舒什塔尔水利</text>
+<circle cx="360" cy="479" r="9" fill="#a8874a" stroke="#a8874a" stroke-width="3"/>
+<text x="335" y="486" font-size="24" font-weight="700" fill="#a8874a" text-anchor="end">约276</text>
+<text x="335" y="512" font-size="19" fill="#2a2723" text-anchor="end">摩尼被处死（一说274、277）</text>
+<text x="335" y="536" font-size="17" fill="#5c554a" text-anchor="end">卡尔提尔掌全帝国祭司与司法</text>
+<circle cx="360" cy="555" r="9" fill="#a8874a" stroke="#a8874a" stroke-width="3"/>
+<text x="385" y="562" font-size="24" font-weight="700" fill="#a8874a">309—379</text>
+<text x="385" y="588" font-size="19" fill="#2a2723">沙普尔二世在位</text>
+<text x="385" y="612" font-size="17" fill="#5c554a">339年起全国禁基督教</text>
+<circle cx="360" cy="631" r="9" fill="#a8874a" stroke="#a8874a" stroke-width="3"/>
+<text x="335" y="638" font-size="24" font-weight="700" fill="#a8874a" text-anchor="end">531—579</text>
+<text x="335" y="664" font-size="19" fill="#2a2723" text-anchor="end">霍斯劳一世在位</text>
+<text x="335" y="688" font-size="17" fill="#5c554a" text-anchor="end">固定税额、迪万、四大军区</text>
+<circle cx="360" cy="707" r="9" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="385" y="714" font-size="24" font-weight="700" fill="#b5322b">540</text>
+<text x="385" y="740" font-size="19" fill="#2a2723">攻陷安条克</text>
+<text x="385" y="764" font-size="17" fill="#5c554a">居民被迁往胡齐斯坦</text>
+<circle cx="360" cy="783" r="9" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="335" y="790" font-size="24" font-weight="700" fill="#b5322b" text-anchor="end">614</text>
+<text x="335" y="816" font-size="19" fill="#2a2723" text-anchor="end">攻占耶路撒冷，619年占埃及</text>
+<text x="335" y="840" font-size="17" fill="#5c554a" text-anchor="end">真十字架被掠往泰西封</text>
+<circle cx="360" cy="859" r="9" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="385" y="866" font-size="24" font-weight="700" fill="#b5322b">627</text>
+<text x="385" y="892" font-size="19" fill="#2a2723">尼尼微之战，波斯军败</text>
+<text x="385" y="916" font-size="17" fill="#5c554a">628年议和，归还真十字架</text>
+<circle cx="360" cy="935" r="9" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="335" y="942" font-size="24" font-weight="700" fill="#b5322b" text-anchor="end">636</text>
+<text x="335" y="968" font-size="19" fill="#2a2723" text-anchor="end">卡迪西亚之战</text>
+<text x="335" y="992" font-size="17" fill="#5c554a" text-anchor="end">642年纳哈万德，高原门户洞开</text>
+<circle cx="360" cy="1011" r="9" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="385" y="1018" font-size="24" font-weight="700" fill="#b5322b">651</text>
+<text x="385" y="1044" font-size="19" fill="#2a2723">末王耶兹德吉尔德三世被杀</text>
+<text x="385" y="1068" font-size="17" fill="#5c554a">萨珊灭亡</text>
+<rect x="40" y="1092" width="640" height="66" fill="none" stroke="#a8874a" stroke-width="2"/>
+<text x="58" y="1120" font-size="18" fill="#2a2723">同期对照：330年君士坦丁堡建成；456年嚈哒向北魏遣使</text>
+<text x="58" y="1146" font-size="18" fill="#2a2723">494年北魏孝文帝迁都洛阳；518年宋云、惠生西行求法</text>
+<text x="40" y="1185" font-size="17" fill="#8a8175">示意图 · 据萨珊铭文、罗马与阿拉伯史料绘制</text>
+</svg>

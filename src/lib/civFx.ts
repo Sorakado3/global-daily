@@ -130,7 +130,8 @@ const HINTS: Array<[RegExp, FxKey]> = [
   [/日本|明治|大和|武士|浮世|和服/i, 'japan'],
   [/玛雅|中美洲|阿兹特克/i, 'maya'],
   [/安第斯|印加|织纹|梯田/i, 'andean'],
-  [/非洲|撒哈拉|岩画|桑人/i, 'africa'],
+  [/阿克苏姆|埃塞俄比亚|努比亚|桑海|马里帝国|贝宁|斯瓦希里|祖鲁|非洲|撒哈拉|岩画|桑人/i, 'africa'],
+  [/海地|加勒比|西印度|拉丁美洲/i, 'engraving'],
   [/中世纪|封建|教会|修道|十字军|黑死病|查理曼|加洛林|花窗|哥特/i, 'medieval'],
   [/大航海|工业革命|启蒙|印刷|文艺复兴|科学革命|蒸汽|活字|铜版|航海/i, 'engraving'],
   [/当代|现代|疫情|信息化|全球化|改革开放|冷战|解体|互联网|铅印/i, 'modern'],
@@ -147,11 +148,14 @@ function hintOf(text: string): FxKey | undefined {
 const LANE_FX: Record<string, FxKey> = {
   china: 'china',
   west: 'mesopotamia',
+  europe: 'engraving',
+  americas: 'africa',
   eurasia: 'engraving',
 };
 
 /** 课程 → 滤镜：先按课号，未命中再按朝代 / 标题关键词，最后按 lane 兜底 */
-export function lessonFx(lesson: Pick<Lesson, 'lesson' | 'lane' | 'title' | 'dynasties'>): FxKey {
+export function lessonFx(lesson: Pick<Lesson, 'lesson' | 'lane' | 'title' | 'dynasties' | 'fx'>): FxKey {
+  if (lesson.fx && FX_LIST.some((f) => f.key === lesson.fx)) return lesson.fx as FxKey;
   const byNumber = LESSON_FX[lesson.lesson];
   if (byNumber) return byNumber;
 

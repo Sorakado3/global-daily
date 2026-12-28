@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="30" font-weight="700" fill="#2a2723">萨珊波斯的地理舞台</text>
+<text x="40" y="96" font-size="18" fill="#5c554a">两河平原、扎格罗斯山与丝路西段 · 节点按方位摆放，非等比地图</text>
+<rect x="40" y="125" width="640" height="560" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="55" y="156" font-size="18" font-weight="700" fill="#8a8175">西 · 罗马与拜占庭</text>
+<text x="665" y="156" font-size="18" font-weight="700" fill="#8a8175" text-anchor="end">东 · 中亚与印度</text>
+<ellipse cx="590" cy="215" rx="55" ry="48" fill="#dde8ee" stroke="#3b6a8f" stroke-width="2"/>
+<text x="590" y="222" font-size="20" fill="#3b6a8f" text-anchor="middle">里海</text>
+<path d="M 400 685 L 400 650 Q 470 610 560 640 Q 620 655 680 630 L 680 685 Z" fill="#dde8ee" stroke="#3b6a8f" stroke-width="2"/>
+<text x="540" y="672" font-size="20" fill="#3b6a8f" text-anchor="middle">波斯湾</text>
+<path d="M 175 150 Q 200 300 215 420 Q 250 540 320 640" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<path d="M 200 140 Q 250 280 255 380 Q 280 480 360 620" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<polyline points="300,150 370,290 440,430 510,580" fill="none" stroke="#a8874a" stroke-width="4" stroke-dasharray="10 8"/>
+<text x="400" y="330" font-size="19" font-weight="700" fill="#a8874a">扎格罗斯山脉</text>
+<path d="M 630 300 Q 540 330 450 350 Q 350 365 265 375" fill="none" stroke="#b5322b" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="560" y="285" font-size="17" font-weight="700" fill="#b5322b" text-anchor="middle">陆上丝路</text>
+<path d="M 584 634 Q 500 668 415 662" fill="none" stroke="#3b6a8f" stroke-width="3" stroke-dasharray="3 6"/>
+<path d="M 410 662 l 14 -6 l -2 14 z" fill="#3b6a8f"/>
+<text x="420" y="600" font-size="17" font-weight="700" fill="#3b6a8f">海路 · 通印度</text>
+<circle cx="85" cy="255" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="85" y="238" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">安条克</text>
+<circle cx="110" cy="430" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="110" y="413" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">耶路撒冷</text>
+<circle cx="150" cy="228" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="150" y="211" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">埃德萨</text>
+<circle cx="255" cy="380" r="9" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="275" y="396" font-size="22" font-weight="700" fill="#2a2723">泰西封</text>
+<circle cx="360" cy="430" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="360" y="460" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">霍尔木兹德甘</text>
+<circle cx="380" cy="510" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="362" y="516" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">贡迪沙普尔</text>
+<circle cx="540" cy="560" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="560" y="566" font-size="22" font-weight="700" fill="#2a2723">伊什塔克尔</text>
+<circle cx="630" cy="300" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="612" y="306" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">木鹿</text>
+<circle cx="590" cy="628" r="6" fill="#3b6a8f"/>
+<text x="602" y="622" font-size="19" font-weight="700" fill="#3b6a8f">霍尔木兹</text>
+<text x="602" y="646" font-size="19" font-weight="700" fill="#3b6a8f">海峡</text>
+<rect x="40" y="712" width="640" height="80" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<line x1="60" y1="740" x2="110" y2="740" stroke="#b5322b" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="120" y="746" font-size="18" fill="#2a2723">陆上丝路</text>
+<line x1="250" y1="740" x2="300" y2="740" stroke="#3b6a8f" stroke-width="3" stroke-dasharray="3 6"/>
+<text x="310" y="746" font-size="18" fill="#2a2723">海路</text>
+<line x1="400" y1="740" x2="450" y2="740" stroke="#a8874a" stroke-width="4" stroke-dasharray="10 8"/>
+<text x="460" y="746" font-size="18" fill="#2a2723">扎格罗斯山脉</text>
+<line x1="60" y1="772" x2="110" y2="772" stroke="#3b6a8f" stroke-width="3"/>
+<text x="120" y="778" font-size="18" fill="#2a2723">两河（底格里斯、幼发拉底）</text>
+<circle cx="410" cy="772" r="6" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="425" y="778" font-size="18" fill="#2a2723">萨珊城市与战场</text>
+<text x="40" y="830" font-size="18" fill="#2a2723">224年霍尔木兹德甘之战灭安息；226年泰西封加冕「万王之王」</text>
+<text x="40" y="862" font-size="18" fill="#2a2723">260年埃德萨之战俘瓦勒良；614年耶路撒冷被波斯军攻占</text>
+<text x="40" y="894" font-size="18" fill="#2a2723">泰西封为冬都与丝路关卡，夏都伊什塔克尔在法尔斯高原</text>
+<text x="40" y="926" font-size="18" fill="#2a2723">《魏书·西域传》记波斯「城方十里，户十余万」，数字为古人估算</text>
+<text x="40" y="970" font-size="17" fill="#8a8175">示意图 · 据萨珊岩刻铭文与罗马、阿拉伯史料绘制</text>
+</svg>

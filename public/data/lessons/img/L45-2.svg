@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1180" viewBox="0 0 720 1180" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1180" fill="#f6f1e3"/><rect x="10" y="10" width="700" height="1160" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="30" font-weight="700" fill="#2a2723">十三年：一场革命与它的账单</text>
+<text x="40" y="96" font-size="19" fill="#5c554a">1789—1825 关键节点 · 制度（朱红）· 战争（青）· 经济与法律（暗金）</text>
+<line x1="150" y1="140" x2="150" y2="1050" stroke="#2a2723" stroke-width="3"/>
+<g font-size="20" font-weight="700" fill="#2a2723" text-anchor="end">
+<text x="132" y="168">1685</text><text x="132" y="238">1790</text><text x="132" y="308">1791.8</text>
+<text x="132" y="378">1793—94</text><text x="132" y="448">1798</text><text x="132" y="518">1801</text>
+<text x="132" y="588">1802</text><text x="132" y="658">1803.11</text><text x="132" y="728">1804.1</text>
+<text x="132" y="798">1805—06</text><text x="132" y="868">1825</text><text x="132" y="938">1826</text>
+</g>
+<g>
+<circle cx="150" cy="162" r="9" fill="#a8874a"/>
+<rect x="176" y="132" width="490" height="60" rx="6" fill="#fffdf8" stroke="#a8874a" stroke-width="2"/>
+<text x="194" y="160" font-size="19" font-weight="700" fill="#8a6a24">《黑法典》颁布</text>
+<text x="194" y="182" font-size="17" fill="#5c554a">奴隶制的法律骨架：逃亡可处死，禁止受洗</text>
+
+<circle cx="150" cy="232" r="9" fill="#a8874a"/>
+<rect x="176" y="202" width="490" height="60" rx="6" fill="#fffdf8" stroke="#a8874a" stroke-width="2"/>
+<text x="194" y="230" font-size="19" font-weight="700" fill="#8a6a24">自由有色人种代表赴巴黎请愿</text>
+<text x="194" y="252" font-size="17" fill="#5c554a">1790年三人渡海，1791年两名代表抵达</text>
+
+<circle cx="150" cy="302" r="9" fill="#b5322b"/>
+<rect x="176" y="272" width="490" height="60" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="2"/>
+<text x="194" y="300" font-size="19" font-weight="700" fill="#b5322b">博伊·卡伊曼密会与北部起义</text>
+<text x="194" y="322" font-size="17" fill="#5c554a">8月14日夜密会，8月22日起庄园接连起火</text>
+
+<circle cx="150" cy="372" r="9" fill="#b5322b"/>
+<rect x="176" y="342" width="490" height="60" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="2"/>
+<text x="194" y="370" font-size="19" font-weight="700" fill="#b5322b">两次废奴：殖民地与巴黎</text>
+<text x="194" y="392" font-size="17" fill="#5c554a">1793年专员宣布自由；1794年2月4日国民公会立法</text>
+
+<circle cx="150" cy="442" r="9" fill="#3d6b5e"/>
+<rect x="176" y="412" width="490" height="60" rx="6" fill="#fffdf8" stroke="#3d6b5e" stroke-width="2"/>
+<text x="194" y="440" font-size="19" font-weight="700" fill="#3d6b5e">英军被逐出北部</text>
+<text x="194" y="462" font-size="17" fill="#5c554a">1798年入侵失败，10月撤离</text>
+
+<circle cx="150" cy="512" r="9" fill="#b5322b"/>
+<rect x="176" y="482" width="490" height="60" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="2"/>
+<text x="194" y="510" font-size="19" font-weight="700" fill="#b5322b">1801年宪法：永久废奴与终身总督</text>
+<text x="194" y="532" font-size="17" fill="#5c554a">7月8日颁布，13编77条，第3条废除奴隶制</text>
+
+<circle cx="150" cy="582" r="9" fill="#3d6b5e"/>
+<rect x="176" y="552" width="490" height="60" rx="6" fill="#fffdf8" stroke="#3d6b5e" stroke-width="2"/>
+<text x="194" y="580" font-size="19" font-weight="700" fill="#3d6b5e">远征军登陆与黄热病</text>
+<text x="194" y="602" font-size="17" fill="#5c554a">1802年2月登陆，6月7日杜桑被俘，11月勒克莱尔病亡</text>
+
+<circle cx="150" cy="652" r="9" fill="#3d6b5e"/>
+<rect x="176" y="622" width="490" height="60" rx="6" fill="#fffdf8" stroke="#3d6b5e" stroke-width="2"/>
+<text x="194" y="650" font-size="19" font-weight="700" fill="#3d6b5e">韦尔蒂耶战役，法军撤出</text>
+<text x="194" y="672" font-size="17" fill="#5c554a">1803年11月18日；法军损失约5万至6万人</text>
+
+<circle cx="150" cy="722" r="9" fill="#b5322b"/>
+<rect x="176" y="692" width="490" height="60" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="2"/>
+<text x="194" y="720" font-size="19" font-weight="700" fill="#b5322b">海地宣布独立</text>
+<text x="194" y="742" font-size="17" fill="#5c554a">1804年1月1日戈纳伊夫斯，箴言「自由或死亡」</text>
+
+<circle cx="150" cy="792" r="9" fill="#b5322b"/>
+<rect x="176" y="762" width="490" height="60" rx="6" fill="#fbf0e8" stroke="#b5322b" stroke-width="2"/>
+<text x="194" y="790" font-size="19" font-weight="700" fill="#b5322b">帝国宪法与德萨林遇刺</text>
+<text x="194" y="812" font-size="17" fill="#5c554a">1805年5月20日宪法；1806年10月17日刺杀</text>
+
+<circle cx="150" cy="862" r="9" fill="#a8874a"/>
+<rect x="176" y="832" width="490" height="60" rx="6" fill="#fffdf8" stroke="#a8874a" stroke-width="2"/>
+<text x="194" y="860" font-size="19" font-weight="700" fill="#8a6a24">赔款条约：1.5亿法郎</text>
+<text x="194" y="882" font-size="17" fill="#5c554a">1825年7月11日签订，分五年支付并向法国举债</text>
+
+<circle cx="150" cy="932" r="9" fill="#a8874a"/>
+<rect x="176" y="902" width="490" height="60" rx="6" fill="#fffdf8" stroke="#a8874a" stroke-width="2"/>
+<text x="194" y="930" font-size="19" font-weight="700" fill="#8a6a24">泛美大会将海地拒之门外</text>
+<text x="194" y="952" font-size="17" fill="#5c554a">1826年；美国到1862年才承认海地独立</text>
+</g>
+<rect x="40" y="990" width="640" height="120" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="1026" font-size="22" font-weight="700" fill="#2a2723">读图提示</text>
+<text x="62" y="1058" font-size="17" fill="#5c554a">1789年的请愿被搁置，1793年的废奴来自战场，1794年的立法来自巴黎</text>
+<text x="62" y="1084" font-size="17" fill="#5c554a">的震动；1804年的独立靠的是本地武力与黄热病，不是巴黎的恩典。</text>
+<text x="40" y="1140" font-size="17" fill="#8a8273">示意图 · 据海地革命相关史料所记年份绘制，部分日期为约数。</text>
+</svg>

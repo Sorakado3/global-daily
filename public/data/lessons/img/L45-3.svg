@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1180" viewBox="0 0 720 1180" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1180" fill="#f6f1e3"/><rect x="10" y="10" width="700" height="1160" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="30" font-weight="700" fill="#2a2723">从三层社会到一张账单</text>
+<text x="40" y="96" font-size="19" fill="#5c554a">1789—1825 · 人口结构如何变成独立后的财政负担</text>
+<!-- population bar -->
+<text x="40" y="150" font-size="21" font-weight="700" fill="#2a2723">1789年的殖民地人口结构（估计）</text>
+<rect x="40" y="168" width="640" height="52" fill="#b5322b"/>
+<text x="60" y="201" font-size="21" font-weight="700" fill="#fffdf8">被奴役者 约40万—50万</text>
+<rect x="40" y="224" width="640" height="40" fill="#a8874a"/>
+<text x="60" y="251" font-size="19" fill="#fffdf8">自由有色人种 约3万</text>
+<rect x="40" y="268" width="640" height="40" fill="#3d6b5e"/>
+<text x="60" y="295" font-size="19" fill="#fffdf8">白人 约3万—4万</text>
+<text x="40" y="330" font-size="16" fill="#8a8175">全岛约52万至56万，统计口径不同，学界估计有差异。</text>
+<!-- chain -->
+<g>
+<rect x="40" y="360" width="640" height="88" fill="#fbf0e8" stroke="#b5322b" stroke-width="2.5"/>
+<text x="62" y="396" font-size="23" font-weight="700" fill="#b5322b">1789—1791 消息与火</text>
+<text x="62" y="428" font-size="18" fill="#5c554a">请愿被搁置 · 1791年8月北部平原起火 · 自由问题变成暴力问题</text>
+<line x1="360" y1="448" x2="360" y2="474" stroke="#2a2723" stroke-width="3"/><path d="M360 486 l -7 -14 l 14 0 z" fill="#2a2723"/>
+
+<rect x="40" y="486" width="640" height="88" fill="#fffdf8" stroke="#a8874a" stroke-width="2.5"/>
+<text x="62" y="522" font-size="23" font-weight="700" fill="#8a6a24">1793—1804 废奴、宪法、独立</text>
+<text x="62" y="554" font-size="18" fill="#5c554a">1794年立法 · 1801年宪法永久废奴 · 1804年1月1日建国</text>
+<line x1="360" y1="574" x2="360" y2="600" stroke="#2a2723" stroke-width="3"/><path d="M360 612 l -7 -14 l 14 0 z" fill="#2a2723"/>
+
+<rect x="40" y="612" width="640" height="88" fill="#fffdf8" stroke="#3d6b5e" stroke-width="2.5"/>
+<text x="62" y="648" font-size="23" font-weight="700" fill="#3d6b5e">独立之后：劳役制与糖业重建</text>
+<text x="62" y="680" font-size="18" fill="#5c554a">庄园主缺位，劳动力缺位；国家以劳役与分成制维持糖园</text>
+<line x1="360" y1="700" x2="360" y2="726" stroke="#2a2723" stroke-width="3"/><path d="M360 738 l -7 -14 l 14 0 z" fill="#2a2723"/>
+
+<rect x="40" y="738" width="640" height="88" fill="#fffdf8" stroke="#a8874a" stroke-width="2.5"/>
+<text x="62" y="774" font-size="23" font-weight="700" fill="#8a6a24">1825 法国索要 1.5亿法郎</text>
+<text x="62" y="806" font-size="18" fill="#5c554a">查理十世敕令 · 特使率十四艘护卫舰五百门火炮抵港 · 分五年支付</text>
+<line x1="360" y1="826" x2="360" y2="852" stroke="#2a2723" stroke-width="3"/><path d="M360 864 l -7 -14 l 14 0 z" fill="#2a2723"/>
+
+<rect x="40" y="864" width="640" height="88" fill="#fbf0e8" stroke="#b5322b" stroke-width="2.5"/>
+<text x="62" y="900" font-size="23" font-weight="700" fill="#b5322b">举债还债：利息吃掉了未来</text>
+<text x="62" y="932" font-size="18" fill="#5c554a">1838年减为6000万法郎分30年；清偿年份一说1883、一说1888</text>
+</g>
+<rect x="40" y="972" width="640" height="110" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="1006" font-size="21" font-weight="700" fill="#2a2723">谁在付这笔钱</text>
+<text x="62" y="1038" font-size="17" fill="#5c554a">十八九世纪不能选择劳动内容的农民；今天的海地家庭。</text>
+<text x="62" y="1064" font-size="17" fill="#5c554a">土地、学校与军队长期被排到末尾；2016年法国废除敕令，未正式赔款。</text>
+<text x="40" y="1140" font-size="17" fill="#8a8273">示意图 · 据赔款条约与人口统计相关记载绘制，金额与年份以条约文本为准。</text>
+</svg>

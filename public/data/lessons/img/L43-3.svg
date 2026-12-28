@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="30" font-weight="700" fill="#2a2723">萨珊的权力三角与税流</text>
+<text x="40" y="96" font-size="18" fill="#5c554a">王权、祭司与贵族的合资；税额与劳役最终落到农民、工匠与商人身上</text>
+<rect x="180" y="120" width="360" height="74" fill="#fbf0e8" stroke="#b5322b" stroke-width="2.5"/>
+<text x="360" y="158" font-size="26" font-weight="700" fill="#b5322b" text-anchor="middle">万王之王</text>
+<text x="360" y="186" font-size="17" fill="#5c554a" text-anchor="middle">萨珊王室 · 自称阿契美尼德后裔</text>
+<line x1="305" y1="194" x2="305" y2="236" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M305 240 l -6 -10 l 12 0 z" fill="#2a2723"/>
+<rect x="180" y="240" width="250" height="80" fill="#fffdf8" stroke="#a8874a" stroke-width="2.5"/>
+<text x="305" y="276" font-size="24" font-weight="700" fill="#a8874a" text-anchor="middle">祭司</text>
+<text x="305" y="304" font-size="17" fill="#5c554a" text-anchor="middle">穆贝德 · 卡尔提尔</text>
+<text x="450" y="268" font-size="17" fill="#2a2723">给王权：神授的合法性</text>
+<text x="450" y="296" font-size="17" fill="#2a2723">得王权：地产与司法权</text>
+<line x1="305" y1="320" x2="305" y2="336" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M305 340 l -6 -10 l 12 0 z" fill="#2a2723"/>
+<rect x="180" y="340" width="250" height="80" fill="#fffdf8" stroke="#2a2723" stroke-width="2.5"/>
+<text x="305" y="376" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">官僚</text>
+<text x="305" y="404" font-size="17" fill="#5c554a" text-anchor="middle">迪万各部 · 首相</text>
+<text x="450" y="368" font-size="17" fill="#2a2723">由王权任命，掌文书税吏</text>
+<text x="450" y="396" font-size="17" fill="#2a2723">向王权提供行政与信息</text>
+<line x1="305" y1="420" x2="305" y2="436" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M305 440 l -6 -10 l 12 0 z" fill="#2a2723"/>
+<rect x="180" y="440" width="250" height="80" fill="#fffdf8" stroke="#3d6b5e" stroke-width="2.5"/>
+<text x="305" y="476" font-size="24" font-weight="700" fill="#3d6b5e" text-anchor="middle">贵族</text>
+<text x="305" y="504" font-size="17" fill="#5c554a" text-anchor="middle">大封建领主</text>
+<text x="450" y="468" font-size="17" fill="#2a2723">给王权：重装骑兵</text>
+<text x="450" y="496" font-size="17" fill="#2a2723">得王权：封地与军职</text>
+<line x1="305" y1="520" x2="305" y2="536" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M305 540 l -6 -10 l 12 0 z" fill="#2a2723"/>
+<rect x="180" y="540" width="250" height="70" fill="#f7f1df" stroke="#a8874a" stroke-width="2"/>
+<text x="305" y="572" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">迪赫坎 · 乡村骑士</text>
+<text x="305" y="598" font-size="17" fill="#5c554a" text-anchor="middle">霍斯劳一世时地位上升</text>
+<text x="450" y="572" font-size="17" fill="#2a2723">直接向国家纳税</text>
+<text x="450" y="598" font-size="17" fill="#2a2723">制衡大封建领主</text>
+<line x1="305" y1="610" x2="305" y2="626" stroke="#2a2723" stroke-width="2.5"/>
+<line x1="155" y1="626" x2="565" y2="626" stroke="#2a2723" stroke-width="2.5"/>
+<line x1="155" y1="626" x2="155" y2="640" stroke="#2a2723" stroke-width="2.5"/>
+<line x1="360" y1="626" x2="360" y2="640" stroke="#2a2723" stroke-width="2.5"/>
+<line x1="565" y1="626" x2="565" y2="640" stroke="#2a2723" stroke-width="2.5"/>
+<rect x="60" y="640" width="190" height="84" fill="#fffdf8" stroke="#2a2723" stroke-width="2"/>
+<text x="155" y="676" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">农民</text>
+<text x="155" y="704" font-size="17" fill="#5c554a" text-anchor="middle">土地税 · 人头税 · 劳役</text>
+<rect x="265" y="640" width="190" height="84" fill="#fffdf8" stroke="#2a2723" stroke-width="2"/>
+<text x="360" y="676" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">工匠</text>
+<text x="360" y="704" font-size="17" fill="#5c554a" text-anchor="middle">银器 · 织造 · 玻璃</text>
+<rect x="470" y="640" width="190" height="84" fill="#fffdf8" stroke="#2a2723" stroke-width="2"/>
+<text x="565" y="676" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">商人</text>
+<text x="565" y="704" font-size="17" fill="#5c554a" text-anchor="middle">过境税 · 波斯湾与丝路</text>
+<rect x="60" y="752" width="600" height="92" fill="#f3ede0" stroke="#8a8175" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="80" y="786" font-size="22" font-weight="700" fill="#2a2723">少数信徒</text>
+<text x="80" y="814" font-size="19" fill="#2a2723">基督徒 · 犹太教徒 · 佛教徒 · 摩尼教徒</text>
+<text x="80" y="838" font-size="17" fill="#5c554a">社团自治受承认，迫害与宽容交替出现</text>
+<text x="40" y="884" font-size="18" fill="#2a2723">税额由霍斯劳一世改为按土地面积核定，歉收年仍照数交</text>
+<text x="40" y="914" font-size="18" fill="#2a2723">卡尔提尔铭文记下他打击的教派，也记下他在各地建立火祠</text>
+<text x="40" y="962" font-size="17" fill="#8a8175">示意图 · 据萨珊铭文与罗马、阿拉伯史料绘制</text>
+</svg>
