@@ -83,12 +83,12 @@ jobs:
           NEWS_FORCE: ${{ inputs.news_force }}
         run: |
           TODAY=$(TZ=Asia/Shanghai date +%F)
-          FORCE=""
-          if [ "$NEWS_FORCE" = "true" ]; then FORCE="--force"; fi
-          if [ -n "$FORCE" ] || [ ! -f "public/data/news/$TODAY.json" ]; then
-            node scripts/update-from-rss.mjs $FORCE
+          if [ ! -f "public/data/news/$TODAY.json" ]; then
+            node scripts/update-from-rss.mjs
+          elif [ -z "$DEEPSEEK_API_KEY" ] && [ "$NEWS_FORCE" = "true" ]; then
+            node scripts/update-from-rss.mjs --force
           else
-            echo "今日晚报已存在（模型已生成），跳过 RSS 回退。"
+            echo "今日晚报已存在（模型已生成或本次已兜底），跳过 RSS 回退。"
           fi
 
       - name: Commit data changes
