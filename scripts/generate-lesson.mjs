@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 环球日报 · 生成新的一节历史课（编年卷）
+ * 世界历史长卷 · 生成新的一节历史课（编年卷）
  *
  * 用法：
  *   node scripts/generate-lesson.mjs [--count N] [--dry-run]
@@ -236,7 +236,7 @@ function buildPrompt(ctx) {
   const years = ctx.existingYears.slice(-8).map((y) => yearLabel(y)).join('、');
 
   return [
-    '你是「环球日报」世界历史长卷的中文主编，正在为编年卷续写新的一课。',
+    '你是「世界历史长卷」世界历史长卷的中文主编，正在为编年卷续写新的一课。',
     '',
     '这一课的基本信息：',
     '- 课号：第 ' + ctx.lessonNo + ' 课（id 用 ' + ctx.idPattern + '）',

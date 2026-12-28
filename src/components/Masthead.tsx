@@ -1,4 +1,5 @@
 import { Children, cloneElement, isValidElement, type ReactElement, type ReactNode } from 'react';
+import { Moon, Sun } from 'lucide-react';
 import { formatDateShort } from '../lib/color';
 import { useMotion } from '../lib/motion';
 
@@ -35,7 +36,7 @@ interface Props {
 
 /** 每页共用的报头：刊期条 + 大标题 + 朱印 + 双分隔线 */
 export default function Masthead({ kicker, title, sub }: Props) {
-  const { effects, toggleEffects } = useMotion();
+  const { effects, toggleEffects, theme, toggleTheme } = useMotion();
   return (
     <header className="masthead">
       <div className="masthead-mist-wrap" aria-hidden="true">
@@ -62,11 +63,21 @@ export default function Masthead({ kicker, title, sub }: Props) {
       </div>
       <div className="masthead-bar">
         <span>
-          <span className="bar-en">THE GLOBAL DAILY</span>
+          <span className="bar-en">THE WORLD HISTORY SCROLL</span>
           <span className="dot">·</span>
-          环球日报
+          世界历史长卷
         </span>
         <span className="masthead-bar-right">
+          <button
+            type="button"
+            className="theme-toggle"
+            aria-label={theme === 'dark' ? '切换到日间模式' : '切换到夜间模式'}
+            title={theme === 'dark' ? '日间模式' : '夜间模式'}
+            aria-pressed={theme === 'dark'}
+            onClick={toggleTheme}
+          >
+            {theme === 'dark' ? <Sun size={13} aria-hidden="true" /> : <Moon size={13} aria-hidden="true" />}
+          </button>
           <button
             type="button"
             className={`fx-toggle${effects ? ' is-on' : ''}`}
@@ -86,11 +97,13 @@ export default function Masthead({ kicker, title, sub }: Props) {
           <h1 className="wordmark">{splitChars(title, { i: 0 })}</h1>
           {sub ? <div className="masthead-sub">{sub}</div> : null}
         </div>
-        <div className="seal-badge" aria-hidden="true">
-          <span>环</span>
-          <span>球</span>
-          <span>日</span>
-          <span>报</span>
+        <div className="seal-badge seal-long" aria-hidden="true">
+          <span>世</span>
+          <span>界</span>
+          <span>历</span>
+          <span>史</span>
+          <span>长</span>
+          <span>卷</span>
         </div>
       </div>
       <div className="masthead-rule" />

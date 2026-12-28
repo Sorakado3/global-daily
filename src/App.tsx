@@ -9,7 +9,15 @@ import ScrollFx from './components/ScrollFx';
 import TouchFx from './components/TouchFx';
 import ReadTick from './components/ReadTick';
 import GlobeOpening from './components/GlobeOpening';
-import { MotionContext, loadEffects, saveEffects } from './lib/motion';
+import {
+  MotionContext,
+  applyTheme,
+  loadEffects,
+  loadTheme,
+  saveEffects,
+  saveTheme,
+  type Theme,
+} from './lib/motion';
 import TimelinePage from './pages/TimelinePage';
 import NewsPage from './pages/NewsPage';
 import AtlasPage from './pages/AtlasPage';
@@ -56,6 +64,7 @@ export default function App() {
   const [favs, setFavs] = useState<Set<string>>(() => loadSet('favs'));
   const [level, setLevel] = useState<Level>(() => getLevel());
   const [effects, setEffects] = useState<boolean>(() => loadEffects());
+  const [theme, setTheme] = useState<Theme>(() => loadTheme());
   const [sand, setSand] = useState<{ key: number; kind: SandKind } | null>(null);
   const [unroll, setUnroll] = useState(false);
   const [globeOpening, setGlobeOpening] = useState(false);
@@ -91,8 +100,17 @@ export default function App() {
     saveEffects(effects);
   }, [effects]);
 
+  useEffect(() => {
+    applyTheme(theme);
+    saveTheme(theme);
+  }, [theme]);
+
   const toggleEffects = useCallback(() => setEffects((v) => !v), []);
-  const motionValue = useMemo(() => ({ effects, toggleEffects }), [effects, toggleEffects]);
+  const toggleTheme = useCallback(() => setTheme((v) => (v === 'dark' ? 'light' : 'dark')), []);
+  const motionValue = useMemo(
+    () => ({ effects, toggleEffects, theme, toggleTheme }),
+    [effects, toggleEffects, theme, toggleTheme],
+  );
 
   const playSand = (kind: SandKind, run: () => void, delay = 320, total = 820) => {
     if (!effects) {
@@ -281,13 +299,15 @@ export default function App() {
   if (!data) {
     return (
       <div className="splash" aria-live="polite">
-        <div className="seal-badge" aria-hidden="true">
-          <span>环</span>
-          <span>球</span>
-          <span>日</span>
-          <span>报</span>
+        <div className="seal-badge seal-long" aria-hidden="true">
+          <span>世</span>
+          <span>界</span>
+          <span>历</span>
+          <span>史</span>
+          <span>长</span>
+          <span>卷</span>
         </div>
-        <div className="splash-title">环球日报</div>
+        <div className="splash-title">世界历史长卷</div>
         <div className="splash-lines" aria-hidden="true">
           <div className="skeleton" />
           <div className="skeleton" />

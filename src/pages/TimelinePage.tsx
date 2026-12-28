@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowRight, Check, Search, Star, X } from 'lucide-react';
+import { ArrowDownUp, ArrowRight, Check, Search, Star, X } from 'lucide-react';
 import Masthead from '../components/Masthead';
 import CivMotif from '../components/CivMotif';
 import Orrery from '../components/Orrery';
@@ -175,6 +175,8 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
   const [onlyLearned, setOnlyLearned] = useState(false);
   const [onlyFav, setOnlyFav] = useState(false);
   const [query, setQuery] = useState('');
+  // 默认由近及远（最新在前）；切换后由远及近。课号始终由 year 固定，不受排序影响
+  const [order, setOrder] = useState<'desc' | 'asc'>('desc');
 
   const sorted = useMemo(
     () => [...lessons].sort((a, b) => a.year - b.year || a.lesson - b.lesson),
@@ -257,10 +259,20 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
   const periodShown = useCountUp(periods.length, 700, 0);
   const pctShown = useCountUp(pct, 900, 0);
 
+  // 排序只影响展示顺序，不影响课号（noMap）和搜索的先后语义
+  const displayed = useMemo(
+    () => (order === 'desc' ? filtered : [...filtered].reverse()),
+    [filtered, order],
+  );
+  const matchedShown = useMemo(
+    () => (order === 'desc' ? matched : [...matched].reverse()),
+    [matched, order],
+  );
+
   // 按断代分组：章节标题要 sticky 钉顶，必须和它的课程放在同一个容器里
   const chapterGroups = useMemo(() => {
     const groups: { period: Period | undefined; idx: number; lessons: Lesson[] }[] = [];
-    filtered.forEach((l) => {
+    displayed.forEach((l) => {
       const period = periodMap.get(l.period);
       const last = groups[groups.length - 1];
       if (last && last.period?.id === l.period) {
@@ -270,7 +282,7 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
       groups.push({ period, idx: periods.findIndex((p) => p.id === l.period), lessons: [l] });
     });
     return groups;
-  }, [filtered, periodMap, periods]);
+  }, [displayed, periodMap, periods]);
 
   return (
     <div className="page-enter">
@@ -495,27 +507,36 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
               清除筛选
             </button>
           )}
+          <button
+            type="button"
+            className="chip chip-order"
+            aria-label={order === 'desc' ? '当前由近及远，点击改为由远及近' : '当前由远及近，点击改为由近及远'}
+            onClick={() => setOrder((v) => (v === 'desc' ? 'asc' : 'desc'))}
+          >
+            <ArrowDownUp size={13} aria-hidden="true" />
+            {order === 'desc' ? '由近及远' : '由远及近'}
+          </button>
         </div>
       </div>
 
       <div className="tl-list">
-        {filtered.length === 0 && (
+        {displayed.length === 0 && (
           <div className="empty-note">
             <p>这个筛选下还没有课程。</p>
             <p>换一个条件，或者清除筛选看看整条长卷。</p>
           </div>
         )}
 
-        {filtered.length > 0 && searching && matched.length === 0 && (
+        {displayed.length > 0 && searching && matched.length === 0 && (
           <div className="empty-note">
             <p>没有找到相关课程。</p>
             <p>换一个关键词，或者清空搜索再看看整条长卷。</p>
           </div>
         )}
 
-        {filtered.length > 0 &&
+        {displayed.length > 0 &&
           searching &&
-          matched.map((l, i) => (
+          matchedShown.map((l, i) => (
             <LessonCard
               key={l.id}
               lesson={l}
@@ -531,7 +552,7 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
 
         {!searching &&
           chapterGroups.map((group) => (
-            <section className="tl-chapter" key={group.period?.id ?? group.lessons[0].id}>
+            <section className="tl-chapter" key={`${group.period?.id ?? 'x'}-${group.lessons[0].id}`}>
               {group.period && (
                 <div className="chapter reveal is-in">
                   <span className="chapter-num">{CN_NUM[group.idx] ?? group.idx + 1}</span>

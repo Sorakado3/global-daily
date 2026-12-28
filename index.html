@@ -3,21 +3,40 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="description" content="环球日报 · 每天一节世界历史课，每晚一份全球要闻晚报，还有一张会动的历史地图。" />
+    <meta name="description" content="世界历史长卷 · 每天一节世界历史课，每晚一份全球要闻晚报，还有一张会动的历史地图。" />
     <meta name="theme-color" content="#f4efe3" />
+    <script>
+      // 首屏前确定明暗主题，避免闪白
+      (function () {
+        try {
+          var t = localStorage.getItem('hqd:theme');
+          if (t !== 'dark' && t !== 'light') {
+            t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          }
+          document.documentElement.dataset.theme = t;
+          var m = document.querySelector('meta[name="theme-color"]');
+          if (m) m.setAttribute('content', t === 'dark' ? '#14110d' : '#f4efe3');
+        } catch (e) {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-    <meta name="apple-mobile-web-app-title" content="环球日报" />
+    <meta name="apple-mobile-web-app-title" content="世界历史长卷" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="apple-touch-icon" href="./icons/icon-192.png" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <title>环球日报 · 编年卷</title>
+    <title>世界历史长卷 · 编年卷</title>
     <style>
       html, body { margin: 0; padding: 0; background: #f4efe3; color: #1c1a17; }
+      html[data-theme="dark"], html[data-theme="dark"] body { background: #14110d; color: #ece3d2; }
       #boot-splash {
         position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
         gap: 14px; font-family: "Songti SC", "STSong", "SimSun", serif; background: #f4efe3;
       }
+      html[data-theme="dark"] #boot-splash { background: #14110d; }
+      html[data-theme="dark"] #boot-splash .txt { color: #a29781; }
       #boot-splash .seal {
         width: 56px; height: 56px; border-radius: 8px; background: #b5322b; color: #fbf6ea;
         display: flex; align-items: center; justify-content: center; font-size: 28px; font-weight: 700;
@@ -31,11 +50,11 @@
   <body>
     <div id="root">
       <div id="boot-splash">
-        <div class="seal">报</div>
+        <div class="seal">卷</div>
         <div class="txt">正在排版今日长卷…</div>
       </div>
     </div>
-    <noscript>请启用 JavaScript 以阅读环球日报。</noscript>
+    <noscript>请启用 JavaScript 以阅读世界历史长卷。</noscript>
     <script type="module" src="/src/main.tsx"></script>
     <script>
       // 离线缓存注册（PWA 安装条件之一）

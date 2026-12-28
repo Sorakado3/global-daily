@@ -12,6 +12,7 @@ import {
   X,
 } from 'lucide-react';
 import Masthead from '../components/Masthead';
+import ReadBar from '../components/ReadBar';
 import type { IssueData, NewsIndexItem } from '../lib/data';
 import { loadIssue, matchKeywords } from '../lib/data';
 import type { ScriptLine } from '../lib/speech';
@@ -85,7 +86,7 @@ function speechBrief(brief: string): string {
 
 function buildScript(issue: IssueData, view: 'daily' | 'weekend'): ScriptLine[] {
   if (view === 'weekend') {
-    const lines: ScriptLine[] = [{ id: 'intro', text: '欢迎收听环球晚报一周回望。' }];
+    const lines: ScriptLine[] = [{ id: 'intro', text: '欢迎收听世界晚报一周回望。' }];
     lines.push({
       id: 'headline',
       text: `这一周的头条是，${issue.headline.title}。${speechBrief(issue.headline.brief)}`,
@@ -97,13 +98,13 @@ function buildScript(issue: IssueData, view: 'daily' | 'weekend'): ScriptLine[] 
     return lines;
   }
   const lines: ScriptLine[] = [
-    { id: 'intro', text: '欢迎收听环球晚报，睡前语音版。' },
+    { id: 'intro', text: '欢迎收听世界晚报，睡前语音版。' },
     { id: 'headline', text: `今天头条，${issue.headline.title}。${speechBrief(issue.headline.brief)}` },
   ];
   issue.list.slice(0, 7).forEach((it) => {
     lines.push({ id: it.id, text: `${it.field}。${it.title}。${it.brief}` });
   });
-  lines.push({ id: 'outro', text: '以上就是今天的环球晚报，愿你有个好梦。' });
+  lines.push({ id: 'outro', text: '以上就是今天的世界晚报，愿你有个好梦。' });
   return lines;
 }
 
@@ -198,10 +199,8 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
     () => (issue && view === 'daily' ? buildScript(issue, view) : []),
     [issue, view],
   );
-  const speech = useSpeech(lines, rate);
-  const stopSpeech = speech.stop;
+  const speech = useSpeech(lines, rate, `news:${issue?.date ?? 'none'}:${view}`);
   useEffect(() => {
-    stopSpeech();
     setHeroOpen(false);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [issue?.date, view]);
@@ -351,14 +350,20 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
     speech.restartCurrent();
   };
 
-  const speakingId = speech.playing ? lines[speech.idx]?.id : undefined;
+  const speakingId = speech.session ? lines[speech.idx]?.id : undefined;
+  const curLineText = lines[Math.min(speech.idx, Math.max(0, lines.length - 1))]?.text ?? '';
+  const readId = (id: string) => {
+    if (typeof window !== 'undefined' && window.getSelection()?.toString()) return;
+    const at = lines.findIndex((l) => l.id === id);
+    if (at >= 0) speech.playFrom(at);
+  };
   const curLine = lines[Math.min(speech.idx, Math.max(0, lines.length - 1))];
   const lineDur = Math.round(Math.max(1800, (Math.max(1, curLine?.text.length ?? 0) * 165) / rate));
 
   if (!issue) {
     return (
       <div className="page-enter">
-        <Masthead kicker="EVENING POST · 晚报" title={<>环球<em>晚报</em></>} />
+        <Masthead kicker="EVENING POST · 晚报" title={<>世界<em>晚报</em></>} />
         <div className="empty-note">
           <p>今晚这一期还没有排好。</p>
           <p>稍后刷新页面，或者先翻翻编年卷。</p>
@@ -379,7 +384,7 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
         kicker={view === 'daily' ? 'EVENING POST · 晚报' : 'WEEK IN REVIEW · 周报'}
         title={
           <>
-            环球<em>{view === 'daily' ? '晚报' : '周报'}</em>
+            世界<em>{view === 'daily' ? '晚报' : '周报'}</em>
           </>
         }
         sub={
@@ -512,7 +517,7 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
             <button
               type="button"
               className="voice-play"
-              aria-label={speech.playing ? '停止语音' : '播放睡前语音版'}
+              aria-label={speech.playing ? '暂停朗读' : speech.session ? '继续朗读' : '播放睡前语音版'}
               onClick={speech.toggle}
             >
               {speech.playing ? <VolumeX size={17} /> : <Volume2 size={17} />}
@@ -520,7 +525,7 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
             <div className="voice-info">
               <div className="voice-title">
                 <span>睡前语音版</span>
-                <small>{lines.length} 句 · 点条目可对照阅读</small>
+                <small>{lines.length} 句 · 点任意条目可从那里开始读</small>
               </div>
               <div className={`voice-meter${speech.playing ? ' is-playing' : ''}`} aria-hidden="true">
                 {Array.from({ length: 10 }).map((_, i) => (
@@ -528,9 +533,9 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
                 ))}
               </div>
               <div className="voice-now ellipsis">
-                {speech.playing
+                {speech.session
                   ? lines[Math.min(speech.idx, lines.length - 1)]?.text
-                  : '点一下播放键，让新闻陪你入睡'}
+                  : '点一下播放键，或直接点下面的任意一条新闻开始朗读'}
               </div>
             </div>
             <div className="voice-rates" role="group" aria-label="语速">
@@ -563,14 +568,20 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
               <span className="hero-field">{issue.headline.field}</span>
               <span className="hero-date">{issue.date}</span>
             </div>
-            <h2 className="hero-title" aria-label={issue.headline.title}>
+            <h2
+              className={`hero-title readable${speakingId === 'headline' ? ' is-speaking' : ''}`}
+              aria-label={issue.headline.title}
+              onClick={() => readId('headline')}
+            >
               {Array.from(issue.headline.title).map((ch, ci) => (
                 <span key={ci} className="hero-ch" aria-hidden="true" style={{ '--chi': Math.min(ci, 14) } as CSSProperties}>
                   {ch === ' ' ? '\u00A0' : ch}
                 </span>
               ))}
             </h2>
-            <p className="hero-brief">{briefParts[0].trim()}</p>
+            <p className="hero-brief readable" onClick={() => readId('headline')}>
+              {briefParts[0].trim()}
+            </p>
             {suggestion && <p className="hero-note">配图建议 · {suggestion}</p>}
 
             {hasExtra && extra && (
@@ -649,8 +660,18 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
               return (
                 <li
                   key={it.id}
-                  className={`news-item paper-card${hits.length ? ' is-hit' : ''}${speaking ? ' is-speaking' : ''}`}
+                  className={`news-item paper-card readable${hits.length ? ' is-hit' : ''}${speaking ? ' is-speaking' : ''}`}
                   style={{ '--ni': Math.min(i, 6) } as CSSProperties}
+                  onClick={() => readId(it.id)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      readId(it.id);
+                    }
+                  }}
+                  role="button"
+                  tabIndex={0}
+                  aria-label={`朗读：${it.title}`}
                 >
                   <span className="news-index">{String(i + 2).padStart(2, '0')}</span>
                   <div className="news-body">
@@ -674,6 +695,21 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
             })}
           </ul>
         </>
+      )}
+
+      {speech.session && (
+        <ReadBar
+          place="page"
+          playing={speech.playing}
+          idx={speech.idx}
+          total={lines.length}
+          lineText={curLineText}
+          unit="句"
+          onToggle={speech.toggle}
+          onPrev={speech.prev}
+          onNext={speech.next}
+          onStop={speech.stop}
+        />
       )}
 
       <p className="footnote">

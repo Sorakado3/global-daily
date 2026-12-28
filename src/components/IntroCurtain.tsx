@@ -124,7 +124,7 @@ export default function IntroCurtain({ effects, onEnter }: Props) {
       </div>
 
       {/* 顶部题头 */}
-      <div className="intro-eyebrow" aria-hidden="true">THE GLOBAL DAILY · 环球日报</div>
+      <div className="intro-eyebrow" aria-hidden="true">THE WORLD HISTORY SCROLL · 世界历史长卷</div>
 
       {/* 名句 */}
       <div className="intro-content">

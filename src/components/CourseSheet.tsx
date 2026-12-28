@@ -15,8 +15,11 @@ import { useSpeech, type ScriptLine } from '../lib/speech';
 import { hexToRgba } from '../lib/color';
 import { useReveal } from '../hooks/useReveal';
 import CivMotif from './CivMotif';
+import ReadBar from './ReadBar';
 import { fxMeta, lessonFx } from '../lib/civFx';
 import './sheet-motion.css';
+
+const READ_RATES = [0.8, 1, 1.25];
 
 type FullState = FullArticle | 'loading' | 'error' | null;
 
@@ -73,34 +76,32 @@ function paragraphsOf(text: string, maxLen = 130): string[] {
   return out;
 }
 
-/** 进阶版长文按行渲染：短行且不带句末标点的视为小标题并加粗，长段落自动拆段 */
-function SummaryText({ text }: { text: string }) {
+type SummaryNode = { kind: 'h'; text: string } | { kind: 'p'; id: string; text: string };
+
+/** 进阶版长文按行拆成标题与段落：短行且不带句末标点的视为小标题并加粗，长段落自动拆段 */
+function summaryNodesOf(text: string): SummaryNode[] {
   const lines = text
     .split(/\n+/)
     .map((l) => l.trim())
     .filter(Boolean);
+  const nodes: SummaryNode[] = [];
   if (lines.length <= 1) {
-    return (
-      <>
-        {paragraphsOf(lines[0] ?? '').map((p, i) => (
-          <p key={i}>{p}</p>
-        ))}
-      </>
-    );
+    paragraphsOf(lines[0] ?? '').forEach((p, i) => nodes.push({ kind: 'p', id: `h${i}`, text: p }));
+    return nodes;
   }
-  return (
-    <>
-      {lines.map((line, i) => {
-        const isHeading =
-          line.length <= 34 && !/[。！？；，、：.!?;,:]["”’」）)]*$/.test(line);
-        return isHeading ? (
-          <h4 className="sum-h" key={i}>{line}</h4>
-        ) : (
-          paragraphsOf(line).map((p, j) => <p key={`${i}-${j}`}>{p}</p>)
-        );
-      })}
-    </>
-  );
+  let pi = 0;
+  for (const line of lines) {
+    const isHeading = line.length <= 34 && !/[。！？；，、：.!?;,:]["”’」）)]*$/.test(line);
+    if (isHeading) {
+      nodes.push({ kind: 'h', text: line });
+      continue;
+    }
+    paragraphsOf(line).forEach((p) => {
+      nodes.push({ kind: 'p', id: `h${pi}`, text: p });
+      pi += 1;
+    });
+  }
+  return nodes;
 }
 
 /** 完整版插图：进入视口时 reveal（scale + 去模糊），图注带 Fig. 编号 */
@@ -163,6 +164,7 @@ export default function CourseSheet({
   const [fullOpen, setFullOpen] = useState(false);
   const [miniOn, setMiniOn] = useState(false);
   const [stamped, setStamped] = useState(false);
+  const [rate, setRate] = useState(1);
   const sheetRef = useRef<HTMLElement | null>(null);
   const headRef = useRef<HTMLElement | null>(null);
   const lastId = useRef(course.id);
@@ -215,6 +217,7 @@ export default function CourseSheet({
   }, [learned]);
 
   const headline = summaryOf(course, level);
+  const summaryNodes = summaryNodesOf(headline);
   /** 图片按 after（0 起的块序号）插到对应段落之后；未指定则均匀分布 */
   const placedImages: Record<number, { img: ArticleImage; idx: number }[]> = {};
   if (full && full !== 'loading' && full !== 'error' && full.images?.length) {
@@ -240,19 +243,58 @@ export default function CourseSheet({
         placedImages[pos].forEach(({ idx }) => figureNo.set(idx, (n += 1)));
       });
   }
-  const lines: ScriptLine[] = fullOpen && full && full !== 'loading' && full !== 'error'
-    ? [
-        ...full.blocks.map((b, i) => ({ id: `b${i}`, text: `${b.h}。${b.p}` })),
-        { id: 'thought', text: `课后思考。${full.thought}` },
-      ]
-    : [{ id: 's', text: `${course.title}。${headline}` }];
+  const fullReady = fullOpen && full && full !== 'loading' && full !== 'error' ? full : null;
 
-  const speech = useSpeech(lines, 1);
+  // 按「段」切分朗读文本：点任意段落可从该段开始读，浮动条上一句/下一句也按段走
+  const lines: ScriptLine[] = [];
+  if (fullReady) {
+    fullReady.blocks.forEach((b, i) => {
+      paragraphsOf(b.p).forEach((para, pi) => {
+        lines.push({ id: `b${i}-p${pi}`, text: pi === 0 ? `${b.h}。${para}` : para });
+      });
+    });
+    if (fullReady.thought) lines.push({ id: 'thought', text: `课后思考。${fullReady.thought}` });
+  } else {
+    let heading: string | undefined;
+    summaryNodes.forEach((node) => {
+      if (node.kind === 'h') {
+        heading = node.text;
+        return;
+      }
+      lines.push({ id: node.id, text: heading ? `${heading}。${node.text}` : node.text });
+      heading = undefined;
+    });
+  }
 
+  // 朗读进度按「课 + 难度 + 是否完整版」分别记住；下次打开同一篇可续读
+  const speech = useSpeech(lines, rate, `${course.lesson}:${level}:${fullReady ? 'full' : 'short'}`);
+
+  const playLine = (id: string) => {
+    if (typeof window !== 'undefined' && window.getSelection()?.toString()) return;
+    const at = lines.findIndex((l) => l.id === id);
+    if (at >= 0) speech.playFrom(at);
+  };
+
+  const changeRate = (r: number) => {
+    setRate(r);
+    speech.restartCurrent();
+  };
+
+  // 自动跟随当前朗读段落：只在它离开视野时滚动，不抢用户的滚动
   useEffect(() => {
-    speech.stop();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [course.id, level, fullOpen, full]);
+    if (!speech.session) return;
+    const id = lines[speech.idx]?.id;
+    if (!id) return;
+    const sheet = sheetRef.current;
+    if (!sheet) return;
+    const el = sheet.querySelector<HTMLElement>(`[data-line="${id}"]`);
+    if (!el) return;
+    const sr = sheet.getBoundingClientRect();
+    const er = el.getBoundingClientRect();
+    if (er.top < sr.top + 120 || er.bottom > sr.bottom - 200) {
+      el.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'smooth' });
+    }
+  }, [speech.idx, speech.session, lines]);
 
   const requestClose = () => {
     if (closing) return;
@@ -287,9 +329,11 @@ export default function CourseSheet({
     }
   };
 
-  const speakingId = speech.playing ? lines[speech.idx]?.id : undefined;
-  const speakBlock = speakingId && speakingId.startsWith('b') ? Number(speakingId.slice(1)) : -1;
-  const speakThought = speakingId === 'thought';
+  const activeId = speech.session ? lines[Math.min(speech.idx, lines.length - 1)]?.id : undefined;
+  const speakBlock = activeId && activeId.startsWith('b') ? Number(activeId.split('-')[0].slice(1)) : -1;
+  const speakThought = activeId === 'thought';
+  const isReading = (id: string) => activeId === id;
+  const curLineText = lines[Math.min(speech.idx, Math.max(0, lines.length - 1))]?.text ?? '';
 
   const fx = fxMeta(lessonFx(course));
 
@@ -312,7 +356,7 @@ export default function CourseSheet({
     >
       <section
         ref={sheetRef}
-        className={`sheet is-motion${closing ? ' is-closing' : ''}`}
+        className={`sheet is-motion${closing ? ' is-closing' : ''}${speech.session ? ' has-readbar' : ''}`}
         role="dialog"
         aria-modal="true"
         aria-label={course.title}
@@ -376,7 +420,8 @@ export default function CourseSheet({
               <button
                 type="button"
                 className={`icon-btn speak-btn${speech.playing ? ' is-playing' : ''}`}
-                aria-label={speech.playing ? '停止朗读' : '朗读本课'}
+                aria-label={speech.playing ? '暂停朗读' : speech.session ? '继续朗读' : '朗读本课，可点正文任意段落从那里开始'}
+                title={speech.playing ? '暂停朗读' : '朗读本课'}
                 onClick={speech.toggle}
               >
                 {speech.playing ? <VolumeX size={17} /> : <Volume2 size={17} />}
@@ -385,7 +430,22 @@ export default function CourseSheet({
           </header>
 
           <div key={`${course.id}-${level}`} className="sheet-summary fade-anim">
-            <SummaryText text={headline} />
+            {summaryNodes.map((node, i) =>
+              node.kind === 'h' ? (
+                <h4 className="sum-h" key={`h-${i}`}>
+                  {node.text}
+                </h4>
+              ) : (
+                <p
+                  key={node.id}
+                  data-line={node.id}
+                  className={`readable${isReading(node.id) ? ' is-speaking' : ''}`}
+                  onClick={() => playLine(node.id)}
+                >
+                  {node.text}
+                </p>
+              ),
+            )}
           </div>
 
           {course.dimensions.length > 0 && (
@@ -434,12 +494,22 @@ export default function CourseSheet({
                       <div
                         className={`full-block${speakBlock === i ? ' is-speaking' : ''}`}
                       >
-                        <h4>{b.h}</h4>
-                        {paragraphsOf(b.p).map((para, pi) => (
-                          <p key={pi} className={i === 0 && pi === 0 ? 'dropcap' : undefined}>
-                            {para}
-                          </p>
-                        ))}
+                        <h4 data-line={`b${i}-p0`} className="readable" onClick={() => playLine(`b${i}-p0`)}>
+                          {b.h}
+                        </h4>
+                        {paragraphsOf(b.p).map((para, pi) => {
+                          const lid = `b${i}-p${pi}`;
+                          return (
+                            <p
+                              key={pi}
+                              data-line={lid}
+                              className={`readable${i === 0 && pi === 0 ? ' dropcap' : ''}${isReading(lid) ? ' is-speaking' : ''}`}
+                              onClick={() => playLine(lid)}
+                            >
+                              {para}
+                            </p>
+                          );
+                        })}
                       </div>
                       {(placedImages[i] ?? []).map(({ img, idx }) => (
                         <ArticleFigure
@@ -454,7 +524,13 @@ export default function CourseSheet({
                   {full.thought && (
                     <div className={`thought-box${speakThought ? ' is-speaking' : ''}`}>
                       <span className="eyebrow">课后思考</span>
-                      <p>{full.thought}</p>
+                      <p
+                        data-line="thought"
+                        className={`readable${isReading('thought') ? ' is-speaking' : ''}`}
+                        onClick={() => playLine('thought')}
+                      >
+                        {full.thought}
+                      </p>
                     </div>
                   )}
                   {full.books && full.books.length > 0 && (
@@ -530,6 +606,21 @@ export default function CourseSheet({
           </div>
         </div>
       </section>
+      {speech.session && (
+        <ReadBar
+          place="sheet"
+          playing={speech.playing}
+          idx={speech.idx}
+          total={lines.length}
+          lineText={curLineText}
+          unit="段"
+          onToggle={speech.toggle}
+          onPrev={speech.prev}
+          onNext={speech.next}
+          onStop={speech.stop}
+          rates={{ value: rate, onChange: changeRate }}
+        />
+      )}
     </div>
   );
 }

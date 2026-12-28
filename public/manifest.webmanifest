@@ -1,6 +1,6 @@
 {
-  "name": "环球日报 · 世界历史长卷",
-  "short_name": "环球日报",
+  "name": "世界历史长卷",
+  "short_name": "世界历史长卷",
   "description": "每天一节世界历史课，每晚一份全球要闻晚报，还有一张会动的历史地图。",
   "lang": "zh-CN",
   "start_url": "/global-daily/",

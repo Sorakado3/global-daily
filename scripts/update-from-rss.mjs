@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 环球晚报 · 零 token 更新器（RSS 汇总，不调用任何大模型）
+ * 世界晚报 · 零 token 更新器（RSS 汇总，不调用任何大模型）
  *
  * 用法：
  *   node scripts/update-from-rss.mjs [--date YYYY-MM-DD] [--force] [--dry-run] [--feeds URL,URL]
@@ -353,7 +353,7 @@ async function main() {
     .filter(Boolean);
   const feeds = envFeeds.length ? envFeeds : DEFAULT_FEEDS;
 
-  log('== 环球晚报 · RSS 汇总（零 token） ==');
+  log('== 世界晚报 · RSS 汇总（零 token） ==');
   log(`· 日期：${dateStr}（${cnDate(dateStr)}，Asia/Shanghai）`);
   log(`· 源：${feeds.length} 个${envFeeds.length ? '（来自 RSS_FEEDS / --feeds）' : '（内置默认源）'}`);
 

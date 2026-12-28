@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 环球日报 · 生成当期「环球晚报」内容
+ * 世界历史长卷 · 生成当期「世界晚报」内容
  *
  * 用法：
  *   node scripts/generate-news.mjs [--date YYYY-MM-DD] [--force] [--dry-run]
@@ -313,7 +313,7 @@ function buildPrompt(dateStr, recentTitles, lessonCatalog) {
       : '';
 
   return [
-    '你是「环球日报」的中文新闻主编。请为 ' + cnDate(dateStr) + '（' + weekdayOf(dateStr) + '）编写这一期《环球晚报》。',
+    '你是「世界历史长卷」的中文新闻主编。请为 ' + cnDate(dateStr) + '（' + weekdayOf(dateStr) + '）编写这一期《世界晚报》。',
     '',
     '写作要求：',
     '1. 全部使用简体中文，客观中立、克制，不用夸张形容词，不做价值评判。',
@@ -364,7 +364,7 @@ async function main() {
   const dateStr = opts.date || shanghaiToday();
   const targetFile = path.join(NEWS_DIR, dateStr + '.json');
 
-  log('== 环球晚报生成器 ==');
+  log('== 世界晚报生成器 ==');
   log('· 日期：' + dateStr + '（' + weekdayOf(dateStr) + '，Asia/Shanghai）');
 
   const exists = await fs
