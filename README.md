@@ -90,6 +90,8 @@ npm run preview
 
 ## 四、部署到 GitHub Pages
 
+> 本项目当前已部署在：<https://sorakado3.github.io/global-daily/>（每次推送到 `main` 由 GitHub Actions 自动构建发布；仓库已启用 Pages，Source = GitHub Actions）。
+
 ### 步骤
 
 1. 在 GitHub 上新建一个仓库（建议名 `global-daily`），设为 Public。
