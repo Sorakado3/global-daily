@@ -1,0 +1,131 @@
+name: Update content (daily)
+
+on:
+  schedule:
+    # UTC 12:00 = 北京时间 20:00
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+    inputs:
+      news_force:
+        description: "强制重新生成当天晚报（覆盖已存在的文件）"
+        type: boolean
+        default: false
+      lessons:
+        description: "同时生成一节新的历史课（定时任务默认不生成，避免时间线被塞满）"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      # secrets 为空时这里是空字符串，下面的步骤会跳过生成，不会让任务失败
+      DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+      LLM_BASE_URL: ${{ vars.LLM_BASE_URL || secrets.LLM_BASE_URL }}
+      LLM_MODEL: ${{ vars.LLM_MODEL || secrets.LLM_MODEL }}
+      DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL || secrets.DEEPSEEK_MODEL }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Check API key
+        id: check
+        run: |
+          if [ -z "$DEEPSEEK_API_KEY" ]; then
+            echo "::notice::没有配置 DEEPSEEK_API_KEY，跳过内容生成（请到 Settings → Secrets and variables → Actions 添加该 secret）。"
+            echo "has_key=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_key=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Generate news
+        if: ${{ env.DEEPSEEK_API_KEY != '' }}
+        continue-on-error: true
+        env:
+          NEWS_FORCE: ${{ inputs.news_force }}
+        run: |
+          if [ "$NEWS_FORCE" = "true" ]; then
+            node scripts/generate-news.mjs --force
+          else
+            node scripts/generate-news.mjs
+          fi
+
+      - name: Generate lesson
+        if: ${{ env.DEEPSEEK_API_KEY != '' && github.event_name == 'workflow_dispatch' && inputs.lessons == true }}
+        continue-on-error: true
+        run: node scripts/generate-lesson.mjs --count 1
+
+      - name: Commit data changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data
+          if git diff --cached --quiet; then
+            echo "没有数据变化，跳过提交。"
+          else
+            git commit -m "chore: update daily content $(TZ=Asia/Shanghai date +%F)"
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
+            echo "已提交并推送数据变更。"
+          fi
+
+  build:
+    needs: update
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          # 取 main 最新提交，确保包含刚才推上去的数据
+          ref: main
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
