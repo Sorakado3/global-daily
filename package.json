@@ -8,7 +8,8 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "gen:news": "node scripts/generate-news.mjs",
-    "gen:lesson": "node scripts/generate-lesson.mjs"
+    "gen:lesson": "node scripts/generate-lesson.mjs",
+    "update:rss": "node scripts/update-from-rss.mjs"
   },
   "dependencies": {
     "@types/three": "^0.188.0",

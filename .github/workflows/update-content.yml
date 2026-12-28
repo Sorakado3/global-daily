@@ -52,7 +52,7 @@ jobs:
         id: check
         run: |
           if [ -z "$DEEPSEEK_API_KEY" ]; then
-            echo "::notice::没有配置 DEEPSEEK_API_KEY，跳过内容生成（请到 Settings → Secrets and variables → Actions 添加该 secret）。"
+            echo "::notice::没有配置 DEEPSEEK_API_KEY，将改用公开 RSS 汇总当天晚报（零 tokens，不会报错）。如需 AI 编辑版请到 Settings → Secrets and variables → Actions 添加 DEEPSEEK_API_KEY。"
             echo "has_key=false" >> "$GITHUB_OUTPUT"
           else
             echo "has_key=true" >> "$GITHUB_OUTPUT"
@@ -74,6 +74,22 @@ jobs:
         if: ${{ env.DEEPSEEK_API_KEY != '' && github.event_name == 'workflow_dispatch' && inputs.lessons == true }}
         continue-on-error: true
         run: node scripts/generate-lesson.mjs --count 1
+
+      - name: Generate news (RSS fallback，免 tokens)
+        # 没配 DEEPSEEK_API_KEY，或模型生成失败没产出当天文件时，用公开 RSS 汇总当天晚报
+        if: ${{ always() }}
+        continue-on-error: true
+        env:
+          NEWS_FORCE: ${{ inputs.news_force }}
+        run: |
+          TODAY=$(TZ=Asia/Shanghai date +%F)
+          FORCE=""
+          if [ "$NEWS_FORCE" = "true" ]; then FORCE="--force"; fi
+          if [ -n "$FORCE" ] || [ ! -f "public/data/news/$TODAY.json" ]; then
+            node scripts/update-from-rss.mjs $FORCE
+          else
+            echo "今日晚报已存在（模型已生成），跳过 RSS 回退。"
+          fi
 
       - name: Commit data changes
         run: |

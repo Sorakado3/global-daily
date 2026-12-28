@@ -136,6 +136,7 @@ npm run preview
 
 1. **定时**：`cron: "0 12 * * *"`（UTC 12:00 = **北京时间 20:00**）。注意 GitHub 的 cron 是 UTC，定时任务实际触发时间常常会延迟几分钟到几十分钟。
 2. **生成内容**：跑 `node scripts/generate-news.mjs` 生成当天晚报；课程 `node scripts/generate-lesson.mjs` **默认只在手动触发时才会跑**（避免时间线被 AI 课塞满）。
+   **零 token 兜底**：如果没配 `DEEPSEEK_API_KEY`（或模型这一步失败没产出当天文件），会自动改跑 `node scripts/update-from-rss.mjs`，抓公开 RSS 汇总当天晚报——不调用任何模型、不花一分钱，内容为源站标题+摘要原文。想换源可在仓库 Variables 里配 `RSS_FEEDS`（逗号分隔；默认中新网综合/国际 + 少数派 + IT之家）。
 3. **提交数据**：`git add public/data`，有变化才 commit（消息形如 `chore: update daily content 2026-01-01`）并 push；没变化就跳过提交。
 4. **构建发布**：`npm run build` → 上传 `dist` → `actions/deploy-pages@v4` 发布。
 
@@ -205,9 +206,22 @@ node scripts/generate-news.mjs
 - 每周或每天手动编辑 `public/data/news/<日期>.json`，格式照抄现有一期即可，然后提交 push，`.github/workflows/deploy.yml` 会自动重新发布。
 - 也可以把 `update-content.yml` 的生成步骤删掉，只保留「构建 + 发布」，零成本零依赖。
 
-### 方案 4：不用 LLM，改抓 RSS / 新闻源
+### 方案 4：不用 LLM，抓 RSS 自动更新（已内置）
 
-把 `scripts/generate-news.mjs` 换成抓取脚本：从新闻 RSS、官方公告页或新闻 API 拉标题和摘要，做去重、分类（军事/财经/科技…），再套同样的 JSON 结构落盘。**目前仓库里没有内置这个脚本**，这是一个明确的扩展方向——写好后直接替换工作流里的第一步即可，后面的提交与部署逻辑完全不用动。
+`scripts/update-from-rss.mjs` 是内置的零 token 更新脚本：从公开 RSS 拉标题和摘要，自动去重、按事件聚类（同一热点新闻最多留一条）、分类（国际/军事/财经/科技/社会/体育/文化），再写进和 AI 版完全相同的 `public/data/news/<日期>.json` 与 `index.json`。**不调用任何模型、不需要任何 API key**。
+
+- 定时工作流 `update-content.yml` 已经接好：没配 `DEEPSEEK_API_KEY` 时会自动跑这个脚本；配了 key 但模型失败时也会兜底。
+- 默认源：中新网综合 + 中新网国际 + 少数派 + IT之家。要换源：`RSS_FEEDS="url1,url2"`（本地环境变量或仓库 Variables 都行）。
+- 手动跑：
+
+  ```bash
+  node scripts/update-from-rss.mjs --dry-run          # 只预览不写文件
+  node scripts/update-from-rss.mjs --date 2026-01-01  # 指定日期（默认今天，Asia/Shanghai）
+  node scripts/update-from-rss.mjs --force            # 覆盖当天已存在的文件
+  RSS_FEEDS="https://a.com/rss.xml,https://b.com/feed" node scripts/update-from-rss.mjs
+  ```
+
+- 说明：RSS 版只有标题+摘要原文，没有 AI 版的「解说 / 一图看懂 / 配图建议」；地图集「今日之地」会自动沿用 `atlas.json` 里上一次的 `todayPlaces`。想两者兼得：先配 `DEEPSEEK_API_KEY` 走 AI 版，不配就自动走 RSS 版。
 
 ### 成本估算小结（粗估）
 
@@ -216,7 +230,7 @@ node scripts/generate-news.mjs
 | Actions + DeepSeek | 约 0.5~2 元 | 以模型官方定价为准，价格经常调整 |
 | Actions + 免费模型 | 0 元 | JSON 稳定性较差，有校验兜底 |
 | 手动改 JSON | 0 元 | 最省心但最费人力 |
-| RSS 抓取（未内置） | 0 元或 API 订阅费 | 需要自己开发脚本 |
+| RSS 抓取（已内置 `update-from-rss.mjs`） | 0 元 | 免模型，标题+摘要原文，工作流自动兜底 |
 
 ---
 
@@ -231,6 +245,11 @@ node scripts/generate-news.mjs --date 2026-01-01 --force
 
 # 只预览、不写文件
 node scripts/generate-news.mjs --dry-run
+
+# 零 token：从公开 RSS 汇总当天晚报（不调用模型）
+node scripts/update-from-rss.mjs
+node scripts/update-from-rss.mjs --dry-run
+node scripts/update-from-rss.mjs --date 2026-01-01 --force
 
 # 生成一节新的历史课
 node scripts/generate-lesson.mjs
