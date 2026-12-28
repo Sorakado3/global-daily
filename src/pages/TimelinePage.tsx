@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowRight, Check, Search, Star, X } from 'lucide-react';
 import Masthead from '../components/Masthead';
 import CivMotif from '../components/CivMotif';
@@ -6,6 +6,10 @@ import Orrery from '../components/Orrery';
 import type { Lane, Lesson, TimelineData } from '../lib/data';
 import { formatYear } from '../lib/data';
 import { useReveal } from '../hooks/useReveal';
+import { useCountUp } from '../hooks/useCountUp';
+import { observeLive } from '../hooks/useLive';
+
+type Period = TimelineData['periods'][number];
 import { hexToRgba } from '../lib/color';
 import { fxMeta, lessonFx } from '../lib/civFx';
 
@@ -15,6 +19,12 @@ function yearShort(year: number): string {
   if (year > 0) return `前${year}`;
   if (year === 0) return '公元1';
   return String(1 - year);
+}
+
+/** 把「前 N 年 / 公元 N 年」换算成线性时间轴，再按 500 年分桶：用来判断是否跨过刻度 */
+function eraBucket(year: number): number {
+  const t = year > 0 ? -year : 1 - year;
+  return Math.floor(t / 500);
 }
 
 function highlight(text: string, query: string) {
@@ -45,6 +55,7 @@ function LessonCard({
   fav,
   index,
   query = '',
+  showTick = false,
   onOpen,
 }: {
   lesson: Lesson;
@@ -54,13 +65,24 @@ function LessonCard({
   fav: boolean;
   index: number;
   query?: string;
+  /** 这一课是否跨过了 500 年刻度（时间轴上加一道刻度线） */
+  showTick?: boolean;
   onOpen: () => void;
 }) {
   const { ref, cls, style } = useReveal((index % 8) * 45);
+  const cardRef = useRef<HTMLElement | null>(null);
   const ys = yearShort(lesson.year);
   const color = lane?.color ?? '#2f5876';
   const fx = fxMeta(lessonFx(lesson));
   const fxName = fx.label.includes('·') ? fx.label.slice(fx.label.indexOf('·') + 1).trim() : fx.label;
+
+  // 图腾只在卡片接近视口时缓慢流动；直接改 className，不触发重渲染
+  useEffect(() => {
+    const row = ref.current;
+    const card = cardRef.current;
+    if (!row || !card) return;
+    return observeLive(row, (live) => card.classList.toggle('is-live', live));
+  }, []);
 
   return (
     <div
@@ -94,9 +116,10 @@ function LessonCard({
       </div>
       <div className="tl-axis" aria-hidden="true">
         <span className="tl-axis-line" />
+        {showTick && <span className="tl-tick" />}
         <span className={`tl-dot${learned ? ' is-learned' : ''}`} />
       </div>
-      <article className="tl-card">
+      <article ref={cardRef} className="tl-card civ-in" data-spot>
         <CivMotif fx={fx.key} className="tl-motif" />
         <div className="tl-card-top">
           <span className="lane-tag">
@@ -228,6 +251,27 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
   const nextLane = nextLesson ? laneMap.get(nextLesson.lane) : undefined;
   const hasFilter = laneFilter !== 'all' || eraFilter !== 'all' || !!dynasty || onlyLearned || onlyFav;
 
+  // 数字滚动：首屏统计从 0 滚到目标值；动效关闭时直接显示终值
+  const learnedShown = useCountUp(learnedCount, 700, 0);
+  const favShown = useCountUp(favs.size, 700, 0);
+  const periodShown = useCountUp(periods.length, 700, 0);
+  const pctShown = useCountUp(pct, 900, 0);
+
+  // 按断代分组：章节标题要 sticky 钉顶，必须和它的课程放在同一个容器里
+  const chapterGroups = useMemo(() => {
+    const groups: { period: Period | undefined; idx: number; lessons: Lesson[] }[] = [];
+    filtered.forEach((l) => {
+      const period = periodMap.get(l.period);
+      const last = groups[groups.length - 1];
+      if (last && last.period?.id === l.period) {
+        last.lessons.push(l);
+        return;
+      }
+      groups.push({ period, idx: periods.findIndex((p) => p.id === l.period), lessons: [l] });
+    });
+    return groups;
+  }, [filtered, periodMap, periods]);
+
   return (
     <div className="page-enter">
       <Masthead
@@ -244,7 +288,7 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
         }
       />
 
-      <div className="course-search-wrap">
+      <div className="course-search-wrap stagger-in" style={{ ['--i' as string]: 1 }}>
         <div className="course-search">
           <Search size={16} aria-hidden="true" />
           <input
@@ -285,34 +329,38 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
         )}
       </div>
 
-      <div className="progress-wrap">
+      <div className="progress-wrap stagger-in" style={{ ['--i' as string]: 2 }}>
         <div className="progress-meta">
           <span className="eyebrow">学习进度</span>
           <span>
-            已探索 <b>{pct}%</b>
+            已探索 <b>{pctShown}%</b>
           </span>
         </div>
         <div className="progress-track" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100}>
           <div className="progress-fill" style={{ width: `${pct}%` }} />
         </div>
         <div className="stat-pills">
-          <div className="stat-pill">
-            <b>{learnedCount}</b>
+          <div className="stat-pill" data-spot>
+            <i className="spot" aria-hidden="true" />
+            <b>{learnedShown}</b>
             <span>/ {sorted.length} 课已学</span>
           </div>
-          <div className="stat-pill">
-            <b>{favs.size}</b>
+          <div className="stat-pill" data-spot>
+            <i className="spot" aria-hidden="true" />
+            <b>{favShown}</b>
             <span>课已收藏</span>
           </div>
-          <div className="stat-pill">
-            <b>{periods.length}</b>
+          <div className="stat-pill" data-spot>
+            <i className="spot" aria-hidden="true" />
+            <b>{periodShown}</b>
             <span>卷时代</span>
           </div>
         </div>
       </div>
 
       {nextLesson && (
-        <button type="button" className="continue-card has-orrery" onClick={() => onOpenLesson(nextLesson)}>
+        <button type="button" className="continue-card has-orrery" data-spot onClick={() => onOpenLesson(nextLesson)}>
+          <i className="spot" aria-hidden="true" />
           <span className="continue-num">
             {String(noMap.get(nextLesson.id) ?? nextLesson.lesson).padStart(2, '0')}
           </span>
@@ -331,7 +379,7 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
         </button>
       )}
 
-      <div className="tl-toolbar">
+      <div className="tl-toolbar stagger-in" style={{ ['--i' as string]: 4 }}>
         <div className="filter-block">
           <div className="filter-row">
             <span className="filter-label">地域</span>
@@ -482,35 +530,36 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
           ))}
 
         {!searching &&
-          filtered.map((l, i) => {
-            const prevPeriod = i > 0 ? filtered[i - 1].period : null;
-            const showChapter = l.period !== prevPeriod;
-            const chapterIdx = periods.findIndex((p) => p.id === l.period);
-            const period = periodMap.get(l.period);
-            return (
-              <div key={l.id}>
-                {showChapter && period && (
-                  <div className="chapter reveal is-in">
-                    <span className="chapter-num">{CN_NUM[chapterIdx] ?? chapterIdx + 1}</span>
-                    <span className="chapter-main">
-                      <span className="chapter-label">{period.label}</span>
-                      <span className="chapter-range">{period.range}</span>
-                    </span>
-                    <span className="chapter-rule" />
-                  </div>
-                )}
-                <LessonCard
-                  lesson={l}
-                  lessonNo={noMap.get(l.id) ?? l.lesson}
-                  lane={laneMap.get(l.lane) ?? { id: l.lane, label: '世界', color: '#2f5876' }}
-                  learned={learned.has(l.id)}
-                  fav={favs.has(l.id)}
-                  index={i}
-                  onOpen={() => onOpenLesson(l)}
-                />
-              </div>
-            );
-          })}
+          chapterGroups.map((group) => (
+            <section className="tl-chapter" key={group.period?.id ?? group.lessons[0].id}>
+              {group.period && (
+                <div className="chapter reveal is-in">
+                  <span className="chapter-num">{CN_NUM[group.idx] ?? group.idx + 1}</span>
+                  <span className="chapter-main">
+                    <span className="chapter-label">{group.period.label}</span>
+                    <span className="chapter-range">{group.period.range}</span>
+                  </span>
+                  <span className="chapter-rule" />
+                </div>
+              )}
+              {group.lessons.map((l, i) => {
+                const prev = i > 0 ? group.lessons[i - 1] : null;
+                return (
+                  <LessonCard
+                    key={l.id}
+                    lesson={l}
+                    lessonNo={noMap.get(l.id) ?? l.lesson}
+                    lane={laneMap.get(l.lane) ?? { id: l.lane, label: '世界', color: '#2f5876' }}
+                    learned={learned.has(l.id)}
+                    fav={favs.has(l.id)}
+                    index={i}
+                    showTick={!!prev && eraBucket(prev.year) !== eraBucket(l.year)}
+                    onOpen={() => onOpenLesson(l)}
+                  />
+                );
+              })}
+            </section>
+          ))}
       </div>
 
       <p className="footnote">共 {sorted.length} 课 · 数据本地缓存，可离线阅读</p>

@@ -25,6 +25,16 @@
   --radius: 6px;
   --dock-h: 64px;
   --safe-b: env(safe-area-inset-bottom, 0px);
+  /* v6 动效 token：全站统一时长与缓动 */
+  --dur-1: 160ms;
+  --dur-2: 260ms;
+  --dur-3: 420ms;
+  --dur-4: 700ms;
+  --dur-5: 1100ms;
+  --ease-out: cubic-bezier(0.22, 0.9, 0.3, 1);
+  --ease-heavy: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
 }
 
 * { box-sizing: border-box; }
@@ -934,7 +944,9 @@ img, svg { max-width: 100%; }
   font-weight: 700;
 }
 .tracked-chip b { font-size: 9.5px; background: var(--seal); color: #fff; border-radius: 99px; padding: 0 5px; line-height: 15px; }
-.tracked-chip button { border: 0; background: transparent; color: inherit; opacity: 0.55; cursor: pointer; font-size: 13px; line-height: 1; padding: 0 1px; }
+.tracked-chip button { position: relative; border: 0; background: transparent; color: inherit; opacity: 0.55; cursor: pointer; font-size: 13px; line-height: 1; padding: 0 1px; }
+/* 视觉保持 14px，但把可点区域扩到 40×40 */
+.tracked-chip button::after { content: ""; position: absolute; inset: -16px -16px; }
 .tracked-chip button:hover { opacity: 1; }
 .keyword-hint { margin: 8px 0 0; font-size: 10.5px; color: var(--faint); line-height: 1.6; }
 
@@ -2553,3 +2565,678 @@ html[data-fx="off"] .masthead-mist path { opacity: 1; animation: none; }
   color: inherit;
   padding: 0;
 }
+
+/* ======================================================================
+   v6：动效系统 —— 统一 token / 焦点环 / 追光 / 文明动效性格 /
+        报头 · 时间轴 · 课程抽屉 · Dock · 转场
+   （后加载，可覆盖 v3/v4/v5；全部规则在 data-fx="off" 与
+     prefers-reduced-motion 下都有静态兜底，见本块末尾）
+   ====================================================================== */
+
+/* ---------- 焦点环：全站统一 ---------- */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid var(--seal);
+  outline-offset: 2px;
+}
+.course-search input:focus-visible { outline: none; }
+
+/* ---------- 追光（② 卡片追光） ---------- */
+[data-spot] { position: relative; }
+.spot {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--dur-2, 260ms) var(--ease-out, ease);
+  background: radial-gradient(
+    260px circle at var(--mx, 50%) var(--my, 50%),
+    color-mix(in srgb, var(--fx, var(--gold)) 16%, transparent),
+    transparent 62%
+  );
+}
+[data-spot]:hover > .spot,
+[data-spot]:focus-visible > .spot,
+[data-spot].is-touched > .spot { opacity: 1; }
+@media (hover: none) {
+  [data-spot]:hover > .spot { opacity: 0; }
+  [data-spot].is-touched > .spot { opacity: 1; }
+}
+
+/* ---------- 文明动效性格：15 套入场 ---------- */
+.civ-in {
+  animation-duration: var(--dur-4, 700ms);
+  animation-timing-function: var(--ease-heavy, cubic-bezier(0.16, 1, 0.3, 1));
+  animation-fill-mode: backwards;
+}
+@keyframes civIn-china { from { opacity: 0; filter: blur(6px); transform: scale(1.04); } to { opacity: 1; filter: blur(0); transform: none; } }
+@keyframes civIn-japan { from { opacity: 0; transform: translateX(24px); } to { opacity: 1; transform: none; } }
+@keyframes civIn-mesopotamia { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: none; } }
+@keyframes civIn-egypt { from { opacity: 0.4; clip-path: inset(100% 0 0 0); } to { opacity: 1; clip-path: inset(0); } }
+@keyframes civIn-islam { from { opacity: 0; transform: rotate(-30deg) scale(0.92); } to { opacity: 1; transform: none; } }
+@keyframes civIn-india { from { opacity: 0; transform: scale(0.6) rotate(45deg); } to { opacity: 1; transform: none; } }
+@keyframes civIn-greece { from { opacity: 0; clip-path: inset(0 100% 0 0); } to { opacity: 1; clip-path: inset(0); } }
+@keyframes civIn-rome { from { opacity: 0; transform: translateY(-6px); letter-spacing: 0.06em; } to { opacity: 1; transform: none; } }
+@keyframes civIn-medieval { from { opacity: 0; clip-path: polygon(50% 0, 50% 0, 50% 100%, 50% 100%); } to { opacity: 1; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); } }
+@keyframes civIn-steppe { from { opacity: 0; transform: translateX(-30px) skewX(-6deg); } to { opacity: 1; transform: none; } }
+@keyframes civIn-engraving { from { opacity: 0; transform: translateY(6px); filter: contrast(1.35) brightness(1.12); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes civIn-maya { from { opacity: 0; transform: translateY(12px); clip-path: inset(60% 0 0 0); } to { opacity: 1; transform: none; clip-path: inset(0); } }
+@keyframes civIn-andean { from { opacity: 0; clip-path: inset(0 50% 0 50%); } to { opacity: 1; clip-path: inset(0); } }
+@keyframes civIn-africa { from { opacity: 0; transform: scale(0.96); filter: saturate(0.2) brightness(1.15); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes civIn-modern { from { opacity: 0; transform: translateY(-6px) rotate(-1.5deg); } to { opacity: 1; transform: none; } }
+
+[data-fx="china"].is-in .civ-in, [data-fx="china"] .is-in .civ-in, [data-fx="china"] .civ-in.is-in { animation-name: civIn-china; }
+[data-fx="japan"].is-in .civ-in, [data-fx="japan"] .is-in .civ-in, [data-fx="japan"] .civ-in.is-in { animation-name: civIn-japan; }
+[data-fx="mesopotamia"].is-in .civ-in, [data-fx="mesopotamia"] .is-in .civ-in, [data-fx="mesopotamia"] .civ-in.is-in { animation-name: civIn-mesopotamia; }
+[data-fx="egypt"].is-in .civ-in, [data-fx="egypt"] .is-in .civ-in, [data-fx="egypt"] .civ-in.is-in { animation-name: civIn-egypt; }
+[data-fx="islam"].is-in .civ-in, [data-fx="islam"] .is-in .civ-in, [data-fx="islam"] .civ-in.is-in { animation-name: civIn-islam; }
+[data-fx="india"].is-in .civ-in, [data-fx="india"] .is-in .civ-in, [data-fx="india"] .civ-in.is-in { animation-name: civIn-india; }
+[data-fx="greece"].is-in .civ-in, [data-fx="greece"] .is-in .civ-in, [data-fx="greece"] .civ-in.is-in { animation-name: civIn-greece; }
+[data-fx="rome"].is-in .civ-in, [data-fx="rome"] .is-in .civ-in, [data-fx="rome"] .civ-in.is-in { animation-name: civIn-rome; }
+[data-fx="medieval"].is-in .civ-in, [data-fx="medieval"] .is-in .civ-in, [data-fx="medieval"] .civ-in.is-in { animation-name: civIn-medieval; }
+[data-fx="steppe"].is-in .civ-in, [data-fx="steppe"] .is-in .civ-in, [data-fx="steppe"] .civ-in.is-in { animation-name: civIn-steppe; }
+[data-fx="engraving"].is-in .civ-in, [data-fx="engraving"] .is-in .civ-in, [data-fx="engraving"] .civ-in.is-in { animation-name: civIn-engraving; }
+[data-fx="maya"].is-in .civ-in, [data-fx="maya"] .is-in .civ-in, [data-fx="maya"] .civ-in.is-in { animation-name: civIn-maya; }
+[data-fx="andean"].is-in .civ-in, [data-fx="andean"] .is-in .civ-in, [data-fx="andean"] .civ-in.is-in { animation-name: civIn-andean; }
+[data-fx="africa"].is-in .civ-in, [data-fx="africa"] .is-in .civ-in, [data-fx="africa"] .civ-in.is-in { animation-name: civIn-africa; }
+[data-fx="modern"].is-in .civ-in, [data-fx="modern"] .is-in .civ-in, [data-fx="modern"] .civ-in.is-in { animation-name: civIn-modern; }
+
+/* ---------- 文明底纹：描线生长（需要 CivMotif 注入 pathLength=1） ---------- */
+.civ-motif--draw path { stroke-dasharray: 1; }
+.is-in .civ-motif--draw path,
+.civ-motif--draw.is-in path { animation: civDraw 1200ms var(--ease-out, ease) 300ms backwards; }
+.sheet .civ-motif--draw path { animation: civDraw 1400ms var(--ease-out, ease) 240ms backwards; }
+@keyframes civDraw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+
+/* ---------- 报头：逐字显现 / 朱印落印 / 墨线展开 / 远山视差 ---------- */
+.masthead > .masthead-mist-wrap {
+  position: absolute;
+  left: -14px;
+  right: -14px;
+  bottom: 0;
+  height: 104px;
+  z-index: 0;
+  pointer-events: none;
+  transform: translateY(calc(var(--scroll-y, 0) * -0.06px));
+}
+.masthead-mist-wrap .masthead-mist {
+  position: absolute;
+  inset: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+}
+.masthead-kicker::before {
+  transform-origin: left center;
+  animation: mhLine 500ms var(--ease-out, ease) 80ms backwards;
+}
+.masthead-rule {
+  transform-origin: left center;
+  animation: mhLine 700ms var(--ease-heavy, cubic-bezier(0.16, 1, 0.3, 1)) 260ms backwards;
+}
+@keyframes mhLine { from { transform: scaleX(0); opacity: 0; } to { transform: scaleX(1); opacity: 1; } }
+
+.mh-char {
+  display: inline-block;
+  animation: mhChar 620ms var(--ease-heavy, cubic-bezier(0.16, 1, 0.3, 1)) backwards;
+}
+@keyframes mhChar { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+.wordmark .mh-char {
+  background: inherit;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.wordmark em .mh-char {
+  background: none;
+  -webkit-text-fill-color: var(--seal);
+}
+.wordmark em { animation: mhEm 1100ms var(--ease-out, ease) 720ms backwards; }
+@keyframes mhEm { from { opacity: 0.35; filter: brightness(1.5); } to { opacity: 1; filter: none; } }
+
+.masthead-main .seal-badge {
+  animation: sealStamp 460ms var(--ease-spring, cubic-bezier(0.34, 1.56, 0.64, 1)) 520ms backwards;
+}
+@keyframes sealStamp {
+  0% { opacity: 0; transform: scale(1.4) rotate(-8deg); }
+  70% { opacity: 1; transform: scale(0.97) rotate(-3deg); box-shadow: 0 16px 26px -12px rgba(140, 32, 28, 0.9), inset 0 0 0 2px rgba(251, 243, 228, 0.45); }
+  100% { opacity: 1; transform: rotate(-3deg); }
+}
+.masthead-bar-right span { font-variant-numeric: tabular-nums; }
+.fx-toggle i { transition: transform var(--dur-2, 260ms) var(--ease-spring, cubic-bezier(0.34, 1.56, 0.64, 1)), background 0.2s ease, box-shadow 0.2s ease; }
+.fx-toggle.is-on i { transform: translateX(2px) scale(1.2); }
+
+/* ---------- 编年卷首屏：错落浮现 / 搜索 / 统计 / 继续学习 ---------- */
+.stagger-in {
+  animation: fadeUp var(--dur-3, 420ms) var(--ease-out, ease) backwards;
+  animation-delay: calc(var(--i, 0) * 80ms);
+}
+.course-search { position: relative; }
+.course-search::after {
+  content: "";
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: -1px;
+  height: 1px;
+  background: var(--seal);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform var(--dur-3, 420ms) var(--ease-out, ease);
+  pointer-events: none;
+}
+.course-search:focus-within::after { transform: scaleX(1); }
+.course-search > svg { transition: transform var(--dur-2, 260ms) var(--ease-spring, cubic-bezier(0.34, 1.56, 0.64, 1)); }
+.course-search:focus-within > svg { transform: rotate(15deg); }
+.course-search-clear {
+  transition: transform var(--dur-2, 260ms) var(--ease-spring, cubic-bezier(0.34, 1.56, 0.64, 1)), background 0.2s ease, color 0.2s ease;
+  animation: popIn var(--dur-2, 260ms) var(--ease-spring, cubic-bezier(0.34, 1.56, 0.64, 1)) backwards;
+}
+.course-search-wrap {
+  transition: box-shadow var(--dur-3, 420ms) var(--ease-out, ease), border-color var(--dur-3, 420ms) var(--ease-out, ease);
+}
+html[data-stuck="1"] .course-search-wrap {
+  box-shadow: 0 14px 26px -22px rgba(28, 26, 23, 0.6);
+  border-bottom-color: rgba(172, 132, 58, 0.3);
+}
+.search-hl {
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  animation: hlSweep 600ms var(--ease-out, ease) backwards;
+}
+@keyframes hlSweep { from { background-size: 0% 100%; } to { background-size: 100% 100%; } }
+
+.stat-pill { overflow: hidden; }
+.stat-pill b { font-variant-numeric: tabular-nums; }
+.progress-meta b { font-variant-numeric: tabular-nums; }
+.continue-card { animation: cardIn var(--dur-4, 700ms) var(--ease-heavy, cubic-bezier(0.16, 1, 0.3, 1)) backwards; }
+@keyframes cardIn { from { opacity: 0; transform: scale(0.97); } to { opacity: 1; transform: none; } }
+.continue-card .spot {
+  background: radial-gradient(280px circle at var(--mx, 50%) var(--my, 50%), rgba(216, 180, 106, 0.18), transparent 62%);
+}
+
+/* ---------- 时间轴：刻度 / 章节钉顶 / 卡片追光与按压 ---------- */
+.tl-axis-line {
+  background:
+    repeating-linear-gradient(180deg, rgba(28, 26, 23, 0.34) 0 1px, transparent 1px 14px),
+    linear-gradient(180deg, rgba(28, 26, 23, 0), rgba(28, 26, 23, 0.22) 12%, rgba(28, 26, 23, 0.22) 88%, rgba(28, 26, 23, 0));
+}
+.tl-tick {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 18px;
+  height: 1px;
+  background: var(--ink-2);
+  opacity: 0.6;
+  transform: translateX(-50%) scaleX(0);
+  transition: transform var(--dur-3, 420ms) var(--ease-out, ease);
+}
+.tl-row.is-in .tl-tick { transform: translateX(-50%) scaleX(1); }
+.tl-chapter { position: relative; }
+.chapter {
+  position: sticky;
+  top: 62px;
+  z-index: 6;
+  margin: 26px 0 6px;
+  padding: 6px 0 8px;
+  background: linear-gradient(180deg, rgba(244, 239, 227, 0.97) 74%, rgba(244, 239, 227, 0));
+}
+.chapter:first-child { margin-top: 10px; }
+.tl-card {
+  transition: transform var(--dur-2, 260ms) var(--ease-out, ease), box-shadow var(--dur-2, 260ms) ease,
+    background 0.3s ease, border-color 0.3s ease, border-left-color 0.3s ease;
+}
+.tl-card::before {
+  background: radial-gradient(
+    260px circle at var(--mx, 50%) var(--my, 0%),
+    color-mix(in srgb, var(--fx, var(--gold)) 16%, transparent),
+    transparent 62%
+  );
+  opacity: 0;
+  transition: opacity var(--dur-2, 260ms) var(--ease-out, ease);
+}
+.tl-card:hover::before { opacity: 1; }
+.tl-row:active .tl-card { transform: translateY(0) scale(0.985); box-shadow: var(--shadow-1); }
+.tl-row[data-fx] .tl-motif { transition: transform 0.6s ease, opacity 0.4s ease; }
+
+/* ---------- 课程抽屉：文明封面 / 钉顶细条 / 插图 reveal / 粘性操作条 ---------- */
+.sheet-band {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  z-index: 2;
+  opacity: 0.62;
+  transform-origin: left center;
+  background: repeating-linear-gradient(90deg, var(--fx, var(--seal)) 0 6px, transparent 6px 12px);
+  animation: mhLine 700ms var(--ease-heavy, cubic-bezier(0.16, 1, 0.3, 1)) 120ms backwards;
+  pointer-events: none;
+}
+[data-fx="china"] .sheet-band { background: repeating-linear-gradient(90deg, var(--fx) 0 2px, transparent 2px 8px); }
+[data-fx="japan"] .sheet-band { background: repeating-linear-gradient(90deg, var(--fx) 0 10px, transparent 10px 14px); }
+[data-fx="mesopotamia"] .sheet-band { background: repeating-linear-gradient(90deg, var(--fx) 0 3px, transparent 3px 6px); }
+[data-fx="egypt"] .sheet-band { background: repeating-linear-gradient(135deg, var(--fx) 0 4px, transparent 4px 9px); }
+[data-fx="islam"] .sheet-band { background: repeating-linear-gradient(45deg, var(--fx) 0 4px, transparent 4px 9px); }
+[data-fx="india"] .sheet-band { background: repeating-linear-gradient(90deg, var(--fx) 0 1px, transparent 1px 5px); }
+[data-fx="greece"] .sheet-band { background: repeating-linear-gradient(90deg, var(--fx) 0 8px, transparent 8px 10px, var(--fx) 10px 12px, transparent 12px 14px); }
+[data-fx="rome"] .sheet-band { background: repeating-linear-gradient(90deg, var(--fx) 0 14px, transparent 14px 18px); }
+[data-fx="medieval"] .sheet-band { background: repeating-linear-gradient(90deg, var(--fx) 0 5px, transparent 5px 7px, var(--fx) 7px 9px, transparent 9px 16px); }
+[data-fx="steppe"] .sheet-band { background: repeating-linear-gradient(110deg, var(--fx) 0 5px, transparent 5px 12px); }
+[data-fx="engraving"] .sheet-band { background: repeating-linear-gradient(90deg, var(--fx) 0 1px, transparent 1px 3px); }
+[data-fx="maya"] .sheet-band { background: repeating-linear-gradient(90deg, var(--fx) 0 12px, transparent 12px 13px, var(--fx) 13px 16px, transparent 16px 17px); }
+[data-fx="andean"] .sheet-band { background: repeating-linear-gradient(45deg, var(--fx) 0 3px, transparent 3px 6px, var(--fx) 6px 9px, transparent 9px 12px); }
+[data-fx="africa"] .sheet-band { background: radial-gradient(circle at 3px 2px, var(--fx) 1.2px, transparent 1.4px) 0 0 / 8px 5px repeat; }
+[data-fx="modern"] .sheet-band { background: repeating-linear-gradient(90deg, var(--fx) 0 1px, transparent 1px 2px); }
+
+.sheet[data-fx] .sheet-motif { width: 196px; height: 196px; right: 2px; top: 0; opacity: 0.24; }
+.sheet-head { padding-top: 18px; }
+
+.sheet-mini {
+  position: sticky;
+  top: 0;
+  z-index: 11;
+  height: 0;
+  margin: 0 -20px;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(-8px);
+  transition: opacity var(--dur-2, 260ms) var(--ease-out, ease), transform var(--dur-2, 260ms) var(--ease-out, ease);
+}
+.sheet-mini.is-on { opacity: 1; transform: none; }
+.sheet-mini::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 56px;
+  background: linear-gradient(180deg, #fdfaf4 0 42px, rgba(253, 250, 244, 0) 56px);
+}
+.sheet-mini-title {
+  position: relative;
+  display: block;
+  padding: 13px 60px 0 20px;
+  font-family: var(--serif);
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.article-figure.reveal {
+  opacity: 0;
+  transform: translateY(12px) scale(0.96);
+  filter: blur(4px);
+  transition: opacity var(--dur-4, 700ms) var(--ease-out, ease),
+    transform var(--dur-4, 700ms) var(--ease-heavy, cubic-bezier(0.16, 1, 0.3, 1)),
+    filter var(--dur-4, 700ms) var(--ease-out, ease);
+}
+.article-figure.reveal.is-in { opacity: 1; transform: none; filter: none; }
+.fig-no {
+  display: inline-block;
+  margin-right: 6px;
+  font-family: var(--serif);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--fx, var(--seal));
+}
+
+/* 粘性操作条自带底部留白，抽屉本身不再留 padding-bottom，否则操作条会悬空 26px */
+.sheet { padding-bottom: 0; }
+.sheet-foot {
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  margin: 18px -20px 0;
+  padding: 12px 20px calc(14px + var(--safe-b));
+  background: linear-gradient(180deg, rgba(253, 250, 244, 0) 0%, rgba(253, 250, 244, 0.97) 22%);
+}
+.sheet-foot .sheet-actions { margin-top: 0; }
+.sheet-foot .sheet-nav { margin-top: 8px; }
+.btn-learn { position: relative; }
+.btn-learn.is-stamped { animation: btnStamp 460ms var(--ease-spring, cubic-bezier(0.34, 1.56, 0.64, 1)); }
+.btn-learn.is-stamped::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: inherit;
+  border: 2px solid var(--seal);
+  pointer-events: none;
+  animation: stampRing 700ms var(--ease-out, ease) forwards;
+}
+@keyframes btnStamp { 0% { transform: scale(1.08); } 60% { transform: scale(0.97); } 100% { transform: none; } }
+@keyframes stampRing { from { opacity: 0.7; transform: scale(0.94); } to { opacity: 0; transform: scale(1.08); } }
+
+/* ---------- Dock：流体高亮滑块 + 图标波浪放大 ---------- */
+.dock-pill {
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  left: 6px;
+  width: calc((100% - 24px) / 4);
+  border-radius: 18px;
+  background: linear-gradient(180deg, #26231e, #14120f);
+  box-shadow: 0 8px 18px -10px rgba(28, 26, 23, 0.85);
+  transform: translateX(calc(var(--dock-i, 0) * (100% + 4px)));
+  transition: transform var(--dur-3, 420ms) var(--ease-spring, cubic-bezier(0.34, 1.56, 0.64, 1));
+  pointer-events: none;
+  z-index: 0;
+}
+.dock-item { z-index: 1; }
+.dock-item.is-active { background: transparent; box-shadow: none; }
+.dock-item svg { transform: scale(calc(1.06 - (var(--dock-d, 0) * 0.035))); }
+.dock-item.is-active svg { transform: translateY(-1px) scale(1.12); }
+
+/* ---------- 转场：风沙提速 + 页面滑入 ---------- */
+.sand-veil { animation-duration: 0.78s; }
+.sand-veil i { animation-duration: 0.62s; }
+.page-enter { animation: pageSlide var(--dur-2, 260ms) var(--ease-out, ease) both; }
+@keyframes pageSlide { from { opacity: 0; transform: translateX(24px); } to { opacity: 1; transform: none; } }
+
+/* ---------- 兜底：关闭动效 / 系统减少动效 ---------- */
+html[data-fx="off"] .civ-in,
+html[data-fx="off"] .mh-char,
+html[data-fx="off"] .stagger-in,
+html[data-fx="off"] .continue-card,
+html[data-fx="off"] .masthead-rule,
+html[data-fx="off"] .masthead-kicker::before,
+html[data-fx="off"] .masthead-main .seal-badge,
+html[data-fx="off"] .sheet-band,
+html[data-fx="off"] .article-figure.reveal {
+  animation: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+  clip-path: none !important;
+  filter: none !important;
+}
+html[data-fx="off"] .civ-motif--draw path {
+  stroke-dasharray: none !important;
+  animation: none !important;
+}
+html[data-fx="off"] .dock-pill { transition: none !important; }
+html[data-fx="off"] .reveal {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
+html[data-fx="off"] .search-hl { animation: none !important; background-size: 100% 100% !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  .civ-in,
+  .mh-char,
+  .stagger-in,
+  .continue-card,
+  .masthead-rule,
+  .masthead-kicker::before,
+  .masthead-main .seal-badge,
+  .sheet-band,
+  .article-figure.reveal,
+  .search-hl {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+    filter: none !important;
+  }
+  .civ-motif--draw path { stroke-dasharray: none !important; animation: none !important; }
+  .dock-pill { transition: none !important; }
+  .page-enter { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+
+/* ======================================================================
+   v7：首屏展卷 + 文明图腾升为底纹
+   ====================================================================== */
+
+/* ---------- 首屏展卷：两片纸面向两侧卷开，卷轴在中间 ---------- */
+.unroll {
+  position: fixed;
+  inset: 0;
+  z-index: 890;
+  overflow: hidden;
+  pointer-events: none;
+}
+.unroll-half {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50.6%;
+}
+.unroll-half--l {
+  left: 0;
+  background: linear-gradient(90deg, #f4efe3 0%, #f4efe3 76%, #ebe1cc 93%, #dccfb3 100%);
+  animation: unrollLeft 900ms var(--ease-inout, cubic-bezier(0.65, 0, 0.35, 1)) forwards;
+}
+.unroll-half--r {
+  right: 0;
+  background: linear-gradient(270deg, #f4efe3 0%, #f4efe3 76%, #ebe1cc 93%, #dccfb3 100%);
+  animation: unrollRight 900ms var(--ease-inout, cubic-bezier(0.65, 0, 0.35, 1)) forwards;
+}
+.unroll-half::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 12px;
+  background: linear-gradient(90deg, #14120f 0%, #6b5a3c 38%, #2a2620 72%, #0c0b09 100%);
+  box-shadow: 0 0 24px rgba(0, 0, 0, 0.42);
+}
+.unroll-half--l::after { right: 0; }
+.unroll-half--r::after { left: 0; transform: scaleX(-1); }
+@keyframes unrollLeft { from { transform: translateX(0); } to { transform: translateX(-102%); } }
+@keyframes unrollRight { from { transform: translateX(0); } to { transform: translateX(102%); } }
+
+/* ---------- 文明图腾：从角标水印升为卡片底纹 ---------- */
+.tl-card { isolation: isolate; }
+.tl-card > *:not(.tl-motif) { position: relative; z-index: 1; }
+.tl-row[data-fx] .tl-card > .tl-motif {
+  right: -12px;
+  bottom: -18px;
+  width: clamp(170px, 58%, 236px);
+  height: clamp(170px, 58%, 236px);
+  opacity: 0.1;
+  z-index: 0;
+  transition: opacity 0.4s ease;
+}
+.tl-row[data-fx] .tl-card:hover > .tl-motif { opacity: 0.17; transform: none; }
+.tl-card.is-live > .tl-motif {
+  animation: motifDrift var(--motif-dur, 26s) ease-in-out infinite alternate;
+  will-change: transform;
+}
+@keyframes motifDrift {
+  from { transform: translate3d(0, 0, 0) rotate(0deg); }
+  to { transform: translate3d(var(--motif-x, 8px), var(--motif-y, -6px), 0) rotate(var(--motif-r, 3deg)); }
+}
+/* 15 种文明各自的漂移性格 */
+.tl-row[data-fx="china"] .tl-motif { --motif-x: 6px; --motif-y: -10px; --motif-r: 2deg; --motif-dur: 28s; }
+.tl-row[data-fx="japan"] .tl-motif { --motif-x: -14px; --motif-y: 0px; --motif-r: 0deg; --motif-dur: 24s; }
+.tl-row[data-fx="mesopotamia"] .tl-motif { --motif-x: 0px; --motif-y: 5px; --motif-r: 0deg; --motif-dur: 34s; }
+.tl-row[data-fx="egypt"] .tl-motif { --motif-x: 0px; --motif-y: -12px; --motif-r: -1deg; --motif-dur: 30s; }
+.tl-row[data-fx="islam"] .tl-motif { --motif-x: 0px; --motif-y: 0px; --motif-r: 14deg; --motif-dur: 42s; }
+.tl-row[data-fx="india"] .tl-motif { --motif-x: 0px; --motif-y: 0px; --motif-r: -12deg; --motif-dur: 40s; }
+.tl-row[data-fx="greece"] .tl-motif { --motif-x: 12px; --motif-y: 0px; --motif-r: 0deg; --motif-dur: 26s; }
+.tl-row[data-fx="rome"] .tl-motif { --motif-x: 10px; --motif-y: -4px; --motif-r: 3deg; --motif-dur: 30s; }
+.tl-row[data-fx="medieval"] .tl-motif { --motif-x: 0px; --motif-y: -9px; --motif-r: 0deg; --motif-dur: 32s; }
+.tl-row[data-fx="steppe"] .tl-motif { --motif-x: -18px; --motif-y: 3px; --motif-r: -2deg; --motif-dur: 18s; }
+.tl-row[data-fx="engraving"] .tl-motif { --motif-x: 4px; --motif-y: 4px; --motif-r: 1deg; --motif-dur: 36s; }
+.tl-row[data-fx="maya"] .tl-motif { --motif-x: 0px; --motif-y: -11px; --motif-r: 0deg; --motif-dur: 27s; }
+.tl-row[data-fx="andean"] .tl-motif { --motif-x: 0px; --motif-y: 10px; --motif-r: 0deg; --motif-dur: 29s; }
+.tl-row[data-fx="africa"] .tl-motif { --motif-x: 14px; --motif-y: 0px; --motif-r: -3deg; --motif-dur: 25s; }
+.tl-row[data-fx="modern"] .tl-motif { --motif-x: 0px; --motif-y: 0px; --motif-r: 10deg; --motif-dur: 38s; }
+
+/* ---------- 兜底 ---------- */
+html[data-fx="off"] .unroll { display: none !important; }
+html[data-fx="off"] .tl-card.is-live > .tl-motif { animation: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  .unroll { display: none !important; }
+  .tl-card.is-live > .tl-motif { animation: none !important; }
+}
+
+/* ======================================================================
+   v8：触觉反馈 —— 按压态 + 水波 / 墨晕 / 涟漪环 / 印泥 + 阅读刻度
+   ====================================================================== */
+
+/* ---------- 按压态：触屏上 :active 不可靠，用 is-pressed 兜住 ---------- */
+.btn.is-pressed,
+.chip.is-pressed,
+.fx-toggle.is-pressed,
+.map-btn.is-pressed,
+.voice-play.is-pressed,
+.sheet-close.is-pressed,
+.tracked-chip.is-pressed { transform: scale(0.955); }
+.dock-item.is-pressed { transform: scale(0.9); }
+.continue-card.is-pressed { transform: scale(0.985); }
+.tl-row.is-pressed .tl-card {
+  transform: translateY(0) scale(0.985);
+  box-shadow: var(--shadow-1);
+  transition: transform 120ms ease-out;
+}
+.tl-row.is-pressed .tl-card > .tl-motif { opacity: 0.2; }
+
+/* ---------- 反馈层：独立固定层，不改动 React 管理的 DOM ---------- */
+.fx-touch-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 950;
+  pointer-events: none;
+  overflow: hidden;
+  contain: layout paint style;
+}
+.fx-press-clip {
+  position: absolute;
+  overflow: hidden;
+  pointer-events: none;
+}
+.fx-press {
+  position: absolute;
+  border-radius: 50%;
+  transform: scale(0.06);
+  opacity: 0;
+  will-change: transform, opacity;
+  background: radial-gradient(circle, var(--fx-press-accent, rgba(59, 56, 50, 0.26)) 0%, transparent 52%);
+  animation: fxPressWave 540ms var(--ease-out, ease) forwards;
+}
+.fx-press::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle, transparent 0 52%, var(--fx-press-accent, rgba(59, 56, 50, 0.3)) 56% 63%, transparent 68%);
+  animation: fxPressRing 540ms var(--ease-out, ease) forwards;
+}
+@keyframes fxPressWave {
+  0% { transform: scale(0.06); opacity: 0.85; }
+  55% { opacity: 0.5; }
+  100% { transform: scale(1); opacity: 0; }
+}
+@keyframes fxPressRing {
+  0% { transform: scale(0.3); opacity: 0; }
+  30% { opacity: 0.9; }
+  100% { transform: scale(1); opacity: 0; }
+}
+
+/* 课程卡：墨晕，更大更慢，填充只晕在触点附近 */
+.fx-press--card {
+  background: radial-gradient(circle, var(--fx-press-accent, rgba(59, 56, 50, 0.26)) 0%, transparent 38%);
+  animation-duration: 780ms;
+}
+.fx-press--card::after { animation-duration: 780ms; }
+/* 链接：短促小波 */
+.fx-press--link,
+.fx-press--link::after { animation-duration: 380ms; }
+/* 阅读刻度：透明水波，只留两道扩散的波环，不盖住正文 */
+.fx-press--read { background: none; animation-duration: 900ms; }
+.fx-press--read::after {
+  background:
+    radial-gradient(circle, transparent 0 42%, var(--fx-press-accent, rgba(59, 56, 50, 0.2)) 46% 51%, transparent 55%),
+    radial-gradient(circle, transparent 0 66%, var(--fx-press-accent, rgba(59, 56, 50, 0.15)) 70% 75%, transparent 80%);
+  animation-duration: 900ms;
+}
+/* 底部导航 / 朱印：只留涟漪环（必须复位 scale，否则被基础态压成 0.06 看不见） */
+.fx-press--dock,
+.fx-press--seal { background: none; animation: none; opacity: 1; transform: scale(1); }
+.fx-press--dock::after {
+  background: radial-gradient(circle, transparent 0 60%, var(--fx-press-accent, rgba(59, 56, 50, 0.32)) 64% 72%, transparent 78%);
+  animation-duration: 480ms;
+}
+.fx-press--seal::after {
+  background:
+    radial-gradient(circle, transparent 0 38%, var(--fx-press-accent, rgba(168, 52, 40, 0.36)) 42% 49%, transparent 54%),
+    radial-gradient(circle, transparent 0 64%, var(--fx-press-accent, rgba(168, 52, 40, 0.3)) 68% 75%, transparent 81%);
+  animation-duration: 460ms;
+}
+
+/* ---------- 阅读刻度：越过阅读线时的轻微节拍 ---------- */
+.tl-row.is-tick .tl-dot { animation: fxTickDot 360ms var(--ease-spring, cubic-bezier(0.34, 1.56, 0.64, 1)); }
+@keyframes fxTickDot { 0% { transform: scale(1); } 40% { transform: scale(1.32); } 100% { transform: scale(1); } }
+.tl-row.is-tick .tl-card { animation: fxTickCard 460ms var(--ease-out, ease); }
+@keyframes fxTickCard { 0% { transform: translateY(0); } 38% { transform: translateY(-2px); } 100% { transform: translateY(0); } }
+.sheet p.is-tick { animation: fxTickPara 460ms var(--ease-out, ease); }
+@keyframes fxTickPara {
+  0% { transform: translateX(0); opacity: 1; }
+  36% { transform: translateX(3px); opacity: 0.8; }
+  100% { transform: none; opacity: 1; }
+}
+
+/* ---------- 兜底：关闭动效 / 系统减少动效 ---------- */
+html[data-fx="off"] .fx-touch-layer { display: none !important; }
+html[data-fx="off"] .btn.is-pressed,
+html[data-fx="off"] .chip.is-pressed,
+html[data-fx="off"] .fx-toggle.is-pressed,
+html[data-fx="off"] .map-btn.is-pressed,
+html[data-fx="off"] .voice-play.is-pressed,
+html[data-fx="off"] .sheet-close.is-pressed,
+html[data-fx="off"] .tracked-chip.is-pressed,
+html[data-fx="off"] .dock-item.is-pressed,
+html[data-fx="off"] .continue-card.is-pressed,
+html[data-fx="off"] .tl-row.is-pressed .tl-card,
+html[data-fx="off"] .tl-row.is-tick .tl-card,
+html[data-fx="off"] .tl-row.is-tick .tl-dot,
+html[data-fx="off"] .sheet p.is-tick {
+  transform: none !important;
+  transition: none !important;
+  animation: none !important;
+  filter: brightness(0.93);
+}
+@media (prefers-reduced-motion: reduce) {
+  .fx-touch-layer { display: none !important; }
+  .btn.is-pressed,
+  .chip.is-pressed,
+  .fx-toggle.is-pressed,
+  .map-btn.is-pressed,
+  .voice-play.is-pressed,
+  .sheet-close.is-pressed,
+  .tracked-chip.is-pressed,
+  .dock-item.is-pressed,
+  .continue-card.is-pressed,
+  .tl-row.is-pressed .tl-card,
+  .tl-row.is-tick .tl-card,
+  .tl-row.is-tick .tl-dot,
+  .sheet p.is-tick {
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+    filter: brightness(0.93);
+  }
+}
+
+/* ======================================================================
+   v9：地球开场镜头接入（幕布 → 地球镜头 → 展卷）
+   ====================================================================== */
+
+/* 镜头播放期间收起页面与底栏：镜头自带淡出、结束后由展卷接手，
+   页面内容不会在半透明遮罩下先闪现一次；页面高度同时归零，镜头期间也无法滚动 */
+.is-globe-opening .shell,
+.is-globe-opening .dock { display: none; }
+

@@ -61,7 +61,7 @@
 }
 
 /* ---------- 内容错落渐入 ---------- */
-.sheet.is-motion .sheet-inner > * {
+.sheet.is-motion .sheet-inner > *:not(.sheet-mini):not(.sheet-sticky-close) {
   animation: sheetItemIn 0.42s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 .sheet.is-motion .sheet-inner > .sheet-head { animation-delay: 0.1s; }
@@ -81,6 +81,18 @@
     opacity: 1;
     transform: translateY(0);
   }
+}
+
+/* ---------- 切课方向：上一课从左来，下一课从右来 ---------- */
+.sheet.is-motion .sheet-inner.is-from-next > *:not(.sheet-mini):not(.sheet-sticky-close) { animation-name: sheetItemInNext; }
+.sheet.is-motion .sheet-inner.is-from-prev > *:not(.sheet-mini):not(.sheet-sticky-close) { animation-name: sheetItemInPrev; }
+@keyframes sheetItemInNext {
+  from { opacity: 0; transform: translateX(18px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes sheetItemInPrev {
+  from { opacity: 0; transform: translateX(-18px); }
+  to { opacity: 1; transform: none; }
 }
 
 /* ---------- 退场 ---------- */

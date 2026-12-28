@@ -1,5 +1,5 @@
 /* 环球日报 Service Worker —— 离线可读、数据每日自动更新 */
-const VERSION = 'v4';
+const VERSION = 'v10';
 const SHELL_CACHE = `global-daily-shell-${VERSION}`;
 const DATA_CACHE = `global-daily-data-${VERSION}`;
 const BASE = new URL(self.location.href).pathname.replace(/sw\.js$/, '');

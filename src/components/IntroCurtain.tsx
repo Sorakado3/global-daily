@@ -69,6 +69,7 @@ export default function IntroCurtain({ effects, onEnter }: Props) {
     <div
       className={`intro-curtain${effects ? '' : ' intro-curtain--still'}`}
       role="dialog"
+      data-press
       aria-modal="true"
       aria-label="开卷序章"
       onClick={onEnter}

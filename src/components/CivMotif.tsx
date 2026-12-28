@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { Children, cloneElement, isValidElement, type ReactElement, type ReactNode } from 'react';
 import type { FxKey } from '../lib/civFx';
 
 export interface CivMotifProps {
@@ -316,6 +316,23 @@ const MOTIFS: Record<FxKey, () => ReactNode> = {
   modern: Modern,
 };
 
+/**
+ * 给所有 <path> 注入 pathLength=1，配合 CSS 的 stroke-dasharray:1 做「描线生长」。
+ * 只处理 path（rect/circle 的 pathLength 兼容性不如 path 稳），其余元素原样返回。
+ */
+function withPathLength(node: ReactNode): ReactNode {
+  return Children.map(node, (child) => {
+    if (!isValidElement(child)) return child;
+    const el = child as ReactElement<{ children?: ReactNode; pathLength?: number }>;
+    const nextChildren = el.props.children === undefined ? undefined : withPathLength(el.props.children);
+    if (el.type === 'path') {
+      return cloneElement(el, { pathLength: 1 }, nextChildren);
+    }
+    if (nextChildren === el.props.children) return el;
+    return cloneElement(el, undefined, nextChildren);
+  });
+}
+
 export default function CivMotif({ fx, className }: CivMotifProps) {
   const render = MOTIFS[fx] ?? Modern;
   return (
@@ -326,9 +343,9 @@ export default function CivMotif({ fx, className }: CivMotifProps) {
       preserveAspectRatio="xMidYMid meet"
       aria-hidden="true"
       focusable="false"
-      className={'civ-motif ' + (className ?? '')}
+      className={'civ-motif civ-motif--draw ' + (className ?? '')}
     >
-      {render()}
+      {withPathLength(render())}
     </svg>
   );
 }

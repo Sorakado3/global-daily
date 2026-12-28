@@ -4,6 +4,11 @@ import CourseSheet from './components/CourseSheet';
 import IntroCurtain from './components/IntroCurtain';
 import SandVeil, { type SandKind } from './components/SandVeil';
 import PaperAtmos from './components/PaperAtmos';
+import SpotLight from './components/SpotLight';
+import ScrollFx from './components/ScrollFx';
+import TouchFx from './components/TouchFx';
+import ReadTick from './components/ReadTick';
+import GlobeOpening from './components/GlobeOpening';
 import { MotionContext, loadEffects, saveEffects } from './lib/motion';
 import TimelinePage from './pages/TimelinePage';
 import NewsPage from './pages/NewsPage';
@@ -21,6 +26,14 @@ interface BootData {
 }
 
 const FALLBACK_LANE: Lane = { id: 'world', label: '世界', color: '#2f5876' };
+
+function prefersReducedMotion(): boolean {
+  try {
+    return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  } catch {
+    return false;
+  }
+}
 
 function tabFromHash(): Tab {
   const h = window.location.hash.replace('#', '');
@@ -44,6 +57,10 @@ export default function App() {
   const [level, setLevel] = useState<Level>(() => getLevel());
   const [effects, setEffects] = useState<boolean>(() => loadEffects());
   const [sand, setSand] = useState<{ key: number; kind: SandKind } | null>(null);
+  const [unroll, setUnroll] = useState(false);
+  const [globeOpening, setGlobeOpening] = useState(false);
+  const [pageEpoch, setPageEpoch] = useState(0);
+  const unrollPlayed = useRef(false);
   const [introOpen, setIntroOpen] = useState<boolean>(() => {
     try {
       if (sessionStorage.getItem('hqd:intro:seen')) return false;
@@ -77,7 +94,7 @@ export default function App() {
   const toggleEffects = useCallback(() => setEffects((v) => !v), []);
   const motionValue = useMemo(() => ({ effects, toggleEffects }), [effects, toggleEffects]);
 
-  const playSand = (kind: SandKind, run: () => void, delay = 480, total = 1100) => {
+  const playSand = (kind: SandKind, run: () => void, delay = 320, total = 820) => {
     if (!effects) {
       run();
       return;
@@ -98,18 +115,22 @@ export default function App() {
   };
 
   const enterSite = () => {
+    if (!introOpen) return;
     try {
       sessionStorage.setItem('hqd:intro:seen', '1');
     } catch {
       /* ignore */
     }
+    // 幕布直接撤下，转场交给页面展卷（左右拉开）；风沙（640ms）衬在纸面之后
     setIntroOpen(false);
-    if (effects) {
-      clearTimers();
-      sandSeq.current += 1;
-      setSand({ key: sandSeq.current, kind: 'intro' });
-      timers.current.push(window.setTimeout(() => setSand(null), 640));
-    }
+    if (!effects) return;
+    clearTimers();
+    sandSeq.current += 1;
+    setSand({ key: sandSeq.current, kind: 'intro' });
+    timers.current.push(window.setTimeout(() => setSand(null), 640));
+    // 首次进站：幕布之后接一段地球开场镜头（可跳过）。
+    // 动效关闭 / 系统减少动效时不播，直接进入展卷。
+    if (!prefersReducedMotion()) setGlobeOpening(true);
   };
 
   useEffect(() => {
@@ -149,6 +170,20 @@ export default function App() {
     window.addEventListener('hashchange', onHash);
     return () => window.removeEventListener('hashchange', onHash);
   }, []);
+
+  // 兜底：开场镜头若因任何原因没有回调，也绝不能把页面一直挡住
+  useEffect(() => {
+    if (!globeOpening) return;
+    const t = window.setTimeout(() => setGlobeOpening(false), 7000);
+    return () => window.clearTimeout(t);
+  }, [globeOpening]);
+
+  // 展卷遮罩播完即卸载（独立计时，切页也不会把它卡住）
+  useEffect(() => {
+    if (!unroll) return;
+    const t = window.setTimeout(() => setUnroll(false), 960);
+    return () => window.clearTimeout(t);
+  }, [unroll]);
 
   const lessons = data?.timeline.lessons;
   const sortedLessons = useMemo(
@@ -262,12 +297,25 @@ export default function App() {
     );
   }
 
+  // 首屏展卷：时间轴第一次出现、且开场卷帘已经收起时播一次。
+  // 在渲染期直接置位（React 会在提交前重渲染），避免先画出一帧页面再盖上遮罩；
+  // 同时让整页重新挂载，报头落字、朱印、卡片入场与卷轴展开同步。
+  if (data && tab === 'timeline' && !introOpen && !globeOpening && effects && !unrollPlayed.current) {
+    unrollPlayed.current = true;
+    setUnroll(true);
+    setPageEpoch((n) => n + 1);
+  }
+
   return (
     <MotionContext.Provider value={motionValue}>
-      <div>
+      <div className={globeOpening ? 'is-globe-opening' : undefined}>
         <PaperAtmos />
+        <SpotLight />
+        <ScrollFx />
+        <TouchFx />
+        <ReadTick />
         <div className="shell">
-          <div key={tab}>
+          <div key={`${tab}-${pageEpoch}`}>
             {tab === 'timeline' && (
               <TimelinePage
                 timeline={data.timeline}
@@ -326,7 +374,23 @@ export default function App() {
 
         {sand && <SandVeil key={sand.key} kind={sand.kind} />}
 
+        {unroll && (
+          <div className="unroll" aria-hidden="true">
+            <i className="unroll-half unroll-half--l" />
+            <i className="unroll-half unroll-half--r" />
+          </div>
+        )}
+
         {introOpen && <IntroCurtain effects={effects} onEnter={enterSite} />}
+
+        {globeOpening && (
+          <GlobeOpening
+            atlas={data.atlas}
+            effects={effects}
+            durationMs={2400}
+            onDone={() => setGlobeOpening(false)}
+          />
+        )}
       </div>
     </MotionContext.Provider>
   );

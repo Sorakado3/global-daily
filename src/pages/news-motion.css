@@ -1,0 +1,459 @@
+/* ============================================================
+   晚报 · 视觉动效（news-motion.css）
+   只覆盖 news-* 表现；选择器统一以 .news-page 限定，优先级高于 styles.css 同名规则。
+   关闭动效 / 系统减少动效时，所有初始隐藏态复位为最终静态态。
+   ============================================================ */
+
+/* ---------- 期号数字 ---------- */
+.news-page .issue-no {
+  display: inline-block;
+  font-family: var(--serif);
+  font-size: 1.12em;
+  font-weight: 800;
+  color: var(--ink-2, var(--ink));
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+/* ---------- 归档日期条：scroll-snap + 两侧渐隐 + 选中滑块 ---------- */
+.news-page .archive-row .scroller {
+  scroll-snap-type: x proximity;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding-inline: 4px;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 16px, #000 calc(100% - 16px), transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 16px, #000 calc(100% - 16px), transparent 100%);
+}
+.news-page .archive-row .scroller::-webkit-scrollbar { display: none; }
+.news-page .archive-chip {
+  scroll-snap-align: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 4px 12px;
+}
+.news-page .archive-chip.is-active {
+  box-shadow: 0 8px 16px -10px rgba(28, 26, 23, 0.85);
+  animation: newsChipPick 380ms var(--ease-spring, cubic-bezier(.34, 1.56, .64, 1)) backwards;
+}
+@keyframes newsChipPick {
+  from { transform: scale(0.9); }
+  to { transform: scale(1); }
+}
+
+/* ---------- 关键词追踪：chip 弹簧 + 命中数 ---------- */
+.news-page .tracked-chip {
+  transform-origin: 50% 60%;
+  animation: newsChipIn 360ms var(--ease-spring, cubic-bezier(.34, 1.56, .64, 1)) backwards;
+}
+.news-page .tracked-chip.is-leaving {
+  animation: newsChipOut 200ms var(--ease-inout, cubic-bezier(.65, 0, .35, 1)) forwards;
+  pointer-events: none;
+}
+@keyframes newsChipIn {
+  from { opacity: 0; transform: scale(0.72); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes newsChipOut {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(0.74); }
+}
+.news-page .hit-roll {
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  font-size: 1.08em;
+  color: var(--seal);
+}
+
+/* ---------- 语音条 ---------- */
+.news-page .voice-bar { position: relative; }
+.news-page .voice-play { position: relative; }
+.news-page .voice-play::after {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  border: 2px solid rgba(181, 50, 43, 0.5);
+  opacity: 0;
+  transform: scale(0.82);
+  pointer-events: none;
+}
+.news-page .voice-play:active::after {
+  animation: newsInkRipple 460ms var(--ease-out, cubic-bezier(.22, .9, .3, 1)) both;
+}
+.news-page .voice-bar.is-playing .voice-play::after {
+  animation: newsInkRipple 680ms var(--ease-out, cubic-bezier(.22, .9, .3, 1)) both;
+}
+@keyframes newsInkRipple {
+  0% { opacity: 0.85; transform: scale(0.82); }
+  100% { opacity: 0; transform: scale(1.55); }
+}
+.news-page .voice-rates {
+  position: relative;
+  display: flex;
+  gap: 0;
+  padding: 2px;
+  border-radius: 9px;
+  background: rgba(28, 26, 23, 0.055);
+}
+.news-page .rate-pill {
+  display: block;
+  position: absolute;
+  top: 2px;
+  bottom: 2px;
+  left: 2px;
+  width: calc((100% - 4px) / 3);
+  border-radius: 6px;
+  background: var(--ink);
+  box-shadow: 0 4px 10px -6px rgba(28, 26, 23, 0.8);
+  transform: translateX(calc(var(--rate-i, 0) * 100%));
+  transition: transform var(--dur-3, 420ms) var(--ease-spring, cubic-bezier(.34, 1.56, .64, 1));
+  pointer-events: none;
+  z-index: 0;
+}
+.news-page .voice-rates .rate-btn {
+  position: relative;
+  z-index: 1;
+  flex: 1 1 0;
+  min-width: 34px;
+  min-height: 40px;
+  padding: 0 4px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  transition: color var(--dur-2, 260ms) ease;
+}
+.news-page .voice-rates .rate-btn.is-active {
+  background: transparent;
+  color: #f8f2e6;
+  box-shadow: none;
+}
+.news-page .voice-line {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: rgba(172, 132, 58, 0.12);
+  overflow: hidden;
+  pointer-events: none;
+}
+.news-page .voice-line i {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #ac843a, #d8b46a);
+  transform-origin: left center;
+  animation: voiceLineGrow linear both;
+  animation-duration: var(--line-d, 4000ms);
+}
+@keyframes voiceLineGrow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+/* ---------- 头条深色卡 ---------- */
+.news-page .news-hero {
+  animation: newsHeroIn 760ms var(--ease-heavy, cubic-bezier(.16, 1, .3, 1)) backwards;
+}
+@keyframes newsHeroIn {
+  from { opacity: 0; transform: translateY(18px) scale(0.988); }
+  to { opacity: 1; transform: none; }
+}
+.news-page .news-hero::after {
+  animation: newsMarkIn 1100ms var(--ease-heavy, cubic-bezier(.16, 1, .3, 1)) 140ms both;
+}
+@keyframes newsMarkIn {
+  from { opacity: 0; transform: translateX(calc(72px + var(--hero-par, 0px))); }
+  to { opacity: 1; transform: translateX(var(--hero-par, 0px)); }
+}
+.news-page .hero-ring {
+  position: absolute;
+  right: -50px;
+  top: -70px;
+  width: 210px;
+  height: 210px;
+  border-radius: 50%;
+  border: 1px solid rgba(216, 180, 106, 0.14);
+  border-top-color: rgba(216, 180, 106, 0.62);
+  border-right-color: rgba(216, 180, 106, 0.3);
+  pointer-events: none;
+  animation: newsRingSpin 120s linear infinite;
+}
+@keyframes newsRingSpin {
+  to { transform: rotate(360deg); }
+}
+.news-page .hero-hitline {
+  position: absolute;
+  left: 0;
+  top: 10px;
+  bottom: 10px;
+  width: 3px;
+  border-radius: 0 2px 2px 0;
+  background: linear-gradient(180deg, #d8b46a 0%, var(--seal) 34%, var(--seal) 100%);
+  transform-origin: top center;
+  animation: newsBarDraw 660ms var(--ease-heavy, cubic-bezier(.16, 1, .3, 1)) 280ms both;
+  pointer-events: none;
+}
+@keyframes newsBarDraw {
+  from { transform: scaleY(0); }
+  to { transform: scaleY(1); }
+}
+.news-page .hero-ch {
+  display: inline-block;
+  animation: newsCharIn 540ms var(--ease-heavy, cubic-bezier(.16, 1, .3, 1)) both;
+  animation-delay: calc(180ms + var(--chi, 0) * 40ms);
+}
+@keyframes newsCharIn {
+  from { opacity: 0; transform: translateY(10px) rotate(1.2deg); }
+  to { opacity: 1; transform: none; }
+}
+
+/* ---------- 「一图看懂」原位展开 ---------- */
+.news-page .insights-wrap {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  transition:
+    grid-template-rows var(--dur-4, 700ms) var(--ease-heavy, cubic-bezier(.16, 1, .3, 1)),
+    visibility 0s linear var(--dur-4, 700ms);
+}
+.news-page .insights-wrap.is-open {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  transition:
+    grid-template-rows var(--dur-4, 700ms) var(--ease-heavy, cubic-bezier(.16, 1, .3, 1)),
+    visibility 0s linear 0s;
+}
+.news-page .insights-clip {
+  min-height: 0;
+  overflow: hidden;
+}
+.news-page .insights-wrap.is-open .insight-card {
+  animation: newsInsightIn 560ms var(--ease-heavy, cubic-bezier(.16, 1, .3, 1)) both;
+  animation-delay: 140ms;
+}
+.news-page .insights-wrap.is-open .insight-card:nth-child(2) { animation-delay: 200ms; }
+.news-page .insights-wrap.is-open .insight-card:nth-child(3) { animation-delay: 260ms; }
+@keyframes newsInsightIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+@supports not (grid-template-rows: 0fr) {
+  .news-page .insights-wrap {
+    display: block;
+    transition: none;
+  }
+  .news-page .insights-wrap:not(.is-open) { display: none; }
+  .news-page .insights-wrap .insights-clip { overflow: visible; }
+}
+
+/* ---------- 条目列表 ---------- */
+.news-page .news-item {
+  position: relative;
+  animation: newsItemIn 560ms var(--ease-heavy, cubic-bezier(.16, 1, .3, 1)) backwards;
+  animation-delay: calc(var(--ni, 0) * 55ms);
+}
+@keyframes newsItemIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+.news-page .news-field {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding-left: 7px;
+}
+.news-page .news-field::before {
+  content: "";
+  flex: none;
+  width: 3px;
+  height: 11px;
+  border-radius: 2px;
+  background: var(--field-c, var(--muted));
+}
+.news-page .news-item.is-hit::before {
+  content: "";
+  position: absolute;
+  inset: auto;
+  left: 0;
+  top: 9px;
+  bottom: 9px;
+  width: 3px;
+  border-radius: 0 2px 2px 0;
+  background: var(--seal);
+  pointer-events: none;
+  transform-origin: top center;
+  animation: newsBarDraw 620ms var(--ease-heavy, cubic-bezier(.16, 1, .3, 1)) 220ms both;
+  z-index: 2;
+}
+.news-page mark.hl {
+  background-image: linear-gradient(180deg, transparent 58%, rgba(181, 50, 43, 0.2) 58%);
+  background-repeat: no-repeat;
+  background-position: 0 0;
+  background-size: 100% 100%;
+  color: inherit;
+  animation: newsMarkSweep 600ms var(--ease-out, cubic-bezier(.22, .9, .3, 1)) backwards;
+  animation-delay: calc(240ms + var(--ni, 0) * 55ms);
+}
+@keyframes newsMarkSweep {
+  from { background-size: 0% 100%; }
+  to { background-size: 100% 100%; }
+}
+
+/* ---------- 一周回望条形图 ---------- */
+.news-page .bar-no {
+  flex: none;
+  width: 16px;
+  text-align: right;
+  font-family: var(--serif);
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--faint, var(--muted));
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+.news-page .bar-row .bar-val { font-variant-numeric: tabular-nums; }
+.news-page .bar-chart .bar-row .bar-track { overflow: visible; }
+.news-page .bar-chart .bar-row .bar-fill {
+  position: relative;
+  background: none;
+  transition: none;
+  overflow: visible;
+}
+.news-page .bar-chart .bar-row .bar-fill::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #2f5876, #5a86a6);
+  transform-origin: left center;
+  animation: newsBarGrow 900ms var(--ease-heavy, cubic-bezier(.16, 1, .3, 1)) backwards;
+  animation-delay: calc(120ms + var(--bi, 0) * 80ms);
+}
+.news-page .bar-chart .bar-row:nth-child(2n) .bar-fill::before {
+  background: linear-gradient(90deg, #ac843a, #d8b46a);
+}
+.news-page .bar-chart .bar-row:nth-child(3n) .bar-fill::before {
+  background: linear-gradient(90deg, #b5322b, #d05b52);
+}
+.news-page .bar-chart .bar-row .bar-fill::after {
+  content: "";
+  position: absolute;
+  right: -1px;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  margin-top: -4px;
+  border-radius: 50%;
+  background: #fbf8f1;
+  box-shadow: 0 0 0 1.5px rgba(28, 26, 23, 0.4);
+  animation: newsBarDot 260ms ease 860ms backwards;
+}
+@keyframes newsBarGrow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes newsBarDot {
+  from { opacity: 0; transform: scale(0.4); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* ---------- 桌面（≥1040px）：今日简报两栏 ---------- */
+@media (min-width: 1040px) {
+  .news-page .news-list {
+    display: block;
+    column-count: 2;
+    column-gap: 28px;
+    column-rule: 1px solid var(--line);
+  }
+  .news-page .news-list .news-item {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    margin: 0 0 10px;
+  }
+}
+
+/* ---------- 关闭动效：复位为最终静态态 ---------- */
+html[data-fx="off"] .news-page .news-hero,
+html[data-fx="off"] .news-page .news-hero::after,
+html[data-fx="off"] .news-page .hero-ring,
+html[data-fx="off"] .news-page .hero-hitline,
+html[data-fx="off"] .news-page .hero-ch,
+html[data-fx="off"] .news-page .news-item,
+html[data-fx="off"] .news-page .news-item.is-hit::before,
+html[data-fx="off"] .news-page .insights-wrap.is-open .insight-card,
+html[data-fx="off"] .news-page .archive-chip.is-active,
+html[data-fx="off"] .news-page .tracked-chip,
+html[data-fx="off"] .news-page .voice-play::after,
+html[data-fx="off"] .news-page .voice-line i,
+html[data-fx="off"] .news-page .bar-chart .bar-row .bar-fill::before,
+html[data-fx="off"] .news-page .bar-chart .bar-row .bar-fill::after,
+html[data-fx="off"] .news-page mark.hl {
+  animation: none !important;
+}
+html[data-fx="off"] .news-page .news-hero,
+html[data-fx="off"] .news-page .news-hero::after,
+html[data-fx="off"] .news-page .hero-ch,
+html[data-fx="off"] .news-page .news-item,
+html[data-fx="off"] .news-page .insights-wrap.is-open .insight-card {
+  opacity: 1 !important;
+  transform: none !important;
+}
+html[data-fx="off"] .news-page .hero-hitline,
+html[data-fx="off"] .news-page .news-item.is-hit::before { transform: scaleY(1) !important; }
+html[data-fx="off"] .news-page .bar-chart .bar-row .bar-fill::before { transform: none !important; }
+html[data-fx="off"] .news-page .bar-chart .bar-row .bar-fill::after { opacity: 1 !important; transform: none !important; }
+html[data-fx="off"] .news-page .voice-line i { transform: scaleX(1) !important; }
+html[data-fx="off"] .news-page .voice-play::after { opacity: 0 !important; }
+html[data-fx="off"] .news-page .insights-wrap,
+html[data-fx="off"] .news-page .insights-wrap.is-open { transition: none !important; }
+html[data-fx="off"] .news-page .rate-pill { transition: none !important; }
+html[data-fx="off"] .news-page mark.hl { background-size: 100% 100% !important; }
+html[data-fx="off"] .news-page .archive-row .scroller { scroll-behavior: auto; }
+
+/* ---------- 系统减少动效：同等复位 ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .news-page .news-hero,
+  .news-page .news-hero::after,
+  .news-page .hero-ring,
+  .news-page .hero-hitline,
+  .news-page .hero-ch,
+  .news-page .news-item,
+  .news-page .news-item.is-hit::before,
+  .news-page .insights-wrap.is-open .insight-card,
+  .news-page .archive-chip.is-active,
+  .news-page .tracked-chip,
+  .news-page .voice-play::after,
+  .news-page .voice-line i,
+  .news-page .bar-chart .bar-row .bar-fill::before,
+  .news-page .bar-chart .bar-row .bar-fill::after,
+  .news-page mark.hl {
+    animation: none !important;
+  }
+  .news-page .news-hero,
+  .news-page .news-hero::after,
+  .news-page .hero-ch,
+  .news-page .news-item,
+  .news-page .insights-wrap.is-open .insight-card {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .news-page .hero-hitline,
+  .news-page .news-item.is-hit::before { transform: scaleY(1) !important; }
+  .news-page .bar-chart .bar-row .bar-fill::before { transform: none !important; }
+  .news-page .bar-chart .bar-row .bar-fill::after { opacity: 1 !important; transform: none !important; }
+  .news-page .voice-line i { transform: scaleX(1) !important; }
+  .news-page .voice-play::after { opacity: 0 !important; }
+  .news-page .insights-wrap,
+  .news-page .insights-wrap.is-open { transition: none !important; }
+  .news-page .rate-pill { transition: none !important; }
+  .news-page mark.hl { background-size: 100% 100% !important; }
+  .news-page .archive-row .scroller { scroll-behavior: auto; }
+}

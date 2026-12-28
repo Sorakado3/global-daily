@@ -1,6 +1,31 @@
-import type { ReactNode } from 'react';
+import { Children, cloneElement, isValidElement, type ReactElement, type ReactNode } from 'react';
 import { formatDateShort } from '../lib/color';
 import { useMotion } from '../lib/motion';
+
+/**
+ * 把标题拆成逐字 span（Character reveal）。保留原有的元素层级（例如 <em>）。
+ * 每个字带 60ms 递增延迟，由 CSS 的 .mh-char 负责入场。
+ */
+function splitChars(node: ReactNode, counter: { i: number }): ReactNode {
+  return Children.map(node, (child) => {
+    if (typeof child === 'string' || typeof child === 'number') {
+      return Array.from(String(child)).map((ch) => {
+        counter.i += 1;
+        return (
+          <span key={counter.i} className="mh-char" style={{ animationDelay: `${120 + counter.i * 60}ms` }}>
+            {ch}
+          </span>
+        );
+      });
+    }
+    if (isValidElement(child)) {
+      const el = child as ReactElement<{ children?: ReactNode }>;
+      if (el.props.children === undefined) return el;
+      return cloneElement(el, undefined, splitChars(el.props.children, counter));
+    }
+    return child;
+  });
+}
 
 interface Props {
   kicker: string;
@@ -13,6 +38,7 @@ export default function Masthead({ kicker, title, sub }: Props) {
   const { effects, toggleEffects } = useMotion();
   return (
     <header className="masthead">
+      <div className="masthead-mist-wrap" aria-hidden="true">
       <svg
         className="masthead-mist"
         viewBox="0 0 400 140"
@@ -33,6 +59,7 @@ export default function Masthead({ kicker, title, sub }: Props) {
           d="M0,140 C40,128 70,134 100,124 C132,114 156,126 188,118 C222,110 244,122 280,116 C312,110 344,124 372,120 C384,118 392,126 400,124 L400,140 L0,140 Z"
         />
       </svg>
+      </div>
       <div className="masthead-bar">
         <span>
           <span className="bar-en">THE GLOBAL DAILY</span>
@@ -56,7 +83,7 @@ export default function Masthead({ kicker, title, sub }: Props) {
       <div className="masthead-main">
         <div style={{ minWidth: 0 }}>
           <div className="masthead-kicker">{kicker}</div>
-          <h1 className="wordmark">{title}</h1>
+          <h1 className="wordmark">{splitChars(title, { i: 0 })}</h1>
           {sub ? <div className="masthead-sub">{sub}</div> : null}
         </div>
         <div className="seal-badge" aria-hidden="true">

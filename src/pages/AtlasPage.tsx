@@ -1,8 +1,10 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
-import type { PointerEvent as ReactPointerEvent, ReactNode } from 'react';
+import type { CSSProperties, PointerEvent as ReactPointerEvent, ReactNode } from 'react';
+import '../atlas-motion.css';
 import { Minus, Plus, RotateCcw, X } from 'lucide-react';
 import Masthead from '../components/Masthead';
 import type { AtlasData, CivNode, EraLayer, MapSpot, Place, TimelineData } from '../lib/data';
+import { civFx, fxMeta } from '../lib/civFx';
 
 /** Three.js 体积较大：只在打开「文明关系球」时按需加载，不影响首屏 */
 const GlobeView = lazy(() => import('../components/GlobeView'));
@@ -31,6 +33,67 @@ function clampView(v: View): View {
   };
 }
 
+/** 当前是否应关闭动效（系统减少动效 或 html[data-fx="off"]） */
+function motionOffNow(): boolean {
+  try {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return true;
+    return document.documentElement.dataset.fx === 'off';
+  } catch {
+    return false;
+  }
+}
+
+function easeOutCubic(t: number): number {
+  const x = Math.min(1, Math.max(0, t));
+  return 1 - Math.pow(1 - x, 3);
+}
+
+/** 数字滚动：值变化时 520ms 内从旧值滚到新值；关闭动效直接到位（装饰性，读屏由相邻文案承担） */
+function RollNumber({ value }: { value: number }) {
+  const [shown, setShown] = useState(value);
+  const prevRef = useRef(value);
+  const rafRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    const from = prevRef.current;
+    prevRef.current = value;
+    if (from === value) {
+      setShown(value);
+      return undefined;
+    }
+    if (motionOffNow()) {
+      setShown(value);
+      return undefined;
+    }
+    const start = performance.now();
+    const dur = 520;
+    const step = (now: number) => {
+      const p = Math.min(1, (now - start) / dur);
+      const k = easeOutCubic(p);
+      setShown(Math.round(from + (value - from) * k));
+      if (p < 1) {
+        rafRef.current = requestAnimationFrame(step);
+      } else {
+        rafRef.current = null;
+        setShown(value);
+      }
+    };
+    rafRef.current = requestAnimationFrame(step);
+    return () => {
+      if (rafRef.current !== null) {
+        cancelAnimationFrame(rafRef.current);
+        rafRef.current = null;
+      }
+    };
+  }, [value]);
+
+  return (
+    <span className="roll-num" aria-hidden="true">
+      {shown < 0 ? '−' + Math.abs(shown) : String(shown)}
+    </span>
+  );
+}
+
 interface Focus {
   x: number;
   y: number;
@@ -53,19 +116,57 @@ function MapCanvas({ coast, focus, onSpotClick, onBackgroundClick, onResetView, 
   const pointers = useRef(new Map<number, { x: number; y: number }>());
   const dragRef = useRef<{ x: number; y: number; tx: number; ty: number; moved: boolean; id: number } | null>(null);
   const pinchRef = useRef<{ dist: number; s: number; tx: number; ty: number; mid: { x: number; y: number } } | null>(null);
+  const viewRef = useRef<View>(IDENTITY);
+  viewRef.current = view;
+  const focusRaf = useRef<number | null>(null);
+
+  const stopFocusAnim = () => {
+    if (focusRaf.current !== null) {
+      cancelAnimationFrame(focusRaf.current);
+      focusRaf.current = null;
+    }
+  };
 
   const toSvg = (clientX: number, clientY: number): { x: number; y: number } => {
     const rect = svgRef.current!.getBoundingClientRect();
     return { x: ((clientX - rect.left) / rect.width) * W, y: ((clientY - rect.top) / rect.height) * H };
   };
 
+  // 聚焦相机缓动：400ms ease-out 从当前视口推到目标（原为瞬间跳到 s=2.6）
   useEffect(() => {
-    if (focus) {
-      const s = 2.6;
-      setView(clampView({ s, tx: W / 2 - focus.x * s, ty: H / 2 - focus.y * s }));
-    } else {
-      setView(IDENTITY);
+    stopFocusAnim();
+    const target = focus
+      ? clampView({ s: 2.6, tx: W / 2 - focus.x * 2.6, ty: H / 2 - focus.y * 2.6 })
+      : IDENTITY;
+    const from = viewRef.current;
+    if (motionOffNow() || (from.s === target.s && from.tx === target.tx && from.ty === target.ty)) {
+      viewRef.current = target;
+      setView(target);
+      return undefined;
     }
+    const start = performance.now();
+    const dur = 400;
+    const step = (now: number) => {
+      const p = Math.min(1, (now - start) / dur);
+      const k = easeOutCubic(p);
+      if (p < 1) {
+        const next = clampView({
+          s: from.s + (target.s - from.s) * k,
+          tx: from.tx + (target.tx - from.tx) * k,
+          ty: from.ty + (target.ty - from.ty) * k,
+        });
+        viewRef.current = next;
+        setView(next);
+        focusRaf.current = requestAnimationFrame(step);
+      } else {
+        focusRaf.current = null;
+        viewRef.current = target;
+        setView(target);
+      }
+    };
+    focusRaf.current = requestAnimationFrame(step);
+    return () => stopFocusAnim();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [focus?.x, focus?.y]);
 
   useEffect(() => {
@@ -73,6 +174,7 @@ function MapCanvas({ coast, focus, onSpotClick, onBackgroundClick, onResetView, 
     if (!svg) return;
     const onWheel = (e: WheelEvent) => {
       e.preventDefault();
+      stopFocusAnim();
       const rect = svg.getBoundingClientRect();
       const px = ((e.clientX - rect.left) / rect.width) * W;
       const py = ((e.clientY - rect.top) / rect.height) * H;
@@ -105,6 +207,7 @@ function MapCanvas({ coast, focus, onSpotClick, onBackgroundClick, onResetView, 
 
   const onPointerDown = (e: ReactPointerEvent<SVGSVGElement>) => {
     if ((e.target as Element).closest('.map-overlay, .map-toolbar, .map-hint')) return;
+    stopFocusAnim();
     try {
       e.currentTarget.setPointerCapture(e.pointerId);
     } catch {
@@ -304,6 +407,16 @@ function GraphView({
 
   const lessonNoOf = (id?: string) => (id ? Number(id.replace(/\D/g, '')) : 0);
 
+  /** 文明配色图例：统一取 civFx 的 accent，与节点同色 */
+  const legendFx = useMemo(() => {
+    const seen = new Map<string, { key: string; label: string; accent: string }>();
+    nodes.forEach((n) => {
+      const fx = fxMeta(civFx(n));
+      if (!seen.has(fx.key)) seen.set(fx.key, { key: fx.key, label: fx.label, accent: fx.accent });
+    });
+    return Array.from(seen.values());
+  }, [nodes]);
+
   return (
     <div>
       <div className="section-head graph-head">
@@ -401,18 +514,36 @@ function GraphView({
           );
         })}
 
-        {nodes.map((n) => {
+        {nodes.map((n, ni) => {
           const isActive = activeId === n.id;
           const dim = !!active && !relatedIds.has(n.id);
+          const fx = fxMeta(civFx(n));
           return (
             <g
               key={n.id}
               className={`atlas-node${isActive ? ' is-active' : ''}`}
               data-spot-id={n.id}
-              opacity={dim ? 0.35 : 1}
+              data-fx={fx.key}
+              style={
+                {
+                  opacity: dim ? 0.35 : 1,
+                  '--fx': fx.accent,
+                  '--pd': (-((ni * 0.43) % 3.6)).toFixed(2) + 's',
+                } as CSSProperties
+              }
             >
-              <circle className="node-halo" cx={n.x} cy={n.y} r={isActive ? 22 : 18} fill={n.color} opacity={0.24} />
-              <circle className="node-core" cx={n.x} cy={n.y} r={isActive ? 14 : 12} fill={n.color} />
+              <circle className="node-glow" cx={n.x} cy={n.y} r="34" fill={fx.accent} />
+              <circle className="node-halo" cx={n.x} cy={n.y} r={isActive ? 22 : 18} fill={fx.accent} opacity={0.24} />
+              <circle
+                className="node-pulse-ring"
+                cx={n.x}
+                cy={n.y}
+                r="16"
+                fill="none"
+                stroke={fx.accent}
+                strokeWidth="1.4"
+              />
+              <circle className="node-core" cx={n.x} cy={n.y} r={isActive ? 14 : 12} fill={fx.accent} />
               <text
                 className="node-label"
                 x={n.x}
@@ -451,6 +582,15 @@ function GraphView({
           </span>
         ))}
         <span className="hint">点节点查看关联</span>
+      </div>
+
+      <div className="civ-legend" aria-label="文明配色图例">
+        {legendFx.map((fx) => (
+          <span className="lg" key={fx.key}>
+            <i style={{ background: fx.accent }} aria-hidden="true" />
+            {fx.label}
+          </span>
+        ))}
       </div>
 
       {active && (
@@ -510,6 +650,29 @@ function eraColor(side: 'a' | 'b') {
   return side === 'a' ? '#2f5876' : '#b5322b';
 }
 
+/** 时代图层切换：保留上一层 320ms 做交叉淡出，同时递增 tick 重播淡入 */
+function useCrossEra(idx: number, era: EraLayer | undefined): { prev: EraLayer | null; tick: number } {
+  const [prev, setPrev] = useState<EraLayer | null>(null);
+  const [tick, setTick] = useState(0);
+  const lastRef = useRef<{ idx: number; era: EraLayer | undefined }>({ idx, era });
+
+  useEffect(() => {
+    const last = lastRef.current;
+    lastRef.current = { idx, era };
+    if (last.idx === idx) return undefined;
+    setTick((t) => t + 1);
+    if (!motionOffNow() && last.era && last.era !== era) {
+      setPrev(last.era);
+      const timer = window.setTimeout(() => setPrev(null), 340);
+      return () => window.clearTimeout(timer);
+    }
+    setPrev(null);
+    return undefined;
+  }, [idx, era]);
+
+  return { prev, tick };
+}
+
 function CompareView({ atlas }: { atlas: AtlasData }) {
   const eras = atlas.eras;
   const [idxA, setIdxA] = useState(0);
@@ -517,9 +680,15 @@ function CompareView({ atlas }: { atlas: AtlasData }) {
   const [blend, setBlend] = useState(55);
   const [activeId, setActiveId] = useState<string | null>(null);
   const [focus, setFocus] = useState<Focus | null>(null);
+  const [knobDrag, setKnobDrag] = useState(false);
+  const [knobSnap, setKnobSnap] = useState(false);
+  const splitRef = useRef<HTMLDivElement | null>(null);
+  const dragIdRef = useRef<number | null>(null);
 
   const eraA: EraLayer | undefined = eras[idxA];
   const eraB: EraLayer | undefined = eras[idxB];
+  const crossA = useCrossEra(idxA, eraA);
+  const crossB = useCrossEra(idxB, eraB);
 
   if (!eraA || !eraB) {
     return (
@@ -598,6 +767,44 @@ function CompareView({ atlas }: { atlas: AtlasData }) {
       );
     });
 
+  /** 擦除式分屏：左侧 A、右侧 B，分界线随 blend 移动（blend=0 时只剩 A） */
+  const splitX = (1 - blend / 100) * W;
+
+  const blendFromX = (clientX: number): number | null => {
+    const el = splitRef.current;
+    if (!el) return null;
+    const rect = el.getBoundingClientRect();
+    if (rect.width <= 0) return null;
+    const ratio = (clientX - rect.left) / rect.width;
+    return Math.min(100, Math.max(0, Math.round((1 - ratio) * 100)));
+  };
+
+  const onKnobDown = (e: ReactPointerEvent<HTMLButtonElement>) => {
+    try {
+      e.currentTarget.setPointerCapture(e.pointerId);
+    } catch {
+      /* ignore */
+    }
+    dragIdRef.current = e.pointerId;
+    setKnobSnap(false);
+    setKnobDrag(true);
+    const v = blendFromX(e.clientX);
+    if (v !== null) setBlend(v);
+  };
+
+  const onKnobMove = (e: ReactPointerEvent<HTMLButtonElement>) => {
+    if (dragIdRef.current !== e.pointerId) return;
+    const v = blendFromX(e.clientX);
+    if (v !== null) setBlend(v);
+  };
+
+  const endKnob = (e: ReactPointerEvent<HTMLButtonElement>) => {
+    if (dragIdRef.current !== e.pointerId) return;
+    dragIdRef.current = null;
+    setKnobDrag(false);
+    setKnobSnap(true);
+  };
+
   return (
     <div>
       <div className="section-head graph-head">
@@ -657,20 +864,84 @@ function CompareView({ atlas }: { atlas: AtlasData }) {
           setFocus(null);
         }}
         overlay={
-          <div className="map-overlay">
-            <span className="era-badge">
-              <i style={{ background: eraColor('a') }} />
-              {eraA.label}
-            </span>
-            <span className="era-badge" style={{ opacity: 0.35 + (blend / 100) * 0.65 }}>
-              <i style={{ background: eraColor('b') }} />
-              {eraB.label}
-            </span>
-          </div>
+          <>
+            <div className="map-overlay">
+              <span className="era-badge era-badge-a">
+                <i style={{ background: eraColor('a') }} aria-hidden="true" />
+                <span className="era-badge-text" key={'a' + crossA.tick}>
+                  {eraA.label}
+                </span>
+                <RollNumber value={eraA.year} />
+              </span>
+              <span className="era-badge era-badge-b">
+                <i style={{ background: eraColor('b') }} aria-hidden="true" />
+                <span className="era-badge-text" key={'b' + crossB.tick}>
+                  {eraB.label}
+                </span>
+                <RollNumber value={eraB.year} />
+              </span>
+            </div>
+            <div className="compare-split" ref={splitRef}>
+              <div className="compare-line" style={{ left: 100 - blend + '%' }}>
+                <button
+                  type="button"
+                  className={'compare-knob' + (knobDrag ? ' is-drag' : '') + (knobSnap ? ' is-release' : '')}
+                  role="slider"
+                  aria-label="古今分界位置"
+                  aria-orientation="horizontal"
+                  aria-valuemin={0}
+                  aria-valuemax={100}
+                  aria-valuenow={blend}
+                  aria-valuetext={'右侧时代占 ' + blend + '%'}
+                  onPointerDown={onKnobDown}
+                  onPointerMove={onKnobMove}
+                  onPointerUp={endKnob}
+                  onPointerCancel={endKnob}
+                  onAnimationEnd={() => setKnobSnap(false)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'ArrowLeft') {
+                      e.preventDefault();
+                      setBlend((b) => Math.min(100, b + 5));
+                    } else if (e.key === 'ArrowRight') {
+                      e.preventDefault();
+                      setBlend((b) => Math.max(0, b - 5));
+                    } else if (e.key === 'Home') {
+                      e.preventDefault();
+                      setBlend(100);
+                    } else if (e.key === 'End') {
+                      e.preventDefault();
+                      setBlend(0);
+                    }
+                  }}
+                >
+                  <i aria-hidden="true" />
+                </button>
+              </div>
+            </div>
+          </>
         }
       >
-        <g>{renderSpots(eraA.spots, 'a')}</g>
-        <g opacity={blend / 100}>{renderSpots(eraB.spots, 'b')}</g>
+        <defs>
+          <clipPath id="compareWipeB">
+            <rect x={splitX} y={0} width={Math.max(0, W - splitX)} height={H} />
+          </clipPath>
+        </defs>
+        {crossA.prev && (
+          <g className="compare-spots is-out" key={'a-out-' + crossA.tick}>
+            {renderSpots(crossA.prev.spots, 'a')}
+          </g>
+        )}
+        <g className="compare-spots is-in" key={'a-in-' + crossA.tick}>
+          {renderSpots(eraA.spots, 'a')}
+        </g>
+        {crossB.prev && (
+          <g className="compare-spots is-out" clipPath="url(#compareWipeB)" key={'b-out-' + crossB.tick}>
+            {renderSpots(crossB.prev.spots, 'b')}
+          </g>
+        )}
+        <g className="compare-spots is-in" clipPath="url(#compareWipeB)" key={'b-in-' + crossB.tick}>
+          {renderSpots(eraB.spots, 'b')}
+        </g>
       </MapCanvas>
 
       <div className="blend-row">
@@ -720,10 +991,42 @@ function TodayView({
 }) {
   const list = useMemo(() => (places.length ? places : atlas.todayPlaces), [places, atlas.todayPlaces]);
   const [activeIdx, setActiveIdx] = useState<number | null>(null);
+  const chipsRef = useRef<HTMLDivElement | null>(null);
+  const chipRefs = useRef<Array<HTMLButtonElement | null>>([]);
+  const [sliderInfo, setSliderInfo] = useState<{ x: number; w: number } | null>(null);
 
   useEffect(() => {
     setActiveIdx(null);
   }, [list]);
+
+  // 选中滑块：量取当前 chip 的位置与宽度，并把它滚到可视区中部
+  useEffect(() => {
+    const wrap = chipsRef.current;
+    const el = activeIdx !== null ? chipRefs.current[activeIdx] ?? null : null;
+    if (!wrap || !el) {
+      setSliderInfo(null);
+      return undefined;
+    }
+    const measure = () => setSliderInfo({ x: el.offsetLeft, w: el.offsetWidth });
+    measure();
+    const targetLeft = Math.max(0, el.offsetLeft - wrap.clientWidth / 2 + el.offsetWidth / 2);
+    if (typeof wrap.scrollTo === 'function') {
+      try {
+        wrap.scrollTo({ left: targetLeft, behavior: motionOffNow() ? 'auto' : 'smooth' });
+      } catch {
+        wrap.scrollLeft = targetLeft;
+      }
+    } else {
+      wrap.scrollLeft = targetLeft;
+    }
+    if (typeof ResizeObserver !== 'undefined') {
+      const ro = new ResizeObserver(measure);
+      ro.observe(wrap);
+      ro.observe(el);
+      return () => ro.disconnect();
+    }
+    return undefined;
+  }, [activeIdx, list]);
 
   const active = activeIdx !== null && activeIdx < list.length ? list[activeIdx] : null;
   const activePos = active ? ll2xy(active.lon, active.lat) : null;
@@ -769,21 +1072,46 @@ function TodayView({
               const pos = ll2xy(p.lon, p.lat);
               const isActive = activeIdx === i;
               return (
-                <g key={`${p.name}-${i}`} data-spot-id={String(i)} className="spot-node">
+                <g
+                  key={`${p.name}-${i}`}
+                  data-spot-id={String(i)}
+                  className={`spot-node${isActive ? ' is-active' : ''}`}
+                >
                   {isActive && (
-                    <circle className="spot-pulse" cx={pos.x} cy={pos.y} r={14} fill="none" stroke="#b5322b" strokeWidth={1.3} />
+                    <>
+                      <circle
+                        className="spot-pulse spot-pulse-a"
+                        cx={pos.x}
+                        cy={pos.y}
+                        r={14}
+                        fill="none"
+                        stroke="#b5322b"
+                        strokeWidth={1.3}
+                      />
+                      <circle
+                        className="spot-pulse spot-pulse-b"
+                        cx={pos.x}
+                        cy={pos.y}
+                        r={14}
+                        fill="none"
+                        stroke="#b5322b"
+                        strokeWidth={1.1}
+                      />
+                    </>
                   )}
                   <circle cx={pos.x} cy={pos.y} r={isActive ? 8.5 : 6.5} fill="#b5322b" stroke="#fbf7ee" strokeWidth={1.8} />
-                  <text
-                    x={pos.x}
-                    y={pos.y + 3.4}
-                    textAnchor="middle"
-                    fontSize={9}
-                    fontWeight={800}
-                    fill="#fff8ea"
-                  >
-                    {i + 1}
-                  </text>
+                  <g className="spot-badge" transform={`translate(${pos.x + 8} ${pos.y - 8})`}>
+                    <circle r={isActive ? 7.6 : 6.4} fill="#fbf7ee" stroke="#b5322b" strokeWidth={1.4} />
+                    <text
+                      textAnchor="middle"
+                      y={isActive ? 3.3 : 2.9}
+                      fontSize={isActive ? 9.5 : 8.4}
+                      fontWeight={800}
+                      fill="#b5322b"
+                    >
+                      {i + 1}
+                    </text>
+                  </g>
                   {isActive && (
                     <text
                       x={pos.x}
@@ -804,11 +1132,23 @@ function TodayView({
             })}
           </MapCanvas>
 
-          <div className="today-chips" role="tablist" aria-label="新闻地点">
+          <div className="today-chips" role="tablist" aria-label="新闻地点" ref={chipsRef}>
+            <span
+              className={'today-chip-slider' + (sliderInfo ? ' is-on' : '')}
+              aria-hidden="true"
+              style={
+                sliderInfo
+                  ? { transform: 'translateX(' + sliderInfo.x + 'px)', width: sliderInfo.w + 'px' }
+                  : undefined
+              }
+            />
             {list.map((p, i) => (
               <button
                 key={`${p.name}-${i}`}
                 type="button"
+                ref={(el) => {
+                  chipRefs.current[i] = el;
+                }}
                 className={`today-chip${activeIdx === i ? ' is-active' : ''}`}
                 onClick={() => pick(i)}
               >
@@ -819,7 +1159,7 @@ function TodayView({
           </div>
 
           {active && (
-            <div className="today-detail paper-card pop-anim">
+            <div key={activeIdx} className="today-detail paper-card today-detail-x">
               <div className="today-source">{active.source || '今日世界 · 新闻里的地点'}</div>
               <p className="today-news">{active.news}</p>
               {lessonNoOf(active.lesson) > 0 && (
@@ -857,9 +1197,28 @@ interface Props {
 
 export default function AtlasPage({ atlas, timeline, places, onOpenLesson }: Props) {
   const [tab, setTab] = useState<'graph' | 'globe' | 'compare' | 'today'>('globe');
+  const segRef = useRef<HTMLDivElement | null>(null);
+  const segBtnRefs = useRef<Record<string, HTMLButtonElement | null>>({});
+  const [pill, setPill] = useState<{ x: number; y: number; w: number; h: number } | null>(null);
+
+  // 视图切换滑块：量取激活按钮的位置与尺寸，切换时由 CSS 过渡滑动
+  useEffect(() => {
+    const wrap = segRef.current;
+    const el = segBtnRefs.current[tab] ?? null;
+    if (!wrap || !el) return undefined;
+    const measure = () => setPill({ x: el.offsetLeft, y: el.offsetTop, w: el.offsetWidth, h: el.offsetHeight });
+    measure();
+    if (typeof ResizeObserver !== 'undefined') {
+      const ro = new ResizeObserver(measure);
+      ro.observe(wrap);
+      ro.observe(el);
+      return () => ro.disconnect();
+    }
+    return undefined;
+  }, [tab]);
 
   return (
-    <div className="page-enter">
+    <div className="page-enter atlas-page">
       <Masthead
         kicker="ATLAS · 地图集"
         title={
@@ -870,17 +1229,54 @@ export default function AtlasPage({ atlas, timeline, places, onOpenLesson }: Pro
         sub="拖动、缩放、点选——让文明在 3D 地球上相连，也能摊开在一张世界地图上"
       />
 
-      <div className="seg view-seg view-seg-4" role="tablist" aria-label="地图集视图">
-        <button type="button" className={tab === 'globe' ? 'is-active' : ''} onClick={() => setTab('globe')}>
+      <div className="seg view-seg view-seg-4" role="tablist" aria-label="地图集视图" ref={segRef}>
+        <span
+          className={'seg-pill' + (pill ? ' is-on' : '')}
+          aria-hidden="true"
+          style={
+            pill
+              ? { transform: 'translate(' + pill.x + 'px, ' + pill.y + 'px)', width: pill.w + 'px', height: pill.h + 'px' }
+              : undefined
+          }
+        />
+        <button
+          type="button"
+          ref={(el) => {
+            segBtnRefs.current.globe = el;
+          }}
+          className={tab === 'globe' ? 'is-active' : ''}
+          onClick={() => setTab('globe')}
+        >
           3D 地球
         </button>
-        <button type="button" className={tab === 'graph' ? 'is-active' : ''} onClick={() => setTab('graph')}>
+        <button
+          type="button"
+          ref={(el) => {
+            segBtnRefs.current.graph = el;
+          }}
+          className={tab === 'graph' ? 'is-active' : ''}
+          onClick={() => setTab('graph')}
+        >
           文明图谱
         </button>
-        <button type="button" className={tab === 'compare' ? 'is-active' : ''} onClick={() => setTab('compare')}>
+        <button
+          type="button"
+          ref={(el) => {
+            segBtnRefs.current.compare = el;
+          }}
+          className={tab === 'compare' ? 'is-active' : ''}
+          onClick={() => setTab('compare')}
+        >
           古今对照
         </button>
-        <button type="button" className={tab === 'today' ? 'is-active' : ''} onClick={() => setTab('today')}>
+        <button
+          type="button"
+          ref={(el) => {
+            segBtnRefs.current.today = el;
+          }}
+          className={tab === 'today' ? 'is-active' : ''}
+          onClick={() => setTab('today')}
+        >
           今日之地
         </button>
       </div>

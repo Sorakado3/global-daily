@@ -1,0 +1,493 @@
+/* ============================================================
+   知识自测 · 视觉动效（quiz-motion.css）
+   选择器统一以 .quiz-page 限定，优先级高于 styles.css 同名规则。
+   关闭动效 / 系统减少动效时，所有初始隐藏态复位为最终静态态。
+   ============================================================ */
+
+/* ---------- 题卡封面：文明纹样带 + motif 描线生长 + 刻度点 ---------- */
+.quiz-page .quiz-band {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 8px;
+  color: var(--fx, var(--gold));
+  pointer-events: none;
+  z-index: 2;
+  animation: quizBandIn 780ms var(--ease-heavy, cubic-bezier(.16, 1, .3, 1)) backwards;
+}
+.quiz-page .quiz-band .quiz-band-bg {
+  fill: var(--fx-soft, rgba(172, 132, 58, 0.14));
+}
+.quiz-page .quiz-band path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 0.9;
+  vector-effect: non-scaling-stroke;
+}
+@keyframes quizBandIn {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+.quiz-page .quiz-motif path,
+.quiz-page .quiz-motif circle,
+.quiz-page .quiz-motif rect,
+.quiz-page .quiz-motif ellipse,
+.quiz-page .quiz-motif line,
+.quiz-page .quiz-motif polyline,
+.quiz-page .quiz-motif polygon {
+  animation: quizMotifDraw 1250ms var(--ease-out, cubic-bezier(.22, .9, .3, 1)) 160ms backwards;
+}
+@keyframes quizMotifDraw {
+  from { stroke-dasharray: 400; stroke-dashoffset: 400; }
+  to { stroke-dasharray: 400; stroke-dashoffset: 0; }
+}
+
+/* 进度点 → 刻度点（已完成 = 朱印方块，当前 = 加粗朱刻度） */
+.quiz-page .quiz-dots {
+  gap: 4px;
+  align-items: center;
+  height: 12px;
+}
+.quiz-page .quiz-dots i {
+  position: relative;
+  flex: none;
+  width: 7px;
+  height: 10px;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.quiz-page .quiz-dots i::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 2px;
+  height: 9px;
+  margin: -4.5px 0 0 -1px;
+  border-radius: 1px;
+  background: rgba(28, 26, 23, 0.2);
+  transition:
+    transform var(--dur-2, 260ms) var(--ease-spring, cubic-bezier(.34, 1.56, .64, 1)),
+    background-color var(--dur-2, 260ms) ease,
+    box-shadow var(--dur-2, 260ms) ease;
+}
+.quiz-page .quiz-dots i.is-done { background: transparent; box-shadow: none; }
+.quiz-page .quiz-dots i.is-now { background: transparent; box-shadow: none; }
+.quiz-page .quiz-dots i.is-done::before {
+  background: var(--seal);
+  transform: scale(3.4, 0.72);
+}
+.quiz-page .quiz-dots i.is-now::before {
+  background: var(--seal);
+  transform: scale(1.6, 1);
+  box-shadow: 0 0 0 2px rgba(181, 50, 43, 0.15);
+}
+.quiz-page .quiz-card.has-fx .quiz-dots i.is-now { background: transparent; box-shadow: none; }
+.quiz-page .quiz-card.has-fx .quiz-dots i.is-now::before {
+  background: var(--fx);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--fx) 22%, transparent);
+}
+
+/* ---------- 选项 ---------- */
+.quiz-page .quiz-option {
+  position: relative;
+  overflow: hidden;
+  padding-right: 32px;
+  animation: quizOptIn 380ms var(--ease-out, cubic-bezier(.22, .9, .3, 1)) backwards;
+  animation-delay: calc(var(--oi, 0) * 50ms + 80ms);
+}
+@keyframes quizOptIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+.quiz-page .quiz-option::after {
+  content: "";
+  position: absolute;
+  left: var(--tap-x, 50%);
+  top: var(--tap-y, 50%);
+  width: 14px;
+  height: 14px;
+  margin: -7px 0 0 -7px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(181, 50, 43, 0.26) 0%, rgba(181, 50, 43, 0) 70%);
+  background: radial-gradient(circle, color-mix(in srgb, var(--fx, var(--seal)) 30%, transparent) 0%, transparent 70%);
+  opacity: 0;
+  transform: scale(0);
+  pointer-events: none;
+  z-index: 0;
+}
+.quiz-page .quiz-option:active:not(:disabled)::after {
+  animation: quizInkTap 460ms var(--ease-out, cubic-bezier(.22, .9, .3, 1)) both;
+}
+@keyframes quizInkTap {
+  0% { opacity: 0.9; transform: scale(0.4); }
+  100% { opacity: 0; transform: scale(16); }
+}
+.quiz-page .opt-draw {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+.quiz-page .opt-draw rect {
+  fill: none;
+  stroke: var(--jade);
+  stroke-width: 1.6px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  opacity: 0;
+  vector-effect: non-scaling-stroke;
+}
+.quiz-page .quiz-option.is-right .opt-draw rect {
+  opacity: 1;
+  animation: quizOptDraw 640ms var(--ease-out, cubic-bezier(.22, .9, .3, 1)) 60ms both;
+}
+@keyframes quizOptDraw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+.quiz-page .opt-check {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  margin-top: -9px;
+  pointer-events: none;
+  fill: none;
+  stroke: var(--jade);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  z-index: 1;
+}
+.quiz-page .opt-check path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+  animation: quizCheckDraw 360ms var(--ease-out, cubic-bezier(.22, .9, .3, 1)) 520ms backwards;
+}
+@keyframes quizCheckDraw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+.quiz-page .quiz-option.is-right {
+  animation: quizOptRight 520ms var(--ease-spring, cubic-bezier(.34, 1.56, .64, 1)) 60ms backwards;
+  transform-origin: 50% 50%;
+}
+@keyframes quizOptRight {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+.quiz-page .quiz-option.is-wrong {
+  animation: quizOptWrong 260ms var(--ease-inout, cubic-bezier(.65, 0, .35, 1)) 60ms backwards;
+  box-shadow: inset 3px 0 0 var(--seal);
+}
+@keyframes quizOptWrong {
+  0%, 100% { transform: translateX(0); }
+  18% { transform: translateX(-3px); }
+  38% { transform: translateX(3px); }
+  58% { transform: translateX(-3px); }
+  78% { transform: translateX(3px); }
+}
+
+/* ---------- 解析框：左侧墨线 reveal + 卷宗标签 ---------- */
+.quiz-page .quiz-explain,
+.quiz-page .quiz-card.has-fx .quiz-explain {
+  position: relative;
+  border-left-color: transparent;
+}
+.quiz-page .quiz-explain::before {
+  content: "";
+  position: absolute;
+  left: -3px;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  border-radius: 2px;
+  background: var(--fx, var(--jade));
+  transform-origin: top center;
+  animation: quizBarDraw 520ms var(--ease-heavy, cubic-bezier(.16, 1, .3, 1)) 120ms backwards;
+}
+@keyframes quizBarDraw {
+  from { transform: scaleY(0); }
+  to { transform: scaleY(1); }
+}
+.quiz-page .explain-tag {
+  display: block;
+  margin-bottom: 3px;
+  font-size: 8.5px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  color: var(--fx, var(--jade));
+  opacity: 0.62;
+}
+
+/* ---------- 结果：SVG 圆环 + 数字滚动 + 盖章 ---------- */
+.quiz-page .score-ring {
+  position: relative;
+  width: 116px;
+  height: 116px;
+  background: none;
+}
+.quiz-page .score-ring::before {
+  inset: 12px;
+  background: #fbf8f1;
+  box-shadow: inset 0 0 0 1px rgba(28, 26, 23, 0.06);
+}
+.quiz-page .score-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  transform: rotate(-90deg);
+  pointer-events: none;
+}
+.quiz-page .score-track,
+.quiz-page .score-arc {
+  fill: none;
+  stroke-width: 7;
+}
+.quiz-page .score-track { stroke: rgba(28, 26, 23, 0.08); }
+.quiz-page .score-arc {
+  stroke: var(--seal);
+  stroke-linecap: round;
+  stroke-dasharray: var(--ring-c, 326.73);
+  stroke-dashoffset: var(--ring-end, 0);
+  animation: quizRingDraw 1100ms var(--ease-heavy, cubic-bezier(.16, 1, .3, 1)) 220ms backwards;
+}
+@keyframes quizRingDraw {
+  from { stroke-dashoffset: var(--ring-c, 326.73); }
+  to { stroke-dashoffset: var(--ring-end, 0); }
+}
+.quiz-page .score-gold {
+  fill: none;
+  stroke: rgba(172, 132, 58, 0.55);
+  stroke-width: 1.6;
+  stroke-dasharray: 1.6 5.2;
+  stroke-linecap: round;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: quizGoldSpin 90s linear infinite;
+}
+@keyframes quizGoldSpin {
+  to { transform: rotate(360deg); }
+}
+.quiz-page .score-ring b { font-variant-numeric: tabular-nums; }
+.quiz-page .score-stamp {
+  position: absolute;
+  right: -2px;
+  bottom: 2px;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+  border: 2px solid var(--seal);
+  box-shadow: inset 0 0 0 1px rgba(251, 248, 241, 0.55), 0 4px 10px -6px rgba(156, 40, 34, 0.7);
+  background: rgba(251, 248, 241, 0.92);
+  color: var(--seal);
+  font-family: var(--serif);
+  font-size: 17px;
+  font-weight: 900;
+  font-style: normal;
+  line-height: 1;
+  opacity: 0.94;
+  transform: rotate(-8deg);
+  animation: quizStampIn 440ms var(--ease-spring, cubic-bezier(.34, 1.56, .64, 1)) 1250ms both;
+  pointer-events: none;
+}
+@keyframes quizStampIn {
+  from { opacity: 0; transform: scale(1.7) rotate(-16deg); }
+  to { opacity: 0.94; transform: scale(1) rotate(-8deg); }
+}
+
+/* ---------- 复盘列表 ---------- */
+.quiz-page .review-item {
+  position: relative;
+  overflow: hidden;
+  animation: quizReviewIn 540ms var(--ease-heavy, cubic-bezier(.16, 1, .3, 1)) backwards;
+  animation-delay: calc(140ms + var(--ri, 0) * 60ms);
+}
+@keyframes quizReviewIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+.quiz-page .review-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  transform-origin: top center;
+  animation: quizBarDraw 560ms var(--ease-heavy, cubic-bezier(.16, 1, .3, 1)) backwards;
+  animation-delay: calc(300ms + var(--ri, 0) * 60ms);
+}
+.quiz-page .review-item.is-ok::before { background: var(--jade); }
+.quiz-page .review-item.is-bad::before { background: var(--seal); }
+.quiz-page .source-link svg {
+  transition: transform var(--dur-2, 260ms) var(--ease-out, cubic-bezier(.22, .9, .3, 1));
+}
+.quiz-page .source-link:hover svg,
+.quiz-page .source-link:focus-visible svg { transform: translateX(3px); }
+
+/* ---------- 错题本：划掉移除 + 空态印章插画 ---------- */
+.quiz-page .wrong-item {
+  position: relative;
+  overflow: hidden;
+}
+.quiz-page .wrong-item::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  top: 50%;
+  height: 1.5px;
+  background: var(--ink);
+  opacity: 0.55;
+  transform: scaleX(0);
+  transform-origin: left center;
+  pointer-events: none;
+}
+.quiz-page .wrong-item.is-leaving {
+  pointer-events: none;
+  animation: quizWrongOut 260ms var(--ease-inout, cubic-bezier(.65, 0, .35, 1)) 170ms forwards;
+}
+.quiz-page .wrong-item.is-leaving::after {
+  animation: quizWrongStrike 220ms var(--ease-out, cubic-bezier(.22, .9, .3, 1)) both;
+}
+@keyframes quizWrongStrike {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes quizWrongOut {
+  from { opacity: 1; transform: translateY(0); }
+  to { opacity: 0; transform: translateY(-6px); }
+}
+.quiz-page .wrong-seal-art {
+  display: block;
+  width: 108px;
+  height: 86px;
+  margin: 14px auto 2px;
+  color: var(--seal);
+  opacity: 0.68;
+  transform: rotate(-3deg);
+}
+
+/* ---------- 关闭动效：复位为最终静态态 ---------- */
+html[data-fx="off"] .quiz-page .quiz-band,
+html[data-fx="off"] .quiz-page .quiz-motif path,
+html[data-fx="off"] .quiz-page .quiz-motif circle,
+html[data-fx="off"] .quiz-page .quiz-motif rect,
+html[data-fx="off"] .quiz-page .quiz-motif ellipse,
+html[data-fx="off"] .quiz-page .quiz-motif line,
+html[data-fx="off"] .quiz-page .quiz-motif polyline,
+html[data-fx="off"] .quiz-page .quiz-motif polygon,
+html[data-fx="off"] .quiz-page .quiz-option,
+html[data-fx="off"] .quiz-page .quiz-option.is-right,
+html[data-fx="off"] .quiz-page .quiz-option.is-wrong,
+html[data-fx="off"] .quiz-page .quiz-option::after,
+html[data-fx="off"] .quiz-page .quiz-option.is-right .opt-draw rect,
+html[data-fx="off"] .quiz-page .opt-check path,
+html[data-fx="off"] .quiz-page .quiz-explain::before,
+html[data-fx="off"] .quiz-page .score-arc,
+html[data-fx="off"] .quiz-page .score-gold,
+html[data-fx="off"] .quiz-page .score-stamp,
+html[data-fx="off"] .quiz-page .review-item,
+html[data-fx="off"] .quiz-page .review-item::before,
+html[data-fx="off"] .quiz-page .wrong-item.is-leaving,
+html[data-fx="off"] .quiz-page .wrong-item.is-leaving::after {
+  animation: none !important;
+}
+html[data-fx="off"] .quiz-page .quiz-band { clip-path: none !important; }
+html[data-fx="off"] .quiz-page .quiz-motif path,
+html[data-fx="off"] .quiz-page .quiz-motif circle,
+html[data-fx="off"] .quiz-page .quiz-motif rect,
+html[data-fx="off"] .quiz-page .quiz-motif ellipse,
+html[data-fx="off"] .quiz-page .quiz-motif line,
+html[data-fx="off"] .quiz-page .quiz-motif polyline,
+html[data-fx="off"] .quiz-page .quiz-motif polygon {
+  stroke-dasharray: none !important;
+  stroke-dashoffset: 0 !important;
+}
+html[data-fx="off"] .quiz-page .quiz-option,
+html[data-fx="off"] .quiz-page .review-item {
+  opacity: 1 !important;
+  transform: none !important;
+}
+html[data-fx="off"] .quiz-page .quiz-option::after { opacity: 0 !important; transform: none !important; }
+html[data-fx="off"] .quiz-page .quiz-option.is-right .opt-draw rect { opacity: 0.9; stroke-dashoffset: 0; }
+html[data-fx="off"] .quiz-page .opt-check path { stroke-dashoffset: 0; }
+html[data-fx="off"] .quiz-page .quiz-explain::before,
+html[data-fx="off"] .quiz-page .review-item::before { transform: scaleY(1) !important; }
+html[data-fx="off"] .quiz-page .score-arc { stroke-dashoffset: var(--ring-end, 0); }
+html[data-fx="off"] .quiz-page .score-gold { transform: none; }
+html[data-fx="off"] .quiz-page .score-stamp { opacity: 0.94; transform: rotate(-8deg); }
+html[data-fx="off"] .quiz-page .wrong-item.is-leaving { opacity: 1; transform: none; }
+html[data-fx="off"] .quiz-page .wrong-item.is-leaving::after { transform: scaleX(1); }
+html[data-fx="off"] .quiz-page .quiz-dots i::before,
+html[data-fx="off"] .quiz-page .source-link svg { transition: none !important; }
+
+/* ---------- 系统减少动效：同等复位 ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .quiz-page .quiz-band,
+  .quiz-page .quiz-motif path,
+  .quiz-page .quiz-motif circle,
+  .quiz-page .quiz-motif rect,
+  .quiz-page .quiz-motif ellipse,
+  .quiz-page .quiz-motif line,
+  .quiz-page .quiz-motif polyline,
+  .quiz-page .quiz-motif polygon,
+  .quiz-page .quiz-option,
+  .quiz-page .quiz-option.is-right,
+  .quiz-page .quiz-option.is-wrong,
+  .quiz-page .quiz-option::after,
+  .quiz-page .quiz-option.is-right .opt-draw rect,
+  .quiz-page .opt-check path,
+  .quiz-page .quiz-explain::before,
+  .quiz-page .score-arc,
+  .quiz-page .score-gold,
+  .quiz-page .score-stamp,
+  .quiz-page .review-item,
+  .quiz-page .review-item::before,
+  .quiz-page .wrong-item.is-leaving,
+  .quiz-page .wrong-item.is-leaving::after {
+    animation: none !important;
+  }
+  .quiz-page .quiz-band { clip-path: none !important; }
+  .quiz-page .quiz-motif path,
+  .quiz-page .quiz-motif circle,
+  .quiz-page .quiz-motif rect,
+  .quiz-page .quiz-motif ellipse,
+  .quiz-page .quiz-motif line,
+  .quiz-page .quiz-motif polyline,
+  .quiz-page .quiz-motif polygon {
+    stroke-dasharray: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+  .quiz-page .quiz-option,
+  .quiz-page .review-item {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .quiz-page .quiz-option::after { opacity: 0 !important; transform: none !important; }
+  .quiz-page .quiz-option.is-right .opt-draw rect { opacity: 0.9; stroke-dashoffset: 0; }
+  .quiz-page .opt-check path { stroke-dashoffset: 0; }
+  .quiz-page .quiz-explain::before,
+  .quiz-page .review-item::before { transform: scaleY(1) !important; }
+  .quiz-page .score-arc { stroke-dashoffset: var(--ring-end, 0); }
+  .quiz-page .score-gold { transform: none; }
+  .quiz-page .score-stamp { opacity: 0.94; transform: rotate(-8deg); }
+  .quiz-page .wrong-item.is-leaving { opacity: 1; transform: none; }
+  .quiz-page .wrong-item.is-leaving::after { transform: scaleX(1); }
+  .quiz-page .quiz-dots i::before,
+  .quiz-page .source-link svg { transition: none !important; }
+}

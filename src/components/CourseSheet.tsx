@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useState } from 'react';
+import { Fragment, useEffect, useRef, useState } from 'react';
 import {
   ChevronDown,
   ChevronLeft,
@@ -13,6 +13,7 @@ import { assetUrl, formatYear, loadArticle, summaryOf } from '../lib/data';
 import type { Level } from '../lib/store';
 import { useSpeech, type ScriptLine } from '../lib/speech';
 import { hexToRgba } from '../lib/color';
+import { useReveal } from '../hooks/useReveal';
 import CivMotif from './CivMotif';
 import { fxMeta, lessonFx } from '../lib/civFx';
 import './sheet-motion.css';
@@ -102,6 +103,27 @@ function SummaryText({ text }: { text: string }) {
   );
 }
 
+/** 完整版插图：进入视口时 reveal（scale + 去模糊），图注带 Fig. 编号 */
+function ArticleFigure({ img, course, no }: { img: ArticleImage; course: Lesson; no: number }) {
+  const { ref, cls } = useReveal<HTMLElement>();
+  const raw = img.src ?? img.dataUrl ?? img.url;
+  if (!raw) return null;
+  return (
+    <figure ref={ref} className={`article-figure article-figure-inline reveal ${cls}`}>
+      <div className="article-img-wrap">
+        <img src={assetUrl(raw)} alt={img.caption || course.title} loading="lazy" decoding="async" />
+      </div>
+      {(img.caption || img.credit) && (
+        <figcaption>
+          <span className="fig-no">Fig. {no}</span>
+          {img.caption}
+          {img.credit && <span className="img-credit"> · {img.credit}</span>}
+        </figcaption>
+      )}
+    </figure>
+  );
+}
+
 interface Props {
   course: Lesson;
   /** 展示编号「第 N 课」：由时间线按年份实时计算；文件与记录仍用稳定的 course.lesson */
@@ -139,12 +161,58 @@ export default function CourseSheet({
 }: Props) {
   const [full, setFull] = useState<FullState>(null);
   const [fullOpen, setFullOpen] = useState(false);
+  const [miniOn, setMiniOn] = useState(false);
+  const [stamped, setStamped] = useState(false);
+  const sheetRef = useRef<HTMLElement | null>(null);
+  const headRef = useRef<HTMLElement | null>(null);
+  const lastId = useRef(course.id);
+  const learnedRef = useRef(learned);
   const shownNo = lessonNo ?? course.lesson;
+
+  /** 切课方向：从上一课点过来 = 内容从右进；从下一课点过来 = 从左进 */
+  const dir: 'next' | 'prev' | null =
+    lastId.current === course.id
+      ? null
+      : prev && prev.id === lastId.current
+        ? 'next'
+        : next && next.id === lastId.current
+          ? 'prev'
+          : null;
+
+  useEffect(() => {
+    lastId.current = course.id;
+  }, [course.id]);
 
   useEffect(() => {
     setFull(null);
     setFullOpen(false);
+    sheetRef.current?.scrollTo(0, 0);
   }, [course.id]);
+
+  // 滚动到正文后，顶部浮出「课名细条」
+  useEffect(() => {
+    const el = sheetRef.current;
+    if (!el) return;
+    const onScroll = () => {
+      // 细条只在封面标题完全滚出视野后浮出，避免和正文标题叠在一起
+      const head = headRef.current;
+      const on = !!head && head.getBoundingClientRect().bottom < el.getBoundingClientRect().top + 64;
+      setMiniOn((v) => (v === on ? v : on));
+    };
+    el.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    return () => el.removeEventListener('scroll', onScroll);
+  }, []);
+
+  // 标记为已掌握时盖一次章（只在从未掌握 → 已掌握时播）
+  useEffect(() => {
+    if (learnedRef.current === learned) return;
+    learnedRef.current = learned;
+    if (!learned) return;
+    setStamped(true);
+    const t = window.setTimeout(() => setStamped(false), 760);
+    return () => window.clearTimeout(t);
+  }, [learned]);
 
   const headline = summaryOf(course, level);
   /** 图片按 after（0 起的块序号）插到对应段落之后；未指定则均匀分布 */
@@ -160,6 +228,17 @@ export default function CourseSheet({
       pos = Math.max(0, Math.min(n - 1, pos));
       (placedImages[pos] ??= []).push({ img, idx });
     });
+  }
+  /** Fig. 编号按正文出现顺序，而不是数据顺序 */
+  const figureNo = new Map<number, number>();
+  {
+    let n = 0;
+    Object.keys(placedImages)
+      .map(Number)
+      .sort((a, b) => a - b)
+      .forEach((pos) => {
+        placedImages[pos].forEach(({ idx }) => figureNo.set(idx, (n += 1)));
+      });
   }
   const lines: ScriptLine[] = fullOpen && full && full !== 'loading' && full !== 'error'
     ? [
@@ -232,6 +311,7 @@ export default function CourseSheet({
       }}
     >
       <section
+        ref={sheetRef}
         className={`sheet is-motion${closing ? ' is-closing' : ''}`}
         role="dialog"
         aria-modal="true"
@@ -242,13 +322,17 @@ export default function CourseSheet({
         <div className="sheet-grab" aria-hidden="true">
           <i />
         </div>
-        <div className="sheet-inner" key={course.id}>
+        <div className={`sheet-inner${dir ? ` is-from-${dir}` : ''}`} key={course.id}>
+          <div className={`sheet-mini${miniOn ? ' is-on' : ''}`} aria-hidden="true">
+            <span className="sheet-mini-title">{course.title}</span>
+          </div>
           <div className="sheet-sticky-close">
             <button type="button" className="sheet-close" aria-label="关闭" onClick={requestClose}>
               <X size={18} />
             </button>
           </div>
-          <header className="sheet-head">
+          <header className="sheet-head" ref={headRef}>
+            <span className="sheet-band" aria-hidden="true" />
             <CivMotif fx={fx.key} className="sheet-motif" />
             <div className="sheet-meta">
               <span className="lesson-num">第 {shownNo} 课</span>
@@ -357,31 +441,14 @@ export default function CourseSheet({
                           </p>
                         ))}
                       </div>
-                      {(placedImages[i] ?? []).map(({ img, idx }) => {
-                        const raw = img.src ?? img.dataUrl ?? img.url;
-                        if (!raw) return null;
-                        return (
-                          <figure
-                            className="article-figure article-figure-inline"
-                            key={`${course.id}-fig-${idx}`}
-                          >
-                            <div className="article-img-wrap">
-                              <img
-                                src={assetUrl(raw)}
-                                alt={img.caption || course.title}
-                                loading="lazy"
-                                decoding="async"
-                              />
-                            </div>
-                            {(img.caption || img.credit) && (
-                              <figcaption>
-                                {img.caption}
-                                {img.credit && <span className="img-credit"> · {img.credit}</span>}
-                              </figcaption>
-                            )}
-                          </figure>
-                        );
-                      })}
+                      {(placedImages[i] ?? []).map(({ img, idx }) => (
+                        <ArticleFigure
+                          key={`${course.id}-fig-${idx}`}
+                          img={img}
+                          course={course}
+                          no={figureNo.get(idx) ?? idx + 1}
+                        />
+                      ))}
                     </Fragment>
                   ))}
                   {full.thought && (
@@ -430,10 +497,11 @@ export default function CourseSheet({
             </div>
           )}
 
+          <div className="sheet-foot">
           <div className="sheet-actions">
             <button
               type="button"
-              className={`btn btn-learn ${learned ? 'btn-outline' : 'btn-seal'}`}
+              className={`btn btn-learn ${learned ? 'btn-outline' : 'btn-seal'}${stamped ? ' is-stamped' : ''}`}
               aria-pressed={learned}
               onClick={onToggleLearned}
             >
@@ -458,6 +526,7 @@ export default function CourseSheet({
               <span className="ellipsis">{next ? `下一课 · ${next.title}` : '已是最后一课'}</span>
               <ChevronRight size={15} />
             </button>
+          </div>
           </div>
         </div>
       </section>

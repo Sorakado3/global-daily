@@ -1,4 +1,6 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
+import './news-motion.css';
+import { useCountUp } from '../hooks/useCountUp';
 import {
   ArrowRight,
   CalendarDays,
@@ -21,6 +23,38 @@ const QUICK_KWS = ['AI', '美联储', '俄乌', '中东', '芯片', '关税'];
 
 function esc(s: string): string {
   return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+/* 领域标签的色条颜色：常见领域固定取典藏色，其余按名称散列到同一色板 */
+const FIELD_TONES: Record<string, string> = {
+  国际: '#2f5876',
+  财经: '#ac843a',
+  科技: '#0f8177',
+  社会: '#2f6b55',
+  军事: '#b5322b',
+  文化: '#6d3f95',
+  体育: '#cf6a1f',
+  健康: '#1c8a5c',
+  环境: '#3d6b5e',
+  教育: '#a03c6e',
+};
+const FIELD_FALLBACK = ['#2f5876', '#ac843a', '#2f6b55', '#6d3f95', '#b5322b', '#0f8177', '#cf6a1f', '#a03c6e'];
+
+function fieldTone(name: string): string {
+  if (FIELD_TONES[name]) return FIELD_TONES[name];
+  let h = 0;
+  for (let i = 0; i < name.length; i += 1) h = (h * 31 + name.charCodeAt(i)) >>> 0;
+  return FIELD_FALLBACK[h % FIELD_FALLBACK.length];
+}
+
+/** 关闭动效或系统减少动效：直接落到最终静态态 */
+function stillMotion(): boolean {
+  if (document.documentElement.getAttribute('data-fx') === 'off') return true;
+  return typeof window.matchMedia === 'function' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+
+function RollNum({ value, duration, fromZero }: { value: number; duration?: number; fromZero?: boolean }) {
+  return <>{useCountUp(value, duration ?? 640, fromZero ? 0 : undefined)}</>;
 }
 
 function Highlight({ text, keywords }: { text: string; keywords: string[] }) {
@@ -91,17 +125,22 @@ function WeekendView({ issue, onGoQuiz }: { issue: IssueData; onGoQuiz: () => vo
           <h2 className="section-title">一周回望</h2>
         </div>
         <p className="weekend-lead">
-          这一周共收录 <b>{items.length}</b> 条新闻，话题重心落在「
+          这一周共收录 <b><RollNum value={items.length} fromZero duration={720} /></b> 条新闻，话题重心落在「
           {fields.slice(0, 3).map((f) => f.name).join('」「') || '综合'}」；头条是「{issue.headline.title}」。
         </p>
         <div className="bar-chart" aria-label="本周领域分布">
-          {fields.map((f) => (
-            <div className="bar-row" key={f.name}>
+          {fields.map((f, i) => (
+            <div className="bar-row" key={f.name} style={{ '--bi': i } as CSSProperties}>
+              <span className="bar-no" aria-hidden="true">
+                {String(i + 1).padStart(2, '0')}
+              </span>
               <span className="bar-name">{f.name}</span>
               <span className="bar-track">
-                <span className="bar-fill" style={{ width: `${f.pct}%` }} />
+                <span className="bar-fill" style={{ width: f.pct + '%' }} />
               </span>
-              <span className="bar-val">{f.n}</span>
+              <span className="bar-val" aria-label={String(f.n)}>
+                <RollNum value={f.n} fromZero duration={760} />
+              </span>
             </div>
           ))}
         </div>
@@ -143,6 +182,12 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
   const [keywords, setKeywords] = useState<string[]>(() => getKeywords());
   const [kwInput, setKwInput] = useState('');
   const [rate, setRate] = useState(() => getRate());
+  const [leavingKw, setLeavingKw] = useState<string | null>(null);
+  const heroRef = useRef<HTMLElement | null>(null);
+  const archiveScroller = useRef<HTMLDivElement | null>(null);
+  const leaveTimer = useRef<number | null>(null);
+  const keywordsRef = useRef(keywords);
+  keywordsRef.current = keywords;
 
   const archive = useMemo(
     () => [...newsIndex].sort((a, b) => (a.date < b.date ? 1 : -1)),
@@ -174,6 +219,62 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
   const listHits = issue
     ? issue.list.filter((it) => hitMap.has(it.id)).length + (hitMap.has(issue.headline.id) ? 1 : 0)
     : 0;
+
+  const issueShown = useCountUp(entry?.issue ?? 0, 760, 0);
+  const hitShown = useCountUp(listHits, 540);
+  const issueDate = issue?.date;
+
+  // 头条水印的轻量滚动视差：只写 CSS 变量，不参与布局
+  useEffect(() => {
+    const el = heroRef.current;
+    if (!el) return;
+    if (stillMotion()) {
+      el.style.setProperty('--hero-par', '0px');
+      return;
+    }
+    let raf = 0;
+    const update = () => {
+      raf = 0;
+      const r = el.getBoundingClientRect();
+      const vh = window.innerHeight || 1;
+      const span = vh / 2 + r.height / 2;
+      if (span <= 0) return;
+      const p = Math.max(-1, Math.min(1, (vh / 2 - (r.top + r.height / 2)) / span));
+      el.style.setProperty('--hero-par', (p * 14).toFixed(1) + 'px');
+    };
+    const onScroll = () => {
+      if (!raf) raf = window.requestAnimationFrame(update);
+    };
+    update();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+      if (raf) window.cancelAnimationFrame(raf);
+    };
+  }, [issueDate, view]);
+
+  // 归档日期条：让当前期号滑块保持在可视区中部
+  useEffect(() => {
+    if (view !== 'daily') return;
+    const scroller = archiveScroller.current;
+    if (!scroller) return;
+    const chip = scroller.querySelector<HTMLElement>('.archive-chip.is-active');
+    if (!chip) return;
+    const sr = scroller.getBoundingClientRect();
+    const cr = chip.getBoundingClientRect();
+    const delta = cr.left + cr.width / 2 - (sr.left + sr.width / 2);
+    if (Math.abs(delta) < 2) return;
+    scroller.scrollBy({ left: delta, behavior: stillMotion() ? 'auto' : 'smooth' });
+  }, [entry?.date, view, archive.length]);
+
+  useEffect(
+    () => () => {
+      if (leaveTimer.current) window.clearTimeout(leaveTimer.current);
+    },
+    [],
+  );
 
   const pickIssue = async (e: NewsIndexItem) => {
     if (loading || !issue || entry?.date === e.date) return;
@@ -223,10 +324,25 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
     saveKeywords(next);
   };
 
-  const removeKeyword = (k: string) => {
-    const next = keywords.filter((x) => x !== k);
+  const commitRemoveKeyword = (k: string) => {
+    const next = keywordsRef.current.filter((x) => x !== k);
     setKeywords(next);
     saveKeywords(next);
+  };
+
+  const removeKeyword = (k: string) => {
+    if (stillMotion()) {
+      commitRemoveKeyword(k);
+      return;
+    }
+    if (leavingKw) return;
+    setLeavingKw(k);
+    if (leaveTimer.current) window.clearTimeout(leaveTimer.current);
+    leaveTimer.current = window.setTimeout(() => {
+      leaveTimer.current = null;
+      setLeavingKw(null);
+      commitRemoveKeyword(k);
+    }, 200);
   };
 
   const changeRate = (r: number) => {
@@ -236,6 +352,8 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
   };
 
   const speakingId = speech.playing ? lines[speech.idx]?.id : undefined;
+  const curLine = lines[Math.min(speech.idx, Math.max(0, lines.length - 1))];
+  const lineDur = Math.round(Math.max(1800, (Math.max(1, curLine?.text.length ?? 0) * 165) / rate));
 
   if (!issue) {
     return (
@@ -256,7 +374,7 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
   const heroHits = hitMap.get(issue.headline.id) ?? [];
 
   return (
-    <div className="page-enter">
+    <div className="page-enter news-page">
       <Masthead
         kicker={view === 'daily' ? 'EVENING POST · 晚报' : 'WEEK IN REVIEW · 周报'}
         title={
@@ -290,7 +408,11 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
               每日更新
             </span>
             <span className="eyebrow">
-              {entry?.issue ? `第 ${entry.issue} 期 · ` : ''}
+              {entry?.issue ? (
+                <>
+                  第 <b className="issue-no" aria-label={'第 ' + entry.issue + ' 期'}>{issueShown}</b> 期 ·{' '}
+                </>
+              ) : null}
               {issue.date}
             </span>
             <span className="spacer" />
@@ -308,7 +430,7 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
           {archive.length > 0 && (
             <div className="archive-row">
               <CalendarDays size={14} color="var(--muted)" aria-hidden="true" />
-              <div className="scroller">
+              <div className="scroller" ref={archiveScroller}>
                 {archive.map((e) => (
                   <button
                     key={e.date}
@@ -366,7 +488,7 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
             {keywords.length > 0 && (
               <div className="tracked-list">
                 {keywords.map((k) => (
-                  <span key={k} className="tracked-chip">
+                  <span key={k} className={'tracked-chip' + (leavingKw === k ? ' is-leaving' : '')}>
                     <b>{k}</b>
                     <button type="button" aria-label={`移除关键词 ${k}`} onClick={() => removeKeyword(k)}>
                       <X size={12} />
@@ -376,9 +498,13 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
               </div>
             )}
             <p className="keyword-hint">
-              {keywords.length
-                ? `今天有 ${listHits} 条新闻命中了你追踪的词，命中处已高亮。`
-                : '添加关键词后，命中的标题和正文会自动高亮；最多追踪 12 个词。'}
+              {keywords.length ? (
+                <>
+                  今天有 <b className="hit-roll" aria-label={String(listHits)}>{hitShown}</b> 条新闻命中了你追踪的词，命中处已高亮。
+                </>
+              ) : (
+                '添加关键词后，命中的标题和正文会自动高亮；最多追踪 12 个词。'
+              )}
             </p>
           </section>
 
@@ -408,6 +534,11 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
               </div>
             </div>
             <div className="voice-rates" role="group" aria-label="语速">
+              <i
+                className="rate-pill"
+                aria-hidden="true"
+                style={{ '--rate-i': Math.max(0, RATES.indexOf(rate)) } as CSSProperties}
+              />
               {RATES.map((r) => (
                 <button
                   key={r}
@@ -419,19 +550,30 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
                 </button>
               ))}
             </div>
+            <span className="voice-line" aria-hidden="true">
+              {speech.playing && <i key={speech.idx + '-' + rate} style={{ '--line-d': lineDur + 'ms' } as CSSProperties} />}
+            </span>
           </div>
 
-          <article className={`news-hero${heroHits.length ? ' is-hit' : ''}`}>
+          <article key={`hero-${issue.date}`} ref={heroRef} className={`news-hero${heroHits.length ? ' is-hit' : ''}`}>
+            <i className="hero-ring" aria-hidden="true" />
+            {heroHits.length > 0 && <i className="hero-hitline" aria-hidden="true" />}
             <div className="hero-top">
               <span className="hero-badge">头条</span>
               <span className="hero-field">{issue.headline.field}</span>
               <span className="hero-date">{issue.date}</span>
             </div>
-            <h2 className="hero-title">{issue.headline.title}</h2>
+            <h2 className="hero-title" aria-label={issue.headline.title}>
+              {Array.from(issue.headline.title).map((ch, ci) => (
+                <span key={ci} className="hero-ch" aria-hidden="true" style={{ '--chi': Math.min(ci, 14) } as CSSProperties}>
+                  {ch === ' ' ? '\u00A0' : ch}
+                </span>
+              ))}
+            </h2>
             <p className="hero-brief">{briefParts[0].trim()}</p>
             {suggestion && <p className="hero-note">配图建议 · {suggestion}</p>}
 
-            {hasExtra && (
+            {hasExtra && extra && (
               <>
                 <button
                   type="button"
@@ -442,8 +584,9 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
                   一图看懂
                   <ChevronDown size={15} />
                 </button>
-                {heroOpen && extra && (
-                  <div className="insights fade-anim">
+                <div className={`insights-wrap${heroOpen ? ' is-open' : ''}`} aria-hidden={!heroOpen}>
+                  <div className="insights-clip">
+                    <div className="insights">
                     {(extra.timeline?.length ?? 0) > 0 && (
                       <div className="insight-card">
                         <div className="insight-label">
@@ -486,8 +629,9 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
                         </ul>
                       </div>
                     )}
+                    </div>
                   </div>
-                )}
+                </div>
               </>
             )}
           </article>
@@ -498,7 +642,7 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
             <span className="news-count">{issue.list.length} 条</span>
           </div>
 
-          <ul className="news-list">
+          <ul className="news-list" key={issue.date}>
             {issue.list.map((it, i) => {
               const hits = hitMap.get(it.id) ?? [];
               const speaking = speakingId === it.id;
@@ -506,11 +650,12 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
                 <li
                   key={it.id}
                   className={`news-item paper-card${hits.length ? ' is-hit' : ''}${speaking ? ' is-speaking' : ''}`}
+                  style={{ '--ni': Math.min(i, 6) } as CSSProperties}
                 >
                   <span className="news-index">{String(i + 2).padStart(2, '0')}</span>
                   <div className="news-body">
                     <div className="news-top">
-                      <span className="news-field">{it.field}</span>
+                      <span className="news-field" style={{ '--field-c': fieldTone(it.field) } as CSSProperties}>{it.field}</span>
                       {hits.length > 0 && (
                         <span className="news-hit-note">
                           命中「{hits.slice(0, 2).join('、')}」{hits.length > 2 ? ` +${hits.length - 2}` : ''}

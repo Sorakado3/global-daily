@@ -1,4 +1,6 @@
-import { useState, type CSSProperties } from 'react';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
+import './quiz-motion.css';
+import { useCountUp } from '../hooks/useCountUp';
 import {
   ArrowRight,
   Check,
@@ -17,6 +19,19 @@ import { fxMeta, lessonFx } from '../lib/civFx';
 const LETTERS = ['A', 'B', 'C', 'D'];
 type Mode = 'learned' | 'all';
 type View = 'quiz' | 'wrong';
+
+const RING_R = 52;
+const RING_C = Math.round(2 * Math.PI * RING_R * 100) / 100;
+
+/** 关闭动效或系统减少动效：直接落到最终静态态 */
+function stillMotion(): boolean {
+  if (document.documentElement.getAttribute('data-fx') === 'off') return true;
+  return typeof window.matchMedia === 'function' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+
+function RollNum({ value, duration, fromZero }: { value: number; duration?: number; fromZero?: boolean }) {
+  return <>{useCountUp(value, duration ?? 640, fromZero ? 0 : undefined)}</>;
+}
 
 function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -110,6 +125,15 @@ export default function QuizPage({ timeline, learned, onGoTimeline, onOpenLesson
   const [answers, setAnswers] = useState<(number | null)[]>([]);
   const [done, setDone] = useState(false);
   const [wrong, setWrong] = useState<WrongItem[]>(() => loadWrong());
+  const [leavingWrong, setLeavingWrong] = useState<string | null>(null);
+  const wrongTimer = useRef<number | null>(null);
+
+  useEffect(
+    () => () => {
+      if (wrongTimer.current) window.clearTimeout(wrongTimer.current);
+    },
+    [],
+  );
 
   const availableCount = mode === 'learned' ? learnedCount : lessons.length;
 
@@ -175,8 +199,24 @@ export default function QuizPage({ timeline, learned, onGoTimeline, onOpenLesson
     setPicked(null);
   };
 
-  const removeWrong = (id: string) => {
+  const commitRemoveWrong = (id: string) => {
     setWrong((prev) => saveWrong(prev.filter((w) => w.id !== id)));
+  };
+
+  // 先划掉（横线 reveal + 淡出），再真正移除；关闭动效时直接移除
+  const removeWrong = (id: string) => {
+    if (stillMotion()) {
+      commitRemoveWrong(id);
+      return;
+    }
+    if (leavingWrong) return;
+    setLeavingWrong(id);
+    if (wrongTimer.current) window.clearTimeout(wrongTimer.current);
+    wrongTimer.current = window.setTimeout(() => {
+      wrongTimer.current = null;
+      setLeavingWrong(null);
+      commitRemoveWrong(id);
+    }, 430);
   };
 
   const q = questions[qi];
@@ -194,9 +234,12 @@ export default function QuizPage({ timeline, learned, onGoTimeline, onOpenLesson
     (acc, qq, i) => acc + (answers[i] !== null && answers[i] !== undefined && answers[i] !== qq.answer ? 1 : 0),
     0,
   );
+  const pct = Math.round((score / Math.max(1, questions.length)) * 100);
+  const allRight = questions.length > 0 && score === questions.length;
+  const ringEnd = Math.round(RING_C * (1 - pct / 100) * 100) / 100;
 
   return (
-    <div>
+    <div className="quiz-page">
       <Masthead
         kicker="SELF CHECK · 自测"
         title={
@@ -235,6 +278,17 @@ export default function QuizPage({ timeline, learned, onGoTimeline, onOpenLesson
           data-fx={currentFx?.key}
           style={currentFxStyle}
         >
+          {currentFx && (
+            <svg className="quiz-band" viewBox="0 0 120 6" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <pattern id="quizBandPat" width="10" height="6" patternUnits="userSpaceOnUse">
+                  <path d="M0 5.2 L5 0.8 L10 5.2" />
+                </pattern>
+              </defs>
+              <rect className="quiz-band-bg" width="120" height="6" />
+              <rect width="120" height="6" fill="url(#quizBandPat)" />
+            </svg>
+          )}
           {currentFx && <CivMotif fx={currentFx.key} className="quiz-motif" />}
           {!started && (
             <div className="quiz-intro">
@@ -324,17 +378,33 @@ export default function QuizPage({ timeline, learned, onGoTimeline, onOpenLesson
                       key={`${qi}-${i}`}
                       type="button"
                       className={cls}
+                      style={{ '--oi': i } as CSSProperties}
                       disabled={picked !== null}
                       onClick={() => choose(i)}
+                      onPointerDown={(e) => {
+                        const el = e.currentTarget;
+                        const rect = el.getBoundingClientRect();
+                        el.style.setProperty('--tap-x', e.clientX - rect.left + 'px');
+                        el.style.setProperty('--tap-y', e.clientY - rect.top + 'px');
+                      }}
                     >
                       <span className="opt-letter">{LETTERS[i]}</span>
                       {opt}
+                      <svg className="opt-draw" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                        <rect x="1.2" y="1.2" width="97.6" height="97.6" rx="7" pathLength={1} />
+                      </svg>
+                      {picked !== null && i === q.answer && (
+                        <svg className="opt-check" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M5 12.6 L10 17.4 L19 7.4" pathLength={1} />
+                        </svg>
+                      )}
                     </button>
                   );
                 })}
               </div>
               {picked !== null && (
                 <div className="quiz-explain fade-anim">
+                  <span className="explain-tag" aria-hidden="true">档案 · 解析</span>
                   <b>{picked === q.answer ? '答对了。' : '再记一下。'}</b>
                   {q.explain}
                 </div>
@@ -354,12 +424,24 @@ export default function QuizPage({ timeline, learned, onGoTimeline, onOpenLesson
               <div className="quiz-result">
                 <div
                   className="score-ring"
-                  style={{ ['--pct' as string]: Math.round((score / Math.max(1, questions.length)) * 100) }}
+                  style={
+                    {
+                      '--pct': pct,
+                      '--ring-c': RING_C,
+                      '--ring-end': ringEnd,
+                    } as CSSProperties
+                  }
                 >
-                  <b>
-                    {score}
+                  <svg className="score-svg" viewBox="0 0 120 120" aria-hidden="true">
+                    <circle className="score-track" cx="60" cy="60" r={RING_R} />
+                    {score > 0 && <circle className="score-arc" cx="60" cy="60" r={RING_R} />}
+                    {allRight && <circle className="score-gold" cx="60" cy="60" r="57" />}
+                  </svg>
+                  <b aria-label={score + ' / ' + questions.length}>
+                    <RollNum value={score} fromZero duration={780} />
                     <small> / {questions.length}</small>
                   </b>
+                  <i className="score-stamp" aria-hidden="true">阅</i>
                 </div>
                 <p className="weekend-lead">
                   {score === questions.length
@@ -380,7 +462,11 @@ export default function QuizPage({ timeline, learned, onGoTimeline, onOpenLesson
                     const pick = answers[i];
                     const ok = pick === qq.answer;
                     return (
-                      <li key={qq.id} className={`review-item ${ok ? 'is-ok' : 'is-bad'}`}>
+                      <li
+                        key={qq.id}
+                        className={`review-item ${ok ? 'is-ok' : 'is-bad'}`}
+                        style={{ '--ri': i } as CSSProperties}
+                      >
                         <div className="review-top">
                           <span className="review-mark" aria-label={ok ? '答对' : '答错'}>
                             {ok ? <Check size={13} /> : <X size={13} />}
@@ -442,6 +528,16 @@ export default function QuizPage({ timeline, learned, onGoTimeline, onOpenLesson
               <div className="quiz-intro-mark is-jade" aria-hidden="true">
                 <Check size={22} strokeWidth={2} />
               </div>
+              <svg className="wrong-seal-art" viewBox="0 0 120 96" aria-hidden="true">
+                <g fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round">
+                  <rect x="34" y="8" width="52" height="52" rx="9" strokeWidth="2.4" />
+                  <rect x="40" y="14" width="40" height="40" rx="5" strokeWidth="1" opacity="0.55" />
+                  <path d="M48 35 L57 44 L73 24" strokeWidth="2.8" />
+                  <path d="M16 78 H104" strokeWidth="1.2" opacity="0.45" />
+                  <path d="M24 86 H96" strokeWidth="1.2" opacity="0.28" />
+                  <circle cx="92" cy="74" r="3.2" strokeWidth="1.4" opacity="0.6" />
+                </g>
+              </svg>
               <h2 className="quiz-intro-title">错题本还是空的</h2>
               <p className="quiz-intro-note">
                 做错的题会自动收进这里。点来源可以回到那一节课，学会了就点「学会了 · 移除」划掉。
@@ -465,7 +561,7 @@ export default function QuizPage({ timeline, learned, onGoTimeline, onOpenLesson
               </p>
               <ul className="wrong-list">
                 {wrong.map((w) => (
-                  <li className="wrong-item" key={w.id}>
+                  <li className={`wrong-item${leavingWrong === w.id ? ' is-leaving' : ''}`} key={w.id}>
                     <p className="wrong-q">{w.question}</p>
                     <div className="wrong-answers">
                       <span className="is-wrong">你的答案：{w.options[w.picked]}</span>

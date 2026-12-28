@@ -10,9 +10,11 @@ const TABS: { id: Tab; label: string; icon: typeof BookOpen }[] = [
 ];
 
 export default function Dock({ tab, onChange }: { tab: Tab; onChange: (t: Tab) => void }) {
+  const activeIdx = Math.max(0, TABS.findIndex((t) => t.id === tab));
   return (
-    <nav className="dock" aria-label="主导航">
-      {TABS.map(({ id, label, icon: Icon }) => {
+    <nav className="dock" aria-label="主导航" style={{ ['--dock-i' as string]: activeIdx }}>
+      <span className="dock-pill" aria-hidden="true" />
+      {TABS.map(({ id, label, icon: Icon }, i) => {
         const active = tab === id;
         return (
           <button
@@ -20,6 +22,7 @@ export default function Dock({ tab, onChange }: { tab: Tab; onChange: (t: Tab) =
             type="button"
             className={`dock-item${active ? ' is-active' : ''}`}
             aria-current={active ? 'page' : undefined}
+            style={{ ['--dock-d' as string]: Math.abs(i - activeIdx) }}
             onClick={() => onChange(id)}
           >
             <i className="dock-dot" />
