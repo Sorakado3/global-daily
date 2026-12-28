@@ -1,4 +1,5 @@
 import { Fragment, useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import {
   ChevronDown,
   ChevronLeft,
@@ -8,7 +9,7 @@ import {
   VolumeX,
   X,
 } from 'lucide-react';
-import type { ArticleImage, FullArticle, Lane, Lesson } from '../lib/data';
+import type { ArticleImage, FullArticle, Lane, Lesson, TermRef } from '../lib/data';
 import { assetUrl, formatYear, loadArticle, summaryOf } from '../lib/data';
 import type { Level } from '../lib/store';
 import { useSpeech, type ScriptLine } from '../lib/speech';
@@ -17,6 +18,7 @@ import { useReveal } from '../hooks/useReveal';
 import CivMotif from './CivMotif';
 import ReadBar from './ReadBar';
 import { fxMeta, lessonFx } from '../lib/civFx';
+import { splitTerms } from '../lib/terms';
 import './sheet-motion.css';
 
 const READ_RATES = [0.8, 1, 1.25];
@@ -125,6 +127,100 @@ function ArticleFigure({ img, course, no }: { img: ArticleImage; course: Lesson;
   );
 }
 
+/** 正文里的实时索引：把术语包成蓝色下划线按钮；点术语不触发段落朗读 */
+function TermText({
+  text,
+  terms,
+  onOpen,
+}: {
+  text: string;
+  terms: TermRef[];
+  onOpen: (t: TermRef) => void;
+}) {
+  if (!terms.length) return <>{text}</>;
+  const parts = splitTerms(text, terms);
+  return (
+    <>
+      {parts.map((part, i) =>
+        part.term ? (
+          <button
+            key={i}
+            type="button"
+            className="term-link"
+            onClick={(e) => {
+              e.stopPropagation();
+              onOpen(part.term as TermRef);
+            }}
+          >
+            {part.text}
+          </button>
+        ) : (
+          <Fragment key={i}>{part.text}</Fragment>
+        ),
+      )}
+    </>
+  );
+}
+
+/** 实时索引弹层：点术语 → 弹出该术语对应的配图（手机上是底部/居中卡片） */
+function TermPopup({
+  term,
+  img,
+  no,
+  onClose,
+}: {
+  term: TermRef;
+  img: ArticleImage;
+  no: number;
+  onClose: () => void;
+}) {
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
+  const raw = img.src ?? img.dataUrl ?? img.url;
+  if (!raw) return null;
+  return createPortal(
+    <div
+      className="term-pop-backdrop"
+      onPointerDown={(e) => {
+        if (e.target === e.currentTarget) onClose();
+      }}
+    >
+      <div className="term-pop" role="dialog" aria-modal="true" aria-label={`${term.term} · 图示`}>
+        <div className="term-pop-head">
+          <div>
+            <div className="term-pop-kicker">实时索引 · Fig. {no}</div>
+            <div className="term-pop-term">{term.term}</div>
+          </div>
+          <button type="button" className="term-pop-close" aria-label="关闭图示" onClick={onClose}>
+            <X size={16} />
+          </button>
+        </div>
+        {term.note && <p className="term-pop-note">{term.note}</p>}
+        <div className="term-pop-img">
+          <img src={assetUrl(raw)} alt={img.caption || term.term} loading="lazy" decoding="async" />
+        </div>
+        {(img.caption || img.credit) && (
+          <p className="term-pop-cap">
+            {img.caption && (
+              <>
+                <span className="fig-no">Fig. {no}</span>
+                {img.caption}
+              </>
+            )}
+            {img.credit && <span className="term-pop-credit"> · {img.credit}</span>}
+          </p>
+        )}
+      </div>
+    </div>,
+    document.body,
+  );
+}
+
 interface Props {
   course: Lesson;
   /** 展示编号「第 N 课」：由时间线按年份实时计算；文件与记录仍用稳定的 course.lesson */
@@ -165,6 +261,7 @@ export default function CourseSheet({
   const [miniOn, setMiniOn] = useState(false);
   const [stamped, setStamped] = useState(false);
   const [rate, setRate] = useState(1);
+  const [termPop, setTermPop] = useState<{ term: TermRef; img: ArticleImage; no: number } | null>(null);
   const sheetRef = useRef<HTMLElement | null>(null);
   const headRef = useRef<HTMLElement | null>(null);
   const progressRef = useRef<HTMLSpanElement | null>(null);
@@ -193,8 +290,13 @@ export default function CourseSheet({
   useEffect(() => {
     setFull(null);
     setFullOpen(false);
+    setTermPop(null);
     sheetRef.current?.scrollTo(0, 0);
   }, [course.id]);
+
+  useEffect(() => {
+    setTermPop(null);
+  }, [fullOpen, level]);
 
   // 滚动到正文后，顶部浮出「课名细条」；同时更新抽屉内阅读进度，并区分用户滚动与自动跟随滚动
   useEffect(() => {
@@ -271,6 +373,29 @@ export default function CourseSheet({
         placedImages[pos].forEach(({ idx }) => figureNo.set(idx, (n += 1)));
       });
   }
+  /** 展示图号 → 图片，供实时索引按术语直接弹出对应的 Fig. */
+  const figByNo: Record<number, ArticleImage> = {};
+  if (full && full !== 'loading' && full !== 'error' && full.images?.length) {
+    figureNo.forEach((no, idx) => {
+      const img = full.images[idx];
+      if (img && (img.src ?? img.dataUrl ?? img.url)) figByNo[no] = img;
+    });
+  }
+  const artTerms: TermRef[] =
+    full && full !== 'loading' && full !== 'error' && full.terms?.length
+      ? full.terms.filter(
+          (t) =>
+            !!t &&
+            !!t.term &&
+            !!figByNo[t.fig] &&
+            (full.blocks.some((b) => b.p.includes(t.term) || b.h.includes(t.term)) ||
+              !!full.thought?.includes(t.term)),
+        )
+      : [];
+  const openTerm = (t: TermRef) => {
+    const img = figByNo[t.fig];
+    if (img) setTermPop({ term: t, img, no: t.fig });
+  };
   const fullReady = fullOpen && full && full !== 'loading' && full !== 'error' ? full : null;
 
   // 按「段」切分朗读文本：点任意段落可从该段开始读，浮动条上一句/下一句也按段走
@@ -533,13 +658,18 @@ export default function CourseSheet({
               {full && full !== 'loading' && full !== 'error' && (
                 <>
                   <div className="full-kicker">THE FULL STORY · {course.title}</div>
+                  {artTerms.length > 0 && (
+                    <div className="term-hint">
+                      <span className="term-hint-sample">蓝色下划线</span>是实时索引，点开可看配图
+                    </div>
+                  )}
                   {full.blocks.map((b, i) => (
                     <Fragment key={`${course.id}-b${i}`}>
                       <div
                         className={`full-block${speakBlock === i ? ' is-speaking' : ''}`}
                       >
                         <h4 data-line={`b${i}-h`} className="readable" onClick={() => playLine(`b${i}-p0`)}>
-                          {b.h}
+                          <TermText text={b.h} terms={artTerms} onOpen={openTerm} />
                         </h4>
                         {paragraphsOf(b.p).map((para, pi) => {
                           const lid = `b${i}-p${pi}`;
@@ -550,7 +680,7 @@ export default function CourseSheet({
                               className={`readable${i === 0 && pi === 0 ? ' dropcap' : ''}${isReading(lid) ? ' is-speaking' : ''}`}
                               onClick={() => playLine(lid)}
                             >
-                              {para}
+                              <TermText text={para} terms={artTerms} onOpen={openTerm} />
                             </p>
                           );
                         })}
@@ -573,7 +703,7 @@ export default function CourseSheet({
                         className={`readable${isReading('thought') ? ' is-speaking' : ''}`}
                         onClick={() => playLine('thought')}
                       >
-                        {full.thought}
+                        <TermText text={full.thought} terms={artTerms} onOpen={openTerm} />
                       </p>
                     </div>
                   )}
@@ -650,6 +780,14 @@ export default function CourseSheet({
           </div>
         </div>
       </section>
+      {termPop && (
+        <TermPopup
+          term={termPop.term}
+          img={termPop.img}
+          no={termPop.no}
+          onClose={() => setTermPop(null)}
+        />
+      )}
       {speech.session && (
         <ReadBar
           place="sheet"

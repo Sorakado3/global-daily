@@ -165,6 +165,13 @@ export interface SourceRef {
   url?: string;
 }
 
+/** 实时索引的一条术语：term 为正文原样子串，fig 为展示图号（1 起，按正文出现顺序） */
+export interface TermRef {
+  term: string;
+  fig: number;
+  note?: string;
+}
+
 export interface FullArticle {
   lesson: number;
   title: string;
@@ -173,6 +180,7 @@ export interface FullArticle {
   thought: string;
   books?: BookRef[];
   sources?: SourceRef[];
+  terms?: TermRef[];
 }
 
 export interface LessonsIndex {
