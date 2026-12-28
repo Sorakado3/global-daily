@@ -856,7 +856,7 @@ interface Props {
 }
 
 export default function AtlasPage({ atlas, timeline, places, onOpenLesson }: Props) {
-  const [tab, setTab] = useState<'graph' | 'globe' | 'compare' | 'today'>('graph');
+  const [tab, setTab] = useState<'graph' | 'globe' | 'compare' | 'today'>('globe');
 
   return (
     <div className="page-enter">
@@ -867,15 +867,15 @@ export default function AtlasPage({ atlas, timeline, places, onOpenLesson }: Pro
             文明<em>地图集</em>
           </>
         }
-        sub="拖动、缩放、点选——把历史摊开在一张世界地图上，或让文明在球面上相连"
+        sub="拖动、缩放、点选——让文明在 3D 地球上相连，也能摊开在一张世界地图上"
       />
 
       <div className="seg view-seg view-seg-4" role="tablist" aria-label="地图集视图">
+        <button type="button" className={tab === 'globe' ? 'is-active' : ''} onClick={() => setTab('globe')}>
+          3D 地球
+        </button>
         <button type="button" className={tab === 'graph' ? 'is-active' : ''} onClick={() => setTab('graph')}>
           文明图谱
-        </button>
-        <button type="button" className={tab === 'globe' ? 'is-active' : ''} onClick={() => setTab('globe')}>
-          文明关系球
         </button>
         <button type="button" className={tab === 'compare' ? 'is-active' : ''} onClick={() => setTab('compare')}>
           古今对照
@@ -892,7 +892,7 @@ export default function AtlasPage({ atlas, timeline, places, onOpenLesson }: Pro
         {tab === 'compare' && <CompareView atlas={atlas} />}
         {tab === 'today' && <TodayView atlas={atlas} places={places} onOpenLesson={onOpenLesson} />}
         {tab === 'globe' && (
-          <Suspense fallback={<div className="globe-loading paper-card">正在铺开文明关系球…</div>}>
+          <Suspense fallback={<div className="globe-loading paper-card">正在铺开 3D 地球…</div>}>
             <GlobeView atlas={atlas} timeline={timeline} onOpenLesson={onOpenLesson} />
           </Suspense>
         )}

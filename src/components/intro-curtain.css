@@ -415,3 +415,19 @@
     display: none;
   }
 }
+
+/* 浑天仪 3D 星盘（替换原静态表盘） */
+.intro-orrery {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+.intro-orrery .orrery {
+  width: 100%;
+  height: 100%;
+}
+/* 静态降级模式：保留 3D 星盘静态一帧，不做旋转 */
+.intro-curtain--still .intro-orrery {
+  opacity: 0.9;
+}

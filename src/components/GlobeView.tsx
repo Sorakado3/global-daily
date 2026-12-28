@@ -16,11 +16,23 @@ const DEG = Math.PI / 180;
 const PITCH_LIMIT = 70 * DEG;
 const MIN_DIST = 1.55;
 const MAX_DIST = 4.8;
+const INTRO_DUR = 0.8;
+const FOCUS_DUR = 0.75;
+
+const GOLD = new THREE.Color('#c39a4e');
+const GOLD_SOFT = new THREE.Color('#d9b169');
+const Z_AXIS = new THREE.Vector3(0, 0, 1);
 
 type CivNodeT = AtlasData['civs'][number];
 
 function clamp(v: number, a: number, b: number): number {
   return v < a ? a : v > b ? b : v;
+}
+
+/** ease-out 三次缓动，用于入场与相机转向 */
+function easeOutCubic(t: number): number {
+  const x = clamp(t, 0, 1);
+  return 1 - Math.pow(1 - x, 3);
 }
 
 /** 地图坐标 -> 经纬度（与 AtlasPage 的 ll2xy 互逆） */
@@ -169,6 +181,27 @@ function makePaperTexture(): THREE.CanvasTexture {
   return tex;
 }
 
+/** 柔和的圆形辉光贴图（用于尘埃颗粒与球体外的暖色光晕），无外部资源 */
+function makeGlowTexture(): THREE.CanvasTexture {
+  const s = 128;
+  const canvas = document.createElement('canvas');
+  canvas.width = s;
+  canvas.height = s;
+  const ctx = canvas.getContext('2d');
+  if (ctx) {
+    const g = ctx.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s / 2);
+    g.addColorStop(0, 'rgba(255,255,255,1)');
+    g.addColorStop(0.22, 'rgba(255,246,214,0.72)');
+    g.addColorStop(0.55, 'rgba(232,196,124,0.22)');
+    g.addColorStop(1, 'rgba(214,176,104,0)');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, s, s);
+  }
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  return tex;
+}
+
 interface SceneApi {
   select: (id: string | null) => void;
   setFilter: (ids: Set<string> | null) => void;
@@ -292,6 +325,49 @@ export default function GlobeView({ atlas, timeline, onOpenLesson }: GlobeViewPr
       group.rotation.order = 'YXZ';
       scene.add(group);
 
+      /* ---- 大气光晕：球外暖金光环（背面壳 + 菲涅尔）+ 背景柔光 ---- */
+      const haloUniforms = {
+        uColor: { value: new THREE.Color('#d9b169') },
+        uStrength: { value: 0.62 },
+      };
+      const haloMat = new THREE.ShaderMaterial({
+        uniforms: haloUniforms,
+        vertexShader:
+          'varying vec3 vN; varying vec3 vV;' +
+          'void main(){ vec4 wp = modelMatrix * vec4(position,1.0);' +
+          'vN = normalize(mat3(modelMatrix) * normal);' +
+          'vV = normalize(cameraPosition - wp.xyz);' +
+          'gl_Position = projectionMatrix * viewMatrix * wp; }',
+        fragmentShader:
+          'uniform vec3 uColor; uniform float uStrength; varying vec3 vN; varying vec3 vV;' +
+          'void main(){ float f = pow(1.0 - abs(dot(normalize(vN), normalize(vV))), 2.6);' +
+          'gl_FragColor = vec4(uColor, f * uStrength); }',
+        side: THREE.BackSide,
+        transparent: true,
+        depthWrite: false,
+      });
+      disposables.push(haloMat);
+      const haloShell = new THREE.Mesh(new THREE.SphereGeometry(R * 1.075, 64, 40), haloMat);
+      haloShell.renderOrder = 2;
+      disposables.push(haloShell.geometry);
+      group.add(haloShell);
+
+      const glowTex = makeGlowTexture();
+      disposables.push(glowTex);
+      const auraMat = new THREE.SpriteMaterial({
+        map: glowTex,
+        color: new THREE.Color('#e3bd78'),
+        transparent: true,
+        opacity: 0.5,
+        depthWrite: false,
+      });
+      disposables.push(auraMat);
+      const aura = new THREE.Sprite(auraMat);
+      aura.scale.set(3.6, 3.6, 1);
+      aura.position.set(0, 0, -1.15);
+      aura.renderOrder = 0;
+      scene.add(aura);
+
       // 球体（宣纸）
       const tex = makePaperTexture();
       disposables.push(tex);
@@ -307,8 +383,99 @@ export default function GlobeView({ atlas, timeline, onOpenLesson }: GlobeViewPr
       const sphere = new THREE.Mesh(sphereGeo, sphereMat);
       group.add(sphere);
 
+      /* ---- 星尘轨道：细金椭圆 + 巡游金点 + 漂浮尘埃 ---- */
+      const orbitGroup = new THREE.Group();
+      group.add(orbitGroup);
+
+      const makeOrbit = (radius: number, squash: number, rx: number, rz: number, opacity: number) => {
+        const pts: THREE.Vector3[] = [];
+        const seg = 160;
+        for (let i = 0; i < seg; i++) {
+          const a = (i / seg) * Math.PI * 2;
+          pts.push(new THREE.Vector3(Math.cos(a) * radius, Math.sin(a) * radius * squash, 0));
+        }
+        const geo = new THREE.BufferGeometry().setFromPoints(pts);
+        const mat = new THREE.LineBasicMaterial({
+          color: GOLD,
+          transparent: true,
+          opacity,
+          depthWrite: false,
+        });
+        disposables.push(geo, mat);
+        const line = new THREE.LineLoop(geo, mat);
+        const holder = new THREE.Group();
+        holder.rotation.set(rx, 0, rz);
+        holder.add(line);
+        orbitGroup.add(holder);
+        return { holder, radius, squash };
+      };
+
+      const orbitA = makeOrbit(1.26, 0.33, 0.3, 0.16, 0.4);
+      const orbitB = makeOrbit(1.52, 0.22, -0.22, -0.28, 0.26);
+
+      const dotGeo = new THREE.SphereGeometry(0.014, 12, 10);
+      const dotMat = new THREE.MeshBasicMaterial({
+        color: new THREE.Color('#e8c069'),
+        transparent: true,
+        opacity: 0.95,
+      });
+      disposables.push(dotGeo, dotMat);
+      const cruise = new THREE.Mesh(dotGeo, dotMat);
+      orbitA.holder.add(cruise);
+
+      const dotGlowMat = new THREE.SpriteMaterial({
+        map: glowTex,
+        color: new THREE.Color('#e8c069'),
+        transparent: true,
+        opacity: 0.7,
+        depthWrite: false,
+      });
+      disposables.push(dotGlowMat);
+      const dotGlow = new THREE.Sprite(dotGlowMat);
+      dotGlow.scale.set(0.16, 0.16, 1);
+      cruise.add(dotGlow);
+
+      // 尘埃
+      const DUST = 30;
+      const dustRnd = mulberry32(88123);
+      const dustCount = DUST;
+      const dustPos = new Float32Array(dustCount * 3);
+      const dustTheta: number[] = [];
+      const dustPolar: number[] = [];
+      const dustRadius: number[] = [];
+      const dustSpeed: number[] = [];
+      for (let i = 0; i < dustCount; i++) {
+        const r = 1.22 + dustRnd() * 0.38;
+        const polar = 0.55 + dustRnd() * 2.05;
+        const theta = dustRnd() * Math.PI * 2;
+        dustRadius.push(r);
+        dustPolar.push(polar);
+        dustTheta.push(theta);
+        dustSpeed.push(0.02 + dustRnd() * 0.05);
+        dustPos[i * 3] = r * Math.sin(polar) * Math.cos(theta);
+        dustPos[i * 3 + 1] = r * Math.cos(polar);
+        dustPos[i * 3 + 2] = r * Math.sin(polar) * Math.sin(theta);
+      }
+      const dustGeo = new THREE.BufferGeometry();
+      dustGeo.setAttribute('position', new THREE.BufferAttribute(dustPos, 3));
+      const dustMat = new THREE.PointsMaterial({
+        color: new THREE.Color('#8d6c2f'),
+        size: 0.026,
+        sizeAttenuation: true,
+        map: glowTex,
+        transparent: true,
+        opacity: 0.55,
+        depthWrite: false,
+      });
+      disposables.push(dustGeo, dustMat);
+      const dust = new THREE.Points(dustGeo, dustMat);
+      group.add(dust);
+
       // 文明节点
-      const nodeMap = new Map<string, { core: THREE.Mesh; halo: THREE.Mesh; pos: THREE.Vector3 }>();
+      const nodeMap = new Map<
+        string,
+        { core: THREE.Mesh; halo: THREE.Mesh; pos: THREE.Vector3 }
+      >();
       const pickables: THREE.Object3D[] = [];
       const coreGeo = new THREE.SphereGeometry(0.026, 18, 14);
       const haloGeo = new THREE.SphereGeometry(0.058, 14, 10);
@@ -341,12 +508,19 @@ export default function GlobeView({ atlas, timeline, onOpenLesson }: GlobeViewPr
         pickables.push(core, halo);
       });
 
-      // 关系弧线
+      // 关系弧线（芯线 + 更宽更淡的光晕层 + 加粗层）
       interface LinkRec {
-        mat: THREE.Material;
+        coreMat: THREE.Material;
+        glowMat: THREE.Material;
+        thickMat: THREE.Material | null;
+        thickMesh: THREE.Mesh | null;
         from: string;
         to: string;
-        base: number;
+        baseCore: number;
+        baseGlow: number;
+        glowBoost: number;
+        targetCore: number;
+        targetGlow: number;
       }
       const linkRecs: LinkRec[] = [];
       const atlasData = atlasRef.current;
@@ -370,32 +544,77 @@ export default function GlobeView({ atlas, timeline, onOpenLesson }: GlobeViewPr
 
         const curve = new THREE.QuadraticBezierCurve3(va, mid, vb);
         const dashed = !!(style && style.dash);
+        const pts = curve.getPoints(72);
+
+        let coreMat: THREE.Material;
+        let glowMat: THREE.Material;
+        let thickMat: THREE.Material | null = null;
+        let thickMesh: THREE.Mesh | null = null;
 
         if (dashed) {
-          const geo = new THREE.BufferGeometry().setFromPoints(curve.getPoints(80));
+          const coreGeo = new THREE.BufferGeometry().setFromPoints(pts);
           const dash = parseDash(style && style.dash);
-          const mat = new THREE.LineDashedMaterial({
+          coreMat = new THREE.LineDashedMaterial({
             color,
             dashSize: dash.d,
             gapSize: dash.g,
             transparent: true,
             opacity: 0.85,
           });
-          const line = new THREE.Line(geo, mat);
-          line.computeLineDistances();
-          group.add(line);
-          disposables.push(geo, mat);
-          linkRecs.push({ mat, from: edge.from, to: edge.to, base: 0.85 });
+          disposables.push(coreGeo, coreMat);
+          const coreLine = new THREE.Line(coreGeo, coreMat);
+          coreLine.computeLineDistances();
+          group.add(coreLine);
+
+          const glowGeo = new THREE.BufferGeometry().setFromPoints(pts);
+          glowMat = new THREE.LineBasicMaterial({
+            color: GOLD_SOFT,
+            transparent: true,
+            opacity: 0.16,
+            depthWrite: false,
+          });
+          disposables.push(glowGeo, glowMat);
+          group.add(new THREE.Line(glowGeo, glowMat));
         } else {
-          const geo = new THREE.TubeGeometry(curve, 80, 0.0045, 6, false);
-          const mat = new THREE.MeshBasicMaterial({ color, transparent: true, opacity: 0.8 });
-          group.add(new THREE.Mesh(geo, mat));
-          disposables.push(geo, mat);
-          linkRecs.push({ mat, from: edge.from, to: edge.to, base: 0.8 });
+          const coreGeo = new THREE.TubeGeometry(curve, 64, 0.0045, 6, false);
+          coreMat = new THREE.MeshBasicMaterial({ color, transparent: true, opacity: 0.8 });
+          disposables.push(coreGeo, coreMat);
+          group.add(new THREE.Mesh(coreGeo, coreMat));
+
+          const glowGeo = new THREE.TubeGeometry(curve, 40, 0.0135, 5, false);
+          glowMat = new THREE.MeshBasicMaterial({
+            color: GOLD,
+            transparent: true,
+            opacity: 0.07,
+            depthWrite: false,
+          });
+          disposables.push(glowGeo, glowMat);
+          group.add(new THREE.Mesh(glowGeo, glowMat));
+
+          const thickGeo = new THREE.TubeGeometry(curve, 64, 0.0085, 6, false);
+          thickMat = new THREE.MeshBasicMaterial({ color, transparent: true, opacity: 0.95 });
+          disposables.push(thickGeo, thickMat);
+          thickMesh = new THREE.Mesh(thickGeo, thickMat);
+          thickMesh.visible = false;
+          group.add(thickMesh);
         }
+
+        linkRecs.push({
+          coreMat,
+          glowMat,
+          thickMat,
+          thickMesh,
+          from: edge.from,
+          to: edge.to,
+          baseCore: dashed ? 0.85 : 0.8,
+          baseGlow: dashed ? 0.12 : 0.07,
+          glowBoost: dashed ? 3 : 4.2,
+          targetCore: dashed ? 0.85 : 0.8,
+          targetGlow: dashed ? 0.16 : 0.07,
+        });
       });
 
-      // 选中高亮环
+      // 选中高亮环（细环 + 呼吸光晕环）
       const ringGeo = new THREE.TorusGeometry(0.062, 0.0075, 8, 40);
       const ringMat = new THREE.MeshBasicMaterial({
         color: new THREE.Color('#b5322b'),
@@ -407,72 +626,162 @@ export default function GlobeView({ atlas, timeline, onOpenLesson }: GlobeViewPr
       ring.visible = false;
       group.add(ring);
 
+      const ringGlowGeo = new THREE.TorusGeometry(0.062, 0.021, 8, 40);
+      const ringGlowMat = new THREE.MeshBasicMaterial({
+        color: new THREE.Color('#d9b169'),
+        transparent: true,
+        opacity: 0.28,
+        depthWrite: false,
+      });
+      disposables.push(ringGlowGeo, ringGlowMat);
+      const ringGlow = new THREE.Mesh(ringGlowGeo, ringGlowMat);
+      ringGlow.visible = false;
+      group.add(ringGlow);
+
       /* ---------------- 交互状态 ---------------- */
       let yaw = -0.7;
       let pitch = 0.22;
-      let focusTarget: { yaw: number; pitch: number } | null = null;
       let currentId: string | null = null;
       let highlight: Set<string> | null = null;
-      let reduced = false;
-      try {
-        reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      } catch {
-        reduced = false;
-      }
-      let autoRotate = !reduced;
 
-      const applyNodeLook = (id: string | null) => {
+      const mq = (() => {
+        try {
+          return window.matchMedia('(prefers-reduced-motion: reduce)');
+        } catch {
+          return null;
+        }
+      })();
+      const readMotionOff = () => {
+        const reduced = !!(mq && mq.matches);
+        const fxOff = document.documentElement.dataset.fx === 'off';
+        return reduced || fxOff;
+      };
+      let motionOff = readMotionOff();
+      let autoRotate = !motionOff;
+      let introT = motionOff ? INTRO_DUR : 0;
+      let introK = motionOff ? 1 : 0;
+      let lastIntroK = -1;
+      let dirty = true;
+
+      let focusAnim: {
+        y0: number;
+        p0: number;
+        dy: number;
+        dp: number;
+        t: number;
+        dur: number;
+      } | null = null;
+
+      const nodeTargets = new Map<string, { core: number; halo: number }>();
+
+      const applyAllOpacities = () => {
         nodeMap.forEach((n, cid) => {
-          const on = cid === id;
-          const dim = !!highlight && !highlight.has(cid);
-          const coreMat = n.core.material as THREE.MeshBasicMaterial;
-          const haloMat = n.halo.material as THREE.MeshBasicMaterial;
-          coreMat.opacity = on ? 1 : dim ? 0.28 : 1;
-          haloMat.opacity = on ? 0.22 : dim ? 0.05 : 0.14;
-          n.core.scale.setScalar(on ? 1.75 : 1);
-          n.halo.scale.setScalar(on ? 1.5 : 1);
+          const t = nodeTargets.get(cid);
+          if (!t) return;
+          (n.core.material as THREE.MeshBasicMaterial).opacity = t.core * introK;
+          (n.halo.material as THREE.MeshBasicMaterial).opacity = t.halo * introK;
         });
+        linkRecs.forEach((rec) => {
+          rec.coreMat.opacity = Math.min(1, rec.targetCore * introK);
+          rec.glowMat.opacity = rec.targetGlow * introK;
+          if (rec.thickMat) rec.thickMat.opacity = 0.95 * introK;
+        });
+        sphereMat.opacity = 0.97 * introK;
+        auraMat.opacity = 0.5 * introK;
+      };
+
+      const applyNodeLook = () => {
+        nodeMap.forEach((n, cid) => {
+          const on = cid === currentId;
+          const inFilter = highlight ? highlight.has(cid) : true;
+          const dim = !inFilter && (currentId !== null || highlight !== null);
+          nodeTargets.set(cid, {
+            core: on ? 1 : dim ? 0.25 : 1,
+            halo: on ? 0.34 : dim ? 0.05 : 0.13,
+          });
+          n.core.scale.setScalar(on ? 1.75 : 1);
+          n.halo.scale.setScalar(on ? 1.55 : 1);
+        });
+        applyAllOpacities();
+      };
+
+      const applyLinkLook = () => {
+        linkRecs.forEach((rec) => {
+          let k = 1;
+          if (highlight) {
+            const a = highlight.has(rec.from);
+            const b = highlight.has(rec.to);
+            k = a && b ? 1 : a || b ? 0.34 : 0.1;
+          }
+          let sel = 1;
+          let linked = false;
+          if (currentId) {
+            linked = rec.from === currentId || rec.to === currentId;
+            sel = linked ? 1.25 : 0.12;
+          }
+          rec.targetCore = rec.baseCore * k * sel;
+          rec.targetGlow = rec.baseGlow * k * (currentId ? (linked ? rec.glowBoost : 0.5) : 1);
+          if (rec.thickMesh) rec.thickMesh.visible = !!(currentId && linked);
+        });
+        applyAllOpacities();
+      };
+
+      const startFocus = (id: string) => {
+        const n = nodeMap.get(id);
+        if (!n) return;
+        const t = n.pos.clone().normalize();
+        const sp = Math.hypot(t.x, t.z);
+        const targetYaw = Math.atan2(-t.x, sp);
+        const targetPitch = clamp(Math.atan2(t.y, t.z), -PITCH_LIMIT, PITCH_LIMIT);
+        if (motionOff) {
+          yaw = targetYaw;
+          pitch = targetPitch;
+          focusAnim = null;
+          dirty = true;
+          return;
+        }
+        focusAnim = {
+          y0: yaw,
+          p0: pitch,
+          dy: shortestAngle(targetYaw - yaw),
+          dp: targetPitch - pitch,
+          t: 0,
+          dur: FOCUS_DUR,
+        };
       };
 
       const select = (id: string | null) => {
         currentId = id;
-        applyNodeLook(id);
+        applyNodeLook();
+        applyLinkLook();
         if (id) {
           const n = nodeMap.get(id);
           if (!n) return;
-          const t = n.pos.clone().normalize();
-          const sp = Math.hypot(t.x, t.z);
-          const targetYaw = Math.atan2(-t.x, sp);
-          const targetPitch = clamp(Math.atan2(t.y, t.z), -PITCH_LIMIT, PITCH_LIMIT);
-          focusTarget = { yaw: targetYaw, pitch: targetPitch };
           const normal = n.pos.clone().normalize();
           ring.position.copy(normal).multiplyScalar(R + 0.035);
-          ring.quaternion.setFromUnitVectors(new THREE.Vector3(0, 0, 1), normal);
+          ringGlow.position.copy(ring.position);
+          ring.quaternion.setFromUnitVectors(Z_AXIS, normal);
+          ringGlow.quaternion.copy(ring.quaternion);
           ring.visible = true;
+          ringGlow.visible = true;
+          startFocus(id);
         } else {
-          focusTarget = null;
           ring.visible = false;
+          ringGlow.visible = false;
         }
+        dirty = true;
       };
 
       const setFilter = (ids: Set<string> | null) => {
         highlight = ids;
-        applyNodeLook(currentId);
-        linkRecs.forEach((rec) => {
-          const a = !!ids && ids.has(rec.from);
-          const b = !!ids && ids.has(rec.to);
-          let k = 1;
-          if (ids) {
-            if (a && b) k = 1;
-            else if (a || b) k = 0.34;
-            else k = 0.1;
-          }
-          rec.mat.opacity = rec.base * k;
-          rec.mat.transparent = true;
-        });
+        applyNodeLook();
+        applyLinkLook();
+        dirty = true;
       };
 
       sceneRef.current = { select, setFilter };
+      applyNodeLook();
+      applyLinkLook();
 
       /* ---------------- 指针 / 滚轮 ---------------- */
       const raycaster = new THREE.Raycaster();
@@ -499,7 +808,7 @@ export default function GlobeView({ atlas, timeline, onOpenLesson }: GlobeViewPr
           startX = e.clientX;
           startY = e.clientY;
           dragPointer = e.pointerId;
-          focusTarget = null;
+          focusAnim = null;
         } else if (pointers.size === 2) {
           const pts = [...pointers.values()];
           pinchStart = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
@@ -509,8 +818,9 @@ export default function GlobeView({ atlas, timeline, onOpenLesson }: GlobeViewPr
       };
 
       const onPointerMove = (e: PointerEvent) => {
-        if (!pointers.has(e.pointerId)) return;
-        pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+        if (pointers.has(e.pointerId)) {
+          pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+        }
 
         if (pointers.size >= 2) {
           const pts = [...pointers.values()];
@@ -518,22 +828,38 @@ export default function GlobeView({ atlas, timeline, onOpenLesson }: GlobeViewPr
           if (pinchStart > 4 && d > 4) {
             camDist = clamp(pinchCam * (pinchStart / d), MIN_DIST, MAX_DIST);
             camera.position.set(0, 0, camDist);
+            dirty = true;
           }
           return;
         }
 
-        if (!dragging || e.pointerId !== dragPointer) return;
-        const dx = e.clientX - startX;
-        const dy = e.clientY - startY;
-        if (!moved && Math.hypot(dx, dy) > 6) {
-          moved = true;
-          autoRotate = false;
+        if (dragging && e.pointerId === dragPointer) {
+          const dx = e.clientX - startX;
+          const dy = e.clientY - startY;
+          if (!moved && Math.hypot(dx, dy) > 6) {
+            moved = true;
+            autoRotate = false;
+          }
+          if (moved) {
+            yaw += dx * 0.006;
+            pitch = clamp(pitch + dy * 0.006, -PITCH_LIMIT, PITCH_LIMIT);
+            startX = e.clientX;
+            startY = e.clientY;
+            dirty = true;
+          }
+          return;
         }
-        if (!moved) return;
-        yaw += dx * 0.006;
-        pitch = clamp(pitch + dy * 0.006, -PITCH_LIMIT, PITCH_LIMIT);
-        startX = e.clientX;
-        startY = e.clientY;
+
+        // hover：命中节点时光标变 pointer
+        const rect = canvas.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        ndc.set(
+          ((e.clientX - rect.left) / rect.width) * 2 - 1,
+          -((e.clientY - rect.top) / rect.height) * 2 + 1,
+        );
+        raycaster.setFromCamera(ndc, camera);
+        const hits = raycaster.intersectObjects(pickables, false);
+        canvas.style.cursor = hits.length > 0 ? 'pointer' : 'grab';
       };
 
       const endPointer = (e: PointerEvent, cancelled: boolean) => {
@@ -583,6 +909,7 @@ export default function GlobeView({ atlas, timeline, onOpenLesson }: GlobeViewPr
         const f = e.deltaY < 0 ? 0.88 : 1 / 0.88;
         camDist = clamp(camDist * f, MIN_DIST, MAX_DIST);
         camera.position.set(0, 0, camDist);
+        dirty = true;
       };
 
       const onUp = (e: Event) => endPointer(e as PointerEvent, false);
@@ -601,6 +928,7 @@ export default function GlobeView({ atlas, timeline, onOpenLesson }: GlobeViewPr
         renderer.setSize(w, h, false);
         camera.aspect = w / h;
         camera.updateProjectionMatrix();
+        dirty = true;
       };
       if (typeof ResizeObserver !== 'undefined') {
         ro = new ResizeObserver(resize);
@@ -613,6 +941,7 @@ export default function GlobeView({ atlas, timeline, onOpenLesson }: GlobeViewPr
         io = new IntersectionObserver(
           (entries) => {
             inView = entries.some((en) => en.isIntersecting);
+            if (inView) dirty = true;
           },
           { threshold: 0 },
         );
@@ -621,38 +950,121 @@ export default function GlobeView({ atlas, timeline, onOpenLesson }: GlobeViewPr
       let hidden = document.hidden;
       const onVisibility = () => {
         hidden = document.hidden;
+        if (!hidden) dirty = true;
       };
       document.addEventListener('visibilitychange', onVisibility);
 
+      /* ---------------- 动效开关（prefers-reduced-motion / data-fx="off"） ---------------- */
+      const applyMotionPref = () => {
+        const off = readMotionOff();
+        if (off === motionOff) return;
+        motionOff = off;
+        autoRotate = !off;
+        if (off) {
+          introT = INTRO_DUR;
+          introK = 1;
+          focusAnim = null;
+        }
+        applyAllOpacities();
+        dirty = true;
+      };
+      let mqHandler: (() => void) | null = null;
+      if (mq) {
+        if (typeof mq.addEventListener === 'function') {
+          mqHandler = () => applyMotionPref();
+          mq.addEventListener('change', mqHandler);
+        } else if (typeof (mq as unknown as { addListener?: (cb: () => void) => void }).addListener === 'function') {
+          mqHandler = () => applyMotionPref();
+          (mq as unknown as { addListener: (cb: () => void) => void }).addListener(mqHandler);
+        }
+      }
+      const mo = typeof MutationObserver !== 'undefined' ? new MutationObserver(() => applyMotionPref()) : null;
+      if (mo) mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-fx'] });
+
       /* ---------------- 渲染循环 ---------------- */
       const clock = new THREE.Clock();
+      let cruiseT = 0.6;
       const loop = () => {
         raf = requestAnimationFrame(loop);
         if (disposed || !inView || hidden) return;
         const dt = Math.min(clock.getDelta(), 0.1);
+        const t = clock.elapsedTime;
 
-        if (focusTarget) {
-          const dy = shortestAngle(focusTarget.yaw - yaw);
-          const dp = focusTarget.pitch - pitch;
-          yaw += dy * Math.min(1, dt * 4.5);
-          pitch += dp * Math.min(1, dt * 4.5);
-          if (Math.abs(dy) < 0.0015 && Math.abs(dp) < 0.0015) {
-            yaw = focusTarget.yaw;
-            pitch = focusTarget.pitch;
-            focusTarget = null;
+        // 入场：略小 + 淡入，ease-out
+        if (!motionOff && introT < INTRO_DUR) {
+          introT = Math.min(INTRO_DUR, introT + dt);
+          introK = easeOutCubic(introT / INTRO_DUR);
+          dirty = true;
+        } else if (motionOff) {
+          introK = 1;
+        }
+        if (introK !== lastIntroK) {
+          lastIntroK = introK;
+          applyAllOpacities();
+          dirty = true;
+        }
+
+        // 相机 / 球体朝向
+        if (focusAnim) {
+          focusAnim.t += dt;
+          const k = easeOutCubic(focusAnim.t / focusAnim.dur);
+          yaw = focusAnim.y0 + focusAnim.dy * k;
+          pitch = clamp(focusAnim.p0 + focusAnim.dp * k, -PITCH_LIMIT, PITCH_LIMIT);
+          if (focusAnim.t >= focusAnim.dur) {
+            yaw = focusAnim.y0 + focusAnim.dy;
+            pitch = clamp(focusAnim.p0 + focusAnim.dp, -PITCH_LIMIT, PITCH_LIMIT);
+            focusAnim = null;
           }
-        } else if (autoRotate) {
+          dirty = true;
+        } else if (autoRotate && !motionOff && !currentId) {
+          // 有选中节点时暂停自转，让它停在正面
           yaw += dt * 0.075;
+          dirty = true;
         }
 
         group.rotation.set(pitch, yaw, 0);
+        const scale = 0.84 + 0.16 * introK;
+        group.scale.setScalar(scale);
 
-        if (ring.visible) {
-          const s = 1 + Math.sin(clock.elapsedTime * 2.6) * 0.09;
-          ring.scale.setScalar(s);
+        if (!motionOff) {
+          // 巡游金点
+          cruiseT += dt * 0.14;
+          const cx = Math.cos(cruiseT) * orbitA.radius;
+          const cy = Math.sin(cruiseT) * orbitA.radius * orbitA.squash;
+          cruise.position.set(cx, cy, 0);
+          dotGlowMat.opacity = 0.55 + Math.sin(t * 2.2) * 0.16;
+
+          // 尘埃缓慢漂移
+          const posAttr = dustGeo.getAttribute('position') as THREE.BufferAttribute;
+          for (let i = 0; i < dustCount; i++) {
+            dustTheta[i] += dustSpeed[i] * dt;
+            const breathe = Math.sin(t * 0.35 + i * 0.7) * 0.03;
+            const r = dustRadius[i] + breathe;
+            const p = dustPolar[i];
+            posAttr.setXYZ(
+              i,
+              r * Math.sin(p) * Math.cos(dustTheta[i]),
+              r * Math.cos(p),
+              r * Math.sin(p) * Math.sin(dustTheta[i]),
+            );
+          }
+          posAttr.needsUpdate = true;
+
+          // 选中节点呼吸光环
+          if (ring.visible) {
+            const s = 1 + Math.sin(t * 2.6) * 0.09;
+            ring.scale.setScalar(s);
+            const gs = 1.22 + Math.sin(t * 2.6) * 0.18;
+            ringGlow.scale.setScalar(gs);
+            ringGlowMat.opacity = 0.2 + Math.sin(t * 2.6) * 0.08;
+          }
+          dirty = true;
         }
 
-        renderer.render(scene, camera);
+        if (!motionOff || dirty) {
+          renderer.render(scene, camera);
+          dirty = false;
+        }
       };
       raf = requestAnimationFrame(loop);
 
@@ -665,6 +1077,13 @@ export default function GlobeView({ atlas, timeline, onOpenLesson }: GlobeViewPr
         canvas.removeEventListener('pointercancel', onCancel);
         canvas.removeEventListener('wheel', onWheel);
         document.removeEventListener('visibilitychange', onVisibility);
+        if (mq && mqHandler) {
+          if (typeof mq.removeEventListener === 'function') mq.removeEventListener('change', mqHandler);
+          else if (typeof (mq as unknown as { removeListener?: (cb: () => void) => void }).removeListener === 'function') {
+            (mq as unknown as { removeListener: (cb: () => void) => void }).removeListener(mqHandler);
+          }
+        }
+        if (mo) mo.disconnect();
         if (ro) ro.disconnect();
         if (io) io.disconnect();
         disposables.forEach((d) => {
@@ -710,7 +1129,7 @@ export default function GlobeView({ atlas, timeline, onOpenLesson }: GlobeViewPr
         {fallback ? (
           <div className="globe-fallback">
             <p className="globe-fallback-title">
-              当前设备不支持 3D 渲染，可在地图集的『文明图谱』里查看同样的关系
+              当前浏览器未启用 3D 渲染（部分系统省电/极简模式会关闭 WebGL），可切到『文明图谱』查看同样的关系；刷新或换系统浏览器再试试。
             </p>
             {fallbackCivs.length > 0 ? (
               <div className="globe-fallback-list">
@@ -737,6 +1156,7 @@ export default function GlobeView({ atlas, timeline, onOpenLesson }: GlobeViewPr
           </div>
         ) : (
           <>
+            <div className="globe-vignette" aria-hidden="true" />
             <div className="globe-legend" role="list" aria-label="关系类型图例">
               {Object.entries(atlas.linkTypes).map(([key, st]) => (
                 <span className="globe-legend-item" role="listitem" key={key}>

@@ -1,0 +1,143 @@
+/* ============================================================
+   浑天仪 · Orrery —— 墨夜纸金
+   ============================================================ */
+
+.orrery {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  isolation: isolate;
+  contain: layout paint;
+  pointer-events: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.orrery canvas {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  outline: none;
+}
+
+/* 柔和暗金径向光晕（置于 canvas 之后） */
+.orrery::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    48% 48% at 50% 50%,
+    rgba(216, 180, 106, 0.15) 0%,
+    rgba(216, 180, 106, 0.05) 46%,
+    rgba(216, 180, 106, 0) 74%
+  );
+}
+
+/* ---------- WebGL 不可用时的静态替代 ---------- */
+
+.orrery-fallback {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.orrery-fallback-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(216, 180, 106, 0.45);
+  box-shadow:
+    inset 0 0 18px rgba(216, 180, 106, 0.1),
+    0 0 12px rgba(216, 180, 106, 0.05);
+}
+
+.orrery-fallback-ring--outer {
+  width: 80%;
+  aspect-ratio: 1 / 1;
+  border-color: rgba(216, 180, 106, 0.42);
+  animation: orrery-fallback-spin 6s linear infinite;
+}
+
+.orrery-fallback-ring--outer::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: repeating-conic-gradient(
+    rgba(216, 180, 106, 0.5) 0deg 1.1deg,
+    rgba(216, 180, 106, 0) 1.1deg 30deg
+  );
+  -webkit-mask: radial-gradient(
+    circle,
+    transparent 0 calc(50% - 3px),
+    #000 calc(50% - 3px) 50%,
+    transparent 50%
+  );
+  mask: radial-gradient(
+    circle,
+    transparent 0 calc(50% - 3px),
+    #000 calc(50% - 3px) 50%,
+    transparent 50%
+  );
+}
+
+.orrery-fallback-ring--inner {
+  width: 54%;
+  aspect-ratio: 1 / 1;
+  border-style: dashed;
+  border-color: rgba(232, 201, 135, 0.5);
+  animation: orrery-fallback-spin 6s linear infinite reverse;
+}
+
+.orrery-fallback-core {
+  position: absolute;
+  width: 18%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 34%, #4a7469 0%, #2f4a45 48%, #1b2f2b 100%);
+  box-shadow: 0 0 16px rgba(63, 120, 108, 0.4);
+}
+
+@keyframes orrery-fallback-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------- 停动效：站点开关 或 系统减弱动效 ---------- */
+
+html[data-fx='off'] .orrery-fallback {
+  animation: none;
+}
+
+html[data-fx='off'] .orrery-fallback-ring,
+html[data-fx='off'] .orrery-fallback-ring--outer,
+html[data-fx='off'] .orrery-fallback-ring--inner {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orrery-fallback {
+    animation: none;
+  }
+
+  .orrery-fallback-ring,
+  .orrery-fallback-ring--outer,
+  .orrery-fallback-ring--inner {
+    animation: none;
+  }
+}

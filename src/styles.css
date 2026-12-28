@@ -2253,3 +2253,143 @@ html[data-fx="off"] .tl-dot { transform: none !important; opacity: 1 !important;
 html[data-fx="off"] .tl-row.is-in .tl-dot::after { display: none; }
 html[data-fx="off"] .masthead-mist { animation: none; }
 html[data-fx="off"] .masthead-mist path { opacity: 1; animation: none; }
+
+/* ======================================================================
+   v4：文明主题色 —— 让每张课卡 / 抽屉 / 题卡真正拥有自己的色彩
+   ====================================================================== */
+.tl-row[data-fx] .tl-year { color: var(--fx); }
+.tl-row[data-fx] .tl-lesson-no { color: color-mix(in srgb, var(--fx) 72%, var(--muted)); }
+.tl-row[data-fx] .tl-card {
+  background:
+    radial-gradient(130% 120% at 100% 0%, var(--fx-soft) 0%, transparent 58%),
+    linear-gradient(135deg, color-mix(in srgb, var(--fx-soft) 65%, #fbf8f1) 0%, #fbf8f1 62%, color-mix(in srgb, var(--fx-soft) 35%, #fbf8f1) 100%);
+  border: 1px solid color-mix(in srgb, var(--fx) 28%, var(--line));
+  border-left: 4px solid var(--fx);
+  box-shadow: 0 8px 22px -14px color-mix(in srgb, var(--fx) 55%, transparent);
+}
+.tl-row[data-fx] .tl-card:hover {
+  border-color: color-mix(in srgb, var(--fx) 50%, var(--line));
+  box-shadow: 0 16px 34px -14px color-mix(in srgb, var(--fx) 55%, transparent), var(--shadow-2);
+}
+.tl-row[data-fx] .tl-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--fx), transparent 78%);
+  opacity: 0.85;
+  pointer-events: none;
+}
+.tl-row[data-fx] .tl-card-title { color: color-mix(in srgb, var(--fx-deep) 80%, #1c1a17); }
+.tl-row[data-fx] .tl-card:hover .tl-card-title { color: var(--fx); }
+.tl-row[data-fx] .lane-tag { color: var(--fx-deep); font-weight: 700; }
+.tl-row[data-fx] .tag {
+  border-color: color-mix(in srgb, var(--fx) 32%, var(--line));
+  color: color-mix(in srgb, var(--fx-deep) 82%, #3a332a);
+  background: color-mix(in srgb, var(--fx-soft) 55%, #fbf8f1);
+}
+.tl-row[data-fx] .more-link { color: var(--fx); }
+.tl-row[data-fx] .tl-motif { width: 118px; height: 118px; opacity: 0.26; color: var(--fx); }
+.tl-row[data-fx] .tl-card:hover .tl-motif { opacity: 0.36; }
+.tl-row[data-fx] .tl-fx-name { background: color-mix(in srgb, var(--fx-soft) 60%, #fbf8f1); color: var(--fx-deep); }
+.tl-row[data-fx] .card-state { color: color-mix(in srgb, var(--fx) 55%, var(--muted)); }
+
+/* 课程抽屉：整张封面着色 */
+.sheet[data-fx] {
+  background:
+    radial-gradient(120% 70% at 100% 0%, color-mix(in srgb, var(--fx) 14%, transparent) 0%, transparent 62%),
+    linear-gradient(180deg, color-mix(in srgb, var(--fx-soft) 55%, #fdfaf4) 0%, #f8f3e8 52%, #f6f0e4 100%);
+}
+.sheet[data-fx] .sheet-grab { background: linear-gradient(180deg, color-mix(in srgb, var(--fx-soft) 55%, #fdfaf4) 55%, transparent); }
+.sheet[data-fx] .sheet-grab i { background: color-mix(in srgb, var(--fx) 50%, #b9b1a2); }
+.sheet[data-fx] .sheet-head::before {
+  background:
+    radial-gradient(130% 150% at 100% 0%, color-mix(in srgb, var(--fx) 32%, transparent) 0%, transparent 62%),
+    linear-gradient(180deg, color-mix(in srgb, var(--fx-soft) 75%, transparent), transparent);
+}
+.sheet[data-fx] .sheet-head::after {
+  border-color: color-mix(in srgb, var(--fx) 30%, transparent);
+  box-shadow: 0 0 0 18px color-mix(in srgb, var(--fx) 7%, transparent), 0 0 0 38px color-mix(in srgb, var(--fx) 4%, transparent);
+}
+.sheet[data-fx] .sheet-motif { width: 168px; height: 168px; right: 4px; top: -2px; opacity: 0.3; color: var(--fx); }
+.sheet[data-fx] .sheet-title { color: color-mix(in srgb, var(--fx-deep) 82%, #1c1a17); }
+.sheet[data-fx] .lesson-num { color: var(--fx); }
+.sheet[data-fx] .lane-pill { background: var(--fx); }
+.sheet[data-fx] .sheet-fx-tag { background: color-mix(in srgb, var(--fx-soft) 70%, #fbf8f1); color: var(--fx-deep); }
+.sheet[data-fx] .seg button.is-active { background: var(--fx); color: #fff8ee; box-shadow: 0 4px 12px -4px color-mix(in srgb, var(--fx) 70%, transparent); }
+.sheet[data-fx] .sheet-summary {
+  margin: 12px 0 0;
+  padding: 12px 14px 12px 16px;
+  border-left: 3px solid var(--fx);
+  border-radius: 0 10px 10px 0;
+  background: color-mix(in srgb, var(--fx-soft) 35%, #fbf8f1);
+}
+.sheet[data-fx] .tag {
+  border-color: color-mix(in srgb, var(--fx) 32%, var(--line));
+  background: color-mix(in srgb, var(--fx-soft) 45%, #fbf8f1);
+  color: color-mix(in srgb, var(--fx-deep) 80%, #3a332a);
+}
+.sheet[data-fx] .full-toggle { border-color: color-mix(in srgb, var(--fx) 30%, var(--line)); background: color-mix(in srgb, var(--fx-soft) 30%, rgba(251, 248, 241, 0.6)); }
+.sheet[data-fx] .btn-learn.btn-seal {
+  background: linear-gradient(135deg, var(--fx) 0%, color-mix(in srgb, var(--fx) 68%, #1c1a17) 100%);
+  box-shadow: 0 12px 26px -12px color-mix(in srgb, var(--fx) 75%, transparent);
+}
+.sheet[data-fx] .btn-learn.btn-outline {
+  border-color: color-mix(in srgb, var(--fx) 55%, var(--line));
+  color: color-mix(in srgb, var(--fx-deep) 85%, #1c1a17);
+  background: color-mix(in srgb, var(--fx-soft) 45%, #fbf8f1);
+}
+.sheet[data-fx] .sheet-nav button:hover:not(:disabled) { border-color: var(--fx); color: var(--fx-deep); }
+.sheet[data-fx] .fav-toggle.is-on { color: var(--fx); border-color: color-mix(in srgb, var(--fx) 45%, var(--line)); background: color-mix(in srgb, var(--fx-soft) 40%, transparent); }
+
+/* 知识自测：文明题卡 */
+.quiz-card.has-fx {
+  background:
+    radial-gradient(130% 120% at 100% 0%, color-mix(in srgb, var(--fx) 18%, transparent) 0%, transparent 58%),
+    linear-gradient(160deg, color-mix(in srgb, var(--fx-soft) 60%, #fbf8f1) 0%, #fbf8f1 66%);
+  border: 1px solid color-mix(in srgb, var(--fx) 30%, var(--line));
+  border-top: 4px solid var(--fx);
+}
+.quiz-card.has-fx .quiz-motif { width: 132px; height: 132px; opacity: 0.2; color: var(--fx); }
+.quiz-card.has-fx .quiz-fx-tag { background: var(--fx); color: #fff8ee; padding: 2px 9px; border-radius: 99px; letter-spacing: 0.08em; }
+.quiz-card.has-fx .quiz-q { color: color-mix(in srgb, var(--fx-deep) 82%, #1c1a17); }
+.quiz-card.has-fx .quiz-dots i.is-now { background: var(--fx); box-shadow: 0 0 0 3px color-mix(in srgb, var(--fx) 22%, transparent); }
+.quiz-card.has-fx .quiz-option .opt-letter { border-color: color-mix(in srgb, var(--fx) 35%, var(--line-strong)); color: color-mix(in srgb, var(--fx-deep) 80%, #2a241d); }
+.quiz-card.has-fx .quiz-option:hover:not(:disabled) { border-color: var(--fx); background: color-mix(in srgb, var(--fx-soft) 45%, #fbf8f1); }
+.quiz-card.has-fx .quiz-explain { border-left-color: var(--fx); background: color-mix(in srgb, var(--fx-soft) 45%, #fbf8f1); }
+
+/* 地图集：视图切换激活态统一为墨色 */
+.view-seg-4 button.is-active {
+  background: linear-gradient(180deg, #26231e, #14120f);
+  color: #f8f2e6;
+  box-shadow: 0 6px 16px -8px rgba(28, 26, 23, 0.65);
+}
+
+/* 风沙转场放慢：更从容的"翻页"节奏 */
+.sand-veil { animation-duration: 1.05s; }
+.sand-sheet { animation-duration: 0.92s; }
+.sand-veil i { animation-duration: 0.86s; }
+
+/* 继续学习卡片：右侧浑天仪 */
+.continue-card.has-orrery { padding-right: 16px; }
+.continue-card.has-orrery::before { display: none; }
+.continue-card .continue-orrery {
+  position: absolute;
+  right: -30px;
+  top: 50%;
+  width: 136px;
+  height: 136px;
+  transform: translateY(-50%);
+  opacity: 0.72;
+  z-index: 0;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.25) 22%, #000 58%);
+  mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.25) 22%, #000 58%);
+}
+.continue-card .continue-arrow { z-index: 2; background: rgba(20, 18, 15, 0.55); -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px); }
+.continue-card .continue-info { padding-right: 0; }
+@media (max-width: 380px) {
+  .continue-card .continue-orrery { width: 118px; height: 118px; right: -26px; }
+}

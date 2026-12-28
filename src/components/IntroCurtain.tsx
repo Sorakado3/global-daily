@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState, type CSSProperties } from 'react';
 import { pickQuote } from '../lib/quotes';
+import Orrery from './Orrery';
 import './intro-curtain.css';
 
 interface Props {
@@ -25,8 +26,6 @@ interface Mote {
   duration: number;
   drift: number;
 }
-
-const TICK_COUNT = 60;
 
 export default function IntroCurtain({ effects, onEnter }: Props) {
   const [quote] = useState(() => pickQuote(readLast()));
@@ -96,36 +95,9 @@ export default function IntroCurtain({ effects, onEnter }: Props) {
 
       {/* 时间星盘 / 年轮 */}
       <div className="intro-dial" aria-hidden="true">
-        <svg viewBox="0 0 400 400">
-          <circle className="intro-dial-circle intro-dial-circle--outer" cx="200" cy="200" r="186" />
-          <circle className="intro-dial-circle" cx="200" cy="200" r="150" />
-          <circle className="intro-dial-circle intro-dial-circle--thin" cx="200" cy="200" r="112" />
-          <circle className="intro-dial-circle intro-dial-circle--thin" cx="200" cy="200" r="74" />
-          <circle className="intro-dial-circle intro-dial-circle--core" cx="200" cy="200" r="34" />
-          <g className="intro-dial-ticks">
-            {Array.from({ length: TICK_COUNT }, (_, i) => {
-              const long = i % 5 === 0;
-              const angle = (i / TICK_COUNT) * Math.PI * 2;
-              const r1 = long ? 158 : 168;
-              const r2 = 180;
-              const x1 = 200 + Math.cos(angle) * r1;
-              const y1 = 200 + Math.sin(angle) * r1;
-              const x2 = 200 + Math.cos(angle) * r2;
-              const y2 = 200 + Math.sin(angle) * r2;
-              return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} className={long ? 'is-long' : ''} />;
-            })}
-          </g>
-          <g className="intro-dial-ticks intro-dial-ticks--inner">
-            {Array.from({ length: TICK_COUNT / 2 }, (_, i) => {
-              const angle = (i / (TICK_COUNT / 2)) * Math.PI * 2;
-              const x1 = 200 + Math.cos(angle) * 40;
-              const y1 = 200 + Math.sin(angle) * 40;
-              const x2 = 200 + Math.cos(angle) * 66;
-              const y2 = 200 + Math.sin(angle) * 66;
-              return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} />;
-            })}
-          </g>
-        </svg>
+        <div className="intro-orrery">
+          <Orrery />
+        </div>
         <span className="intro-dial-label intro-dial-label--old">前 3000</span>
         <span className="intro-dial-label intro-dial-label--now">今天</span>
       </div>

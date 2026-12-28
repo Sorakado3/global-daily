@@ -13,23 +13,23 @@ export interface FxMeta {
   deep: string;
 }
 
-/** 15 个文明滤镜元数据：墨 / 纸 / 朱 / 金 / 靛 / 玉 的低饱和配色 */
+/** 15 个文明滤镜元数据：每个文明一套主色，冷暖青紫金各不相同（卡片/抽屉/自测题卡整体上色） */
 export const FX_LIST: FxMeta[] = [
-  { key: 'china', label: '中国 · 水墨', accent: '#b5322b', soft: 'rgba(181,50,43,.12)', deep: '#1c1a17' },
-  { key: 'japan', label: '日本 · 浮世绘', accent: '#2f5876', soft: 'rgba(47,88,118,.12)', deep: '#1d3648' },
-  { key: 'mesopotamia', label: '两河 · 泥板', accent: '#8a5a2b', soft: 'rgba(138,90,43,.14)', deep: '#5b3a1c' },
-  { key: 'egypt', label: '古埃及 · 莎草', accent: '#b8860b', soft: 'rgba(184,134,11,.14)', deep: '#7a5a08' },
-  { key: 'islam', label: '波斯 · 星盘', accent: '#2e6f6b', soft: 'rgba(46,111,107,.13)', deep: '#1f4a47' },
-  { key: 'india', label: '印度 · 贝叶', accent: '#7a6a2c', soft: 'rgba(122,106,44,.14)', deep: '#54481c' },
-  { key: 'greece', label: '希腊 · 陶瓶', accent: '#a4472c', soft: 'rgba(164,71,44,.13)', deep: '#6e2d1b' },
-  { key: 'rome', label: '罗马 · 碑铭', accent: '#7a6b52', soft: 'rgba(122,107,82,.14)', deep: '#4e4333' },
-  { key: 'medieval', label: '中世纪 · 花窗', accent: '#6e3b52', soft: 'rgba(110,59,82,.13)', deep: '#452333' },
-  { key: 'steppe', label: '草原 · 风沙', accent: '#9a7430', soft: 'rgba(154,116,48,.14)', deep: '#644a1c' },
-  { key: 'engraving', label: '近代欧洲 · 铜版', accent: '#3f5a52', soft: 'rgba(63,90,82,.13)', deep: '#263834' },
-  { key: 'maya', label: '美洲 · 石雕', accent: '#8a3b2e', soft: 'rgba(138,59,46,.13)', deep: '#57241b' },
-  { key: 'andean', label: '安第斯 · 织纹', accent: '#a06a2c', soft: 'rgba(160,106,44,.14)', deep: '#66421a' },
-  { key: 'africa', label: '非洲 · 岩画', accent: '#9a5a2a', soft: 'rgba(154,90,42,.14)', deep: '#5f3616' },
-  { key: 'modern', label: '现代 · 铅印', accent: '#3b3832', soft: 'rgba(59,56,50,.12)', deep: '#1c1a17' },
+  { key: 'china', label: '中国 · 水墨', accent: '#b5322b', soft: 'rgba(181,50,43,.18)', deep: '#3b1512' },
+  { key: 'japan', label: '日本 · 浮世绘', accent: '#1f6a96', soft: 'rgba(31,106,150,.16)', deep: '#0f3449' },
+  { key: 'mesopotamia', label: '两河 · 泥板', accent: '#9a6430', soft: 'rgba(154,100,48,.18)', deep: '#4a2c12' },
+  { key: 'egypt', label: '古埃及 · 莎草', accent: '#c1912a', soft: 'rgba(193,145,42,.20)', deep: '#57400c' },
+  { key: 'islam', label: '波斯 · 星盘', accent: '#0f8177', soft: 'rgba(15,129,119,.16)', deep: '#09413b' },
+  { key: 'india', label: '印度 · 贝叶', accent: '#cf6a1f', soft: 'rgba(207,106,31,.17)', deep: '#5c2c08' },
+  { key: 'greece', label: '希腊 · 陶瓶', accent: '#c0563a', soft: 'rgba(192,86,58,.17)', deep: '#572414' },
+  { key: 'rome', label: '罗马 · 碑铭', accent: '#6d3f95', soft: 'rgba(109,63,149,.16)', deep: '#301a45' },
+  { key: 'medieval', label: '中世纪 · 花窗', accent: '#a03c6e', soft: 'rgba(160,60,110,.16)', deep: '#43182e' },
+  { key: 'steppe', label: '草原 · 风沙', accent: '#a6823a', soft: 'rgba(166,130,58,.18)', deep: '#4a3a13' },
+  { key: 'engraving', label: '近代欧洲 · 铜版', accent: '#3d6b5e', soft: 'rgba(61,107,94,.16)', deep: '#1c352e' },
+  { key: 'maya', label: '美洲 · 石雕', accent: '#1c8a5c', soft: 'rgba(28,138,92,.16)', deep: '#0c3d28' },
+  { key: 'andean', label: '安第斯 · 织纹', accent: '#c23b6e', soft: 'rgba(194,59,110,.16)', deep: '#4c1329' },
+  { key: 'africa', label: '非洲 · 岩画', accent: '#8a4f2a', soft: 'rgba(138,79,42,.18)', deep: '#44220d' },
+  { key: 'modern', label: '现代 · 铅印', accent: '#3d3a34', soft: 'rgba(61,58,52,.15)', deep: '#1c1a17' },
 ];
 
 const FX_MAP: Record<FxKey, FxMeta> = FX_LIST.reduce((acc, m) => {

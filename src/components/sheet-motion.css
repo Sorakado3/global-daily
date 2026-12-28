@@ -1,0 +1,150 @@
+/* ============================================================
+   CourseSheet 高级动效（独立文件，不修改 styles.css）
+   入场：纸页自纸底浮起 + 微缩放 + 去模糊 + 渐显
+   退场：纸页下沉 + 微缩 + 渐隐 + 轻模糊
+   ============================================================ */
+
+/* ---------- 入场：遮罩柔化渐显 ---------- */
+.sheet-backdrop.is-motion {
+  animation: sheetBackdropIn 0.36s cubic-bezier(0.22, 0.8, 0.3, 1) both;
+}
+@keyframes sheetBackdropIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* ---------- 入场：纸页浮起 ---------- */
+.sheet.is-motion {
+  animation: sheetMotionIn 0.62s cubic-bezier(0.16, 1, 0.3, 1) both;
+  box-shadow:
+    0 -24px 70px -20px rgba(0, 0, 0, 0.55),
+    0 -1px 0 rgba(255, 248, 232, 0.65),
+    0 -30px 60px -30px rgba(0, 0, 0, 0.35);
+}
+@keyframes sheetMotionIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 42px) scale(0.965);
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+    filter: blur(0);
+  }
+}
+
+/* ---------- 顶部光带 + 暖金尘光（不参与交互） ---------- */
+.sheet.is-motion::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 150px;
+  z-index: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(255, 250, 240, 0.35), rgba(255, 250, 240, 0) 18%);
+}
+.sheet.is-motion::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 170px;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(58% 100% at 16% 0%, rgba(212, 175, 55, 0.08), transparent 72%),
+    radial-gradient(46% 92% at 78% 4%, rgba(255, 226, 168, 0.06), transparent 74%);
+}
+
+/* ---------- 内容错落渐入 ---------- */
+.sheet.is-motion .sheet-inner > * {
+  animation: sheetItemIn 0.42s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.sheet.is-motion .sheet-inner > .sheet-head { animation-delay: 0.1s; }
+.sheet.is-motion .sheet-inner > .sheet-summary { animation-delay: 0.16s; }
+.sheet.is-motion .sheet-inner > .sheet-tags { animation-delay: 0.22s; }
+.sheet.is-motion .sheet-inner > .full-toggle { animation-delay: 0.28s; }
+.sheet.is-motion .sheet-inner > .full-article { animation-delay: 0.3s; }
+.sheet.is-motion .sheet-inner > .sheet-actions { animation-delay: 0.34s; }
+.sheet.is-motion .sheet-inner > .sheet-nav { animation-delay: 0.4s; }
+
+@keyframes sheetItemIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- 退场 ---------- */
+.sheet-backdrop.is-closing {
+  animation: sheetBackdropOut 0.4s cubic-bezier(0.4, 0, 0.2, 1) both;
+  pointer-events: none;
+}
+@keyframes sheetBackdropOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+.sheet.is-closing {
+  animation: sheetMotionOut 0.4s cubic-bezier(0.4, 0, 0.2, 1) both;
+  pointer-events: none;
+}
+@keyframes sheetMotionOut {
+  from {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+    filter: blur(0);
+  }
+  to {
+    opacity: 0;
+    transform: translate(-50%, 30px) scale(0.975);
+    filter: blur(3px);
+  }
+}
+
+/* ============================================================
+   降低动效：系统偏好 / 全局动效开关
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  .sheet-backdrop.is-motion,
+  .sheet-backdrop.is-closing,
+  .sheet.is-motion,
+  .sheet.is-closing {
+    animation: none !important;
+  }
+  .sheet.is-motion .sheet-inner > * {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+  }
+  .sheet.is-motion::before,
+  .sheet.is-motion::after {
+    display: none !important;
+  }
+}
+
+html[data-fx="off"] .sheet-backdrop.is-motion,
+html[data-fx="off"] .sheet-backdrop.is-closing,
+html[data-fx="off"] .sheet.is-motion,
+html[data-fx="off"] .sheet.is-closing {
+  animation: none !important;
+}
+html[data-fx="off"] .sheet.is-motion .sheet-inner > * {
+  animation: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+  filter: none !important;
+}
+html[data-fx="off"] .sheet.is-motion::before,
+html[data-fx="off"] .sheet.is-motion::after {
+  display: none !important;
+}

@@ -3,6 +3,7 @@ import Dock, { type Tab } from './components/Dock';
 import CourseSheet from './components/CourseSheet';
 import IntroCurtain from './components/IntroCurtain';
 import SandVeil, { type SandKind } from './components/SandVeil';
+import PaperAtmos from './components/PaperAtmos';
 import { MotionContext, loadEffects, saveEffects } from './lib/motion';
 import TimelinePage from './pages/TimelinePage';
 import NewsPage from './pages/NewsPage';
@@ -37,6 +38,7 @@ export default function App() {
   const [error, setError] = useState<string | null>(null);
   const [issue, setIssue] = useState<IssueData | null>(null);
   const [openLessonId, setOpenLessonId] = useState<string | null>(null);
+  const [closingSheet, setClosingSheet] = useState(false);
   const [learned, setLearned] = useState<Set<string>>(() => loadSet('learned'));
   const [favs, setFavs] = useState<Set<string>>(() => loadSet('favs'));
   const [level, setLevel] = useState<Level>(() => getLevel());
@@ -52,6 +54,7 @@ export default function App() {
   });
   const sandSeq = useRef(0);
   const timers = useRef<number[]>([]);
+  const sheetTimer = useRef<number | null>(null);
 
   const clearTimers = useCallback(() => {
     timers.current.forEach((t) => window.clearTimeout(t));
@@ -61,6 +64,7 @@ export default function App() {
   useEffect(
     () => () => {
       timers.current.forEach((t) => window.clearTimeout(t));
+      if (sheetTimer.current) window.clearTimeout(sheetTimer.current);
     },
     [],
   );
@@ -73,7 +77,7 @@ export default function App() {
   const toggleEffects = useCallback(() => setEffects((v) => !v), []);
   const motionValue = useMemo(() => ({ effects, toggleEffects }), [effects, toggleEffects]);
 
-  const playSand = (kind: SandKind, run: () => void, delay = 100, total = 460) => {
+  const playSand = (kind: SandKind, run: () => void, delay = 480, total = 1100) => {
     if (!effects) {
       run();
       return;
@@ -196,6 +200,34 @@ export default function App() {
     if (lesson) setOpenLessonId(lesson.id);
   };
 
+  const openLesson = (id: string) => {
+    if (sheetTimer.current) {
+      window.clearTimeout(sheetTimer.current);
+      sheetTimer.current = null;
+    }
+    setClosingSheet(false);
+    setOpenLessonId(id);
+  };
+
+  const closeSheet = () => {
+    if (!openCourse) return;
+    if (sheetTimer.current) {
+      window.clearTimeout(sheetTimer.current);
+      sheetTimer.current = null;
+    }
+    if (!effects) {
+      setClosingSheet(false);
+      setOpenLessonId(null);
+      return;
+    }
+    setClosingSheet(true);
+    sheetTimer.current = window.setTimeout(() => {
+      sheetTimer.current = null;
+      setClosingSheet(false);
+      setOpenLessonId(null);
+    }, 440);
+  };
+
   if (error) {
     return (
       <div className="shell">
@@ -233,6 +265,7 @@ export default function App() {
   return (
     <MotionContext.Provider value={motionValue}>
       <div>
+        <PaperAtmos />
         <div className="shell">
           <div key={tab}>
             {tab === 'timeline' && (
@@ -240,7 +273,7 @@ export default function App() {
                 timeline={data.timeline}
                 learned={learned}
                 favs={favs}
-                onOpenLesson={(lesson) => setOpenLessonId(lesson.id)}
+                onOpenLesson={(lesson) => openLesson(lesson.id)}
               />
             )}
             {tab === 'news' && (
@@ -264,7 +297,7 @@ export default function App() {
                 timeline={data.timeline}
                 learned={learned}
                 onGoTimeline={() => switchTab('timeline')}
-                onOpenLesson={(id) => setOpenLessonId(id)}
+                onOpenLesson={(id) => openLesson(id)}
               />
             )}
           </div>
@@ -282,10 +315,11 @@ export default function App() {
             onLevelChange={changeLevel}
             onToggleLearned={() => toggleLearned(openCourse.id)}
             onToggleFav={() => toggleFav(openCourse.id)}
-            onClose={() => setOpenLessonId(null)}
+            closing={closingSheet}
+            onClose={closeSheet}
             prev={prevLesson}
             next={nextLesson}
-            onNavigate={(l) => setOpenLessonId(l.id)}
+            onNavigate={(l) => openLesson(l.id)}
           />
         )}
 

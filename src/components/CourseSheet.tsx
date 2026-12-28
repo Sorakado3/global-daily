@@ -15,6 +15,7 @@ import { useSpeech, type ScriptLine } from '../lib/speech';
 import { hexToRgba } from '../lib/color';
 import CivMotif from './CivMotif';
 import { fxMeta, lessonFx } from '../lib/civFx';
+import './sheet-motion.css';
 
 type FullState = FullArticle | 'loading' | 'error' | null;
 
@@ -31,6 +32,8 @@ interface Props {
   prev: Lesson | null;
   next: Lesson | null;
   onNavigate: (l: Lesson) => void;
+  /** 关闭动画进行中：由父组件延迟卸载 */
+  closing?: boolean;
 }
 
 export default function CourseSheet({
@@ -46,6 +49,7 @@ export default function CourseSheet({
   prev,
   next,
   onNavigate,
+  closing = false,
 }: Props) {
   const [full, setFull] = useState<FullState>(null);
   const [fullOpen, setFullOpen] = useState(false);
@@ -70,13 +74,19 @@ export default function CourseSheet({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [course.id, level, fullOpen, full]);
 
+  const requestClose = () => {
+    if (closing) return;
+    onClose();
+  };
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose();
+      if (e.key === 'Escape') requestClose();
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [onClose]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [onClose, closing]);
 
   const toggleFull = async () => {
     if (fullOpen) {
@@ -114,23 +124,24 @@ export default function CourseSheet({
 
   return (
     <div
-      className="sheet-backdrop"
+      className={`sheet-backdrop is-motion${closing ? ' is-closing' : ''}`}
       role="presentation"
       onClick={(e) => {
-        if (e.target === e.currentTarget) onClose();
+        if (e.target === e.currentTarget) requestClose();
       }}
     >
       <section
-        className="sheet"
+        className={`sheet is-motion${closing ? ' is-closing' : ''}`}
         role="dialog"
         aria-modal="true"
         aria-label={course.title}
         data-fx={fx.key}
+        style={cssVars}
       >
         <div className="sheet-grab" aria-hidden="true">
           <i />
         </div>
-        <div className="sheet-inner" style={cssVars}>
+        <div className="sheet-inner" key={course.id}>
           <header className="sheet-head">
             <CivMotif fx={fx.key} className="sheet-motif" />
             <div className="sheet-meta">
@@ -141,7 +152,7 @@ export default function CourseSheet({
             </div>
             <div className="sheet-head-row">
               <h2 className="sheet-title">{course.title}</h2>
-              <button type="button" className="sheet-close" aria-label="关闭" onClick={onClose}>
+              <button type="button" className="sheet-close" aria-label="关闭" onClick={requestClose}>
                 <X size={18} />
               </button>
             </div>

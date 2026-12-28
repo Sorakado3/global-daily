@@ -22,13 +22,29 @@
   border: 1px solid var(--globe-line);
   border-radius: 4px;
   background:
-    radial-gradient(ellipse 60% 55% at 50% 45%, rgba(120, 112, 96, 0.12), rgba(120, 112, 96, 0) 70%),
-    radial-gradient(ellipse 90% 70% at 50% 120%, rgba(28, 26, 23, 0.14), rgba(28, 26, 23, 0) 65%),
-    radial-gradient(circle at 50% 50%, rgba(251, 248, 241, 0.75), rgba(238, 231, 216, 0.55));
+    radial-gradient(ellipse 58% 52% at 50% 44%, rgba(196, 156, 84, 0.14), rgba(196, 156, 84, 0) 72%),
+    radial-gradient(ellipse 60% 55% at 50% 45%, rgba(120, 112, 96, 0.1), rgba(120, 112, 96, 0) 70%),
+    radial-gradient(ellipse 90% 70% at 50% 120%, rgba(28, 26, 23, 0.12), rgba(28, 26, 23, 0) 65%),
+    radial-gradient(circle at 50% 50%, rgba(251, 248, 241, 0.78), rgba(238, 231, 216, 0.58));
   overflow: hidden;
+  isolation: isolate;
+}
+
+/* 纸面暗角与细金框：让球体像印在宣纸上，而非贴在屏幕上 */
+.globe-vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse 72% 66% at 50% 46%, rgba(255, 252, 244, 0) 52%, rgba(120, 104, 72, 0.12) 82%, rgba(74, 62, 40, 0.2) 100%),
+    linear-gradient(180deg, rgba(255, 250, 238, 0.32), rgba(255, 250, 238, 0) 22%, rgba(255, 250, 238, 0) 78%, rgba(120, 104, 72, 0.08));
+  box-shadow: inset 0 0 0 1px rgba(184, 134, 11, 0.14);
 }
 
 .globe-canvas {
+  position: relative;
+  z-index: 1;
   display: block;
   width: 100%;
   height: 100%;
@@ -46,6 +62,7 @@
 
 .globe-legend {
   position: absolute;
+  z-index: 2;
   top: 8px;
   left: 10px;
   right: 10px;
@@ -82,6 +99,7 @@
 
 .globe-hint {
   position: absolute;
+  z-index: 2;
   left: 50%;
   bottom: 12px;
   transform: translateX(-50%);
@@ -289,6 +307,7 @@
 
 .globe-fallback {
   position: absolute;
+  z-index: 2;
   inset: 0;
   display: flex;
   flex-direction: column;
@@ -301,10 +320,12 @@
 
 .globe-fallback-title {
   margin: 0;
-  max-width: 30em;
+  max-width: 34em;
   font-size: 15px;
-  line-height: 1.8;
+  line-height: 1.85;
+  letter-spacing: 0.02em;
   color: var(--globe-ink);
+  text-wrap: pretty;
 }
 
 .globe-fallback-list {
@@ -337,6 +358,11 @@
     font-size: 11.5px;
     padding: 4px 10px;
     letter-spacing: 0.02em;
+  }
+
+  .globe-fallback-title {
+    font-size: 13.5px;
+    line-height: 1.8;
   }
 
   .globe-filters {

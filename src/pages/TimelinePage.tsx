@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { ArrowRight, Check, Star } from 'lucide-react';
 import Masthead from '../components/Masthead';
 import CivMotif from '../components/CivMotif';
+import Orrery from '../components/Orrery';
 import type { Lane, Lesson, TimelineData } from '../lib/data';
 import { formatYear } from '../lib/data';
 import { useReveal } from '../hooks/useReveal';
@@ -206,7 +207,7 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
       </div>
 
       {nextLesson && (
-        <button type="button" className="continue-card" onClick={() => onOpenLesson(nextLesson)}>
+        <button type="button" className="continue-card has-orrery" onClick={() => onOpenLesson(nextLesson)}>
           <span className="continue-num">{String(nextLesson.lesson).padStart(2, '0')}</span>
           <span className="continue-info">
             <span className="continue-kicker">
@@ -219,6 +220,7 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
           <span className="continue-arrow" aria-hidden="true">
             <ArrowRight size={18} />
           </span>
+          <Orrery className="continue-orrery" />
         </button>
       )}
 
