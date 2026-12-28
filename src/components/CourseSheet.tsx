@@ -147,7 +147,7 @@ function TermText({
           <button
             key={i}
             type="button"
-            className="term-link"
+            className={`term-link${(part.term as TermRef).img || typeof (part.term as TermRef).fig === 'number' ? ' has-pic' : ''}`}
             onClick={(e) => {
               e.stopPropagation();
               onOpen(part.term as TermRef);
@@ -169,6 +169,7 @@ function TermPopup({
   img,
   no,
   custom,
+  real,
   onClose,
 }: {
   term: TermRef;
@@ -176,6 +177,8 @@ function TermPopup({
   no: number;
   /** true = 术语专属插图（不是课文 Fig.） */
   custom?: boolean;
+  /** true = 实拍图 */
+  real?: boolean;
   onClose: () => void;
 }) {
   useEffect(() => {
@@ -187,7 +190,13 @@ function TermPopup({
   }, [onClose]);
   const raw = img ? (img.src ?? img.dataUrl ?? img.url) : undefined;
   if (!raw && !term.note) return null;
-  const kicker = custom ? '实时索引 · 术语图解' : raw ? `实时索引 · Fig. ${no}` : '实时索引 · 术语注释';
+  const kicker = real
+    ? '实时索引 · 实物图'
+    : custom
+      ? '实时索引 · 术语图解'
+      : raw
+        ? `实时索引 · Fig. ${no}`
+        : '实时索引 · 术语注释';
   return createPortal(
     <div
       className="term-pop-backdrop"
@@ -215,7 +224,7 @@ function TermPopup({
               <p className="term-pop-cap">
                 {img.caption && (
                   <>
-                    {!custom && <span className="fig-no">Fig. {no}</span>}
+                    {!custom && !real && <span className="fig-no">Fig. {no}</span>}
                     {img.caption}
                   </>
                 )}
@@ -270,7 +279,7 @@ export default function CourseSheet({
   const [miniOn, setMiniOn] = useState(false);
   const [stamped, setStamped] = useState(false);
   const [rate, setRate] = useState(1);
-  const [termPop, setTermPop] = useState<{ term: TermRef; img: ArticleImage | null; no: number; custom?: boolean } | null>(null);
+  const [termPop, setTermPop] = useState<{ term: TermRef; img: ArticleImage | null; no: number; custom?: boolean; real?: boolean } | null>(null);
   const sheetRef = useRef<HTMLElement | null>(null);
   const headRef = useRef<HTMLElement | null>(null);
   const progressRef = useRef<HTMLSpanElement | null>(null);
@@ -406,9 +415,10 @@ export default function CourseSheet({
     if (t.img) {
       setTermPop({
         term: t,
-        img: { src: t.img, caption: t.caption, credit: '原创示意图 · 世界历史长卷' },
+        img: { src: t.img, caption: t.caption, credit: t.credit ?? '原创示意图 · 世界历史长卷' },
         no: 0,
-        custom: true,
+        custom: !t.real,
+        real: !!t.real,
       });
       return;
     }
@@ -692,7 +702,7 @@ export default function CourseSheet({
                   <div className="full-kicker">THE FULL STORY · {course.title}</div>
                   {artTerms.length > 0 && (
                     <div className="term-hint">
-                      <span className="term-hint-sample">蓝色下划线</span>是实时索引，点开可看注释与配图
+                      <span className="term-hint-sample">蓝色术语</span>是实时索引：<span className="term-hint-sample">虚线</span>带配图，实线只有注释
                     </div>
                   )}
                   {full.blocks.map((b, i) => (
@@ -816,6 +826,7 @@ export default function CourseSheet({
           img={termPop.img}
           no={termPop.no}
           custom={termPop.custom}
+          real={termPop.real}
           onClose={() => setTermPop(null)}
         />
       )}

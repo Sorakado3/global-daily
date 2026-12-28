@@ -175,6 +175,10 @@ export interface TermRef {
   img?: string;
   /** 术语专属图的图注 */
   caption?: string;
+  /** true = 实物/实景照片（real photo）；缺省 = 原创示意图 */
+  real?: boolean;
+  /** 实拍图来源说明（仅 real 图使用） */
+  credit?: string;
 }
 
 export interface FullArticle {
