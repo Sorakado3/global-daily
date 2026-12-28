@@ -487,7 +487,7 @@ function GraphView({
                 className="btn btn-seal btn-block"
                 onClick={() => onOpenLesson(lessonNoOf(active.lesson))}
               >
-                打开第 {lessonNoOf(active.lesson)} 课 →
+                打开对应课程 →
               </button>
             </div>
           )}
@@ -824,7 +824,7 @@ function TodayView({
               <p className="today-news">{active.news}</p>
               {lessonNoOf(active.lesson) > 0 && (
                 <div className="today-link">
-                  <span className="eyebrow">古今对照 · 第 {lessonNoOf(active.lesson)} 课</span>
+                  <span className="eyebrow">古今对照 · 对应课程</span>
                   <p>{active.linkText || '打开对应的历史课程，看看这一幕从何而来。'}</p>
                   <button
                     type="button"

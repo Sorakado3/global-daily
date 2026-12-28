@@ -1145,7 +1145,6 @@ export default function GlobeView({ atlas, timeline, onOpenLesson }: GlobeViewPr
                       }}
                     >
                       {c.name}
-                      {no !== null ? ' · 第 ' + no + ' 课' : ''}
                     </button>
                   );
                 })}
@@ -1237,7 +1236,7 @@ export default function GlobeView({ atlas, timeline, onOpenLesson }: GlobeViewPr
           )}
           {selectedLesson !== null && (
             <button type="button" className="globe-btn" onClick={() => onOpenLesson(selectedLesson)}>
-              打开第 {selectedLesson} 课 →
+              打开对应课程 →
             </button>
           )}
         </div>

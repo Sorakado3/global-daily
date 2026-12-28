@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { ArrowRight, Check, Star } from 'lucide-react';
+import { ArrowRight, Check, Search, Star, X } from 'lucide-react';
 import Masthead from '../components/Masthead';
 import CivMotif from '../components/CivMotif';
 import Orrery from '../components/Orrery';
@@ -17,19 +17,43 @@ function yearShort(year: number): string {
   return String(1 - year);
 }
 
+function highlight(text: string, query: string) {
+  const q = query.trim();
+  if (!q) return text;
+  const terms = q
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  if (!terms.length) return text;
+  const re = new RegExp(`(${terms.join('|')})`, 'gi');
+  return text.split(re).map((part, i) =>
+    i % 2 === 1 ? (
+      <mark className="search-hl" key={i}>
+        {part}
+      </mark>
+    ) : (
+      part
+    ),
+  );
+}
+
 function LessonCard({
   lesson,
+  lessonNo,
   lane,
   learned,
   fav,
   index,
+  query = '',
   onOpen,
 }: {
   lesson: Lesson;
+  lessonNo: number;
   lane: Lane;
   learned: boolean;
   fav: boolean;
   index: number;
+  query?: string;
   onOpen: () => void;
 }) {
   const { ref, cls, style } = useReveal((index % 8) * 45);
@@ -53,7 +77,7 @@ function LessonCard({
       }}
       role="button"
       tabIndex={0}
-      aria-label={`第${lesson.lesson}课 ${lesson.title}`}
+      aria-label={`第${lessonNo}课 ${lesson.title}`}
       onClick={onOpen}
       onKeyDown={(e) => {
         if (e.key === 'Enter' || e.key === ' ') {
@@ -66,7 +90,7 @@ function LessonCard({
         <div className={`tl-year${ys.length >= 5 ? ' long' : ''}`} title={formatYear(lesson.year)}>
           {ys}
         </div>
-        <div className="tl-lesson-no">第 {lesson.lesson} 课</div>
+        <div className="tl-lesson-no">第 {lessonNo} 课</div>
       </div>
       <div className="tl-axis" aria-hidden="true">
         <span className="tl-axis-line" />
@@ -94,7 +118,7 @@ function LessonCard({
             </span>
           </span>
         </div>
-        <h3 className="tl-card-title">{lesson.title}</h3>
+        <h3 className="tl-card-title">{highlight(lesson.title, query)}</h3>
         <p className="tl-card-text">{lesson.summary}</p>
         <div className="tl-card-foot">
           <div className="tag-list">
@@ -127,10 +151,17 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
   const [dynasty, setDynasty] = useState<string | null>(null);
   const [onlyLearned, setOnlyLearned] = useState(false);
   const [onlyFav, setOnlyFav] = useState(false);
+  const [query, setQuery] = useState('');
 
   const sorted = useMemo(
     () => [...lessons].sort((a, b) => a.year - b.year || a.lesson - b.lesson),
     [lessons],
+  );
+
+  // 展示编号由 year 实时计算，不再依赖 lesson 序号：插入新课不会让旧课跳号
+  const noMap = useMemo(
+    () => new Map(sorted.map((l, i) => [l.id, sorted.length - i])),
+    [sorted],
   );
 
   const laneMap = useMemo(() => new Map(lanes.map((l) => [l.id, l])), [lanes]);
@@ -158,6 +189,39 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
     [sorted, laneFilter, eraFilter, dynasty, onlyLearned, onlyFav, learned, favs],
   );
 
+  const termList = useMemo(
+    () => query.trim().toLowerCase().split(/\s+/).filter(Boolean),
+    [query],
+  );
+
+  const matched = useMemo(() => {
+    if (!termList.length) return filtered;
+    return filtered.filter((l) => {
+      const lane = laneMap.get(l.lane)?.label ?? '';
+      const period = periodMap.get(l.period)?.label ?? '';
+      const no = noMap.get(l.id) ?? l.lesson;
+      const hay = [
+        l.title,
+        l.summary,
+        l.intro,
+        l.advanced,
+        l.dimensions.join(' '),
+        l.dynasties.join(' '),
+        formatYear(l.year),
+        yearShort(l.year),
+        String(l.year),
+        lane,
+        period,
+        `第${no}课`,
+        `第 ${no} 课`,
+      ]
+        .join(' ')
+        .toLowerCase();
+      return termList.every((t) => hay.includes(t));
+    });
+  }, [filtered, termList, laneMap, periodMap, noMap]);
+
+  const searching = termList.length > 0;
   const learnedCount = sorted.filter((l) => learned.has(l.id)).length;
   const pct = sorted.length ? Math.round((learnedCount / sorted.length) * 100) : 0;
   const nextLesson = sorted.find((l) => !learned.has(l.id)) ?? sorted[0];
@@ -179,6 +243,47 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
           </>
         }
       />
+
+      <div className="course-search-wrap">
+        <div className="course-search">
+          <Search size={16} aria-hidden="true" />
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === 'Escape') setQuery('');
+            }}
+            placeholder="搜索课程：课名、关键词、年代…"
+            aria-label="搜索课程"
+            enterKeyHint="search"
+            autoComplete="off"
+            spellCheck={false}
+          />
+          {query && (
+            <button
+              type="button"
+              className="course-search-clear"
+              aria-label="清空搜索"
+              onClick={() => setQuery('')}
+            >
+              <X size={14} />
+            </button>
+          )}
+        </div>
+        {searching && (
+          <div className="search-meta" role="status">
+            {matched.length > 0 ? (
+              <>
+                找到 <b>{matched.length}</b> 门课
+                {hasFilter ? '（在当前筛选内）' : ''}
+              </>
+            ) : (
+              <>没有找到相关课程 · 试试「秦」「罗马」「工业革命」「1776」</>
+            )}
+          </div>
+        )}
+      </div>
 
       <div className="progress-wrap">
         <div className="progress-meta">
@@ -208,7 +313,9 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
 
       {nextLesson && (
         <button type="button" className="continue-card has-orrery" onClick={() => onOpenLesson(nextLesson)}>
-          <span className="continue-num">{String(nextLesson.lesson).padStart(2, '0')}</span>
+          <span className="continue-num">
+            {String(noMap.get(nextLesson.id) ?? nextLesson.lesson).padStart(2, '0')}
+          </span>
           <span className="continue-info">
             <span className="continue-kicker">
               继续学习 · {nextLane?.label ?? '世界'}
@@ -350,39 +457,63 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
             <p>换一个条件，或者清除筛选看看整条长卷。</p>
           </div>
         )}
-        {filtered.map((l, i) => {
-          const prevPeriod = i > 0 ? filtered[i - 1].period : null;
-          const showChapter = l.period !== prevPeriod;
-          const chapterIdx = periods.findIndex((p) => p.id === l.period);
-          const period = periodMap.get(l.period);
-          return (
-            <div key={l.id}>
-              {showChapter && period && (
-                <div className="chapter reveal is-in">
-                  <span className="chapter-num">{CN_NUM[chapterIdx] ?? chapterIdx + 1}</span>
-                  <span className="chapter-main">
-                    <span className="chapter-label">{period.label}</span>
-                    <span className="chapter-range">{period.range}</span>
-                  </span>
-                  <span className="chapter-rule" />
-                </div>
-              )}
-              <LessonCard
-                lesson={l}
-                lane={laneMap.get(l.lane) ?? { id: l.lane, label: '世界', color: '#2f5876' }}
-                learned={learned.has(l.id)}
-                fav={favs.has(l.id)}
-                index={i}
-                onOpen={() => onOpenLesson(l)}
-              />
-            </div>
-          );
-        })}
+
+        {filtered.length > 0 && searching && matched.length === 0 && (
+          <div className="empty-note">
+            <p>没有找到相关课程。</p>
+            <p>换一个关键词，或者清空搜索再看看整条长卷。</p>
+          </div>
+        )}
+
+        {filtered.length > 0 &&
+          searching &&
+          matched.map((l, i) => (
+            <LessonCard
+              key={l.id}
+              lesson={l}
+              lessonNo={noMap.get(l.id) ?? l.lesson}
+              lane={laneMap.get(l.lane) ?? { id: l.lane, label: '世界', color: '#2f5876' }}
+              learned={learned.has(l.id)}
+              fav={favs.has(l.id)}
+              index={i}
+              query={query}
+              onOpen={() => onOpenLesson(l)}
+            />
+          ))}
+
+        {!searching &&
+          filtered.map((l, i) => {
+            const prevPeriod = i > 0 ? filtered[i - 1].period : null;
+            const showChapter = l.period !== prevPeriod;
+            const chapterIdx = periods.findIndex((p) => p.id === l.period);
+            const period = periodMap.get(l.period);
+            return (
+              <div key={l.id}>
+                {showChapter && period && (
+                  <div className="chapter reveal is-in">
+                    <span className="chapter-num">{CN_NUM[chapterIdx] ?? chapterIdx + 1}</span>
+                    <span className="chapter-main">
+                      <span className="chapter-label">{period.label}</span>
+                      <span className="chapter-range">{period.range}</span>
+                    </span>
+                    <span className="chapter-rule" />
+                  </div>
+                )}
+                <LessonCard
+                  lesson={l}
+                  lessonNo={noMap.get(l.id) ?? l.lesson}
+                  lane={laneMap.get(l.lane) ?? { id: l.lane, label: '世界', color: '#2f5876' }}
+                  learned={learned.has(l.id)}
+                  fav={favs.has(l.id)}
+                  index={i}
+                  onOpen={() => onOpenLesson(l)}
+                />
+              </div>
+            );
+          })}
       </div>
 
-      <p className="footnote">
-        42 课，四十二个人类文明的关键时刻。 · 数据本地缓存，可离线阅读
-      </p>
+      <p className="footnote">共 {sorted.length} 课 · 数据本地缓存，可离线阅读</p>
     </div>
   );
 }

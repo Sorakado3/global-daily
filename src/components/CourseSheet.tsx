@@ -104,6 +104,8 @@ function SummaryText({ text }: { text: string }) {
 
 interface Props {
   course: Lesson;
+  /** 展示编号「第 N 课」：由时间线按年份实时计算；文件与记录仍用稳定的 course.lesson */
+  lessonNo?: number;
   lane: Lane;
   learned: boolean;
   fav: boolean;
@@ -121,6 +123,7 @@ interface Props {
 
 export default function CourseSheet({
   course,
+  lessonNo,
   lane,
   learned,
   fav,
@@ -136,6 +139,7 @@ export default function CourseSheet({
 }: Props) {
   const [full, setFull] = useState<FullState>(null);
   const [fullOpen, setFullOpen] = useState(false);
+  const shownNo = lessonNo ?? course.lesson;
 
   useEffect(() => {
     setFull(null);
@@ -247,7 +251,7 @@ export default function CourseSheet({
           <header className="sheet-head">
             <CivMotif fx={fx.key} className="sheet-motif" />
             <div className="sheet-meta">
-              <span className="lesson-num">第 {course.lesson} 课</span>
+              <span className="lesson-num">第 {shownNo} 课</span>
               <span className="lesson-year">{formatYear(course.year)}</span>
               <span className="lane-pill">{lane.label.replace(/\s/g, '')}</span>
               <span className="sheet-fx-tag">{fx.label}</span>

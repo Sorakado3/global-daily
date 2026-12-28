@@ -10,6 +10,7 @@ import {
 import Masthead from '../components/Masthead';
 import CivMotif from '../components/CivMotif';
 import type { Lesson, TimelineData } from '../lib/data';
+import { displayNoOf } from '../lib/data';
 import { loadWrong, saveWrong, type WrongItem } from '../lib/store';
 import { fxMeta, lessonFx } from '../lib/civFx';
 
@@ -46,11 +47,12 @@ function buildQuiz(lessons: Lesson[], learned: Set<string>, mode: Mode): QuizQ[]
   const source = mode === 'learned' ? lessons.filter((l) => learned.has(l.id)) : lessons;
   const picked = shuffle(source).slice(0, 5);
   return picked.map((lesson, i) => {
+    const displayNo = displayNoOf(lesson, lessons);
     const base = {
       id: `${lesson.id}:${i % 2}`,
-      explain: `第 ${lesson.lesson} 课：${lesson.summary}`,
+      explain: `第 ${displayNo} 课：${lesson.summary}`,
       lessonId: lesson.id,
-      lessonNo: lesson.lesson,
+      lessonNo: displayNo,
       lessonTitle: lesson.title,
     };
     if (i % 2 === 0) {
@@ -93,6 +95,10 @@ interface Props {
  */
 export default function QuizPage({ timeline, learned, onGoTimeline, onOpenLesson }: Props) {
   const lessons = timeline.lessons;
+  const displayNoById = (id: string, fallback: number) => {
+    const l = lessons.find((x) => x.id === id);
+    return l ? displayNoOf(l, lessons) : fallback;
+  };
   const learnedCount = lessons.filter((l) => learned.has(l.id)).length;
   const canLearned = learnedCount >= 5;
   const [view, setView] = useState<View>('quiz');
@@ -472,7 +478,7 @@ export default function QuizPage({ timeline, learned, onGoTimeline, onOpenLesson
                         className="source-link"
                         onClick={() => onOpenLesson(w.lessonId)}
                       >
-                        第 {w.lessonNo} 课 · {w.lessonTitle}
+                        第 {displayNoById(w.lessonId, w.lessonNo)} 课 · {w.lessonTitle}
                         <ChevronRight size={13} />
                       </button>
                       <button

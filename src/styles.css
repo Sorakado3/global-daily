@@ -2472,3 +2472,84 @@ html[data-fx="off"] .masthead-mist path { opacity: 1; animation: none; }
 .source-list { margin: 0; padding-left: 18px; display: grid; gap: 5px; font-size: 12px; line-height: 1.7; color: var(--ink-2); }
 .source-list a { color: var(--ink-2); text-decoration: underline; text-decoration-color: rgba(28, 26, 23, 0.28); text-underline-offset: 3px; }
 .source-list a:hover { color: var(--seal); }
+
+/* ---------- 编年卷：检索课程 ---------- */
+.course-search-wrap {
+  position: sticky;
+  top: 0;
+  z-index: 12;
+  margin: 12px -4px 2px;
+  padding: 8px 4px 6px;
+  background: var(--paper);
+  border-bottom: 1px solid rgba(28, 26, 23, 0.06);
+}
+.course-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fffdf7;
+  border: 1px solid rgba(28, 26, 23, 0.14);
+  border-radius: 999px;
+  padding: 0 6px 0 14px;
+  box-shadow: 0 2px 10px rgba(60, 42, 18, 0.06);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.course-search:focus-within {
+  border-color: var(--seal);
+  box-shadow: 0 0 0 3px rgba(181, 50, 43, 0.12), 0 2px 10px rgba(60, 42, 18, 0.06);
+}
+.course-search > svg {
+  color: var(--muted);
+  flex: none;
+}
+.course-search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font: inherit;
+  font-size: 14px;
+  color: var(--ink);
+  padding: 11px 0;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.course-search input::-webkit-search-cancel-button,
+.course-search input::-webkit-search-decoration {
+  display: none;
+}
+.course-search input::placeholder {
+  color: var(--muted);
+}
+.course-search-clear {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(28, 26, 23, 0.08);
+  color: var(--ink-2);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.course-search-clear:hover {
+  background: rgba(181, 50, 43, 0.14);
+  color: var(--seal);
+}
+.search-meta {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 7px 4px 0;
+  letter-spacing: 0.02em;
+}
+.search-meta b {
+  color: var(--seal);
+  font-weight: 700;
+}
+.search-hl {
+  background: linear-gradient(180deg, transparent 58%, rgba(181, 50, 43, 0.22) 58%);
+  color: inherit;
+  padding: 0;
+}

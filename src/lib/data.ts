@@ -33,6 +33,18 @@ export interface TimelineData {
   lessons: Lesson[];
 }
 
+/**
+ * 课程在时间线上的展示编号「第 N 课」。
+ * 由 year 实时计算（越新的课编号越大，与编年卷从上到下的顺序相反），
+ * 与稳定的内部课号 lesson / id 解耦：往后往任意年代插课，只需分配新的内部课号，
+ * 展示编号会自动顺延，收藏、已学、错题记录和文件引用都不受影响。
+ */
+export function displayNoOf(target: Pick<Lesson, 'id' | 'lesson' | 'year'>, lessons: Lesson[]): number {
+  const sorted = [...lessons].sort((a, b) => a.year - b.year || a.lesson - b.lesson);
+  const idx = sorted.findIndex((l) => l.id === target.id);
+  return idx < 0 ? target.lesson : sorted.length - idx;
+}
+
 export interface CivNode {
   id: string;
   name: string;

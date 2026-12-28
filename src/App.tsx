@@ -10,7 +10,7 @@ import NewsPage from './pages/NewsPage';
 import AtlasPage from './pages/AtlasPage';
 import QuizPage from './pages/QuizPage';
 import type { AtlasData, IssueData, Lane, Lesson, NewsIndexItem, TimelineData } from './lib/data';
-import { loadAtlas, loadIssue, loadNewsIndex, loadTimeline } from './lib/data';
+import { displayNoOf, loadAtlas, loadIssue, loadNewsIndex, loadTimeline } from './lib/data';
 import { getLevel, loadSet, saveSet, setLevel as persistLevel, type Level } from './lib/store';
 
 interface BootData {
@@ -308,6 +308,7 @@ export default function App() {
         {openCourse && (
           <CourseSheet
             course={openCourse}
+            lessonNo={displayNoOf(openCourse, sortedLessons)}
             lane={openLane}
             learned={learned.has(openCourse.id)}
             fav={favs.has(openCourse.id)}
