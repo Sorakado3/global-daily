@@ -1,0 +1,386 @@
+import { useMemo, useState } from 'react';
+import { ArrowRight, Check, Star } from 'lucide-react';
+import Masthead from '../components/Masthead';
+import CivMotif from '../components/CivMotif';
+import type { Lane, Lesson, TimelineData } from '../lib/data';
+import { formatYear } from '../lib/data';
+import { useReveal } from '../hooks/useReveal';
+import { hexToRgba } from '../lib/color';
+import { fxMeta, lessonFx } from '../lib/civFx';
+
+const CN_NUM = ['壹', '贰', '叁', '肆', '伍', '陆', '柒', '捌', '玖', '拾'];
+
+function yearShort(year: number): string {
+  if (year > 0) return `前${year}`;
+  if (year === 0) return '公元1';
+  return String(1 - year);
+}
+
+function LessonCard({
+  lesson,
+  lane,
+  learned,
+  fav,
+  index,
+  onOpen,
+}: {
+  lesson: Lesson;
+  lane: Lane;
+  learned: boolean;
+  fav: boolean;
+  index: number;
+  onOpen: () => void;
+}) {
+  const { ref, cls, style } = useReveal((index % 8) * 45);
+  const ys = yearShort(lesson.year);
+  const color = lane?.color ?? '#2f5876';
+  const fx = fxMeta(lessonFx(lesson));
+  const fxName = fx.label.includes('·') ? fx.label.slice(fx.label.indexOf('·') + 1).trim() : fx.label;
+
+  return (
+    <div
+      ref={ref}
+      className={`tl-row reveal ${cls}${learned ? ' is-learned' : ''}${fav ? ' is-fav' : ''}`}
+      data-fx={fx.key}
+      style={{
+        ...style,
+        ['--lane' as string]: color,
+        ['--lane-soft' as string]: hexToRgba(color, 0.12),
+        ['--fx' as string]: fx.accent,
+        ['--fx-soft' as string]: fx.soft,
+        ['--fx-deep' as string]: fx.deep,
+      }}
+      role="button"
+      tabIndex={0}
+      aria-label={`第${lesson.lesson}课 ${lesson.title}`}
+      onClick={onOpen}
+      onKeyDown={(e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          onOpen();
+        }
+      }}
+    >
+      <div className="tl-date">
+        <div className={`tl-year${ys.length >= 5 ? ' long' : ''}`} title={formatYear(lesson.year)}>
+          {ys}
+        </div>
+        <div className="tl-lesson-no">第 {lesson.lesson} 课</div>
+      </div>
+      <div className="tl-axis" aria-hidden="true">
+        <span className="tl-axis-line" />
+        <span className={`tl-dot${learned ? ' is-learned' : ''}`} />
+      </div>
+      <article className="tl-card">
+        <CivMotif fx={fx.key} className="tl-motif" />
+        <div className="tl-card-top">
+          <span className="lane-tag">
+            <i />
+            {lane?.label ?? '世界'}
+          </span>
+          <span className="tl-card-top-right">
+            <span className="tl-fx-name">{fxName}</span>
+            <span className={`card-state${learned ? ' is-learned' : ''}`}>
+              {fav && <Star size={12} fill="currentColor" className="star" />}
+              {learned ? (
+                <>
+                  <Check size={12} strokeWidth={3} />
+                  已掌握
+                </>
+              ) : (
+                '未学'
+              )}
+            </span>
+          </span>
+        </div>
+        <h3 className="tl-card-title">{lesson.title}</h3>
+        <p className="tl-card-text">{lesson.summary}</p>
+        <div className="tl-card-foot">
+          <div className="tag-list">
+            {lesson.dimensions.slice(0, 3).map((d) => (
+              <span className="tag" key={d}>
+                {d}
+              </span>
+            ))}
+          </div>
+          <span className="more-link">
+            详情 <ArrowRight size={13} />
+          </span>
+        </div>
+      </article>
+    </div>
+  );
+}
+
+interface Props {
+  timeline: TimelineData;
+  learned: Set<string>;
+  favs: Set<string>;
+  onOpenLesson: (lesson: Lesson) => void;
+}
+
+export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: Props) {
+  const { periods, lanes, lessons } = timeline;
+  const [laneFilter, setLaneFilter] = useState<string>('all');
+  const [eraFilter, setEraFilter] = useState<string>('all');
+  const [dynasty, setDynasty] = useState<string | null>(null);
+  const [onlyLearned, setOnlyLearned] = useState(false);
+  const [onlyFav, setOnlyFav] = useState(false);
+
+  const sorted = useMemo(
+    () => [...lessons].sort((a, b) => a.year - b.year || a.lesson - b.lesson),
+    [lessons],
+  );
+
+  const laneMap = useMemo(() => new Map(lanes.map((l) => [l.id, l])), [lanes]);
+  const periodMap = useMemo(() => new Map(periods.map((p) => [p.id, p])), [periods]);
+
+  const dynastyOptions = useMemo(() => {
+    if (eraFilter === 'all') return [];
+    const set = new Set<string>();
+    sorted.forEach((l) => {
+      if (l.period === eraFilter) l.dynasties.forEach((d) => set.add(d));
+    });
+    return [...set];
+  }, [eraFilter, sorted]);
+
+  const filtered = useMemo(
+    () =>
+      sorted.filter((l) => {
+        if (laneFilter !== 'all' && l.lane !== laneFilter) return false;
+        if (eraFilter !== 'all' && l.period !== eraFilter) return false;
+        if (dynasty && !l.dynasties.includes(dynasty)) return false;
+        if (onlyLearned && !learned.has(l.id)) return false;
+        if (onlyFav && !favs.has(l.id)) return false;
+        return true;
+      }),
+    [sorted, laneFilter, eraFilter, dynasty, onlyLearned, onlyFav, learned, favs],
+  );
+
+  const learnedCount = sorted.filter((l) => learned.has(l.id)).length;
+  const pct = sorted.length ? Math.round((learnedCount / sorted.length) * 100) : 0;
+  const nextLesson = sorted.find((l) => !learned.has(l.id)) ?? sorted[0];
+  const nextLane = nextLesson ? laneMap.get(nextLesson.lane) : undefined;
+  const hasFilter = laneFilter !== 'all' || eraFilter !== 'all' || !!dynasty || onlyLearned || onlyFav;
+
+  return (
+    <div className="page-enter">
+      <Masthead
+        kicker="CHRONICLE · 编年卷"
+        title={
+          <>
+            世界历史<em>长卷</em>
+          </>
+        }
+        sub={
+          <>
+            前 3000 年 — 今天 · 共 {sorted.length} 课 · {CN_NUM.slice(0, periods.length).join('')} 卷时代
+          </>
+        }
+      />
+
+      <div className="progress-wrap">
+        <div className="progress-meta">
+          <span className="eyebrow">学习进度</span>
+          <span>
+            已探索 <b>{pct}%</b>
+          </span>
+        </div>
+        <div className="progress-track" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100}>
+          <div className="progress-fill" style={{ width: `${pct}%` }} />
+        </div>
+        <div className="stat-pills">
+          <div className="stat-pill">
+            <b>{learnedCount}</b>
+            <span>/ {sorted.length} 课已学</span>
+          </div>
+          <div className="stat-pill">
+            <b>{favs.size}</b>
+            <span>课已收藏</span>
+          </div>
+          <div className="stat-pill">
+            <b>{periods.length}</b>
+            <span>卷时代</span>
+          </div>
+        </div>
+      </div>
+
+      {nextLesson && (
+        <button type="button" className="continue-card" onClick={() => onOpenLesson(nextLesson)}>
+          <span className="continue-num">{String(nextLesson.lesson).padStart(2, '0')}</span>
+          <span className="continue-info">
+            <span className="continue-kicker">
+              继续学习 · {nextLane?.label ?? '世界'}
+              {learnedCount === sorted.length ? ' · 全部完成' : ''}
+            </span>
+            <span className="continue-title">{nextLesson.title}</span>
+            <span className="continue-sub">{nextLesson.summary}</span>
+          </span>
+          <span className="continue-arrow" aria-hidden="true">
+            <ArrowRight size={18} />
+          </span>
+        </button>
+      )}
+
+      <div className="tl-toolbar">
+        <div className="filter-block">
+          <div className="filter-row">
+            <span className="filter-label">地域</span>
+            <div className="filter-track">
+              <button
+                type="button"
+                className={`chip${laneFilter === 'all' ? ' is-active' : ''}`}
+                onClick={() => setLaneFilter('all')}
+              >
+                全部
+              </button>
+              {lanes.map((l) => (
+                <button
+                  key={l.id}
+                  type="button"
+                  className={`chip${laneFilter === l.id ? ' is-active' : ''}`}
+                  onClick={() => setLaneFilter(l.id)}
+                >
+                  {l.label.replace(/\s/g, '')}
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+        <div className="filter-block">
+          <div className="filter-row">
+            <span className="filter-label">断代</span>
+            <div className="filter-track">
+              <button
+                type="button"
+                className={`chip${eraFilter === 'all' ? ' is-active' : ''}`}
+                onClick={() => {
+                  setEraFilter('all');
+                  setDynasty(null);
+                }}
+              >
+                全部
+              </button>
+              {periods.map((p) => (
+                <button
+                  key={p.id}
+                  type="button"
+                  className={`chip${eraFilter === p.id ? ' is-seal' : ''}`}
+                  onClick={() => {
+                    setEraFilter(p.id);
+                    setDynasty(null);
+                  }}
+                >
+                  {p.label}
+                  <small>{p.range}</small>
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {dynastyOptions.length > 0 && (
+          <div className="filter-block">
+            <div className="filter-row">
+              <span className="filter-label">细分</span>
+              <div className="filter-track">
+                <button
+                  type="button"
+                  className={`chip${dynasty === null ? ' is-gold' : ''}`}
+                  onClick={() => setDynasty(null)}
+                >
+                  不限
+                </button>
+                {dynastyOptions.map((d) => (
+                  <button
+                    key={d}
+                    type="button"
+                    className={`chip${dynasty === d ? ' is-gold' : ''}`}
+                    onClick={() => setDynasty(d)}
+                  >
+                    {d}
+                  </button>
+                ))}
+              </div>
+            </div>
+          </div>
+        )}
+
+        <div className="filter-block filter-row toggles">
+          <button
+            type="button"
+            className={`chip${onlyLearned ? ' is-seal' : ''}`}
+            aria-pressed={onlyLearned}
+            onClick={() => setOnlyLearned((v) => !v)}
+          >
+            只看已学
+          </button>
+          <button
+            type="button"
+            className={`chip${onlyFav ? ' is-gold' : ''}`}
+            aria-pressed={onlyFav}
+            onClick={() => setOnlyFav((v) => !v)}
+          >
+            ★ 只看收藏
+          </button>
+          {hasFilter && (
+            <button
+              type="button"
+              className="chip chip-clear"
+              onClick={() => {
+                setLaneFilter('all');
+                setEraFilter('all');
+                setDynasty(null);
+                setOnlyLearned(false);
+                setOnlyFav(false);
+              }}
+            >
+              清除筛选
+            </button>
+          )}
+        </div>
+      </div>
+
+      <div className="tl-list">
+        {filtered.length === 0 && (
+          <div className="empty-note">
+            <p>这个筛选下还没有课程。</p>
+            <p>换一个条件，或者清除筛选看看整条长卷。</p>
+          </div>
+        )}
+        {filtered.map((l, i) => {
+          const prevPeriod = i > 0 ? filtered[i - 1].period : null;
+          const showChapter = l.period !== prevPeriod;
+          const chapterIdx = periods.findIndex((p) => p.id === l.period);
+          const period = periodMap.get(l.period);
+          return (
+            <div key={l.id}>
+              {showChapter && period && (
+                <div className="chapter reveal is-in">
+                  <span className="chapter-num">{CN_NUM[chapterIdx] ?? chapterIdx + 1}</span>
+                  <span className="chapter-main">
+                    <span className="chapter-label">{period.label}</span>
+                    <span className="chapter-range">{period.range}</span>
+                  </span>
+                  <span className="chapter-rule" />
+                </div>
+              )}
+              <LessonCard
+                lesson={l}
+                lane={laneMap.get(l.lane) ?? { id: l.lane, label: '世界', color: '#2f5876' }}
+                learned={learned.has(l.id)}
+                fav={favs.has(l.id)}
+                index={i}
+                onOpen={() => onOpenLesson(l)}
+              />
+            </div>
+          );
+        })}
+      </div>
+
+      <p className="footnote">
+        42 课，四十二个人类文明的关键时刻。 · 数据本地缓存，可离线阅读
+      </p>
+    </div>
+  );
+}
