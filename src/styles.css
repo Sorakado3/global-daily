@@ -3155,14 +3155,230 @@ html[data-fx="off"] .tl-card.is-live > .tl-motif { animation: none !important; }
 /* 链接：短促小波 */
 .fx-press--link,
 .fx-press--link::after { animation-duration: 380ms; }
-/* 阅读刻度：透明水波，只留两道扩散的波环，不盖住正文 */
-.fx-press--read { background: none; animation-duration: 900ms; }
-.fx-press--read::after {
-  background:
-    radial-gradient(circle, transparent 0 42%, var(--fx-press-accent, rgba(59, 56, 50, 0.2)) 46% 51%, transparent 55%),
-    radial-gradient(circle, transparent 0 66%, var(--fx-press-accent, rgba(59, 56, 50, 0.15)) 70% 75%, transparent 80%);
-  animation-duration: 900ms;
+/* 底部导航 / 朱印：只留涟漪环（必须复位 scale，否则被基础态压成 0.06 看不见） */
+.fx-press--dock,
+.fx-press--seal { background: none; animation: none; opacity: 1; transform: scale(1); }
+.fx-press--dock::after {
+  background: radial-gradient(circle, transparent 0 60%, var(--fx-press-accent, rgba(59, 56, 50, 0.32)) 64% 72%, transparent 78%);
+  animation-duration: 480ms;
 }
+.fx-press--seal::after {
+  background:
+    radial-gradient(circle, transparent 0 38%, var(--fx-press-accent, rgba(168, 52, 40, 0.36)) 42% 49%, transparent 54%),
+    radial-gradient(circle, transparent 0 64%, var(--fx-press-accent, rgba(168, 52, 40, 0.3)) 68% 75%, transparent 81%);
+  animation-duration: 460ms;
+}
+
+/* ---------- 兜底：关闭动效 / 系统减少动效 ---------- */
+html[data-fx="off"] .civ-in,
+html[data-fx="off"] .mh-char,
+html[data-fx="off"] .stagger-in,
+html[data-fx="off"] .continue-card,
+html[data-fx="off"] .masthead-rule,
+html[data-fx="off"] .masthead-kicker::before,
+html[data-fx="off"] .masthead-main .seal-badge,
+html[data-fx="off"] .sheet-band,
+html[data-fx="off"] .article-figure.reveal {
+  animation: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+  clip-path: none !important;
+  filter: none !important;
+}
+html[data-fx="off"] .civ-motif--draw path {
+  stroke-dasharray: none !important;
+  animation: none !important;
+}
+html[data-fx="off"] .dock-pill { transition: none !important; }
+html[data-fx="off"] .reveal {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
+html[data-fx="off"] .search-hl { animation: none !important; background-size: 100% 100% !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  .civ-in,
+  .mh-char,
+  .stagger-in,
+  .continue-card,
+  .masthead-rule,
+  .masthead-kicker::before,
+  .masthead-main .seal-badge,
+  .sheet-band,
+  .article-figure.reveal,
+  .search-hl {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+    filter: none !important;
+  }
+  .civ-motif--draw path { stroke-dasharray: none !important; animation: none !important; }
+  .dock-pill { transition: none !important; }
+  .page-enter { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+
+/* ======================================================================
+   v7：首屏展卷 + 文明图腾升为底纹
+   ====================================================================== */
+
+/* ---------- 首屏展卷：两片纸面向两侧卷开，卷轴在中间 ---------- */
+.unroll {
+  position: fixed;
+  inset: 0;
+  z-index: 890;
+  overflow: hidden;
+  pointer-events: none;
+}
+.unroll-half {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50.6%;
+}
+.unroll-half--l {
+  left: 0;
+  background: linear-gradient(90deg, #f4efe3 0%, #f4efe3 76%, #ebe1cc 93%, #dccfb3 100%);
+  animation: unrollLeft 900ms var(--ease-inout, cubic-bezier(0.65, 0, 0.35, 1)) forwards;
+}
+.unroll-half--r {
+  right: 0;
+  background: linear-gradient(270deg, #f4efe3 0%, #f4efe3 76%, #ebe1cc 93%, #dccfb3 100%);
+  animation: unrollRight 900ms var(--ease-inout, cubic-bezier(0.65, 0, 0.35, 1)) forwards;
+}
+.unroll-half::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 12px;
+  background: linear-gradient(90deg, #14120f 0%, #6b5a3c 38%, #2a2620 72%, #0c0b09 100%);
+  box-shadow: 0 0 24px rgba(0, 0, 0, 0.42);
+}
+.unroll-half--l::after { right: 0; }
+.unroll-half--r::after { left: 0; transform: scaleX(-1); }
+@keyframes unrollLeft { from { transform: translateX(0); } to { transform: translateX(-102%); } }
+@keyframes unrollRight { from { transform: translateX(0); } to { transform: translateX(102%); } }
+
+/* ---------- 文明图腾：从角标水印升为卡片底纹 ---------- */
+.tl-card { isolation: isolate; }
+.tl-card > *:not(.tl-motif) { position: relative; z-index: 1; }
+.tl-row[data-fx] .tl-card > .tl-motif {
+  right: -12px;
+  bottom: -18px;
+  width: clamp(170px, 58%, 236px);
+  height: clamp(170px, 58%, 236px);
+  opacity: 0.1;
+  z-index: 0;
+  transition: opacity 0.4s ease;
+}
+.tl-row[data-fx] .tl-card:hover > .tl-motif { opacity: 0.17; transform: none; }
+.tl-card.is-live > .tl-motif {
+  animation: motifDrift var(--motif-dur, 26s) ease-in-out infinite alternate;
+  will-change: transform;
+}
+@keyframes motifDrift {
+  from { transform: translate3d(0, 0, 0) rotate(0deg); }
+  to { transform: translate3d(var(--motif-x, 8px), var(--motif-y, -6px), 0) rotate(var(--motif-r, 3deg)); }
+}
+/* 15 种文明各自的漂移性格 */
+.tl-row[data-fx="china"] .tl-motif { --motif-x: 6px; --motif-y: -10px; --motif-r: 2deg; --motif-dur: 28s; }
+.tl-row[data-fx="japan"] .tl-motif { --motif-x: -14px; --motif-y: 0px; --motif-r: 0deg; --motif-dur: 24s; }
+.tl-row[data-fx="mesopotamia"] .tl-motif { --motif-x: 0px; --motif-y: 5px; --motif-r: 0deg; --motif-dur: 34s; }
+.tl-row[data-fx="egypt"] .tl-motif { --motif-x: 0px; --motif-y: -12px; --motif-r: -1deg; --motif-dur: 30s; }
+.tl-row[data-fx="islam"] .tl-motif { --motif-x: 0px; --motif-y: 0px; --motif-r: 14deg; --motif-dur: 42s; }
+.tl-row[data-fx="india"] .tl-motif { --motif-x: 0px; --motif-y: 0px; --motif-r: -12deg; --motif-dur: 40s; }
+.tl-row[data-fx="greece"] .tl-motif { --motif-x: 12px; --motif-y: 0px; --motif-r: 0deg; --motif-dur: 26s; }
+.tl-row[data-fx="rome"] .tl-motif { --motif-x: 10px; --motif-y: -4px; --motif-r: 3deg; --motif-dur: 30s; }
+.tl-row[data-fx="medieval"] .tl-motif { --motif-x: 0px; --motif-y: -9px; --motif-r: 0deg; --motif-dur: 32s; }
+.tl-row[data-fx="steppe"] .tl-motif { --motif-x: -18px; --motif-y: 3px; --motif-r: -2deg; --motif-dur: 18s; }
+.tl-row[data-fx="engraving"] .tl-motif { --motif-x: 4px; --motif-y: 4px; --motif-r: 1deg; --motif-dur: 36s; }
+.tl-row[data-fx="maya"] .tl-motif { --motif-x: 0px; --motif-y: -11px; --motif-r: 0deg; --motif-dur: 27s; }
+.tl-row[data-fx="andean"] .tl-motif { --motif-x: 0px; --motif-y: 10px; --motif-r: 0deg; --motif-dur: 29s; }
+.tl-row[data-fx="africa"] .tl-motif { --motif-x: 14px; --motif-y: 0px; --motif-r: -3deg; --motif-dur: 25s; }
+.tl-row[data-fx="modern"] .tl-motif { --motif-x: 0px; --motif-y: 0px; --motif-r: 10deg; --motif-dur: 38s; }
+
+/* ---------- 兜底 ---------- */
+html[data-fx="off"] .unroll { display: none !important; }
+html[data-fx="off"] .tl-card.is-live > .tl-motif { animation: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  .unroll { display: none !important; }
+  .tl-card.is-live > .tl-motif { animation: none !important; }
+}
+
+/* ======================================================================
+   v8：触觉反馈 —— 按压态 + 水波 / 墨晕 / 涟漪环 / 印泥 + 阅读刻度
+   ====================================================================== */
+
+/* ---------- 按压态：触屏上 :active 不可靠，用 is-pressed 兜住 ---------- */
+.btn.is-pressed,
+.chip.is-pressed,
+.fx-toggle.is-pressed,
+.map-btn.is-pressed,
+.voice-play.is-pressed,
+.sheet-close.is-pressed,
+.tracked-chip.is-pressed { transform: scale(0.955); }
+.dock-item.is-pressed { transform: scale(0.9); }
+.continue-card.is-pressed { transform: scale(0.985); }
+.tl-row.is-pressed .tl-card {
+  transform: translateY(0) scale(0.985);
+  box-shadow: var(--shadow-1);
+  transition: transform 120ms ease-out;
+}
+.tl-row.is-pressed .tl-card > .tl-motif { opacity: 0.2; }
+
+/* ---------- 反馈层：独立固定层，不改动 React 管理的 DOM ---------- */
+.fx-touch-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 950;
+  pointer-events: none;
+  overflow: hidden;
+  contain: layout paint style;
+}
+.fx-press-clip {
+  position: absolute;
+  overflow: hidden;
+  pointer-events: none;
+}
+.fx-press {
+  position: absolute;
+  border-radius: 50%;
+  transform: scale(0.06);
+  opacity: 0;
+  will-change: transform, opacity;
+  background: radial-gradient(circle, var(--fx-press-accent, rgba(59, 56, 50, 0.26)) 0%, transparent 52%);
+  animation: fxPressWave 540ms var(--ease-out, ease) forwards;
+}
+.fx-press::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle, transparent 0 52%, var(--fx-press-accent, rgba(59, 56, 50, 0.3)) 56% 63%, transparent 68%);
+  animation: fxPressRing 540ms var(--ease-out, ease) forwards;
+}
+@keyframes fxPressWave {
+  0% { transform: scale(0.06); opacity: 0.85; }
+  55% { opacity: 0.5; }
+  100% { transform: scale(1); opacity: 0; }
+}
+@keyframes fxPressRing {
+  0% { transform: scale(0.3); opacity: 0; }
+  30% { opacity: 0.9; }
+  100% { transform: scale(1); opacity: 0; }
+}
+
+/* 课程卡：墨晕，更大更慢，填充只晕在触点附近 */
+.fx-press--card {
+  background: radial-gradient(circle, var(--fx-press-accent, rgba(59, 56, 50, 0.26)) 0%, transparent 38%);
+  animation-duration: 780ms;
+}
+.fx-press--card::after { animation-duration: 780ms; }
+/* 链接：短促小波 */
+.fx-press--link,
+.fx-press--link::after { animation-duration: 380ms; }
 /* 底部导航 / 朱印：只留涟漪环（必须复位 scale，否则被基础态压成 0.06 看不见） */
 .fx-press--dock,
 .fx-press--seal { background: none; animation: none; opacity: 1; transform: scale(1); }
@@ -3178,11 +3394,9 @@ html[data-fx="off"] .tl-card.is-live > .tl-motif { animation: none !important; }
 }
 
 /* ---------- 阅读刻度：越过阅读线时的轻微节拍 ---------- */
-.tl-row.is-tick .tl-dot { animation: fxTickDot 360ms var(--ease-spring, cubic-bezier(0.34, 1.56, 0.64, 1)); }
 @keyframes fxTickDot { 0% { transform: scale(1); } 40% { transform: scale(1.32); } 100% { transform: scale(1); } }
-.tl-row.is-tick .tl-card { animation: fxTickCard 460ms var(--ease-out, ease); }
 @keyframes fxTickCard { 0% { transform: translateY(0); } 38% { transform: translateY(-2px); } 100% { transform: translateY(0); } }
-.sheet p.is-tick { animation: fxTickPara 460ms var(--ease-out, ease); }
+.sheet-progress { animation: fxTickPara 460ms var(--ease-out, ease); }
 @keyframes fxTickPara {
   0% { transform: translateX(0); opacity: 1; }
   36% { transform: translateX(3px); opacity: 0.8; }
@@ -3201,9 +3415,7 @@ html[data-fx="off"] .tracked-chip.is-pressed,
 html[data-fx="off"] .dock-item.is-pressed,
 html[data-fx="off"] .continue-card.is-pressed,
 html[data-fx="off"] .tl-row.is-pressed .tl-card,
-html[data-fx="off"] .tl-row.is-tick .tl-card,
-html[data-fx="off"] .tl-row.is-tick .tl-dot,
-html[data-fx="off"] .sheet p.is-tick {
+html[data-fx="off"] .sheet-progress {
   transform: none !important;
   transition: none !important;
   animation: none !important;
@@ -3221,9 +3433,7 @@ html[data-fx="off"] .sheet p.is-tick {
   .dock-item.is-pressed,
   .continue-card.is-pressed,
   .tl-row.is-pressed .tl-card,
-  .tl-row.is-tick .tl-card,
-  .tl-row.is-tick .tl-dot,
-  .sheet p.is-tick {
+  .sheet-progress {
     transform: none !important;
     transition: none !important;
     animation: none !important;
@@ -3708,4 +3918,248 @@ html[data-theme="dark"] .sheet-close:hover {
 }
 html[data-theme="dark"] .sheet[data-fx] .btn-learn.btn-seal {
   color: #fff7ec;
+}
+
+
+/* ======================================================================
+   v12：阅读体验 —— 顶部/抽屉进度线、文明纹样边框（金属/水墨/浮世绘/星格…）
+   ====================================================================== */
+.read-progress-line {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 2.5px;
+  transform-origin: 0 50%;
+  transform: scaleX(var(--scroll-progress, 0));
+  background: linear-gradient(90deg, var(--seal) 0%, #c98f3d 72%, #c98f3d 100%);
+  z-index: 60;
+  pointer-events: none;
+}
+html[data-theme="dark"] .read-progress-line {
+  background: linear-gradient(90deg, #e2684f 0%, #d8b36a 70%, #d8b36a 100%);
+}
+
+.sheet-progress {
+  position: sticky;
+  top: 0;
+  height: 0;
+  z-index: 13;
+  pointer-events: none;
+}
+.sheet-progress > span {
+  display: block;
+  height: 2.5px;
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  background: linear-gradient(90deg, var(--fx, var(--seal)), color-mix(in srgb, var(--fx, var(--seal)) 35%, #c98f3d));
+  transition: transform 0.12s linear;
+}
+
+/* 课程卡片：配色之外，再给每类文明一套边框语言 */
+.tl-row[data-fx] .tl-card::after { height: 10px; opacity: 0.8; }
+
+/* 铜版 · 刻版排线 + 内嵌细框 */
+.tl-row[data-fx="engraving"] .tl-card {
+  border-color: color-mix(in srgb, var(--fx) 55%, var(--line));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--fx) 18%, transparent),
+    0 8px 22px -14px color-mix(in srgb, var(--fx) 50%, transparent);
+}
+.tl-row[data-fx="engraving"] .tl-card::after {
+  left: 0; right: 0; top: 0; height: 9px;
+  background: repeating-linear-gradient(96deg, color-mix(in srgb, var(--fx) 85%, #1c1a17 6%) 0 1px, transparent 1px 6px);
+  -webkit-mask-image: linear-gradient(90deg, #000 0 46%, transparent 88%);
+  mask-image: linear-gradient(90deg, #000 0 46%, transparent 88%);
+}
+.tl-row[data-fx="engraving"] .tl-card::before {
+  background: repeating-linear-gradient(45deg, color-mix(in srgb, var(--fx) 12%, transparent) 0 1px, transparent 1px 8px);
+}
+
+/* 水墨 · 笔触题头 + 墨晕 */
+.tl-row[data-fx="china"] .tl-card {
+  border-radius: 15px 5px 13px 5px;
+  border-color: color-mix(in srgb, var(--fx) 42%, var(--line));
+}
+.tl-row[data-fx="china"] .tl-card::after {
+  left: -6px; right: auto; top: -1px; width: 58%; height: 11px;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--fx) 82%, #1c1a17 8%) 0%, color-mix(in srgb, var(--fx) 55%, transparent) 62%, transparent 100%);
+  border-radius: 0 40% 100% 0 / 0 65% 100% 0;
+  opacity: 0.55;
+}
+.tl-row[data-fx="china"] .tl-card::before {
+  opacity: 0.85;
+  background:
+    radial-gradient(46% 60% at 94% 10%, color-mix(in srgb, var(--fx) 15%, transparent), transparent 72%),
+    radial-gradient(26% 40% at 80% 2%, color-mix(in srgb, var(--fx) 11%, transparent), transparent 70%),
+    radial-gradient(60% 70% at 0% 100%, color-mix(in srgb, var(--fx) 8%, transparent), transparent 70%);
+}
+
+/* 浮世绘 · 双线边框 + 右上青海波 */
+.tl-row[data-fx="japan"] .tl-card {
+  border: 1.5px solid color-mix(in srgb, var(--fx) 52%, var(--line));
+  border-left-width: 4px;
+  border-left-color: var(--fx);
+  box-shadow: inset 0 0 0 3px color-mix(in srgb, var(--fx-soft) 55%, transparent),
+    inset 0 0 0 4px color-mix(in srgb, var(--fx) 22%, transparent),
+    0 8px 22px -14px color-mix(in srgb, var(--fx) 55%, transparent);
+}
+.tl-row[data-fx="japan"] .tl-card::after {
+  left: auto; right: 0; top: 0; width: 112px; height: 40px;
+  background: repeating-radial-gradient(circle at 100% 100%, transparent 0 8px,
+    color-mix(in srgb, var(--fx) 55%, transparent) 8px 9.5px, transparent 9.5px 16px);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 48%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 48%);
+  opacity: 0.85;
+}
+
+/* 两河 · 泥板楔痕 */
+.tl-row[data-fx="mesopotamia"] .tl-card {
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--fx) 16%, transparent),
+    0 8px 22px -14px color-mix(in srgb, var(--fx) 50%, transparent);
+}
+.tl-row[data-fx="mesopotamia"] .tl-card::after {
+  left: 0; right: 0; top: 0; height: 10px;
+  background:
+    linear-gradient(90deg, transparent 0 3px, color-mix(in srgb, var(--fx) 70%, transparent) 3px 6px, transparent 6px 13px) 0 0 / 14px 5px repeat,
+    linear-gradient(90deg, transparent 0 5px, color-mix(in srgb, var(--fx) 45%, transparent) 5px 8px, transparent 8px 15px) 0 5px / 16px 5px repeat;
+  -webkit-mask-image: linear-gradient(90deg, #000 0 52%, transparent);
+  mask-image: linear-gradient(90deg, #000 0 52%, transparent);
+}
+
+/* 古埃及 · 金蓝彩带 + 金色内线 */
+.tl-row[data-fx="egypt"] .tl-card {
+  border-color: color-mix(in srgb, var(--fx) 58%, var(--line));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, #c9a227 45%, transparent),
+    0 8px 22px -14px color-mix(in srgb, var(--fx) 50%, transparent);
+}
+.tl-row[data-fx="egypt"] .tl-card::after {
+  left: 0; right: 0; top: 0; height: 7px;
+  background: repeating-linear-gradient(90deg, var(--fx) 0 14px, color-mix(in srgb, #d8a93c 78%, var(--fx)) 14px 20px, transparent 20px 26px);
+  -webkit-mask-image: linear-gradient(90deg, #000 0 70%, transparent);
+  mask-image: linear-gradient(90deg, #000 0 70%, transparent);
+}
+
+/* 伊斯兰 · 四角切 + 星格纹 */
+.tl-row[data-fx="islam"] .tl-card {
+  border-radius: 16px 4px 16px 4px;
+  border-color: color-mix(in srgb, var(--fx) 48%, var(--line));
+  box-shadow: inset 0 0 0 3px color-mix(in srgb, var(--fx) 7%, transparent),
+    inset 0 0 0 4px color-mix(in srgb, var(--fx) 24%, transparent),
+    0 8px 22px -14px color-mix(in srgb, var(--fx) 50%, transparent);
+}
+.tl-row[data-fx="islam"] .tl-card::after {
+  left: auto; right: 4px; top: 4px; width: 88px; height: 56px;
+  background: repeating-conic-gradient(from 45deg at 50% 50%, color-mix(in srgb, var(--fx) 55%, transparent) 0 25%, transparent 0 50%) 0 0 / 20px 20px;
+  -webkit-mask-image: radial-gradient(96px 64px at 100% 0, #000 30%, transparent 78%);
+  mask-image: radial-gradient(96px 64px at 100% 0, #000 30%, transparent 78%);
+  opacity: 0.9;
+}
+
+/* 印度 · 拱瓣檐口 */
+.tl-row[data-fx="india"] .tl-card {
+  border-radius: 13px 13px 4px 4px;
+  border-color: color-mix(in srgb, var(--fx) 48%, var(--line));
+}
+.tl-row[data-fx="india"] .tl-card::after {
+  left: 0; right: 0; top: 0; height: 16px;
+  background: radial-gradient(circle at 50% 100%, transparent 0 6px,
+    color-mix(in srgb, var(--fx) 62%, transparent) 6px 7.5px, transparent 7.5px 9px) 0 0 / 18px 16px repeat-x;
+  opacity: 0.85;
+}
+
+/* 希腊 · 回纹刻度 + 内框 */
+.tl-row[data-fx="greece"] .tl-card {
+  box-shadow: inset 0 0 0 3px color-mix(in srgb, var(--fx) 8%, transparent),
+    0 8px 22px -14px color-mix(in srgb, var(--fx) 50%, transparent);
+}
+.tl-row[data-fx="greece"] .tl-card::after {
+  left: 0; right: 0; top: 0; height: 8px;
+  background:
+    repeating-linear-gradient(90deg, color-mix(in srgb, var(--fx) 72%, transparent) 0 8px, transparent 8px 16px) 0 6px / 100% 2px repeat-x,
+    linear-gradient(color-mix(in srgb, var(--fx) 72%, transparent), color-mix(in srgb, var(--fx) 72%, transparent)) 0 0 / 100% 2px no-repeat;
+  -webkit-mask-image: linear-gradient(90deg, #000 0 68%, transparent);
+  mask-image: linear-gradient(90deg, #000 0 68%, transparent);
+}
+
+/* 罗马 · 碑铭双框（无圆角、内嵌细线） */
+.tl-row[data-fx="rome"] .tl-card {
+  border-radius: 2px;
+  border-color: color-mix(in srgb, var(--fx) 55%, var(--line));
+  box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--fx) 10%, transparent),
+    inset 0 0 0 3px color-mix(in srgb, var(--fx) 32%, transparent),
+    0 8px 22px -14px color-mix(in srgb, var(--fx) 50%, transparent);
+}
+.tl-row[data-fx="rome"] .tl-card::after {
+  left: 6px; right: 6px; top: 5px; height: 5px;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--fx) 70%, transparent) 0 22%, transparent 22% 78%, color-mix(in srgb, var(--fx) 70%, transparent) 78%);
+  opacity: 0.7;
+}
+
+/* 中世纪 · 尖拱顶 + 花窗菱格 */
+.tl-row[data-fx="medieval"] .tl-card {
+  border-radius: 16px 16px 6px 6px / 14px 14px 6px 6px;
+  border-color: color-mix(in srgb, var(--fx) 52%, var(--line));
+}
+.tl-row[data-fx="medieval"] .tl-card::after {
+  left: 0; right: 0; top: 0; height: 14px;
+  background:
+    repeating-linear-gradient(45deg, color-mix(in srgb, var(--fx) 55%, transparent) 0 1px, transparent 1px 9px),
+    repeating-linear-gradient(-45deg, color-mix(in srgb, var(--fx) 55%, transparent) 0 1px, transparent 1px 9px);
+  -webkit-mask-image: linear-gradient(180deg, #000 0 70%, transparent);
+  mask-image: linear-gradient(180deg, #000 0 70%, transparent);
+}
+
+/* 草原 · 斜纹织带 */
+.tl-row[data-fx="steppe"] .tl-card::after {
+  left: 0; right: 0; top: 0; height: 8px;
+  background: repeating-linear-gradient(115deg, color-mix(in srgb, var(--fx) 62%, transparent) 0 4px, transparent 4px 12px);
+  -webkit-mask-image: linear-gradient(90deg, #000 0 56%, transparent);
+  mask-image: linear-gradient(90deg, #000 0 56%, transparent);
+}
+
+/* 玛雅 · 阶梯块 + 切角 */
+.tl-row[data-fx="maya"] .tl-card {
+  border-radius: 2px 10px 2px 10px;
+  border-color: color-mix(in srgb, var(--fx) 52%, var(--line));
+}
+.tl-row[data-fx="maya"] .tl-card::after {
+  left: 0; right: 0; top: 0; height: 10px;
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--fx) 68%, transparent) 0 10px, transparent 10px 20px) 0 0 / 20px 5px repeat,
+    linear-gradient(90deg, transparent 0 10px, color-mix(in srgb, var(--fx) 46%, transparent) 10px 20px) 0 5px / 20px 5px repeat;
+  -webkit-mask-image: linear-gradient(90deg, #000 0 58%, transparent);
+  mask-image: linear-gradient(90deg, #000 0 58%, transparent);
+}
+
+/* 安第斯 · 织带折线 */
+.tl-row[data-fx="andean"] .tl-card::after {
+  left: 0; right: 0; top: 0; height: 9px;
+  background: linear-gradient(135deg, transparent 0 46%, color-mix(in srgb, var(--fx) 68%, transparent) 46% 54%, transparent 54% 100%) 0 0 / 12px 9px repeat-x,
+    linear-gradient(45deg, transparent 0 46%, color-mix(in srgb, var(--fx) 45%, transparent) 46% 54%, transparent 54% 100%) 6px 0 / 12px 9px repeat-x;
+  -webkit-mask-image: linear-gradient(90deg, #000 0 60%, transparent);
+  mask-image: linear-gradient(90deg, #000 0 60%, transparent);
+}
+
+/* 非洲 · 岩画点阵 */
+.tl-row[data-fx="africa"] .tl-card::after {
+  left: 0; right: 0; top: 0; height: 12px;
+  background:
+    radial-gradient(circle, color-mix(in srgb, var(--fx) 75%, transparent) 0 2px, transparent 2.5px) 0 2px / 14px 10px repeat-x,
+    radial-gradient(circle, color-mix(in srgb, var(--fx) 55%, transparent) 0 2px, transparent 2.5px) 7px 7px / 14px 10px repeat-x;
+  -webkit-mask-image: linear-gradient(90deg, #000 0 62%, transparent);
+  mask-image: linear-gradient(90deg, #000 0 62%, transparent);
+}
+
+/* 近代 · 铅印双细线 + 直角 */
+.tl-row[data-fx="modern"] .tl-card {
+  border-radius: 3px;
+  box-shadow: inset 0 0 0 3px color-mix(in srgb, var(--fx) 6%, transparent),
+    0 6px 18px -12px color-mix(in srgb, var(--fx) 40%, transparent);
+}
+.tl-row[data-fx="modern"] .tl-card::after {
+  left: 0; right: 0; top: 0; height: 5px;
+  background:
+    linear-gradient(90deg, var(--fx) 0 34px, transparent 34px) 0 0 / 100% 2px no-repeat,
+    linear-gradient(90deg, transparent 0 8px, color-mix(in srgb, var(--fx) 45%, transparent) 8px 100%) 0 3px / 100% 1px no-repeat;
 }

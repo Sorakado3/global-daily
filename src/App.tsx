@@ -7,7 +7,6 @@ import PaperAtmos from './components/PaperAtmos';
 import SpotLight from './components/SpotLight';
 import ScrollFx from './components/ScrollFx';
 import TouchFx from './components/TouchFx';
-import ReadTick from './components/ReadTick';
 import GlobeOpening from './components/GlobeOpening';
 import {
   MotionContext,
@@ -330,11 +329,11 @@ export default function App() {
   return (
     <MotionContext.Provider value={motionValue}>
       <div className={globeOpening ? 'is-globe-opening' : undefined}>
+        <div className="read-progress-line" aria-hidden="true" />
         <PaperAtmos />
         <SpotLight />
         <ScrollFx />
         <TouchFx />
-        <ReadTick />
         <div className="shell">
           <div key={`${tab}-${pageEpoch}`}>
             {tab === 'timeline' && (

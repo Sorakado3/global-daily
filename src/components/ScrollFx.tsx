@@ -21,6 +21,9 @@ export default function ScrollFx(): null {
       const y = Math.max(0, window.scrollY || window.pageYOffset || 0);
       const root = document.documentElement;
       root.dataset.stuck = y > 120 ? '1' : '0';
+      // 阅读进度：始终更新（它是静态指示，不属于装饰动效）
+      const max = Math.max(1, root.scrollHeight - window.innerHeight);
+      root.style.setProperty('--scroll-progress', Math.min(1, y / max).toFixed(4));
       if (!reduced && root.dataset.fx !== 'off') {
         root.style.setProperty('--scroll-y', String(Math.round(y)));
       }

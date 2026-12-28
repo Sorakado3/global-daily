@@ -1066,7 +1066,9 @@ export default function GlobeView({ atlas, timeline, onOpenLesson }: GlobeViewPr
         const n = nodeMap.get(id);
         if (!n) return;
         const t = n.pos.clone().normalize();
-        const sp = Math.hypot(t.x, t.z);
+        // 旋转顺序是 YXZ：先绕 Y 转 yaw、再绕 X 转 pitch，
+        // 所以应把目标转到 (0, y, z) 平面：yaw = atan2(-x, hypot(y, z))，pitch = atan2(y, z)
+        const sp = Math.hypot(t.y, t.z);
         const targetYaw = Math.atan2(-t.x, sp);
         const targetPitch = clamp(Math.atan2(t.y, t.z), -PITCH_LIMIT, PITCH_LIMIT);
         if (motionOff) {
@@ -1204,7 +1206,8 @@ export default function GlobeView({ atlas, timeline, onOpenLesson }: GlobeViewPr
           }
           if (moved) {
             yaw += dx * 0.006;
-            pitch = clamp(pitch + dy * 0.006, -PITCH_LIMIT, PITCH_LIMIT);
+            // 手指向下拖 → 地球表面向下走（与移动端拖拽直觉一致）
+            pitch = clamp(pitch - dy * 0.006, -PITCH_LIMIT, PITCH_LIMIT);
             startX = e.clientX;
             startY = e.clientY;
             dirty = true;

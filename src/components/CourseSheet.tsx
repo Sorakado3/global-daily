@@ -167,6 +167,11 @@ export default function CourseSheet({
   const [rate, setRate] = useState(1);
   const sheetRef = useRef<HTMLElement | null>(null);
   const headRef = useRef<HTMLElement | null>(null);
+  const progressRef = useRef<HTMLSpanElement | null>(null);
+  const miniOnRef = useRef(false);
+  const userScrollUntil = useRef(0);
+  const autoScrollUntil = useRef(0);
+  miniOnRef.current = miniOn;
   const lastId = useRef(course.id);
   const learnedRef = useRef(learned);
   const shownNo = lessonNo ?? course.lesson;
@@ -191,20 +196,43 @@ export default function CourseSheet({
     sheetRef.current?.scrollTo(0, 0);
   }, [course.id]);
 
-  // 滚动到正文后，顶部浮出「课名细条」
+  // 滚动到正文后，顶部浮出「课名细条」；同时更新抽屉内阅读进度，并区分用户滚动与自动跟随滚动
   useEffect(() => {
     const el = sheetRef.current;
     if (!el) return;
-    const onScroll = () => {
+    let raf = 0;
+    const apply = () => {
+      raf = 0;
       // 细条只在封面标题完全滚出视野后浮出，避免和正文标题叠在一起
       const head = headRef.current;
       const on = !!head && head.getBoundingClientRect().bottom < el.getBoundingClientRect().top + 64;
       setMiniOn((v) => (v === on ? v : on));
+      const max = el.scrollHeight - el.clientHeight;
+      const pr = progressRef.current;
+      if (pr) {
+        const p = max > 8 ? Math.min(1, Math.max(0, el.scrollTop / max)) : 0;
+        pr.style.transform = `scaleX(${p.toFixed(4)})`;
+      }
+    };
+    const onScroll = () => {
+      const now = performance.now();
+      if (now > autoScrollUntil.current) userScrollUntil.current = now + 2400;
+      if (!raf) raf = window.requestAnimationFrame(apply);
+    };
+    const onUserIntent = () => {
+      userScrollUntil.current = performance.now() + 2400;
     };
     el.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-    return () => el.removeEventListener('scroll', onScroll);
-  }, []);
+    el.addEventListener('wheel', onUserIntent, { passive: true });
+    el.addEventListener('touchstart', onUserIntent, { passive: true });
+    apply();
+    return () => {
+      if (raf) window.cancelAnimationFrame(raf);
+      el.removeEventListener('scroll', onScroll);
+      el.removeEventListener('wheel', onUserIntent);
+      el.removeEventListener('touchstart', onUserIntent);
+    };
+  }, [fullOpen, level, full]);
 
   // 标记为已掌握时盖一次章（只在从未掌握 → 已掌握时播）
   useEffect(() => {
@@ -268,6 +296,8 @@ export default function CourseSheet({
 
   // 朗读进度按「课 + 难度 + 是否完整版」分别记住；下次打开同一篇可续读
   const speech = useSpeech(lines, rate, `${course.lesson}:${level}:${fullReady ? 'full' : 'short'}`);
+  const linesRef = useRef(lines);
+  linesRef.current = lines;
 
   const playLine = (id: string) => {
     if (typeof window !== 'undefined' && window.getSelection()?.toString()) return;
@@ -280,21 +310,32 @@ export default function CourseSheet({
     speech.restartCurrent();
   };
 
-  // 自动跟随当前朗读段落：只在它离开视野时滚动，不抢用户的滚动
+  // 自动跟随当前朗读段落：只有当段落离开「可视安全区」时才做最小幅度的滚动；
+  // 安全区已避开顶部细条与底部朗读条，绝不把当前段落居中来跳走。
   useEffect(() => {
     if (!speech.session) return;
-    const id = lines[speech.idx]?.id;
-    if (!id) return;
+    const line = linesRef.current[speech.idx];
+    if (!line) return;
     const sheet = sheetRef.current;
     if (!sheet) return;
-    const el = sheet.querySelector<HTMLElement>(`[data-line="${id}"]`);
+    const el = sheet.querySelector<HTMLElement>(`[data-line="${line.id}"]`);
     if (!el) return;
+    const now = performance.now();
+    if (now < userScrollUntil.current) return; // 用户在滚动/刚点完别处，不抢
     const sr = sheet.getBoundingClientRect();
     const er = el.getBoundingClientRect();
-    if (er.top < sr.top + 120 || er.bottom > sr.bottom - 200) {
-      el.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'smooth' });
-    }
-  }, [speech.idx, speech.session, lines]);
+    const bar = document.querySelector<HTMLElement>('.read-bar');
+    const barH = bar ? bar.getBoundingClientRect().height : 0;
+    const safeTop = sr.top + (miniOnRef.current ? 62 : 20) + 12;
+    const safeBottom = sr.bottom - (barH > 0 ? barH + 26 : 26);
+    let delta = 0;
+    if (er.top < safeTop) delta = er.top - safeTop - 10;
+    else if (er.bottom > safeBottom) delta = er.bottom - safeBottom + 10;
+    if (delta === 0) return;
+    if (Math.abs(delta) < 4) return;
+    autoScrollUntil.current = performance.now() + 700;
+    sheet.scrollTo({ top: Math.max(0, sheet.scrollTop + delta), behavior: 'smooth' });
+  }, [speech.idx, speech.session]);
 
   const requestClose = () => {
     if (closing) return;
@@ -365,6 +406,9 @@ export default function CourseSheet({
       >
         <div className="sheet-grab" aria-hidden="true">
           <i />
+        </div>
+        <div className="sheet-progress" aria-hidden="true">
+          <span ref={progressRef} />
         </div>
         <div className={`sheet-inner${dir ? ` is-from-${dir}` : ''}`} key={course.id}>
           <div className={`sheet-mini${miniOn ? ' is-on' : ''}`} aria-hidden="true">
@@ -494,7 +538,7 @@ export default function CourseSheet({
                       <div
                         className={`full-block${speakBlock === i ? ' is-speaking' : ''}`}
                       >
-                        <h4 data-line={`b${i}-p0`} className="readable" onClick={() => playLine(`b${i}-p0`)}>
+                        <h4 data-line={`b${i}-h`} className="readable" onClick={() => playLine(`b${i}-p0`)}>
                           {b.h}
                         </h4>
                         {paragraphsOf(b.p).map((para, pi) => {

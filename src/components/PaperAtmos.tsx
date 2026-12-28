@@ -119,6 +119,14 @@ export default function PaperAtmos(): React.JSX.Element {
     let raf = 0;
     let last = 0;
     let running = false;
+    let activeTimer = 0;
+
+    /** 点击时把纸纹画布临时抬到页面内容上方，让涟漪与碎屑全站可见；停手后回落 */
+    function wake(): void {
+      el.classList.add('is-active');
+      window.clearTimeout(activeTimer);
+      activeTimer = window.setTimeout(() => el.classList.remove('is-active'), 1200);
+    }
 
     const glow = { x: 0, y: 0, tx: 0, ty: 0, alpha: 0, lastMove: 0, active: false };
 
@@ -304,6 +312,8 @@ export default function PaperAtmos(): React.JSX.Element {
       if (enabled()) {
         start();
       } else {
+        window.clearTimeout(activeTimer);
+        el.classList.remove('is-active');
         stop();
         ripples.length = 0;
         sparks.length = 0;
@@ -314,6 +324,7 @@ export default function PaperAtmos(): React.JSX.Element {
 
     function onPointerDown(e: PointerEvent): void {
       if (!enabled() || document.hidden) return;
+      wake();
       const now = performance.now();
       const seal = Math.random() < 0.28;
       ripples.push({
@@ -393,6 +404,8 @@ export default function PaperAtmos(): React.JSX.Element {
     sync();
 
     return () => {
+      window.clearTimeout(activeTimer);
+      el.classList.remove('is-active');
       stop();
       window.removeEventListener('resize', resize);
       window.removeEventListener('pointerdown', onPointerDown);

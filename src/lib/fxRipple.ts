@@ -4,7 +4,7 @@
  * 避免 reconcile 冲突。层内节点由本模块独占，React 只拥有一个空的容器。
  */
 
-export type RippleKind = 'wave' | 'card' | 'dock' | 'seal' | 'link' | 'hero' | 'read';
+export type RippleKind = 'wave' | 'card' | 'dock' | 'seal' | 'link' | 'hero';
 
 let layer: HTMLDivElement | null = null;
 

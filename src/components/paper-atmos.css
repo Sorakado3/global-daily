@@ -8,6 +8,11 @@
   display: block;
 }
 
+/* 点击时临时抬到内容上方（低于 .fx-touch-layer 的 950），让纸纹涟漪与碎屑在按钮/卡片上也看得见 */
+.paper-atmos.is-active {
+  z-index: 930;
+}
+
 /* 动效总开关的兜底：即使脚本未跑到，画布也不显示 */
 html[data-fx="off"] .paper-atmos {
   display: none;
