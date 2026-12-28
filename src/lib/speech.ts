@@ -57,6 +57,10 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
   const [idx, setIdx] = useState(() => readPos(storageKey));
   const zhVoice = useVoices();
   const cancelled = useRef(true);
+  /** 每次开始/打断/结束时自增：旧语音的 onend/onerror 回调据此作废，避免打断后旧句子把进度抢回去 */
+  const gen = useRef(0);
+  /** 当前正在朗读的 utterance：旧语音的 onend/onerror 以对象身份作废 */
+  const currentUtt = useRef<SpeechSynthesisUtterance | null>(null);
   const timer = useRef<number | null>(null);
   const rateRef = useRef(rate);
   rateRef.current = rate;
@@ -79,6 +83,7 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
   };
 
   const cancelSynth = () => {
+    currentUtt.current = null;
     if ('speechSynthesis' in window) window.speechSynthesis.cancel();
   };
 
@@ -94,6 +99,7 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
       return;
     }
     cancelled.current = false;
+    const myGen = ++gen.current;
     setIdx(i);
     writePos(keyRef.current, i);
     const line = list[i];
@@ -102,18 +108,20 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
       // 浏览器语音引擎不可用 / 立即报错时，至少让高亮按字数节奏走下去
       const dur = Math.max(1800, (line.text.length * 165) / rateRef.current);
       timer.current = window.setTimeout(() => {
-        if (!cancelled.current) speakFrom(i + 1);
+        if (!cancelled.current && myGen === gen.current && idxRef.current === i) speakFrom(i + 1);
       }, dur);
     };
     if (voice && 'speechSynthesis' in window) {
       const u = new SpeechSynthesisUtterance(line.text);
+      currentUtt.current = u;
       u.voice = voice;
       u.rate = rateRef.current;
       u.lang = voice.lang;
       const startedAt = Date.now();
       let fellBack = false;
       const step = () => {
-        if (cancelled.current) return;
+        // 已经被 later 的点击/暂停/换课打断：旧语音的回调一律忽略
+        if (cancelled.current || myGen !== gen.current || currentUtt.current !== u || idxRef.current !== i) return;
         if (fellBack) return;
         // 有的安卓浏览器 / 无声环境会在几十毫秒内触发 onend，明显没有真正朗读
         if (Date.now() - startedAt < 300) {
@@ -136,19 +144,21 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
     if (!list.length) return;
     const at = Math.max(0, Math.min(list.length - 1, from ?? Math.min(idxRef.current, list.length - 1)));
     clearTimer();
+    gen.current += 1; // 作废旧语音可能迟到的 onend/onerror
     cancelSynth();
     cancelled.current = false;
     setSession(true);
     setPlaying(true);
-    // 有的浏览器 cancel 之后立刻 speak 会被吞掉，给一帧缓冲
+    // 有的浏览器（iOS/安卓 WebView）cancel 之后立刻 speak 会被吞掉，给 cancel 一点时间收尾
     window.setTimeout(() => {
       if (!cancelled.current) speakFrom(at);
-    }, 50);
+    }, 90);
   };
 
   const pause = () => {
     if (!playingRef.current) return;
     cancelled.current = true;
+    gen.current += 1;
     clearTimer();
     cancelSynth();
     setPlaying(false);
@@ -177,6 +187,7 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
 
   const stop = () => {
     cancelled.current = true;
+    gen.current += 1;
     clearTimer();
     cancelSynth();
     setPlaying(false);
@@ -190,16 +201,18 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
     if (!playingRef.current) return;
     const at = idxRef.current;
     clearTimer();
+    gen.current += 1;
     cancelSynth();
     cancelled.current = false;
     window.setTimeout(() => {
       if (!cancelled.current) speakFrom(at);
-    }, 60);
+    }, 90);
   };
 
   // 换课 / 换难度 / 展开完整版：停止当前朗读，读取新位置（不删除已保存进度）
   useEffect(() => {
     cancelled.current = true;
+    gen.current += 1;
     clearTimer();
     cancelSynth();
     setPlaying(false);
@@ -220,6 +233,7 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
   useEffect(
     () => () => {
       cancelled.current = true;
+      gen.current += 1;
       if (timer.current) window.clearTimeout(timer.current);
       if ('speechSynthesis' in window) window.speechSynthesis.cancel();
     },
