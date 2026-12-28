@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1200" viewBox="0 0 720 1200" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1200" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1180" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">修院的钱与院里的人</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">资金从哪来、到哪去，以及墙内墙外各是谁在承担</text>
+<rect x="40" y="125" width="640" height="500" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="165" font-size="22" font-weight="700" fill="#2a2723">钱与义务的流向</text>
+<rect x="60" y="200" width="210" height="78" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="76" y="232" font-size="20" font-weight="700" fill="#2a2723">贵族与国王的捐赠</text>
+<text x="76" y="260" font-size="17" fill="#5c554a">土地、磨坊、村落、庄园</text>
+<rect x="60" y="300" width="210" height="78" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="76" y="332" font-size="20" font-weight="700" fill="#2a2723">什一税分成</text>
+<text x="76" y="360" font-size="17" fill="#5c554a">农产品十分之一归教会</text>
+<rect x="60" y="400" width="210" height="78" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="76" y="432" font-size="20" font-weight="700" fill="#2a2723">直接经营</text>
+<text x="76" y="460" font-size="17" fill="#5c554a">水磨坊、盐场与葡萄园</text>
+<rect x="330" y="230" width="210" height="200" fill="#f6f1e3" stroke="#b5322b" stroke-width="2"/>
+<text x="435" y="278" font-size="24" font-weight="700" fill="#b5322b" text-anchor="middle">修院</text>
+<text x="435" y="316" font-size="17" fill="#2a2723" text-anchor="middle">土地、账簿与封地登记</text>
+<text x="435" y="346" font-size="17" fill="#2a2723" text-anchor="middle">兼领司法豁免权</text>
+<text x="435" y="376" font-size="17" fill="#2a2723" text-anchor="middle">以祷告回报捐主</text>
+<path d="M 272 232 L 320 262" fill="none" stroke="#a8874a" stroke-width="3"/>
+<polygon points="320,262 308,258 314,250" fill="#a8874a"/>
+<path d="M 272 332 L 320 320" fill="none" stroke="#a8874a" stroke-width="3"/>
+<polygon points="320,320 308,314 310,326" fill="#a8874a"/>
+<path d="M 272 432 L 320 372" fill="none" stroke="#a8874a" stroke-width="3"/>
+<polygon points="320,372 308,372 314,362" fill="#a8874a"/>
+<rect x="55" y="510" width="195" height="72" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="72" y="542" font-size="18" font-weight="700" fill="#2a2723">修士：祈祷与抄写</text>
+<text x="72" y="568" font-size="17" fill="#5c554a">换取死后代祷</text>
+<rect x="272" y="510" width="195" height="72" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="289" y="542" font-size="18" font-weight="700" fill="#2a2723">世俗修士：农事与照护</text>
+<text x="289" y="568" font-size="17" fill="#5c554a">不发愿，只做工</text>
+<rect x="490" y="510" width="195" height="72" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="507" y="542" font-size="18" font-weight="700" fill="#2a2723">农人：租赋与徭役</text>
+<text x="507" y="568" font-size="17" fill="#5c554a">耕田、纳租、出工</text>
+<path d="M 400 434 L 160 504" fill="none" stroke="#a8874a" stroke-width="3"/>
+<polygon points="160,504 166,492 172,502" fill="#a8874a"/>
+<path d="M 440 434 L 372 504" fill="none" stroke="#a8874a" stroke-width="3"/>
+<polygon points="372,504 372,492 382,500" fill="#a8874a"/>
+<path d="M 480 434 L 584 504" fill="none" stroke="#a8874a" stroke-width="3"/>
+<polygon points="584,504 574,496 582,488" fill="#a8874a"/>
+<text x="60" y="606" font-size="17" fill="#8a8175">交换并非单向：捐主要的是死后代祷，修院要的是土地与免役</text>
+<text x="60" y="678" font-size="22" font-weight="700" fill="#2a2723">谁在院墙之内</text>
+<rect x="60" y="700" width="600" height="44" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="78" y="729" font-size="19" font-weight="700" fill="#2a2723">院长与副本院长 · 主持教会会议，听取申诉</text>
+<rect x="90" y="752" width="570" height="44" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="108" y="781" font-size="19" fill="#2a2723">司铎修士与副执事 · 主持礼拜与圣礼</text>
+<rect x="120" y="804" width="540" height="44" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="138" y="833" font-size="19" fill="#2a2723">读书修士与普通修士 · 抄写、耕作、照护病人</text>
+<rect x="150" y="856" width="510" height="44" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="168" y="885" font-size="19" fill="#2a2723">平信徒兄弟与世俗修士 · 只做工，不发愿</text>
+<rect x="180" y="908" width="480" height="44" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="198" y="937" font-size="19" fill="#2a2723">依附农人与仆役 · 耕田、纳租、出徭役</text>
+<text x="60" y="988" font-size="17" fill="#8a8175">女院常与男院共处围墙、共用土地与财务，另设女院长管理内部事务</text>
+<text x="40" y="1040" font-size="18" fill="#2a2723">修院同时是雇主、债权人与法官：豁免权把纠纷留在院内</text>
+<text x="40" y="1070" font-size="18" fill="#2a2723">同一批人既替贵族保存灵魂，也替贵族管理土地</text>
+<text x="40" y="1120" font-size="17" fill="#8a8175">示意图 · 据《本笃会规》、修院特许状与庄园研究绘制</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1180" viewBox="0 0 720 1180" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1180" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1160" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">特奥蒂瓦坎的地理舞台</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">谷地、两处黑曜石矿脉与通往玛雅低地的商路节点 · 示意图非等比</text>
+<rect x="40" y="125" width="640" height="740" fill="#f3ecdb" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M 40 125 L 680 125 L 680 225 L 40 235 Z" fill="#dde8ee" stroke="#3b6a8f" stroke-width="1.5"/>
+<text x="555" y="185" font-size="19" font-weight="700" fill="#3b6a8f" text-anchor="middle">墨西哥湾</text>
+<path d="M 40 235 L 680 225 L 680 720 L 40 720 Z" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<path d="M 505 405 L 662 400 L 662 615 L 505 620 Z" fill="#dfd2b4" stroke="#8a8175" stroke-width="1.5"/>
+<path d="M 40 720 L 680 720 L 680 865 L 40 865 Z" fill="#dde8ee" stroke="#3b6a8f" stroke-width="1.5"/>
+<text x="360" y="800" font-size="20" font-weight="700" fill="#3b6a8f" text-anchor="middle">太平洋</text>
+<circle cx="200" cy="270" r="7" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="214" y="266" font-size="19" font-weight="700" fill="#2a2723">塞罗戈多山</text>
+<circle cx="245" cy="350" r="9" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="270" y="344" font-size="24" font-weight="700" fill="#b5322b">特奥蒂瓦坎</text>
+<circle cx="352" cy="445" r="7" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="3"/>
+<text x="366" y="440" font-size="19" font-weight="700" fill="#2a2723">帕丘卡黑曜石</text>
+<circle cx="140" cy="460" r="7" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="3"/>
+<text x="154" y="454" font-size="19" font-weight="700" fill="#2a2723">奥通巴黑曜石</text>
+<circle cx="215" cy="545" r="7" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="229" y="539" font-size="19" font-weight="700" fill="#2a2723">库奎尔科</text>
+<circle cx="640" cy="450" r="7" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="628" y="428" font-size="19" font-weight="700" fill="#2a2723" text-anchor="end">蒂卡尔</text>
+<circle cx="640" cy="545" r="7" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="624" y="549" font-size="19" font-weight="700" fill="#2a2723" text-anchor="end">科潘</text>
+<circle cx="415" cy="600" r="7" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="431" y="596" font-size="19" font-weight="700" fill="#2a2723">蒙特阿尔班</text>
+<circle cx="520" cy="345" r="7" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="3"/>
+<text x="534" y="339" font-size="19" font-weight="700" fill="#2a2723">卡米纳尔胡尤</text>
+<path d="M 344 440 Q 310 400 258 358" fill="none" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="9 6"/>
+<path d="M 150 455 Q 190 410 232 360" fill="none" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="9 6"/>
+<path d="M 258 358 Q 320 470 405 592" fill="none" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="9 6"/>
+<path d="M 424 592 Q 480 480 512 355" fill="none" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="9 6"/>
+<path d="M 534 348 Q 590 380 632 440" fill="none" stroke="#3b6a8f" stroke-width="3" stroke-dasharray="3 6"/>
+<path d="M 640 464 L 640 532" fill="none" stroke="#3b6a8f" stroke-width="3" stroke-dasharray="3 6"/>
+<rect x="40" y="885" width="640" height="205" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<line x1="62" y1="915" x2="112" y2="915" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="9 6"/>
+<text x="122" y="921" font-size="19" fill="#2a2723">黑曜石与商品商路</text>
+<line x1="360" y1="915" x2="410" y2="915" stroke="#3b6a8f" stroke-width="3" stroke-dasharray="3 6"/>
+<text x="420" y="921" font-size="19" fill="#2a2723">样式与图像东传</text>
+<circle cx="62" cy="952" r="7" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="80" y="958" font-size="19" fill="#2a2723">特奥蒂瓦坎</text>
+<circle cx="212" cy="952" r="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="228" y="958" font-size="19" fill="#2a2723">城邦与遗址</text>
+<circle cx="380" cy="952" r="6" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="3"/>
+<text x="396" y="958" font-size="19" fill="#2a2723">黑曜石产地</text>
+<text x="62" y="995" font-size="18" fill="#5c554a">浅色：墨西哥谷地与中美洲高地，玉米豆南瓜农业区</text>
+<text x="62" y="1022" font-size="18" fill="#5c554a">深色：低地雨林，玛雅诸城邦所在</text>
+<text x="62" y="1049" font-size="18" fill="#5c554a">海拔约2240至2400米 · 全谷约500平方公里 · 城区约20平方公里</text>
+<text x="62" y="1076" font-size="18" fill="#5c554a">直线距离：至卡米纳尔胡尤逾千公里，至蒂卡尔约一千三百公里</text>
+<text x="40" y="1130" font-size="17" fill="#8a8175">示意图 · 据米隆测绘成果与中美洲考古研究绘制</text>
+</svg>

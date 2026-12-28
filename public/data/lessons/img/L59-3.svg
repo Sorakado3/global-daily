@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1150" viewBox="0 0 720 1150" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1150" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1130" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">城邦之内：谁决定，谁付账</text>
+<text x="40" y="96" font-size="18" fill="#5c554a">权力层级、货物流向与负担的落点 · 结构示意</text>
+<rect x="40" y="130" width="360" height="620" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="62" y="170" font-size="24" font-weight="700" fill="#2a2723">城邦之内：谁在决定</text>
+<line x1="70" y1="694" x2="70" y2="200" stroke="#b5322b" stroke-width="3"/>
+<path d="M 62 208 L 70 194 L 78 208 Z" fill="#b5322b"/>
+<rect x="92" y="190" width="288" height="78" fill="#f6f1e3" stroke="#b5322b" stroke-width="1.8"/>
+<text x="108" y="220" font-size="22" font-weight="700" fill="#b5322b">王：神圣之主</text>
+<text x="108" y="248" font-size="17" fill="#5c554a">主持祭祀与战争，垄断谱系记载</text>
+<rect x="92" y="276" width="288" height="78" fill="#f6f1e3" stroke="#a8874a" stroke-width="1.8"/>
+<text x="108" y="306" font-size="22" font-weight="700" fill="#a8874a">祭司与抄写师</text>
+<text x="108" y="334" font-size="17" fill="#5c554a">掌历法天文、记账与碑铭书写</text>
+<rect x="92" y="362" width="288" height="78" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.8"/>
+<text x="108" y="392" font-size="22" font-weight="700" fill="#2a2723">贵族与地方领主</text>
+<text x="108" y="420" font-size="17" fill="#5c554a">拥有土地、随从与兵源</text>
+<rect x="92" y="448" width="288" height="78" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="1.8"/>
+<text x="108" y="478" font-size="22" font-weight="700" fill="#3d6b5e">工匠与商人</text>
+<text x="108" y="506" font-size="17" fill="#5c554a">按件取酬，充当交换的中介</text>
+<rect x="92" y="534" width="288" height="78" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.8"/>
+<text x="108" y="564" font-size="22" font-weight="700" fill="#2a2723">农民与村社</text>
+<text x="108" y="592" font-size="17" fill="#5c554a">种玉米、修梯田与水库、出劳役</text>
+<rect x="92" y="620" width="288" height="78" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.8"/>
+<text x="108" y="650" font-size="22" font-weight="700" fill="#8a8175">战俘与外邦人口</text>
+<text x="108" y="678" font-size="17" fill="#5c554a">服役、献祭，或被整体迁走</text>
+<text x="62" y="728" font-size="17" fill="#b5322b">玉米贡赋、劳役与兵源向上汇聚</text>
+<rect x="410" y="130" width="270" height="620" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="430" y="170" font-size="24" font-weight="700" fill="#2a2723">货物流向</text>
+<text x="430" y="215" font-size="17" font-weight="700" fill="#3b6a8f">盐</text>
+<text x="430" y="237" font-size="17" fill="#2a2723">海岸盐田</text>
+<line x1="530" y1="229" x2="556" y2="229" stroke="#3b6a8f" stroke-width="2.5"/>
+<path d="M 556 220 L 569 229 L 556 238 Z" fill="#3b6a8f"/>
+<text x="576" y="235" font-size="17" fill="#2a2723">低地城邦</text>
+<text x="430" y="263" font-size="17" fill="#5c554a">盐田在尤卡坦与洪都拉斯沿岸</text>
+<line x1="430" y1="277" x2="660" y2="277" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="430" y="333" font-size="17" font-weight="700" fill="#3b6a8f">可可</text>
+<text x="430" y="355" font-size="17" fill="#2a2723">低地果园</text>
+<line x1="530" y1="347" x2="556" y2="347" stroke="#3b6a8f" stroke-width="2.5"/>
+<path d="M 556 338 L 569 347 L 556 356 Z" fill="#3b6a8f"/>
+<text x="576" y="353" font-size="17" fill="#2a2723">集市宫廷</text>
+<text x="430" y="381" font-size="17" fill="#5c554a">既是饮品，也是交换的计价物</text>
+<line x1="430" y1="395" x2="660" y2="395" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="430" y="451" font-size="17" font-weight="700" fill="#3b6a8f">黑曜石</text>
+<text x="430" y="473" font-size="17" fill="#2a2723">高地矿脉</text>
+<line x1="530" y1="465" x2="556" y2="465" stroke="#3b6a8f" stroke-width="2.5"/>
+<path d="M 556 456 L 569 465 L 556 474 Z" fill="#3b6a8f"/>
+<text x="576" y="471" font-size="17" fill="#2a2723">低地工匠</text>
+<text x="430" y="499" font-size="17" fill="#5c554a">来自危地马拉高地的火山玻璃</text>
+<line x1="430" y1="513" x2="660" y2="513" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="430" y="569" font-size="17" font-weight="700" fill="#3b6a8f">翡翠</text>
+<text x="430" y="591" font-size="17" fill="#2a2723">莫塔瓜河谷</text>
+<line x1="530" y1="583" x2="556" y2="583" stroke="#3b6a8f" stroke-width="2.5"/>
+<path d="M 556 574 L 569 583 L 556 592 Z" fill="#3b6a8f"/>
+<text x="576" y="589" font-size="17" fill="#2a2723">沿海精英</text>
+<text x="430" y="617" font-size="17" fill="#5c554a">经科潘与蒂卡尔一线转运</text>
+<text x="430" y="728" font-size="17" fill="#b5322b">关卡与抽成由强势城邦收取</text>
+<rect x="40" y="780" width="640" height="300" fill="#f6f1e3" stroke="#a8874a" stroke-width="1.8"/>
+<text x="62" y="822" font-size="24" font-weight="700" fill="#2a2723">谁在付账</text>
+<circle cx="70" cy="856" r="4" fill="#b5322b"/>
+<text x="86" y="862" font-size="19" fill="#2a2723">修建水库与梯田的劳役，从各村社按户抽人</text>
+<circle cx="70" cy="902" r="4" fill="#b5322b"/>
+<text x="86" y="908" font-size="19" fill="#2a2723">玉米与可可作为贡赋向上缴纳，战利品向下分配</text>
+<circle cx="70" cy="948" r="4" fill="#b5322b"/>
+<text x="86" y="954" font-size="19" fill="#2a2723">商路上的关卡、抽成与被俘人口由弱城承担</text>
+<circle cx="70" cy="994" r="4" fill="#b5322b"/>
+<text x="86" y="1000" font-size="19" fill="#2a2723">文字与历法让分配更精确，也把等级刻进石头</text>
+<circle cx="70" cy="1040" r="4" fill="#b5322b"/>
+<text x="86" y="1046" font-size="19" fill="#2a2723">崩溃不是一夜发生，城邦逐个失去水、粮与兵源</text>
+<text x="40" y="1122" font-size="17" fill="#8a8175">示意图 · 据碑铭、贸易考古与聚落研究绘制</text>
+</svg>

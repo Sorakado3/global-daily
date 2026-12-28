@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1180" viewBox="0 0 720 1180" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1180" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1160" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="64" font-size="34" font-weight="700" fill="#2a2723">恒河平原上的德里</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">古尔进军 · 蒙古叩击 · 帖木儿南下（方位示意，非等比地图）</text>
+<rect x="40" y="120" width="640" height="700" fill="#f3ecdb" stroke="#d9cfb8" stroke-width="1.5"/>
+<rect x="40" y="120" width="640" height="64" fill="#e6e0d0"/>
+<text x="360" y="152" font-size="19" font-weight="700" fill="#8a8175" text-anchor="middle">喜马拉雅山脉</text>
+<path d="M40,640 L250,660 L300,820 L40,820 Z" fill="#dde8ee" stroke="#3b6a8f" stroke-width="1.5"/>
+<path d="M520,600 L680,560 L680,820 L470,820 Z" fill="#dde8ee" stroke="#3b6a8f" stroke-width="1.5"/>
+<path d="M262,470 L392,492 L372,640 L250,616 Z" fill="#efe4cd" stroke="#8a8175" stroke-width="1.2"/>
+<path d="M150,184 C172,300 118,430 110,560 C104,632 118,692 138,762" fill="none" stroke="#3b6a8f" stroke-width="4"/>
+<path d="M330,184 C362,262 402,332 450,400 C498,450 560,472 650,520" fill="none" stroke="#3b6a8f" stroke-width="4"/>
+<path d="M398,300 C400,340 415,380 450,400" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<text x="58" y="560" font-size="17" font-weight="700" fill="#3b6a8f">印度河</text>
+<text x="505" y="440" font-size="17" font-weight="700" fill="#3b6a8f">恒河</text>
+<text x="296" y="384" font-size="16" font-weight="700" fill="#3b6a8f" text-anchor="end">亚穆纳河</text>
+<text x="268" y="548" font-size="17" fill="#8a8175">塔尔沙漠</text>
+<text x="286" y="702" font-size="19" font-weight="700" fill="#8a8175">德干高原</text>
+<text x="96" y="712" font-size="18" font-weight="700" fill="#3b6a8f">阿拉伯海</text>
+<text x="580" y="768" font-size="18" font-weight="700" fill="#3b6a8f">孟加拉湾</text>
+<circle cx="95" cy="205" r="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="110" y="211" font-size="19" font-weight="700" fill="#2a2723">加兹尼·古尔</text>
+<circle cx="140" cy="330" r="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="130" y="306" font-size="18" font-weight="700" fill="#2a2723" text-anchor="end">木尔坦</text>
+<circle cx="250" cy="225" r="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="264" y="231" font-size="18" font-weight="700" fill="#2a2723">拉合尔</text>
+<circle cx="355" cy="272" r="7" fill="#f6f1e3" stroke="#b5322b" stroke-width="3"/>
+<text x="368" y="278" font-size="18" font-weight="700" fill="#2a2723">塔拉因</text>
+<circle cx="400" cy="340" r="9" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="414" y="346" font-size="24" font-weight="700" fill="#b5322b">德里</text>
+<circle cx="318" cy="428" r="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="331" y="434" font-size="18" font-weight="700" fill="#2a2723">阿杰梅尔</text>
+<circle cx="452" cy="455" r="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="464" y="461" font-size="17" font-weight="700" fill="#2a2723">贝布恩·瓦拉纳西</text>
+<circle cx="600" cy="540" r="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="612" y="546" font-size="18" font-weight="700" fill="#2a2723">孟加拉</text>
+<circle cx="430" cy="700" r="6" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="3"/>
+<text x="442" y="706" font-size="17" font-weight="700" fill="#3d6b5e">达拉塔巴德（德瓦吉里）</text>
+<circle cx="492" cy="745" r="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="480" y="749" font-size="17" font-weight="700" fill="#2a2723" text-anchor="end">卡利卡特</text>
+<path d="M95,215 C110,260 120,300 132,322" fill="none" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="9 6"/>
+<path d="M150,325 C210,300 280,282 340,275" fill="none" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="9 6"/>
+<path d="M360,285 C375,305 388,325 396,332" fill="none" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="9 6"/>
+<polygon points="390,326 406,334 390,342" fill="#a8874a"/>
+<text x="178" y="290" font-size="19" font-weight="700" fill="#a8874a">①</text>
+<path d="M300,210 C320,250 345,285 360,312" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="10 7"/>
+<polygon points="354,306 368,314 354,321" fill="#b5322b"/>
+<text x="272" y="216" font-size="19" font-weight="700" fill="#b5322b">②</text>
+<path d="M110,348 C190,370 270,360 330,340" fill="none" stroke="#3b6a8f" stroke-width="3.5" stroke-dasharray="4 7"/>
+<polygon points="324,333 338,340 324,347" fill="#3b6a8f"/>
+<text x="118" y="396" font-size="19" font-weight="700" fill="#3b6a8f">③</text>
+<rect x="40" y="840" width="640" height="225" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="874" font-size="21" font-weight="700" fill="#2a2723">图例</text>
+<line x1="62" y1="902" x2="102" y2="902" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="9 6"/>
+<text x="112" y="908" font-size="18" fill="#2a2723">① 1192—1193：加兹尼、木尔坦、塔拉因、德里</text>
+<line x1="62" y1="938" x2="102" y2="938" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="10 7"/>
+<text x="112" y="944" font-size="18" fill="#2a2723">② 1290年代—1330年代：蒙古军自西北叩击</text>
+<line x1="62" y1="974" x2="102" y2="974" stroke="#3b6a8f" stroke-width="3.5" stroke-dasharray="4 7"/>
+<text x="112" y="980" font-size="18" fill="#2a2723">③ 1398：帖木儿自中亚南下</text>
+<text x="62" y="1016" font-size="18" fill="#5c554a">塔拉因在德里以北约110公里，阿杰梅尔在德里西南约130公里</text>
+<text x="62" y="1046" font-size="18" fill="#5c554a">恒河与亚穆纳河之间的冲积平原，是南亚最富庶的农业区</text>
+<text x="40" y="1102" font-size="17" fill="#8a8175">示意图 · 据明哈吉《塔巴卡特—伊·纳西里》、伊本·白图泰《游记》与后世地名资料绘制</text>
+</svg>

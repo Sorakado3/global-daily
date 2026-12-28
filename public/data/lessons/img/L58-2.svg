@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1200" viewBox="0 0 720 1200" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1200" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1180" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">关键年表：谷地与远方</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">公元前400年至公元650年 · 右侧标注同期其他文明的节点</text>
+<rect x="40" y="125" width="640" height="60" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="58" y="160" font-size="19" font-weight="700" fill="#8a8175">罗马</text>
+<rect x="150" y="140" width="140" height="24" fill="#3b6a8f"/>
+<text x="220" y="178" font-size="16" font-weight="700" fill="#3b6a8f" text-anchor="middle">安敦尼王朝 96—192</text>
+<text x="350" y="150" font-size="16" fill="#5c554a">五贤帝 · 尼禄96—98 · 奥勒留161—180</text>
+<text x="350" y="174" font-size="16" fill="#5c554a">150年前后 帝国财政与城市秩序尚能维持</text>
+<rect x="40" y="200" width="640" height="60" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="58" y="235" font-size="19" font-weight="700" fill="#8a8175">东汉</text>
+<rect x="150" y="215" width="170" height="24" fill="#a8874a"/>
+<text x="235" y="253" font-size="16" font-weight="700" fill="#a8874a" text-anchor="middle">东汉 25—220</text>
+<text x="350" y="225" font-size="16" fill="#5c554a">桓帝146—168 · 外戚宦官专权</text>
+<text x="350" y="249" font-size="16" fill="#5c554a">166年党锢之祸 · 184年黄巾起义</text>
+<rect x="40" y="275" width="640" height="60" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="58" y="310" font-size="19" font-weight="700" fill="#8a8175">贵霜</text>
+<rect x="180" y="290" width="110" height="24" fill="#3d6b5e"/>
+<text x="235" y="328" font-size="16" font-weight="700" fill="#3d6b5e" text-anchor="middle">迦腻色伽 127—150</text>
+<text x="350" y="300" font-size="16" fill="#5c554a">犍陀罗佛教护持 · 贵金属货币</text>
+<text x="350" y="324" font-size="16" fill="#5c554a">150年 贵霜治下的印度与中亚商路</text>
+<rect x="40" y="350" width="640" height="60" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="58" y="385" font-size="19" font-weight="700" fill="#8a8175">阿克苏姆</text>
+<rect x="170" y="365" width="110" height="24" fill="#8a8175"/>
+<text x="225" y="403" font-size="16" font-weight="700" fill="#8a8175" text-anchor="middle">阿克苏姆 约100起</text>
+<text x="350" y="375" font-size="16" fill="#5c554a">埃扎纳320—360在位 · 约330年改宗</text>
+<text x="350" y="399" font-size="16" fill="#5c554a">红海贸易中介 · 埃塞俄比亚与印度之间</text>
+<line x1="250" y1="440" x2="250" y2="1010" stroke="#2a2723" stroke-width="3"/>
+<circle cx="250" cy="465" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="471" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">前400</text>
+<text x="276" y="460" font-size="21" font-weight="700" fill="#b5322b">库奎尔科兴起</text>
+<text x="276" y="484" font-size="17" fill="#5c554a">谷地最早的城市中心与圣山洞穴</text>
+<circle cx="250" cy="520" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="526" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">前100</text>
+<text x="276" y="515" font-size="21" font-weight="700" fill="#b5322b">聚落形成并开始统一规划</text>
+<text x="276" y="539" font-size="17" fill="#5c554a">网格街道与院落雏形，位置远离库奎尔科</text>
+<circle cx="250" cy="575" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="581" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">约50</text>
+<text x="276" y="570" font-size="21" font-weight="700" fill="#b5322b">波波卡特佩特尔喷发</text>
+<text x="276" y="594" font-size="17" fill="#5c554a">灰烬压坏耕地与在建建筑</text>
+<circle cx="250" cy="630" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="636" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">约150</text>
+<text x="276" y="625" font-size="21" font-weight="700" fill="#b5322b">城市进入鼎盛</text>
+<text x="276" y="649" font-size="17" fill="#5c554a">人口十万量级，器物远销整个中美洲</text>
+<circle cx="250" cy="685" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="691" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">约200</text>
+<text x="276" y="680" font-size="21" font-weight="700" fill="#b5322b">太阳金字塔第二阶段建成</text>
+<text x="276" y="704" font-size="17" fill="#5c554a">高约63至65米 · 底边约225米见方</text>
+<circle cx="250" cy="740" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="746" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">245—315</text>
+<text x="276" y="735" font-size="21" font-weight="700" fill="#b5322b">锡特莱喷发掩埋库奎尔科</text>
+<text x="276" y="759" font-size="17" fill="#5c554a">谷地人口再次集中到东北方</text>
+<circle cx="250" cy="795" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="801" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">378</text>
+<text x="276" y="790" font-size="21" font-weight="700" fill="#b5322b">蒂卡尔的入场事件</text>
+<text x="276" y="814" font-size="17" fill="#5c554a">外来者抵达并促成王位更替</text>
+<circle cx="250" cy="850" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="856" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">426</text>
+<text x="276" y="845" font-size="21" font-weight="700" fill="#b5322b">科潘Q号祭坛记远道来客</text>
+<text x="276" y="869" font-size="17" fill="#5c554a">跋涉百日有余，自众神之地抵达</text>
+<circle cx="250" cy="905" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="911" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">约450</text>
+<text x="276" y="900" font-size="21" font-weight="700" fill="#b5322b">羽蛇神庙与城堡封闭堆埋</text>
+<text x="276" y="924" font-size="17" fill="#5c554a">仪式核心区就此停止使用</text>
+<circle cx="250" cy="960" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="966" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">约550</text>
+<text x="276" y="955" font-size="21" font-weight="700" fill="#b5322b">中心区被系统性焚烧</text>
+<text x="276" y="979" font-size="17" fill="#5c554a">雕像砸毁、灰烬成层，原因至今存争议</text>
+<circle cx="250" cy="1015" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="1021" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">约650</text>
+<text x="276" y="1010" font-size="21" font-weight="700" fill="#b5322b">城市被彻底放弃</text>
+<text x="276" y="1034" font-size="17" fill="#5c554a">其后六百年只余废墟与口传记忆</text>
+<rect x="40" y="1060" width="640" height="80" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="58" y="1088" font-size="17" fill="#2a2723">同期环境：535—536年全球降温，北半球树轮与冰芯均记录异常寒冷</text>
+<text x="58" y="1116" font-size="17" fill="#5c554a">六世纪青少年骨骼营养不良比例上升，与六世纪的烧城时间相叠</text>
+<text x="40" y="1170" font-size="17" fill="#8a8175">示意图 · 据考古分期与碑铭纪年对照绘制</text>
+</svg>

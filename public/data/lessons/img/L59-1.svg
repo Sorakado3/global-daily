@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1100" viewBox="0 0 720 1100" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1100" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1080" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">玛雅世界的地理舞台</text>
+<text x="40" y="96" font-size="18" fill="#5c554a">中美洲低地与尤卡坦半岛 · 按经纬度摆放，陆块轮廓仅示意</text>
+<rect x="40" y="130" width="640" height="490" fill="#eef3f4" stroke="#d9cfb8" stroke-width="1.5"/>
+<ellipse cx="175" cy="205" rx="155" ry="92" fill="#efe5cd"/>
+<ellipse cx="585" cy="225" rx="85" ry="68" fill="#efe5cd"/>
+<ellipse cx="480" cy="400" rx="175" ry="115" fill="#efe5cd"/>
+<ellipse cx="590" cy="545" rx="95" ry="58" fill="#efe5cd"/>
+<line x1="311.66666666666663" y1="140" x2="311.66666666666663" y2="610" stroke="#c3d2d4" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="533.8888888888889" y1="140" x2="533.8888888888889" y2="610" stroke="#c3d2d4" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="40" y1="260" x2="680" y2="260" stroke="#c3d2d4" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="40" y1="535" x2="680" y2="535" stroke="#c3d2d4" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="48" y="252" font-size="17" fill="#8a8175">20°N</text>
+<text x="48" y="527" font-size="17" fill="#8a8175">15°N</text>
+<text x="311.66666666666663" y="608" font-size="17" fill="#8a8175" text-anchor="middle">95°W</text>
+<text x="566" y="608" font-size="17" fill="#8a8175" text-anchor="middle">90°W</text>
+<text x="398" y="156" font-size="17" fill="#3b6a8f" text-anchor="middle">墨西哥湾</text>
+<text x="668" y="432" font-size="17" fill="#3b6a8f" text-anchor="end">加勒比海</text>
+<text x="112" y="560" font-size="17" fill="#3b6a8f" text-anchor="middle">太平洋</text>
+<text x="140" y="140" font-size="17" fill="#5c554a" text-anchor="middle">墨西哥高原</text>
+<path d="M 495.222222222222 549.9000000000001 l 12 -11 l 12 11 l -12 11 Z" fill="#8a8175"/><path d="M 523.222222222222 544.9000000000001 l 12 -11 l 12 11 l -12 11 Z" fill="#8a8175"/>
+<text x="474" y="558" font-size="17" fill="#5c554a" text-anchor="end">危地马拉高地</text>
+<path d="M 140.99999999999986 277.04999999999995 Q 296 296 500 370" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="10 7"/>
+<path d="M 494 364 L 517 375 L 495 386 Z" fill="#b5322b"/>
+<rect x="196" y="236" width="238" height="26" fill="#efe5cd" opacity="0.95"/>
+<text x="204" y="256" font-size="17" font-weight="700" fill="#b5322b">378年西雅杰·卡克进入低地</text>
+<path d="M 505.222222222222 531.9000000000001 C 520 520 522 480 528 452" fill="none" stroke="#a8874a" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M 520 462 L 530 448 L 536 464 Z" fill="#a8874a"/>
+<rect x="404" y="470" width="60" height="24" fill="#efe5cd" opacity="0.95"/>
+<text x="434" y="488" font-size="17" fill="#7a6230" text-anchor="middle">黑曜石</text>
+<path d="M 612 268 C 618 330 606 360 588 392" fill="none" stroke="#a8874a" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M 580 384 L 592 394 L 596 378 Z" fill="#a8874a"/>
+<rect x="616" y="330" width="34" height="24" fill="#eef3f4" opacity="0.95"/>
+<text x="633" y="348" font-size="17" fill="#7a6230" text-anchor="middle">盐</text>
+<path d="M 575.6666666666664 536.2 C 593.6666666666664 508.20000000000005 601.6666666666664 490.20000000000005 603.6666666666664 476.20000000000005" fill="none" stroke="#a8874a" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M 599.6666666666664 486.20000000000005 L 607.6666666666664 474.20000000000005 L 613.6666666666664 488.20000000000005 Z" fill="#a8874a"/>
+<rect x="598" y="448" width="52" height="24" fill="#efe5cd" opacity="0.95"/>
+<text x="624" y="466" font-size="17" fill="#7a6230" text-anchor="middle">翡翠</text>
+<ellipse cx="548" cy="382" rx="40" ry="56" fill="none" stroke="#b5322b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="548" y="316" font-size="17" font-weight="700" fill="#b5322b" text-anchor="middle">佩滕湖区</text>
+<circle cx="140.99999999999986" cy="277.04999999999995" r="11" fill="#b5322b" stroke="#b5322b" stroke-width="2"/>
+<text x="140.99999999999986" y="283.04999999999995" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">1</text>
+<circle cx="597.4444444444447" cy="222.60000000000002" r="11" fill="#3d6b5e" stroke="#3d6b5e" stroke-width="2"/>
+<text x="597.4444444444447" y="228.60000000000002" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">3</text>
+<circle cx="557.4444444444446" cy="236.35000000000002" r="11" fill="#3d6b5e" stroke="#3d6b5e" stroke-width="2"/>
+<text x="557.4444444444446" y="242.35000000000002" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">9</text>
+<circle cx="443.66666666666663" cy="396.94999999999993" r="11" fill="#b5322b" stroke="#b5322b" stroke-width="2"/>
+<text x="443.66666666666663" y="402.94999999999993" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">7</text>
+<circle cx="504.11111111111103" cy="429.3999999999999" r="11" fill="#8a8175" stroke="#8a8175" stroke-width="2"/>
+<text x="504.11111111111103" y="435.3999999999999" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">6</text>
+<circle cx="571.6666666666664" cy="548.2" r="11" fill="#b5322b" stroke="#b5322b" stroke-width="2"/>
+<text x="571.6666666666664" y="554.2" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">8</text>
+<circle cx="562.777777777778" cy="342.5" r="11" fill="#b5322b" stroke="#b5322b" stroke-width="2"/>
+<text x="562.777777777778" y="348.5" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">2</text>
+<circle cx="537.4444444444443" cy="382.0999999999999" r="11" fill="#8a8175" stroke="#8a8175" stroke-width="2"/>
+<text x="537.4444444444443" y="388.0999999999999" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">4</text>
+<circle cx="550.7777777777776" cy="412.9000000000001" r="11" fill="#b5322b" stroke="#b5322b" stroke-width="2"/>
+<text x="550.7777777777776" y="418.9000000000001" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">5</text>
+<line x1="60" y1="644" x2="90" y2="644" stroke="#b5322b" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="98" y="650" font-size="17" fill="#2a2723">378年军事介入方向</text>
+<line x1="270" y1="644" x2="300" y2="644" stroke="#a8874a" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="308" y="650" font-size="17" fill="#2a2723">贸易与交换路线</text>
+<circle cx="470" cy="644" r="7" fill="#2a2723"/>
+<text x="486" y="650" font-size="17" fill="#2a2723">城邦编号</text>
+<ellipse cx="600" cy="644" rx="15" ry="8" fill="#cfe0e6" stroke="#3b6a8f" stroke-width="1.5"/>
+<text x="624" y="650" font-size="17" fill="#2a2723">海与湖</text>
+<circle cx="40" cy="681" r="11" fill="#b5322b"/><text x="40" y="687" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">1</text>
+<text x="60" y="694" font-size="24" fill="#2a2723">特奥蒂瓦坎</text>
+<text x="60" y="718" font-size="17" fill="#5c554a">墨西哥高原</text>
+<text x="60" y="738" font-size="17" fill="#5c554a">378年介入低地</text>
+<circle cx="273" cy="681" r="11" fill="#b5322b"/><text x="273" y="687" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">2</text>
+<text x="293" y="694" font-size="24" fill="#2a2723">卡拉克穆尔</text>
+<text x="293" y="718" font-size="17" fill="#5c554a">蛇之邦</text>
+<text x="293" y="738" font-size="17" fill="#5c554a">562年胜蒂卡尔</text>
+<circle cx="506" cy="681" r="11" fill="#3d6b5e"/><text x="506" y="687" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">3</text>
+<text x="526" y="694" font-size="24" fill="#2a2723">奇琴伊察</text>
+<text x="526" y="718" font-size="17" fill="#5c554a">尤卡坦北部</text>
+<text x="526" y="738" font-size="17" fill="#5c554a">集水与球场</text>
+<circle cx="40" cy="775" r="11" fill="#8a8175"/><text x="40" y="781" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">4</text>
+<text x="60" y="788" font-size="24" fill="#2a2723">埃尔米拉多尔</text>
+<text x="60" y="812" font-size="17" fill="#5c554a">前古典期巨平台</text>
+<text x="60" y="832" font-size="17" fill="#5c554a">400年前后衰落</text>
+<circle cx="273" cy="775" r="11" fill="#b5322b"/><text x="273" y="781" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">5</text>
+<text x="293" y="788" font-size="24" fill="#2a2723">蒂卡尔</text>
+<text x="293" y="812" font-size="17" fill="#5c554a">佩滕核心城</text>
+<text x="293" y="832" font-size="17" fill="#5c554a">695年反败强邻</text>
+<circle cx="506" cy="775" r="11" fill="#8a8175"/><text x="506" y="781" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">6</text>
+<text x="526" y="788" font-size="24" fill="#2a2723">亚斯奇兰</text>
+<text x="526" y="812" font-size="17" fill="#5c554a">崖壁上的王庭</text>
+<text x="526" y="832" font-size="17" fill="#5c554a">双世界观的源头</text>
+<circle cx="40" cy="869" r="11" fill="#b5322b"/><text x="40" y="875" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">7</text>
+<text x="60" y="882" font-size="24" fill="#2a2723">帕伦克</text>
+<text x="60" y="906" font-size="17" fill="#5c554a">巴加尔之城</text>
+<text x="60" y="926" font-size="17" fill="#5c554a">碑铭神庙在此</text>
+<circle cx="273" cy="869" r="11" fill="#b5322b"/><text x="273" y="875" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">8</text>
+<text x="293" y="882" font-size="24" fill="#2a2723">科潘</text>
+<text x="293" y="906" font-size="17" fill="#5c554a">十八兔的城</text>
+<text x="293" y="926" font-size="17" fill="#5c554a">文字阶梯最长</text>
+<circle cx="506" cy="869" r="11" fill="#3d6b5e"/><text x="506" y="875" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">9</text>
+<text x="526" y="882" font-size="24" fill="#2a2723">玛雅潘</text>
+<text x="526" y="906" font-size="17" fill="#5c554a">后古典期都城</text>
+<text x="526" y="926" font-size="17" fill="#5c554a">1440年代中期被焚</text>
+<rect x="40" y="968" width="640" height="86" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="56" y="992" font-size="17" fill="#2a2723">自蒂卡尔量起的直线距离：亚斯奇兰约115公里 · 卡拉克穆尔约145公里</text>
+<text x="56" y="1016" font-size="17" fill="#2a2723">帕伦克约260公里 · 科潘约280公里 · 奇琴伊察约400公里</text>
+<text x="56" y="1040" font-size="17" fill="#2a2723">特奥蒂瓦坎约1000公里 · 数字为约数，仅供比例参考</text>
+<text x="40" y="1082" font-size="17" fill="#8a8175">示意图 · 据碑铭、地貌与考古研究绘制</text>
+</svg>

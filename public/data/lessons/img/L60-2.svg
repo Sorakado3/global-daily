@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1200" viewBox="0 0 720 1200" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1200" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1180" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="64" font-size="34" font-weight="700" fill="#2a2723">五王朝与三百年的统治</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">1206—1526 德里苏丹国的更替与关键节点</text>
+<rect x="40" y="124" width="640" height="140" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="58" y="156" font-size="19" font-weight="700" fill="#8a8175">同期对照</text>
+<line x1="58" y1="180" x2="662" y2="180" stroke="#8a8175" stroke-width="2"/>
+<rect x="120" y="170" width="150" height="20" fill="#3b6a8f"/>
+<text x="195" y="216" font-size="17" font-weight="700" fill="#3b6a8f" text-anchor="middle">南宋 1127—1279</text>
+<text x="300" y="152" font-size="17" fill="#5c554a">1206 成吉思汗称汗</text>
+<text x="472" y="152" font-size="17" fill="#5c554a">1258 蒙古军攻陷巴格达</text>
+<text x="300" y="240" font-size="17" fill="#5c554a">1279 南宋灭亡</text>
+<text x="440" y="240" font-size="17" fill="#5c554a">1324 曼萨·穆萨麦加朝觐</text>
+<text x="58" y="298" font-size="17" fill="#8a8175">五王朝时段（横条按年代比例）</text>
+<rect x="60" y="308" width="157" height="42" fill="#a8874a"/>
+<text x="138" y="336" font-size="20" font-weight="700" fill="#f6f1e3" text-anchor="middle">奴隶王朝</text>
+<rect x="217" y="308" width="57" height="42" fill="#b5322b"/>
+<text x="245" y="336" font-size="17" font-weight="700" fill="#f6f1e3" text-anchor="middle">卡尔吉</text>
+<rect x="274" y="308" width="175" height="42" fill="#3d6b5e"/>
+<text x="361" y="336" font-size="20" font-weight="700" fill="#f6f1e3" text-anchor="middle">图格鲁克</text>
+<rect x="449" y="308" width="70" height="42" fill="#8a8175"/>
+<text x="484" y="336" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">赛义德</text>
+<rect x="519" y="308" width="140" height="42" fill="#3b6a8f"/>
+<text x="589" y="336" font-size="20" font-weight="700" fill="#f6f1e3" text-anchor="middle">洛迪</text>
+<line x1="60" y1="364" x2="660" y2="364" stroke="#8a8175" stroke-width="1.5"/>
+<text x="60" y="388" font-size="17" fill="#5c554a">1206</text>
+<text x="217" y="388" font-size="17" fill="#5c554a" text-anchor="middle">1290</text>
+<text x="274" y="388" font-size="17" fill="#5c554a" text-anchor="middle">1320</text>
+<text x="449" y="388" font-size="17" fill="#5c554a" text-anchor="middle">1414</text>
+<text x="519" y="388" font-size="17" fill="#5c554a" text-anchor="middle">1451</text>
+<text x="660" y="388" font-size="17" fill="#5c554a" text-anchor="end">1526</text>
+<line x1="250" y1="410" x2="250" y2="1010" stroke="#2a2723" stroke-width="3"/>
+<circle cx="250" cy="425" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="431" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">1192</text>
+<text x="276" y="420" font-size="22" font-weight="700" fill="#b5322b">塔拉因之战</text>
+<text x="276" y="444" font-size="17" fill="#5c554a">古尔击败普里特维拉杰·乔汉</text>
+<circle cx="250" cy="477" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="483" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">1206</text>
+<text x="276" y="472" font-size="22" font-weight="700" fill="#b5322b">德里苏丹国纪元开始</text>
+<text x="276" y="496" font-size="17" fill="#5c554a">艾伊贝克在拉合尔自立</text>
+<circle cx="250" cy="529" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="535" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">1236</text>
+<text x="276" y="524" font-size="22" font-weight="700" fill="#2a2723">伊尔图米什去世</text>
+<text x="276" y="548" font-size="17" fill="#5c554a">拉齐娅·苏丹娜在位至1240年</text>
+<circle cx="250" cy="581" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="587" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">1267</text>
+<text x="276" y="576" font-size="22" font-weight="700" fill="#2a2723">巴尔班加重吉兹亚</text>
+<text x="276" y="600" font-size="17" fill="#5c554a">非穆斯林人头税重新加压</text>
+<circle cx="250" cy="633" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="639" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">1296</text>
+<text x="276" y="628" font-size="22" font-weight="700" fill="#b5322b">阿拉丁·卡尔吉夺位</text>
+<text x="276" y="652" font-size="17" fill="#5c554a">土地清丈、物价管制与现金军饷</text>
+<circle cx="250" cy="685" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="691" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">1300</text>
+<text x="276" y="680" font-size="22" font-weight="700" fill="#2a2723">基利之战</text>
+<text x="276" y="704" font-size="17" fill="#5c554a">德里击退蒙古军</text>
+<circle cx="250" cy="737" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="743" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">1327</text>
+<text x="276" y="732" font-size="22" font-weight="700" fill="#3d6b5e">迁都道拉塔巴德</text>
+<text x="276" y="756" font-size="17" fill="#5c554a">强制东迁，途中大量死亡</text>
+<circle cx="250" cy="789" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="795" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">1337</text>
+<text x="276" y="784" font-size="22" font-weight="700" fill="#2a2723">河间地农民起事</text>
+<text x="276" y="808" font-size="17" fill="#5c554a">重税之下，起事者一度攻入德里</text>
+<circle cx="250" cy="841" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="847" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">1351</text>
+<text x="276" y="836" font-size="22" font-weight="700" fill="#3d6b5e">菲鲁兹沙·图格鲁克即位</text>
+<text x="276" y="860" font-size="17" fill="#5c554a">开渠建城，1354年营建菲鲁兹阿巴德</text>
+<circle cx="250" cy="893" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="899" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">1398</text>
+<text x="276" y="888" font-size="22" font-weight="700" fill="#b5322b">帖木儿洗劫德里</text>
+<text x="276" y="912" font-size="17" fill="#5c554a">城中被大量杀掠，经济基础被摧毁</text>
+<circle cx="250" cy="945" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="951" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">1414</text>
+<text x="276" y="940" font-size="22" font-weight="700" fill="#2a2723">赛义德家族建王朝</text>
+<text x="276" y="964" font-size="17" fill="#5c554a">1451年洛迪家族取而代之</text>
+<circle cx="250" cy="997" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="1003" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">1526</text>
+<text x="276" y="992" font-size="22" font-weight="700" fill="#3b6a8f">帕尼帕特之战</text>
+<text x="276" y="1016" font-size="17" fill="#5c554a">莫卧儿入主，苏丹国终结</text>
+<rect x="40" y="1044" width="640" height="106" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="58" y="1074" font-size="18" fill="#2a2723">五个王朝无一出自本地印度教徒精英，多为突厥与阿富汗军人集团</text>
+<text x="58" y="1104" font-size="18" fill="#2a2723">中央强于边疆：孟加拉、贝布恩与德干各城先后实际独立</text>
+<text x="58" y="1134" font-size="18" fill="#2a2723">帖木儿之后，德里不再是北印度唯一的经济重心</text>
+<text x="40" y="1176" font-size="17" fill="#8a8175">示意图 · 据明哈吉、巴拉尼与伊本·白图泰的年代记载绘制</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1120" viewBox="0 0 720 1120" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1120" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1100" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="64" font-size="34" font-weight="700" fill="#2a2723">顾特卜塔与阿拉伊门</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">用被拆神庙的石料建成的宣礼塔与门 · 剖面示意</text>
+<rect x="40" y="128" width="640" height="650" fill="#f3ecdb" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="62" y="166" font-size="19" font-weight="700" fill="#5c554a">建筑剖面</text>
+<text x="62" y="192" font-size="17" fill="#8a8175">塔身五层，自下而上收分</text>
+<line x1="112" y1="250" x2="112" y2="700" stroke="#8a8175" stroke-width="1.5"/>
+<line x1="104" y1="250" x2="120" y2="250" stroke="#8a8175" stroke-width="1.5"/>
+<line x1="104" y1="700" x2="120" y2="700" stroke="#8a8175" stroke-width="1.5"/>
+<text x="98" y="474" font-size="19" font-weight="700" fill="#2a2723" text-anchor="end">现存高</text>
+<text x="98" y="500" font-size="19" font-weight="700" fill="#2a2723" text-anchor="end">72.5米</text>
+<path d="M150,700 L190,250 L218,250 L258,700 Z" fill="#efe4cd" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M182,340 L226,340 L234,430 L174,430 Z" fill="#e6d9bd" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M174,430 L234,430 L242,520 L166,520 Z" fill="#efe4cd" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M166,520 L242,520 L250,610 L158,610 Z" fill="#e6d9bd" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M158,610 L250,610 L258,700 L150,700 Z" fill="#efe4cd" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M186,250 L222,250 L226,340 L182,340 Z" fill="#e6d9bd" stroke="#2a2723" stroke-width="1.8"/>
+<g stroke="#8a8175" stroke-width="1.2">
+<line x1="196" y1="255" x2="194" y2="338"/>
+<line x1="204" y1="255" x2="204" y2="338"/>
+<line x1="212" y1="255" x2="214" y2="338"/>
+<line x1="180" y1="345" x2="172" y2="428"/>
+<line x1="190" y1="345" x2="186" y2="428"/>
+<line x1="200" y1="345" x2="198" y2="428"/>
+<line x1="210" y1="345" x2="210" y2="428"/>
+<line x1="220" y1="345" x2="222" y2="428"/>
+<line x1="172" y1="435" x2="164" y2="518"/>
+<line x1="184" y1="435" x2="180" y2="518"/>
+<line x1="196" y1="435" x2="194" y2="518"/>
+<line x1="208" y1="435" x2="208" y2="518"/>
+<line x1="220" y1="435" x2="222" y2="518"/>
+<line x1="164" y1="525" x2="156" y2="608"/>
+<line x1="178" y1="525" x2="174" y2="608"/>
+<line x1="192" y1="525" x2="190" y2="608"/>
+<line x1="206" y1="525" x2="206" y2="608"/>
+<line x1="220" y1="525" x2="222" y2="608"/>
+</g>
+<path d="M186,236 L222,236 L222,250 L186,250 Z" fill="#a8874a" stroke="#2a2723" stroke-width="1.8"/>
+<line x1="146" y1="700" x2="262" y2="700" stroke="#2a2723" stroke-width="2.5"/>
+<line x1="142" y1="712" x2="266" y2="712" stroke="#8a8175" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="204" y="738" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">顾特卜塔</text>
+<text x="204" y="762" font-size="17" fill="#5c554a" text-anchor="middle">1199年始建，72.5米</text>
+<g stroke="#b5322b" stroke-width="2" fill="#f6f1e3">
+<rect x="292" y="288" width="34" height="84"/>
+<rect x="292" y="392" width="34" height="84"/>
+<rect x="292" y="496" width="34" height="84"/>
+</g>
+<path d="M258,330 L288,330" fill="none" stroke="#b5322b" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M258,434 L288,434" fill="none" stroke="#b5322b" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M258,538 L288,538" fill="none" stroke="#b5322b" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="340" y="308" font-size="19" font-weight="700" fill="#b5322b">神庙构件</text>
+<text x="340" y="332" font-size="17" fill="#5c554a">柱础与门楣</text>
+<text x="340" y="354" font-size="17" fill="#5c554a">改砌入塔身</text>
+<path d="M470,700 L470,470 L506,436 L542,470 L542,700 Z" fill="#efe4cd" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M482,470 L482,428 Q506,398 530,428 L530,470 Z" fill="#a8874a" stroke="#2a2723" stroke-width="2"/>
+<path d="M494,700 L494,600 Q506,572 518,600 L518,700 Z" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<line x1="462" y1="700" x2="550" y2="700" stroke="#2a2723" stroke-width="2.5"/>
+<line x1="458" y1="712" x2="554" y2="712" stroke="#8a8175" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="506" y="738" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">阿拉伊门</text>
+<text x="506" y="762" font-size="17" fill="#5c554a" text-anchor="middle">1311年建成</text>
+<text x="580" y="286" font-size="19" font-weight="700" fill="#5c554a">塔身五层</text>
+<text x="580" y="312" font-size="17" fill="#8a8175">交替的棱角</text>
+<text x="580" y="334" font-size="17" fill="#8a8175">与圆槽</text>
+<rect x="40" y="800" width="640" height="230" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="834" font-size="21" font-weight="700" fill="#2a2723">读图要点</text>
+<text x="60" y="868" font-size="18" fill="#2a2723">库图卜清真寺与顾特卜塔的建材，据记载拆用了多座印度教与耆那教神庙的构件</text>
+<text x="60" y="898" font-size="18" fill="#2a2723">现存高72.5米，基座直径14.32米，顶部收至2.75米</text>
+<text x="60" y="928" font-size="18" fill="#2a2723">一层由艾伊贝克约1199年营建，其后由伊尔图米什与菲鲁兹沙续建</text>
+<text x="60" y="958" font-size="18" fill="#2a2723">阿拉伊门是南亚印度—伊斯兰建筑最纯粹的早期范本</text>
+<text x="60" y="988" font-size="18" fill="#2a2723">1993年，顾特卜塔建筑群列入世界遗产名录</text>
+<text x="60" y="1014" font-size="17" fill="#8a8175">拆神庙建塔既是信仰更替的宣言，也是征服者就地取材的实用</text>
+<text x="40" y="1066" font-size="17" fill="#8a8175">示意图 · 据德里的碑铭与建筑测绘资料绘制</text>
+</svg>

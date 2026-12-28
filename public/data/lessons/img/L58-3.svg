@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1220" viewBox="0 0 720 1220" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1220" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1200" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">城市平面与权力结构</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">轴线、网格街坊、作坊区与三层证据 · 示意图非等比</text>
+<rect x="40" y="125" width="640" height="660" fill="#f3ecdb" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="360" y="150" font-size="19" font-weight="700" fill="#8a8175" text-anchor="middle">北 · 塞罗戈多山</text>
+<rect x="300" y="165" width="120" height="75" fill="#e0d4b6" stroke="#8a8175" stroke-width="2"/>
+<text x="360" y="195" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">月亮金字塔</text>
+<text x="360" y="221" font-size="17" fill="#5c554a" text-anchor="middle">高约46米</text>
+<rect x="60" y="165" width="195" height="110" fill="#eae2cc" stroke="#8a8175" stroke-width="1.5"/>
+<text x="157" y="195" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">网格街坊</text>
+<text x="157" y="222" font-size="17" fill="#5c554a" text-anchor="middle">约两千座院落</text>
+<text x="157" y="246" font-size="17" fill="#5c554a" text-anchor="middle">院落向内开门</text>
+<rect x="320" y="255" width="80" height="395" fill="#efe6d2" stroke="#a8874a" stroke-width="2"/>
+<text x="360" y="450" font-size="21" font-weight="700" fill="#a8874a" text-anchor="middle" transform="rotate(-90 360 450)">亡灵大道</text>
+<rect x="60" y="300" width="195" height="90" fill="#efe6d2" stroke="#3d6b5e" stroke-width="1.5"/>
+<text x="157" y="330" font-size="20" font-weight="700" fill="#3d6b5e" text-anchor="middle">黑曜石工坊区</text>
+<text x="157" y="357" font-size="17" fill="#5c554a" text-anchor="middle">刀片与矛尖</text>
+<text x="157" y="379" font-size="17" fill="#5c554a" text-anchor="middle">按件计酬</text>
+<rect x="60" y="415" width="195" height="90" fill="#efe6d2" stroke="#a8874a" stroke-width="1.5"/>
+<text x="157" y="445" font-size="20" font-weight="700" fill="#a8874a" text-anchor="middle">陶匠区</text>
+<text x="157" y="472" font-size="17" fill="#5c554a" text-anchor="middle">橙色彩陶窑址</text>
+<text x="157" y="494" font-size="17" fill="#5c554a" text-anchor="middle">器形外销</text>
+<rect x="445" y="290" width="215" height="105" fill="#e0d4b6" stroke="#b5322b" stroke-width="2.5"/>
+<text x="552" y="320" font-size="21" font-weight="700" fill="#b5322b" text-anchor="middle">太阳金字塔</text>
+<text x="552" y="347" font-size="17" fill="#5c554a" text-anchor="middle">高约63至65米</text>
+<text x="552" y="371" font-size="17" fill="#5c554a" text-anchor="middle">刻意偏离轴线</text>
+<rect x="60" y="530" width="195" height="90" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="157" y="560" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">瓦哈卡人区</text>
+<text x="157" y="587" font-size="17" fill="#5c554a" text-anchor="middle">墓葬风格不同</text>
+<text x="157" y="609" font-size="17" fill="#5c554a" text-anchor="middle">外来移民群体</text>
+<rect x="455" y="465" width="205" height="100" fill="#efe6d2" stroke="#3d6b5e" stroke-width="1.5"/>
+<text x="557" y="495" font-size="20" font-weight="700" fill="#3d6b5e" text-anchor="middle">市集与商队</text>
+<text x="557" y="522" font-size="17" fill="#5c554a" text-anchor="middle">盐进 · 玉米黑曜石出</text>
+<text x="557" y="546" font-size="17" fill="#5c554a" text-anchor="middle">长途贸易多次转手</text>
+<rect x="455" y="595" width="205" height="90" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="557" y="625" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">宫殿与仓库</text>
+<text x="557" y="652" font-size="17" fill="#5c554a" text-anchor="middle">抽取与再分配节点</text>
+<text x="557" y="674" font-size="17" fill="#5c554a" text-anchor="middle">神庙经济的中枢</text>
+<rect x="305" y="660" width="110" height="55" fill="#efe6d2" stroke="#b5322b" stroke-width="2.5"/>
+<text x="360" y="685" font-size="19" font-weight="700" fill="#b5322b" text-anchor="middle">羽蛇神庙</text>
+<text x="360" y="707" font-size="16" fill="#5c554a" text-anchor="middle">约200年</text>
+<rect x="295" y="725" width="130" height="50" fill="#e0d4b6" stroke="#b5322b" stroke-width="2.5"/>
+<text x="360" y="755" font-size="20" font-weight="700" fill="#b5322b" text-anchor="middle">城堡</text>
+<path d="M 255 345 L 315 350" fill="none" stroke="#a8874a" stroke-width="3" stroke-dasharray="7 5"/>
+<path d="M 255 460 L 315 470" fill="none" stroke="#a8874a" stroke-width="3" stroke-dasharray="7 5"/>
+<path d="M 552 400 L 552 458" fill="none" stroke="#3d6b5e" stroke-width="3" stroke-dasharray="7 5"/>
+<path d="M 360 240 L 360 252" fill="none" stroke="#b5322b" stroke-width="3" stroke-dasharray="5 4"/>
+<path d="M 360 650 L 360 657" fill="none" stroke="#b5322b" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="60" y="805" font-size="18" fill="#8a8175">轴线宽约40米 · 偏离正北15.5度 · 两端各抵一座大山</text>
+<rect x="40" y="830" width="640" height="330" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="58" y="862" font-size="22" font-weight="700" fill="#2a2723">三层证据</text>
+<rect x="58" y="882" width="200" height="120" fill="#f0e7d4" stroke="#b5322b" stroke-width="1.5"/>
+<text x="158" y="910" font-size="20" font-weight="700" fill="#b5322b" text-anchor="middle">图像与器物</text>
+<text x="72" y="936" font-size="17" fill="#5c554a">豹皮 · 鸟形头饰 · 长矛</text>
+<text x="72" y="960" font-size="17" fill="#5c554a">雨神与战士形象交叠</text>
+<text x="72" y="984" font-size="17" fill="#5c554a">约两百名反绑殉埋者</text>
+<rect x="278" y="882" width="200" height="120" fill="#f0e7d4" stroke="#3d6b5e" stroke-width="1.5"/>
+<text x="378" y="910" font-size="20" font-weight="700" fill="#3d6b5e" text-anchor="middle">城市规划与测绘</text>
+<text x="292" y="936" font-size="17" fill="#5c554a">网格 · 轴线 · 院落</text>
+<text x="292" y="960" font-size="17" fill="#5c554a">米隆1962年起测绘全城</text>
+<text x="292" y="984" font-size="17" fill="#5c554a">五千余座建筑入图</text>
+<rect x="498" y="882" width="164" height="120" fill="#f0e7d4" stroke="#a8874a" stroke-width="1.5"/>
+<text x="580" y="910" font-size="20" font-weight="700" fill="#a8874a" text-anchor="middle">晚期文本</text>
+<text x="512" y="936" font-size="17" fill="#5c554a">碑铭纪年可读</text>
+<text x="512" y="960" font-size="17" fill="#5c554a">殖民期抄本晚出</text>
+<text x="512" y="984" font-size="17" fill="#5c554a">七百年之差</text>
+<text x="58" y="1035" font-size="18" fill="#5c554a">几何与器物能说明结构，不能说明动机</text>
+<text x="58" y="1065" font-size="18" fill="#5c554a">晚期文本能提供叙事，却来自已经遗忘原貌的纳瓦人口述</text>
+<text x="58" y="1105" font-size="18" fill="#8a8175">没有文字的城，靠遗物说话；读法不同，结论便不同</text>
+<text x="40" y="1150" font-size="17" fill="#8a8175">示意图 · 据米隆测绘成果、桑德斯研究及中美洲考古资料绘制</text>
+</svg>

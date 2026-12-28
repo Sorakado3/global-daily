@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1200" viewBox="0 0 720 1200" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1200" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1180" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">佛入中国的三条通道</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">方位示意，距离非等比 · 65—460年的传播路线与关键城市</text>
+<rect x="40" y="125" width="640" height="660" fill="#cfe0e7" stroke="#d9cfb8" stroke-width="2"/>
+<path d="M40 373 L113 178 L216 178 L319 178 L422 178 L525 178 L576 256 L545 353 L545 528 L494 663 L422 721 L370 702 L319 702 L268 644 L196 586 L113 450 L61 392 Z" fill="#e6d7b4" stroke="#a8874a" stroke-width="2"/>
+<text x="150" y="762" font-size="22" fill="#3b6a8f" text-anchor="middle">印 度 洋</text>
+<text x="628" y="702" font-size="20" fill="#3b6a8f" text-anchor="end">东海</text>
+<path d="M46 545 C 70 480, 90 430, 111 409 C 120 380, 130 345, 142 320 C 180 300, 230 330, 263 350 C 300 370, 320 385, 345 394 C 370 420, 390 450, 410 464 L 446 458" fill="none" stroke="#b5322b" stroke-width="4"/>
+<path d="M46 700 C 160 706, 300 700, 400 690 C 430 685, 445 683, 455 680 C 466 640, 474 600, 483 555 C 492 535, 502 520, 512 507" fill="none" stroke="#b5322b" stroke-width="4" stroke-dasharray="14 9"/>
+<path d="M182 236 C 260 248, 340 272, 400 312 C 425 330, 442 340, 452 350" fill="none" stroke="#b5322b" stroke-width="4" stroke-dasharray="6 6"/>
+<circle cx="200" cy="292" r="15" fill="#b5322b"/>
+<text x="200" y="299" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">1</text>
+<circle cx="300" cy="664" r="15" fill="#b5322b"/>
+<text x="300" y="671" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">2</text>
+<circle cx="300" cy="240" r="15" fill="#b5322b"/>
+<text x="300" y="247" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">3</text>
+<circle cx="111" cy="409" r="6" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<circle cx="71" cy="363" r="6" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<circle cx="142" cy="320" r="7" fill="#f6f1e3" stroke="#b5322b" stroke-width="3"/>
+<circle cx="263" cy="350" r="7" fill="#f6f1e3" stroke="#b5322b" stroke-width="3"/>
+<circle cx="345" cy="394" r="6" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<circle cx="410" cy="464" r="9" fill="#f6f1e3" stroke="#b5322b" stroke-width="4"/>
+<circle cx="446" cy="458" r="9" fill="#f6f1e3" stroke="#b5322b" stroke-width="4"/>
+<circle cx="452" cy="492" r="8" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="3"/>
+<circle cx="442" cy="347" r="9" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="4"/>
+<circle cx="483" cy="555" r="9" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="4"/>
+<circle cx="512" cy="507" r="9" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="4"/>
+<circle cx="390" cy="487" r="8" fill="#f6f1e3" stroke="#3b6a8f" stroke-width="3"/>
+<circle cx="473" cy="402" r="8" fill="#f6f1e3" stroke="#3b6a8f" stroke-width="3"/>
+<circle cx="455" cy="680" r="6" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="142" y="300" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">龟兹</text>
+<text x="263" y="330" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">敦煌</text>
+<text x="398" y="450" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">长安</text>
+<text x="458" y="442" font-size="24" font-weight="700" fill="#2a2723">洛阳</text>
+<text x="428" y="338" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">云冈</text>
+<text x="452" y="524" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">龙门</text>
+<text x="470" y="576" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">庐山</text>
+<text x="524" y="490" font-size="24" font-weight="700" fill="#2a2723">建康</text>
+<text x="384" y="516" font-size="20" font-weight="700" fill="#3b6a8f" text-anchor="end">五斗米道·汉中</text>
+<text x="487" y="390" font-size="20" font-weight="700" fill="#3b6a8f">太平道·巨鹿</text>
+<text x="455" y="708" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">广州</text>
+<text x="46" y="576" font-size="17" fill="#8a8175">西天（印度）方向</text>
+<text x="46" y="728" font-size="17" fill="#8a8175">海上输入</text>
+<text x="170" y="212" font-size="17" fill="#b5322b">中亚—蒙古高原</text>
+<rect x="40" y="805" width="640" height="272" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="840" font-size="24" font-weight="700" fill="#2a2723">图例：通道、发源地与关键城市</text>
+<circle cx="74" cy="870" r="14" fill="#b5322b"/><text x="74" y="877" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">1</text>
+<text x="98" y="877" font-size="17" fill="#2a2723">西北道（陆路丝路）：印度—中亚—龟兹—敦煌—凉州—长安</text>
+<text x="98" y="903" font-size="17" fill="#5c554a">鸠摩罗什、竺法护、竺昙无谶所走的路</text>
+<circle cx="74" cy="930" r="14" fill="#b5322b"/><text x="74" y="937" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">2</text>
+<text x="98" y="937" font-size="17" fill="#2a2723">南方海道：印度西海岸—东南亚—广州—岭南—建康</text>
+<text x="98" y="963" font-size="17" fill="#5c554a">法显归国与广州译经所依赖的水路</text>
+<circle cx="74" cy="990" r="14" fill="#b5322b"/><text x="74" y="997" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">3</text>
+<text x="98" y="997" font-size="17" fill="#2a2723">草原道：中亚—蒙古高原—平城，鲜卑人的信仰通道</text>
+<circle cx="74" cy="1024" r="7" fill="#f6f1e3" stroke="#3b6a8f" stroke-width="3"/>
+<text x="98" y="1031" font-size="17" fill="#2a2723">道教发源：太平道在巨鹿（184年黄巾），五斗米道在汉中</text>
+<circle cx="74" cy="1058" r="7" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="3"/>
+<text x="98" y="1065" font-size="17" fill="#2a2723">关键地点：长安译场、洛阳佛寺、建康同泰寺、庐山僧团</text>
+<text x="40" y="1155" font-size="17" fill="#8a8175">示意图 · 据《后汉书》《魏书·释老志》《高僧传》《佛国记》《水经注》及今人研究绘制</text>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1200" viewBox="0 0 720 1200" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1200" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1180" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">一座寺院的账：从布施到户口</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">寺院同时是宗教组织、地产经营与免税入口</text>
+<text x="40" y="140" font-size="24" font-weight="700" fill="#a8874a">一 · 供养从哪里来</text>
+<rect x="40" y="158" width="200" height="100" fill="#fffdf8" stroke="#a8874a" stroke-width="2"/>
+<text x="60" y="192" font-size="24" font-weight="700" fill="#2a2723">官僚捐输</text>
+<text x="60" y="222" font-size="17" fill="#5c554a">士族以官俸庄园</text>
+<text x="60" y="244" font-size="17" fill="#5c554a">换名望与护法身份</text>
+<rect x="260" y="158" width="200" height="100" fill="#fffdf8" stroke="#a8874a" stroke-width="2"/>
+<text x="280" y="192" font-size="24" font-weight="700" fill="#2a2723">小民布施</text>
+<text x="280" y="222" font-size="17" fill="#5c554a">短斋、造像、舍田</text>
+<text x="280" y="244" font-size="17" fill="#5c554a">换一张平安凭据</text>
+<rect x="480" y="158" width="200" height="100" fill="#fffdf8" stroke="#a8874a" stroke-width="2"/>
+<text x="500" y="192" font-size="24" font-weight="700" fill="#2a2723">丧事写经</text>
+<text x="500" y="222" font-size="17" fill="#5c554a">抄经、塑像、斋仪</text>
+<text x="500" y="244" font-size="17" fill="#5c554a">寺院兼作文书工坊</text>
+<line x1="140" y1="258" x2="140" y2="274" stroke="#b5322b" stroke-width="3"/>
+<line x1="360" y1="258" x2="360" y2="274" stroke="#b5322b" stroke-width="3"/>
+<line x1="580" y1="258" x2="580" y2="274" stroke="#b5322b" stroke-width="3"/>
+<line x1="140" y1="274" x2="580" y2="274" stroke="#b5322b" stroke-width="3"/>
+<line x1="360" y1="274" x2="360" y2="300" stroke="#b5322b" stroke-width="3"/>
+<path d="M360 306 l -8 -14 l 16 0 z" fill="#b5322b"/>
+<text x="40" y="302" font-size="24" font-weight="700" fill="#a8874a">二 · 寺院变成什么</text>
+<rect x="40" y="320" width="200" height="100" fill="#fffdf8" stroke="#3d6b5e" stroke-width="2"/>
+<text x="60" y="354" font-size="24" font-weight="700" fill="#2a2723">寺田与庄园</text>
+<text x="60" y="384" font-size="17" fill="#5c554a">碾硙、借贷、当质</text>
+<text x="60" y="406" font-size="17" fill="#5c554a">僧尼亦参与劳作</text>
+<rect x="260" y="320" width="200" height="100" fill="#fffdf8" stroke="#3d6b5e" stroke-width="2"/>
+<text x="280" y="354" font-size="24" font-weight="700" fill="#2a2723">僧籍与寺籍</text>
+<text x="280" y="384" font-size="17" fill="#5c554a">沙门统分掌登记</text>
+<text x="280" y="406" font-size="17" fill="#5c554a">寺额由朝廷发给</text>
+<rect x="480" y="320" width="200" height="100" fill="#fffdf8" stroke="#3d6b5e" stroke-width="2"/>
+<text x="500" y="354" font-size="24" font-weight="700" fill="#2a2723">免役免课</text>
+<text x="500" y="384" font-size="17" fill="#5c554a">一个僧籍</text>
+<text x="500" y="406" font-size="17" fill="#5c554a">等于少一户税</text>
+<line x1="140" y1="420" x2="140" y2="436" stroke="#b5322b" stroke-width="3"/>
+<line x1="360" y1="420" x2="360" y2="436" stroke="#b5322b" stroke-width="3"/>
+<line x1="580" y1="420" x2="580" y2="436" stroke="#b5322b" stroke-width="3"/>
+<line x1="140" y1="436" x2="580" y2="436" stroke="#b5322b" stroke-width="3"/>
+<line x1="360" y1="436" x2="360" y2="462" stroke="#b5322b" stroke-width="3"/>
+<path d="M360 468 l -8 -14 l 16 0 z" fill="#b5322b"/>
+<text x="40" y="464" font-size="24" font-weight="700" fill="#a8874a">三 · 国家的账</text>
+<rect x="40" y="482" width="200" height="100" fill="#fffdf8" stroke="#3b6a8f" stroke-width="2"/>
+<text x="60" y="516" font-size="24" font-weight="700" fill="#2a2723">应征户减少</text>
+<text x="60" y="546" font-size="17" fill="#5c554a">南北朝赋税</text>
+<text x="60" y="568" font-size="17" fill="#5c554a">以户为单位</text>
+<rect x="260" y="482" width="200" height="100" fill="#fffdf8" stroke="#3b6a8f" stroke-width="2"/>
+<text x="280" y="516" font-size="24" font-weight="700" fill="#2a2723">朝廷护法</text>
+<text x="280" y="546" font-size="17" fill="#5c554a">以佛护国祚换取</text>
+<text x="280" y="568" font-size="17" fill="#5c554a">寺院的合法地位</text>
+<rect x="480" y="482" width="200" height="100" fill="#fffdf8" stroke="#b5322b" stroke-width="2"/>
+<text x="500" y="516" font-size="24" font-weight="700" fill="#2a2723">边界冲突</text>
+<text x="500" y="546" font-size="17" fill="#5c554a">446年太武帝灭佛</text>
+<text x="500" y="568" font-size="17" fill="#5c554a">452年文成帝复法</text>
+<line x1="140" y1="582" x2="140" y2="606" stroke="#b5322b" stroke-width="3"/>
+<line x1="360" y1="582" x2="360" y2="606" stroke="#b5322b" stroke-width="3"/>
+<line x1="580" y1="582" x2="580" y2="606" stroke="#b5322b" stroke-width="3"/>
+<line x1="140" y1="606" x2="580" y2="606" stroke="#b5322b" stroke-width="3"/>
+<line x1="360" y1="606" x2="360" y2="624" stroke="#b5322b" stroke-width="3"/>
+<path d="M360 630 l -8 -14 l 16 0 z" fill="#b5322b"/>
+<rect x="40" y="634" width="640" height="86" fill="#f2ece0" stroke="#b5322b" stroke-width="2"/>
+<text x="64" y="672" font-size="24" font-weight="700" fill="#b5322b">寺院越大，国家能征到的户越少</text>
+<text x="64" y="702" font-size="17" fill="#5c554a">灭佛与复法，都是在补这一笔账 —— 户口才是三教之争的底色</text>
+<text x="40" y="776" font-size="24" font-weight="700" fill="#a8874a">并立的三教：约五世纪中后期成型的格局</text>
+<rect x="285" y="816" width="150" height="58" fill="#fffdf8" stroke="#2a2723" stroke-width="2"/>
+<text x="360" y="844" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">儒</text>
+<text x="360" y="866" font-size="17" fill="#5c554a" text-anchor="middle">名教与礼制</text>
+<rect x="65" y="952" width="150" height="58" fill="#fffdf8" stroke="#2a2723" stroke-width="2"/>
+<text x="140" y="980" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">佛</text>
+<text x="140" y="1002" font-size="17" fill="#5c554a" text-anchor="middle">僧团与译场</text>
+<rect x="505" y="952" width="150" height="58" fill="#fffdf8" stroke="#2a2723" stroke-width="2"/>
+<text x="580" y="980" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">道</text>
+<text x="580" y="1002" font-size="17" fill="#5c554a" text-anchor="middle">科仪与天师</text>
+<line x1="360" y1="874" x2="150" y2="952" stroke="#8a8175" stroke-width="2.5"/>
+<line x1="360" y1="874" x2="570" y2="952" stroke="#8a8175" stroke-width="2.5"/>
+<line x1="140" y1="1010" x2="580" y2="1010" stroke="#8a8175" stroke-width="2.5"/>
+<text x="360" y="932" font-size="24" font-weight="700" fill="#a8874a" text-anchor="middle">三教并立</text>
+<text x="360" y="956" font-size="17" fill="#8a8175" text-anchor="middle">不是一道算出的答案</text>
+<text x="60" y="1058" font-size="17" fill="#2a2723">儒与佛：沙门不敬王者（340／402）· 形神之辨（范缜《神灭论》）</text>
+<text x="60" y="1082" font-size="17" fill="#2a2723">儒与道：夷夏之辨（顾欢《夷夏论》）· 老子化胡</text>
+<text x="60" y="1106" font-size="17" fill="#2a2723">佛与道：格义与互借 · 陶弘景《真诰》以天书比佛经</text>
+<text x="40" y="1158" font-size="17" fill="#8a8175">示意图 · 据《魏书·释老志》《弘明集》《洛阳伽蓝记》《抱朴子》《真诰》及今人研究绘制</text>
+</svg>

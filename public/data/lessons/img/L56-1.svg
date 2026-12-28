@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1150" viewBox="0 0 720 1150" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1150" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1130" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">西方修道主义的扩散</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">从埃及荒漠到意大利、高卢与爱尔兰海 · 方位相对正确，非等比地图</text>
+<rect x="40" y="125" width="640" height="690" fill="#dde8ee" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M 170 290 L 205 262 L 245 258 L 262 285 L 295 262 L 338 272 L 375 248 L 420 258 L 462 238 L 508 255 L 552 228 L 598 246 L 628 210 L 660 238 L 640 290 L 658 340 L 642 400 L 662 458 L 648 512 L 660 560 L 615 588 L 556 598 L 505 625 L 452 642 L 398 630 L 356 650 L 318 672 L 278 680 L 246 650 L 216 632 L 190 658 L 168 616 L 178 572 L 162 526 L 172 468 L 148 426 L 156 370 L 138 334 Z" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<path d="M 72 600 L 120 578 L 170 594 L 186 642 L 166 684 L 110 696 L 74 668 L 58 630 Z" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<path d="M 250 556 L 292 562 L 316 600 L 330 646 L 346 690 L 332 716 L 310 690 L 296 648 L 274 610 L 244 590 Z" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<path d="M 186 286 L 216 274 L 234 296 L 226 334 L 200 350 L 178 328 Z" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<path d="M 140 318 L 160 312 L 166 342 L 146 352 L 130 336 Z" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<path d="M 330 722 L 400 706 L 480 712 L 560 704 L 640 716 L 680 734 L 680 815 L 330 815 Z" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<text x="58" y="470" font-size="18" font-weight="700" fill="#3b6a8f">大西洋</text>
+<text x="214" y="700" font-size="18" font-weight="700" fill="#3b6a8f">地中海</text>
+<path d="M 600 716 L 524 762 L 556 794" fill="none" stroke="#8a8175" stroke-width="2" stroke-dasharray="4 5"/>
+<path d="M 540 724 Q 440 706 360 694" fill="none" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="10 7"/>
+<polygon points="350,690 364,694 352,702" fill="#a8874a"/>
+<path d="M 178 282 Q 300 296 392 416 Q 440 478 464 542" fill="none" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="10 7"/>
+<polygon points="458,534 470,548 456,548" fill="#a8874a"/>
+<path d="M 288 580 Q 300 598 306 610" fill="none" stroke="#a8874a" stroke-width="3" stroke-dasharray="7 5"/>
+<polygon points="300,604 312,616 300,614" fill="#a8874a"/>
+<path d="M 168 272 L 152 260" fill="none" stroke="#8a8175" stroke-width="2"/>
+<circle cx="172" cy="278" r="8" fill="#b5322b" stroke="#b5322b" stroke-width="2"/>
+<text x="142" y="254" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">爱奥纳</text>
+<circle cx="470" cy="548" r="8" fill="#b5322b" stroke="#b5322b" stroke-width="2"/>
+<text x="488" y="556" font-size="24" font-weight="700" fill="#2a2723">圣加尔</text>
+<circle cx="288" cy="580" r="8" fill="#b5322b" stroke="#b5322b" stroke-width="2"/>
+<path d="M 296 578 L 350 574" fill="none" stroke="#8a8175" stroke-width="1.5"/>
+<text x="358" y="584" font-size="24" font-weight="700" fill="#2a2723">苏比亚科</text>
+<circle cx="312" cy="620" r="8" fill="#b5322b" stroke="#b5322b" stroke-width="2"/>
+<path d="M 320 618 L 350 614" fill="none" stroke="#8a8175" stroke-width="1.5"/>
+<text x="358" y="624" font-size="24" font-weight="700" fill="#2a2723">蒙特卡西诺</text>
+<circle cx="334" cy="668" r="8" fill="#b5322b" stroke="#b5322b" stroke-width="2"/>
+<path d="M 342 666 L 350 662" fill="none" stroke="#8a8175" stroke-width="1.5"/>
+<text x="358" y="672" font-size="24" font-weight="700" fill="#2a2723">维瓦里乌姆</text>
+<circle cx="600" cy="716" r="7" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="600" y="748" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">亚历山大里亚</text>
+<circle cx="524" cy="762" r="7" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="508" y="772" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">尼特里亚</text>
+<circle cx="560" cy="798" r="7" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="576" y="808" font-size="24" font-weight="700" fill="#2a2723">塔本尼西</text>
+<text x="232" y="352" font-size="17" fill="#a8874a">传法路线</text>
+<rect x="40" y="840" width="640" height="120" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<line x1="62" y1="872" x2="112" y2="872" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="10 7"/>
+<text x="122" y="879" font-size="19" fill="#2a2723">传法与迁居路线</text>
+<circle cx="330" cy="872" r="7" fill="#b5322b" stroke="#b5322b" stroke-width="2"/>
+<text x="346" y="879" font-size="19" fill="#2a2723">修院与建院地</text>
+<circle cx="520" cy="872" r="7" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="536" y="879" font-size="19" fill="#2a2723">沙漠隐修地</text>
+<rect x="62" y="906" width="50" height="24" fill="#dde8ee" stroke="#8a8175" stroke-width="1.5"/>
+<text x="122" y="924" font-size="19" fill="#2a2723">海与地中海</text>
+<text x="320" y="924" font-size="17" fill="#8a8175">路线形状与距离均为示意</text>
+<text x="40" y="1000" font-size="18" fill="#2a2723">苏比亚科在罗马东北约30公里，蒙特卡西诺在罗马东南约130公里</text>
+<text x="40" y="1030" font-size="18" fill="#2a2723">上埃及在北非东北岸，距意大利陆路约2000公里；图幅非等比</text>
+<text x="40" y="1085" font-size="17" fill="#8a8175">示意图 · 据《安东尼传》《本笃会规》《对话录》与近代地理资料绘制</text>
+</svg>

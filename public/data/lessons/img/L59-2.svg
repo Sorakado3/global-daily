@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1250" viewBox="0 0 720 1250" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1250" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1230" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">古典期的纪年与三套历法</text>
+<text x="40" y="96" font-size="18" fill="#5c554a">从圣巴托洛的早期文字到南方低地的沉默 · 依铭文长纪历换算</text>
+<line x1="200" y1="130" x2="200" y2="790" stroke="#2a2723" stroke-width="2.5"/>
+<circle cx="200" cy="165" r="8" fill="#a8874a" stroke="#a8874a" stroke-width="3"/>
+<text x="182" y="174" font-size="24" font-weight="700" fill="#a8874a" text-anchor="end">约前300年</text>
+<text x="222" y="163" font-size="19" fill="#2a2723">圣巴托洛出现已知最早的玛雅字形</text><circle cx="200" cy="219" r="8" fill="#a8874a" stroke="#a8874a" stroke-width="3"/>
+<text x="182" y="228" font-size="24" font-weight="700" fill="#a8874a" text-anchor="end">约前200年</text>
+<text x="222" y="217" font-size="19" fill="#2a2723">纳克贝、埃尔米拉多尔的巨型平台建成</text><circle cx="200" cy="273" r="8" fill="#a8874a" stroke="#a8874a" stroke-width="3"/>
+<text x="182" y="282" font-size="24" font-weight="700" fill="#a8874a" text-anchor="end">292年</text>
+<text x="222" y="271" font-size="19" fill="#2a2723">蒂卡尔立碑，古典期最早的有纪年铭刻</text><circle cx="200" cy="327" r="8" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="182" y="336" font-size="24" font-weight="700" fill="#b5322b" text-anchor="end">378年</text>
+<text x="222" y="325" font-size="19" fill="#2a2723">西雅杰·卡克进入蒂卡尔，高原影响进入低地</text><circle cx="200" cy="381" r="8" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="182" y="390" font-size="24" font-weight="700" fill="#b5322b" text-anchor="end">约400年</text>
+<text x="222" y="379" font-size="19" fill="#2a2723">埃尔米拉多尔衰落，蒂卡尔接管佩滕核心</text><circle cx="200" cy="435" r="8" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="182" y="444" font-size="24" font-weight="700" fill="#b5322b" text-anchor="end">562年</text>
+<text x="222" y="433" font-size="19" fill="#2a2723">卡拉克穆尔击败蒂卡尔，低地霸权易手</text><circle cx="200" cy="489" r="8" fill="#2a2723" stroke="#2a2723" stroke-width="3"/>
+<text x="182" y="498" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">615年</text>
+<text x="222" y="487" font-size="19" fill="#2a2723">巴加尔在帕伦克即位</text><circle cx="200" cy="543" r="8" fill="#2a2723" stroke="#2a2723" stroke-width="3"/>
+<text x="182" y="552" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">683年</text>
+<text x="222" y="541" font-size="19" fill="#2a2723">巴加尔去世，葬入碑铭神庙</text><circle cx="200" cy="597" r="8" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="182" y="606" font-size="24" font-weight="700" fill="#b5322b" text-anchor="end">695年</text>
+<text x="222" y="595" font-size="19" fill="#2a2723">蒂卡尔反败卡拉克穆尔</text><text x="222" y="621" font-size="17" fill="#5c554a">同年十八兔登基科潘</text><circle cx="200" cy="651" r="8" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="182" y="660" font-size="24" font-weight="700" fill="#b5322b" text-anchor="end">738年</text>
+<text x="222" y="649" font-size="19" fill="#2a2723">十八兔被擒斩首，科潘的营造停顿</text><circle cx="200" cy="705" r="8" fill="#a8874a" stroke="#a8874a" stroke-width="3"/>
+<text x="182" y="714" font-size="24" font-weight="700" fill="#a8874a" text-anchor="end">775年</text>
+<text x="222" y="703" font-size="19" fill="#2a2723">基里瓜石碑C刻上创世纪日期</text><circle cx="200" cy="759" r="8" fill="#2a2723" stroke="#2a2723" stroke-width="3"/>
+<text x="182" y="768" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约900年</text>
+<text x="222" y="757" font-size="19" fill="#2a2723">南方低地的文字传统趋于停止</text>
+<text x="40" y="832" font-size="26" font-weight="700" fill="#2a2723">三套历法与一个零</text>
+<text x="40" y="860" font-size="17" fill="#5c554a">农时、祭祀与王权合法性，全靠这三套表在同一张纸上对齐</text>
+<rect x="40" y="878" width="196" height="162" fill="#fbf7ec" stroke="#a8874a" stroke-width="1.8"/>
+<text x="138" y="912" font-size="22" font-weight="700" fill="#b5322b" text-anchor="middle">卓尔金历</text>
+<text x="138" y="960" font-size="30" font-weight="700" fill="#2a2723" text-anchor="middle">260</text>
+<text x="138" y="994" font-size="17" fill="#5c554a" text-anchor="middle">13个数字配20个日名</text>
+<text x="138" y="1016" font-size="17" fill="#5c554a" text-anchor="middle">每天都有一个组合名</text>
+<text x="138" y="1034" font-size="17" fill="#3d6b5e" text-anchor="middle">用于占卜与轮转祭祀</text><rect x="262" y="878" width="196" height="162" fill="#fbf7ec" stroke="#a8874a" stroke-width="1.8"/>
+<text x="360" y="912" font-size="22" font-weight="700" fill="#b5322b" text-anchor="middle">哈布历</text>
+<text x="360" y="960" font-size="30" font-weight="700" fill="#2a2723" text-anchor="middle">365</text>
+<text x="360" y="994" font-size="17" fill="#5c554a" text-anchor="middle">18个月各20天</text>
+<text x="360" y="1016" font-size="17" fill="#5c554a" text-anchor="middle">外加5个不吉之日</text>
+<text x="360" y="1034" font-size="17" fill="#3d6b5e" text-anchor="middle">用于农时、物候与年礼</text><rect x="484" y="878" width="196" height="162" fill="#fbf7ec" stroke="#a8874a" stroke-width="1.8"/>
+<text x="582" y="912" font-size="22" font-weight="700" fill="#b5322b" text-anchor="middle">长纪历</text>
+<text x="582" y="960" font-size="30" font-weight="700" fill="#2a2723" text-anchor="middle">累计</text>
+<text x="582" y="994" font-size="17" fill="#5c554a" text-anchor="middle">以5级单位记日</text>
+<text x="582" y="1016" font-size="17" fill="#5c554a" text-anchor="middle">给出唯一的日序</text>
+<text x="582" y="1034" font-size="17" fill="#3d6b5e" text-anchor="middle">碑铭的纪年骨架</text>
+<text x="40" y="1076" font-size="22" font-weight="700" fill="#2a2723">长纪历的五级单位</text><rect x="45" y="1090" width="118" height="62" fill="#fbf7ec" stroke="#3b6a8f" stroke-width="1.5"/>
+<text x="104" y="1116" font-size="17" fill="#5c554a" text-anchor="middle">巴库顿</text>
+<text x="104" y="1142" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">144000</text><rect x="173" y="1090" width="118" height="62" fill="#fbf7ec" stroke="#3b6a8f" stroke-width="1.5"/>
+<text x="232" y="1116" font-size="17" fill="#5c554a" text-anchor="middle">卡顿</text>
+<text x="232" y="1142" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">7200</text><rect x="301" y="1090" width="118" height="62" fill="#fbf7ec" stroke="#3b6a8f" stroke-width="1.5"/>
+<text x="360" y="1116" font-size="17" fill="#5c554a" text-anchor="middle">顿</text>
+<text x="360" y="1142" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">360</text><rect x="429" y="1090" width="118" height="62" fill="#fbf7ec" stroke="#3b6a8f" stroke-width="1.5"/>
+<text x="488" y="1116" font-size="17" fill="#5c554a" text-anchor="middle">乌因尔</text>
+<text x="488" y="1142" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">20</text><rect x="557" y="1090" width="118" height="62" fill="#fbf7ec" stroke="#3b6a8f" stroke-width="1.5"/>
+<text x="616" y="1116" font-size="17" fill="#5c554a" text-anchor="middle">金</text>
+<text x="616" y="1142" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">1</text>
+<text x="40" y="1182" font-size="17" fill="#2a2723">创世纪 = 13巴克顿、0卡顿、0顿、0乌因尔、0金</text>
+<text x="40" y="1208" font-size="17" fill="#2a2723">对应公历公元前3114年8月11日；零以贝壳形符号表示</text>
+<text x="40" y="1238" font-size="17" fill="#8a8175">示意图 · 据碑铭长纪历与历法学研究绘制</text>
+</svg>

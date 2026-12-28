@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1300" viewBox="0 0 720 1300" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1300" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1280" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">关键年代与会规要点</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">公元250至620年 · 关键节点，以及《本笃会规》安排的日常生活</text>
+<line x1="200" y1="140" x2="200" y2="820" stroke="#8a8175" stroke-width="2"/>
+<circle cx="200" cy="165" r="7" fill="#b5322b"/>
+<text x="185" y="173" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约251年</text>
+<text x="215" y="172" font-size="19" fill="#2a2723">安东尼生于上埃及</text>
+<circle cx="200" cy="223" r="7" fill="#b5322b"/>
+<text x="185" y="231" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约320年</text>
+<text x="215" y="230" font-size="19" fill="#2a2723">帕科米乌斯在塔本尼西建共修团体</text>
+<circle cx="200" cy="281" r="7" fill="#a8874a"/>
+<text x="185" y="289" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约360年代</text>
+<text x="215" y="288" font-size="19" fill="#2a2723">阿塔那修完成《安东尼传》</text>
+<circle cx="200" cy="339" r="7" fill="#a8874a"/>
+<text x="185" y="347" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约380年</text>
+<text x="215" y="346" font-size="19" fill="#2a2723">巴西尔在凯撒利亚写下《规章》</text>
+<circle cx="200" cy="397" r="7" fill="#8a8175"/>
+<text x="185" y="405" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">476年</text>
+<text x="215" y="404" font-size="19" fill="#2a2723">西部帝国皇帝被废，罗马的税务与司法断裂</text>
+<circle cx="200" cy="455" r="7" fill="#b5322b"/>
+<text x="185" y="463" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约480年</text>
+<text x="215" y="462" font-size="19" fill="#2a2723">本笃生于翁布里亚的诺尔恰</text>
+<circle cx="200" cy="513" r="7" fill="#b5322b"/>
+<text x="185" y="521" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约529年</text>
+<text x="215" y="520" font-size="19" fill="#2a2723">狄奥多里克把卡西诺山地产赐给本笃</text>
+<circle cx="200" cy="571" r="7" fill="#b5322b"/>
+<text x="185" y="579" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约530年</text>
+<text x="215" y="578" font-size="19" fill="#2a2723">《本笃会规》七十三章成形</text>
+<circle cx="200" cy="629" r="7" fill="#b5322b"/>
+<text x="185" y="637" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约544年</text>
+<text x="215" y="636" font-size="19" fill="#2a2723">卡西奥多鲁斯建起维瓦里乌姆</text>
+<circle cx="200" cy="687" r="7" fill="#b5322b"/>
+<text x="185" y="695" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约563年</text>
+<text x="215" y="694" font-size="19" fill="#2a2723">哥伦巴努斯在爱奥纳岛建修道院</text>
+<circle cx="200" cy="745" r="7" fill="#b5322b"/>
+<text x="185" y="753" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约590年</text>
+<text x="215" y="752" font-size="19" fill="#2a2723">奥古斯丁受命渡海前往不列颠</text>
+<circle cx="200" cy="803" r="7" fill="#b5322b"/>
+<text x="185" y="811" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约612年</text>
+<text x="215" y="810" font-size="19" fill="#2a2723">圣加尔在布伦坦一带隐居</text>
+<rect x="40" y="860" width="640" height="262" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="900" font-size="22" font-weight="700" fill="#2a2723">《本笃会规》里的日常生活</text>
+<rect x="60" y="926" width="12" height="12" fill="#b5322b"/>
+<text x="86" y="938" font-size="18" fill="#2a2723">财产共有：入门交出个人财物，院中只留必需品</text>
+<rect x="60" y="964" width="12" height="12" fill="#a8874a"/>
+<text x="86" y="976" font-size="18" fill="#2a2723">按时祈祷：每周唱完一轮诗篇，读经与抄写按时进行</text>
+<rect x="60" y="1002" width="12" height="12" fill="#3d6b5e"/>
+<text x="86" y="1014" font-size="18" fill="#2a2723">祈祷与劳动：亲自动手，一天两餐，大斋期减为一餐</text>
+<rect x="60" y="1040" width="12" height="12" fill="#3b6a8f"/>
+<text x="86" y="1052" font-size="18" fill="#2a2723">接待客人：客人不论身份都要接待，病人有人照料</text>
+<rect x="60" y="1078" width="12" height="12" fill="#8a8175"/>
+<text x="86" y="1090" font-size="18" fill="#2a2723">服从与申诉：每月两次会议听取意见，包括对院长</text>
+<text x="40" y="1156" font-size="18" fill="#2a2723">最早的完整会规抄本：巴伐利亚国家图书馆藏 Clm 1501，约8世纪</text>
+<text x="40" y="1186" font-size="18" fill="#2a2723">本笃生平见格里高利《对话录》第二卷，成书约在593年</text>
+<text x="40" y="1240" font-size="17" fill="#8a8175">示意图 · 据《安东尼传》《本笃会规》《对话录》《制度》与编年资料绘制</text>
+</svg>
