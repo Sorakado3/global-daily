@@ -3494,7 +3494,9 @@ html[data-fx="off"] .sheet-progress {
 .theme-toggle:active { transform: scale(0.88) rotate(-14deg); }
 
 /* ---------- 朗读触发 / 正在朗读高亮 ---------- */
-.readable { cursor: pointer; }
+/* 朗读改为双击（触屏双击轻点）触发，单击不再读，光标保持文本选择样式 */
+.readable { cursor: text; -webkit-user-select: text; user-select: text; }
+.news-item.readable { cursor: default; }
 .sheet p.readable:not(.is-speaking):hover {
   background: rgba(28, 26, 23, 0.035);
   border-radius: 6px;

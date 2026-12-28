@@ -15,6 +15,7 @@ import type { Level } from '../lib/store';
 import { useSpeech, type ScriptLine } from '../lib/speech';
 import { hexToRgba } from '../lib/color';
 import { useReveal } from '../hooks/useReveal';
+import { useDoubleRead } from '../lib/useDoubleRead';
 import CivMotif from './CivMotif';
 import ReadBar from './ReadBar';
 import { fxMeta, lessonFx } from '../lib/civFx';
@@ -420,7 +421,7 @@ export default function CourseSheet({
   };
   const fullReady = fullOpen && full && full !== 'loading' && full !== 'error' ? full : null;
 
-  // 按「段」切分朗读文本：点任意段落可从该段开始读，浮动条上一句/下一句也按段走
+  // 按「段」切分朗读文本：双击任意段落可从该段开始读，浮动条上一句/下一句也按段走
   const lines: ScriptLine[] = [];
   if (fullReady) {
     fullReady.blocks.forEach((b, i) => {
@@ -446,11 +447,17 @@ export default function CourseSheet({
   const linesRef = useRef(lines);
   linesRef.current = lines;
 
-  const playLine = (id: string) => {
-    if (typeof window !== 'undefined' && window.getSelection()?.toString()) return;
+  // 双击段落/标题才从句首开始朗读；单击留给选字、复制和点击术语，避免误触
+  const resolveReadable = (target: EventTarget | null): string | null => {
+    const el = (target as Element | null)?.closest?.('.readable') as HTMLElement | null;
+    const raw = el?.dataset.line;
+    if (!raw) return null;
+    return raw.endsWith('-h') ? `${raw.slice(0, -2)}-p0` : raw;
+  };
+  const doubleRead = useDoubleRead(resolveReadable, (id) => {
     const at = lines.findIndex((l) => l.id === id);
     if (at >= 0) speech.playFrom(at);
-  };
+  });
 
   const changeRate = (r: number) => {
     setRate(r);
@@ -550,6 +557,10 @@ export default function CourseSheet({
         aria-label={course.title}
         data-fx={fx.key}
         style={cssVars}
+        onDoubleClick={doubleRead.onDoubleClick}
+        onPointerDown={doubleRead.onPointerDown}
+        onPointerUp={doubleRead.onPointerUp}
+        onPointerCancel={doubleRead.onPointerCancel}
       >
         <div className="sheet-grab" aria-hidden="true">
           <i />
@@ -611,7 +622,7 @@ export default function CourseSheet({
               <button
                 type="button"
                 className={`icon-btn speak-btn${speech.playing ? ' is-playing' : ''}`}
-                aria-label={speech.playing ? '暂停朗读' : speech.session ? '继续朗读' : '朗读本课，可点正文任意段落从那里开始'}
+                aria-label={speech.playing ? '暂停朗读' : speech.session ? '继续朗读' : '朗读本课，双击正文任意段落可从那里开始'}
                 title={speech.playing ? '暂停朗读' : '朗读本课'}
                 onClick={speech.toggle}
               >
@@ -631,7 +642,6 @@ export default function CourseSheet({
                   key={node.id}
                   data-line={node.id}
                   className={`readable${isReading(node.id) ? ' is-speaking' : ''}`}
-                  onClick={() => playLine(node.id)}
                 >
                   {node.text}
                 </p>
@@ -690,7 +700,7 @@ export default function CourseSheet({
                       <div
                         className={`full-block${speakBlock === i ? ' is-speaking' : ''}`}
                       >
-                        <h4 data-line={`b${i}-h`} className="readable" onClick={() => playLine(`b${i}-p0`)}>
+                        <h4 data-line={`b${i}-h`} className="readable">
                           <TermText text={b.h} terms={artTerms} onOpen={openTerm} />
                         </h4>
                         {paragraphsOf(b.p).map((para, pi) => {
@@ -700,7 +710,6 @@ export default function CourseSheet({
                               key={pi}
                               data-line={lid}
                               className={`readable${i === 0 && pi === 0 ? ' dropcap' : ''}${isReading(lid) ? ' is-speaking' : ''}`}
-                              onClick={() => playLine(lid)}
                             >
                               <TermText text={para} terms={artTerms} onOpen={openTerm} />
                             </p>
@@ -723,7 +732,6 @@ export default function CourseSheet({
                       <p
                         data-line="thought"
                         className={`readable${isReading('thought') ? ' is-speaking' : ''}`}
-                        onClick={() => playLine('thought')}
                       >
                         <TermText text={full.thought} terms={artTerms} onOpen={openTerm} />
                       </p>

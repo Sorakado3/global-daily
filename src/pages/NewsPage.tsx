@@ -17,6 +17,7 @@ import type { IssueData, NewsIndexItem } from '../lib/data';
 import { loadIssue, matchKeywords } from '../lib/data';
 import type { ScriptLine } from '../lib/speech';
 import { useSpeech } from '../lib/speech';
+import { useDoubleRead } from '../lib/useDoubleRead';
 import { getKeywords, getRate, saveKeywords, saveRate } from '../lib/store';
 
 const RATES = [0.8, 1, 1.25];
@@ -357,6 +358,12 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
     const at = lines.findIndex((l) => l.id === id);
     if (at >= 0) speech.playFrom(at);
   };
+  // 双击（触屏为双击轻点）新闻条目才朗读，单击留给阅读与选择文字，避免误触
+  const resolveNewsRead = (target: EventTarget | null): string | null => {
+    const el = (target as Element | null)?.closest?.('.readable') as HTMLElement | null;
+    return el?.dataset.readId ?? null;
+  };
+  const doubleRead = useDoubleRead(resolveNewsRead, readId);
   const curLine = lines[Math.min(speech.idx, Math.max(0, lines.length - 1))];
   const lineDur = Math.round(Math.max(1800, (Math.max(1, curLine?.text.length ?? 0) * 165) / rate));
 
@@ -379,7 +386,13 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
   const heroHits = hitMap.get(issue.headline.id) ?? [];
 
   return (
-    <div className="page-enter news-page">
+    <div
+      className="page-enter news-page"
+      onDoubleClick={doubleRead.onDoubleClick}
+      onPointerDown={doubleRead.onPointerDown}
+      onPointerUp={doubleRead.onPointerUp}
+      onPointerCancel={doubleRead.onPointerCancel}
+    >
       <Masthead
         kicker={view === 'daily' ? 'EVENING POST · 晚报' : 'WEEK IN REVIEW · 周报'}
         title={
@@ -525,7 +538,7 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
             <div className="voice-info">
               <div className="voice-title">
                 <span>睡前语音版</span>
-                <small>{lines.length} 句 · 点任意条目可从那里开始读</small>
+                <small>{lines.length} 句 · 双击任意条目可从那里开始读</small>
               </div>
               <div className={`voice-meter${speech.playing ? ' is-playing' : ''}`} aria-hidden="true">
                 {Array.from({ length: 10 }).map((_, i) => (
@@ -535,7 +548,7 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
               <div className="voice-now ellipsis">
                 {speech.session
                   ? lines[Math.min(speech.idx, lines.length - 1)]?.text
-                  : '点一下播放键，或直接点下面的任意一条新闻开始朗读'}
+                  : '点一下播放键，或双击下面的任意一条新闻开始朗读'}
               </div>
             </div>
             <div className="voice-rates" role="group" aria-label="语速">
@@ -571,7 +584,7 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
             <h2
               className={`hero-title readable${speakingId === 'headline' ? ' is-speaking' : ''}`}
               aria-label={issue.headline.title}
-              onClick={() => readId('headline')}
+              data-read-id="headline"
             >
               {Array.from(issue.headline.title).map((ch, ci) => (
                 <span key={ci} className="hero-ch" aria-hidden="true" style={{ '--chi': Math.min(ci, 14) } as CSSProperties}>
@@ -579,7 +592,7 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
                 </span>
               ))}
             </h2>
-            <p className="hero-brief readable" onClick={() => readId('headline')}>
+            <p className="hero-brief readable" data-read-id="headline">
               {briefParts[0].trim()}
             </p>
             {suggestion && <p className="hero-note">配图建议 · {suggestion}</p>}
@@ -662,7 +675,7 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
                   key={it.id}
                   className={`news-item paper-card readable${hits.length ? ' is-hit' : ''}${speaking ? ' is-speaking' : ''}`}
                   style={{ '--ni': Math.min(i, 6) } as CSSProperties}
-                  onClick={() => readId(it.id)}
+                  data-read-id={it.id}
                   onKeyDown={(e) => {
                     if (e.key === 'Enter' || e.key === ' ') {
                       e.preventDefault();
@@ -671,7 +684,7 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
                   }}
                   role="button"
                   tabIndex={0}
-                  aria-label={`朗读：${it.title}`}
+                  aria-label={`双击朗读：${it.title}`}
                 >
                   <span className="news-index">{String(i + 2).padStart(2, '0')}</span>
                   <div className="news-body">
