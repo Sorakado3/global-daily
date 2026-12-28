@@ -322,14 +322,17 @@ export default function PaperAtmos(): React.JSX.Element {
       }
     }
 
-    function onPointerDown(e: PointerEvent): void {
+    /** 触屏：按下先记账，只有没滑动的“轻点”才放水花，滑动翻页不再溅起一大片 */
+    let touchDown: { id: number; x: number; y: number } | null = null;
+
+    function burst(x: number, y: number): void {
       if (!enabled() || document.hidden) return;
       wake();
       const now = performance.now();
       const seal = Math.random() < 0.28;
       ripples.push({
-        x: e.clientX,
-        y: e.clientY,
+        x,
+        y,
         born: now,
         dur: rand(800, 1000),
         maxR: rand(64, 90),
@@ -337,8 +340,8 @@ export default function PaperAtmos(): React.JSX.Element {
       });
       if (Math.random() < 0.55) {
         ripples.push({
-          x: e.clientX,
-          y: e.clientY,
+          x,
+          y,
           born: now + rand(60, 160),
           dur: rand(800, 1000),
           maxR: rand(52, 80),
@@ -350,8 +353,8 @@ export default function PaperAtmos(): React.JSX.Element {
         const ang = rand(0, Math.PI * 2);
         const dist = rand(2, 16);
         sparks.push({
-          x: e.clientX + Math.cos(ang) * dist,
-          y: e.clientY + Math.sin(ang) * dist,
+          x: x + Math.cos(ang) * dist,
+          y: y + Math.sin(ang) * dist,
           vx: Math.cos(ang) * rand(2, 10),
           vy: rand(10, 30),
           born: now,
@@ -361,8 +364,30 @@ export default function PaperAtmos(): React.JSX.Element {
       }
     }
 
+    function onPointerDown(e: PointerEvent): void {
+      if (e.pointerType !== 'mouse') {
+        touchDown = { id: e.pointerId, x: e.clientX, y: e.clientY };
+        return;
+      }
+      burst(e.clientX, e.clientY);
+    }
+
+    function onPointerUp(e: PointerEvent): void {
+      if (!touchDown || touchDown.id !== e.pointerId) return;
+      const d = touchDown;
+      touchDown = null;
+      if (Math.hypot(e.clientX - d.x, e.clientY - d.y) <= 10) burst(e.clientX, e.clientY);
+    }
+
+    function onPointerCancel(e: PointerEvent): void {
+      if (touchDown && touchDown.id === e.pointerId) touchDown = null;
+    }
+
     function onPointerMove(e: PointerEvent): void {
       if (!enabled() || document.hidden) return;
+      if (touchDown && e.pointerId === touchDown.id && Math.hypot(e.clientX - touchDown.x, e.clientY - touchDown.y) > 10) {
+        touchDown = null;
+      }
       if (e.pointerType === 'touch' || !finePointer.matches) return;
       glow.tx = e.clientX;
       glow.ty = e.clientY;
@@ -396,6 +421,8 @@ export default function PaperAtmos(): React.JSX.Element {
 
     window.addEventListener('resize', resize, { passive: true });
     window.addEventListener('pointerdown', onPointerDown, { passive: true });
+    window.addEventListener('pointerup', onPointerUp, { passive: true });
+    window.addEventListener('pointercancel', onPointerCancel, { passive: true });
     window.addEventListener('pointermove', onPointerMove, { passive: true });
     document.addEventListener('visibilitychange', onVisibility);
     mq.addEventListener('change', onMqChange);
@@ -409,6 +436,8 @@ export default function PaperAtmos(): React.JSX.Element {
       stop();
       window.removeEventListener('resize', resize);
       window.removeEventListener('pointerdown', onPointerDown);
+      window.removeEventListener('pointerup', onPointerUp);
+      window.removeEventListener('pointercancel', onPointerCancel);
       window.removeEventListener('pointermove', onPointerMove);
       document.removeEventListener('visibilitychange', onVisibility);
       mq.removeEventListener('change', onMqChange);

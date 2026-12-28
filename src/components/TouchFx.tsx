@@ -3,7 +3,9 @@ import { disposeRippleLayer, spawnRipple, type RippleKind } from '../lib/fxRippl
 
 /**
  * 全局触觉反馈（按钮 / 课程卡 / 导航 / 链接通用）：
- * - 按下时在触点生成水波、墨晕或涟漪环，具体性格按元素类型自动挑选；
+ * - 鼠标按下立刻在触点生成水波、墨晕或涟漪环；
+ * - 触屏 / 笔按下先只记一笔，等抬手且位移不超过 10px（确认是“轻点”）才放水波——
+ *   这样在任意主页上下滑动、惯性翻页都不会再溅出一大片水花；
  * - 给按下的元素挂 `is-pressed`，触屏上也有明确的按压态（iOS 的 :active 不可靠）；
  * - 顺带在文档上挂一个空的 touchstart，让 iOS Safari 的 :active 生效。
  * 动效关闭 / 系统减少动效时不生成波纹，只保留静态按压色。
@@ -32,12 +34,21 @@ export default function TouchFx(): null {
     }
 
     let pressed: HTMLElement | null = null;
+    let pending: { el: HTMLElement; x: number; y: number; id: number } | null = null;
 
     const allowed = () => !reduced && root.dataset.fx !== 'off';
+
+    const fire = (el: HTMLElement, x: number, y: number) => {
+      if (!allowed()) return;
+      spawnRipple(el, x, y, kindOf(el), {
+        clipTo: (el.querySelector('.tl-card') as HTMLElement | null) ?? el,
+      });
+    };
 
     const release = () => {
       if (pressed) pressed.classList.remove('is-pressed');
       pressed = null;
+      pending = null;
     };
 
     const onDown = (e: PointerEvent) => {
@@ -48,10 +59,31 @@ export default function TouchFx(): null {
       if (pressed && pressed !== el) pressed.classList.remove('is-pressed');
       pressed = el;
       el.classList.add('is-pressed');
-      if (!allowed()) return;
-      spawnRipple(el, e.clientX, e.clientY, kindOf(el), {
-        clipTo: (el.querySelector('.tl-card') as HTMLElement | null) ?? el,
-      });
+      if (e.pointerType === 'mouse') {
+        pending = null;
+        fire(el, e.clientX, e.clientY);
+      } else {
+        // 触屏 / 笔：等抬手确认是轻点，滑动则不触发
+        pending = { el, x: e.clientX, y: e.clientY, id: e.pointerId };
+      }
+    };
+
+    const onMove = (e: PointerEvent) => {
+      if (!pending || pending.id !== e.pointerId) return;
+      if (Math.hypot(e.clientX - pending.x, e.clientY - pending.y) > 10) pending = null;
+    };
+
+    const onUp = (e: PointerEvent) => {
+      const p = pending;
+      if (p && p.id === e.pointerId) {
+        if (Math.hypot(e.clientX - p.x, e.clientY - p.y) <= 10) fire(p.el, e.clientX, e.clientY);
+      }
+      release();
+    };
+
+    const onCancel = (e: PointerEvent) => {
+      if (pending && pending.id === e.pointerId) pending = null;
+      release();
     };
 
     const noop = () => {
@@ -59,16 +91,18 @@ export default function TouchFx(): null {
     };
 
     window.addEventListener('pointerdown', onDown, { capture: true, passive: true });
-    window.addEventListener('pointerup', release, { capture: true, passive: true });
-    window.addEventListener('pointercancel', release, { capture: true, passive: true });
+    window.addEventListener('pointermove', onMove, { capture: true, passive: true });
+    window.addEventListener('pointerup', onUp, { capture: true, passive: true });
+    window.addEventListener('pointercancel', onCancel, { capture: true, passive: true });
     window.addEventListener('blur', release);
     root.addEventListener('pointerleave', release);
     document.addEventListener('touchstart', noop, { passive: true });
 
     return () => {
       window.removeEventListener('pointerdown', onDown, { capture: true });
-      window.removeEventListener('pointerup', release, { capture: true });
-      window.removeEventListener('pointercancel', release, { capture: true });
+      window.removeEventListener('pointermove', onMove, { capture: true });
+      window.removeEventListener('pointerup', onUp, { capture: true });
+      window.removeEventListener('pointercancel', onCancel, { capture: true });
       window.removeEventListener('blur', release);
       root.removeEventListener('pointerleave', release);
       document.removeEventListener('touchstart', noop);
