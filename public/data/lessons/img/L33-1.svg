@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1130" viewBox="0 0 720 1130" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1130" fill="#f6f1e3"/><rect x="10" y="10" width="700" height="1110" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="30" font-weight="700" fill="#2a2723">能源—机器—工厂链条</text>
+<text x="40" y="96" font-size="18" fill="#5c554a">从煤矿排水到蒸汽机车 · 一种动力驱动多种工序</text><rect x="90" y="140" width="540" height="100" fill="#fffdf8" stroke="#2a2723" stroke-width="2.5"/>
+<text x="118" y="184" font-size="26" font-weight="700" fill="#2a2723">煤田 · 纽卡斯尔 / 南威尔士</text>
+<text x="118" y="218" font-size="19" fill="#5c554a">矿坑越挖越深，地下水排不出去</text><line x1="360" y1="240" x2="360" y2="268" stroke="#2a2723" stroke-width="3.5"/><path d="M360 280 l -7 -14 l 14 0 z" fill="#2a2723"/><rect x="90" y="280" width="540" height="100" fill="#fffdf8" stroke="#2a2723" stroke-width="2.5"/>
+<text x="118" y="324" font-size="26" font-weight="700" fill="#2a2723">1712 · 纽科门蒸汽机</text>
+<text x="118" y="358" font-size="19" fill="#5c554a">为抽水而生 · 烧煤极凶，却让煤变成持续动力</text><line x1="360" y1="380" x2="360" y2="408" stroke="#2a2723" stroke-width="3.5"/><path d="M360 420 l -7 -14 l 14 0 z" fill="#2a2723"/><rect x="90" y="420" width="540" height="100" fill="#fbf0e8" stroke="#b5322b" stroke-width="2.5"/>
+<text x="118" y="464" font-size="26" font-weight="700" fill="#b5322b">1765—1769 · 瓦特分离冷凝器</text>
+<text x="118" y="498" font-size="19" fill="#5c554a">煤耗降到约四分之一 · 1776 苏荷工厂投产</text><line x1="360" y1="520" x2="360" y2="548" stroke="#2a2723" stroke-width="3.5"/><path d="M360 560 l -7 -14 l 14 0 z" fill="#2a2723"/><rect x="90" y="560" width="540" height="100" fill="#fffdf8" stroke="#2f6f6b" stroke-width="2.5"/>
+<text x="118" y="604" font-size="26" font-weight="700" fill="#2f6f6b">1764—1785 · 纺织机械化</text>
+<text x="118" y="638" font-size="19" fill="#5c554a">珍妮机 → 水力纺纱机 → 骡机 → 动力织机</text><line x1="360" y1="660" x2="360" y2="688" stroke="#2a2723" stroke-width="3.5"/><path d="M360 700 l -7 -14 l 14 0 z" fill="#2a2723"/><rect x="90" y="700" width="540" height="100" fill="#fffdf8" stroke="#2f6f6b" stroke-width="2.5"/>
+<text x="118" y="744" font-size="26" font-weight="700" fill="#2f6f6b">1771 · 克罗姆福德水力纺纱厂</text>
+<text x="118" y="778" font-size="19" fill="#5c554a">现代工厂制雏形 · 钟点、定额、监工</text><line x1="360" y1="800" x2="360" y2="828" stroke="#2a2723" stroke-width="3.5"/><path d="M360 840 l -7 -14 l 14 0 z" fill="#2a2723"/><rect x="90" y="840" width="540" height="100" fill="#fbf0e8" stroke="#b5322b" stroke-width="2.5"/>
+<text x="118" y="884" font-size="26" font-weight="700" fill="#b5322b">1804 / 1829 · 蒸汽机车</text>
+<text x="118" y="918" font-size="19" fill="#5c554a">特里维西克 · 火箭号在雨山试车获胜</text><rect x="90" y="980" width="540" height="72" fill="none" stroke="#b5322b" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="112" y="1026" font-size="21" font-weight="700" fill="#b5322b">通用技术：一种动力，驱动抽水、纺纱、织布与运输</text><text x="40" y="1090" font-size="17" fill="#8a8273">示意图：年份据专利与建成时间；纺纱先机械化、织布滞后约二十年。</text>
+</svg>

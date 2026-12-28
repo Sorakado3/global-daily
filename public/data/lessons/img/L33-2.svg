@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1030" viewBox="0 0 720 1030" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1030" fill="#f6f1e3"/><rect x="10" y="10" width="700" height="1010" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="30" font-weight="700" fill="#2a2723">大西洋三角与全球市场</text>
+<text x="40" y="96" font-size="18" fill="#5c554a">人、原料与制成品 / 白银的循环（约 1700—1800）</text><rect x="160" y="140" width="400" height="96" fill="#fffdf8" stroke="#2a2723" stroke-width="2.5"/>
+<text x="188" y="184" font-size="26" font-weight="700" fill="#2a2723">英国 · 曼彻斯特 / 伯明翰</text>
+<text x="188" y="218" font-size="19" fill="#5c554a">棉布 · 蒸汽机 · 火器与朗姆酒</text><rect x="60" y="340" width="270" height="96" fill="#fbf0e8" stroke="#b5322b" stroke-width="2.5"/>
+<text x="88" y="384" font-size="26" font-weight="700" fill="#b5322b">西非</text>
+<text x="88" y="418" font-size="19" fill="#5c554a">被掳掠的非洲人</text><rect x="390" y="340" width="270" height="96" fill="#fffdf8" stroke="#b08a3e" stroke-width="2.5"/>
+<text x="418" y="384" font-size="26" font-weight="700" fill="#b08a3e">加勒比 / 北美南部</text>
+<text x="418" y="418" font-size="19" fill="#5c554a">棉花 · 蔗糖 · 烟草</text><rect x="60" y="520" width="270" height="96" fill="#fffdf8" stroke="#2f6f6b" stroke-width="2.5"/>
+<text x="88" y="564" font-size="26" font-weight="700" fill="#2f6f6b">印度</text>
+<text x="88" y="598" font-size="19" fill="#5c554a">原棉 · 手工纺织被挤压</text><rect x="390" y="520" width="270" height="96" fill="#fffdf8" stroke="#2f6f6b" stroke-width="2.5"/>
+<text x="418" y="564" font-size="26" font-weight="700" fill="#2f6f6b">中国</text>
+<text x="418" y="598" font-size="19" fill="#5c554a">茶叶 · 瓷器 · 白银</text><line x1="300" y1="236" x2="200" y2="328" stroke="#b5322b" stroke-width="3.5"/><path d="M196 334 l 12 -12 l 4 14 z" fill="#b5322b"/><text x="62" y="296" font-size="19" font-weight="700" fill="#b5322b">棉布 · 火器 · 朗姆酒</text><line x1="330" y1="388" x2="378" y2="388" stroke="#b5322b" stroke-width="4.5"/><path d="M386 388 l -14 -7 l 0 14 z" fill="#b5322b"/><text x="360" y="372" font-size="20" font-weight="700" fill="#b5322b" text-anchor="middle">奴隶</text><line x1="480" y1="328" x2="420" y2="236" stroke="#b08a3e" stroke-width="3.5"/><path d="M416 230 l 14 12 l -12 8 z" fill="#b08a3e"/><text x="470" y="296" font-size="19" font-weight="700" fill="#b08a3e">棉花 · 蔗糖 · 烟草</text><line x1="360" y1="236" x2="360" y2="340" stroke="#2f6f6b" stroke-width="3.5"/><line x1="360" y1="392" x2="360" y2="470"/><line x1="360" y1="470" x2="200" y2="508" stroke="#2f6f6b" stroke-width="3.5"/><path d="M194 514 l 14 -8 l -2 14 z" fill="#2f6f6b"/><line x1="360" y1="470" x2="520" y2="508" stroke="#2f6f6b" stroke-width="3.5"/><path d="M526 514 l -14 -8 l 2 14 z" fill="#2f6f6b"/><text x="376" y="456" font-size="19" font-weight="700" fill="#2f6f6b">棉布 · 白银</text><rect x="60" y="650" width="600" height="64" fill="none" stroke="#b08a3e" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="82" y="690" font-size="19" fill="#2a2723">回程：印度原棉、中国茶叶与瓷器返英；棉布与白银则流向东方</text><rect x="60" y="738" width="600" height="64" fill="none" stroke="#b5322b" stroke-width="2"/>
+<text x="82" y="778" font-size="19" font-weight="700" fill="#b5322b">1701 / 1721 议会禁征印度棉布 · 1813 东印度公司垄断终止</text><rect x="60" y="826" width="600" height="64" fill="none" stroke="#8a8273" stroke-width="2"/>
+<text x="82" y="866" font-size="19" fill="#2a2723">1793 惠特尼轧棉机专利 · 1793 马戛尔尼使团访华</text><text x="40" y="950" font-size="17" fill="#8a8273">示意图：朱红为人，金为原料，青为制成品与白银；箭头粗细不代表贸易量。</text>
+</svg>
