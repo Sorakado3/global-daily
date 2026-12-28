@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1150" viewBox="0 0 720 1150" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1150" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1130" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">笈多帝国的四境与邻居</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">约公元320—550年 · 方位示意，非等比地图</text>
+<rect x="40" y="125" width="640" height="630" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M140,205 L240,178 L330,182 L430,198 L520,232 L560,288 L556,348 L520,400 L490,470 L450,545 L400,615 L356,662 L320,600 L295,520 L270,442 L236,396 L196,350 L166,300 L140,250 Z" fill="#ece2c9" stroke="#a8874a" stroke-width="1.5"/>
+<path d="M140,205 L240,178 L330,182 L430,198 L520,232 L560,288" fill="none" stroke="#8a8175" stroke-width="9" stroke-opacity="0.45"/>
+<text x="300" y="163" font-size="20" fill="#8a8175">喜马拉雅山南麓</text>
+<path d="M250,258 Q340,228 430,266 Q500,290 552,302" fill="none" stroke="#3b6a8f" stroke-width="3.5"/>
+<path d="M208,332 Q262,300 332,290" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<text x="494" y="272" font-size="19" fill="#3b6a8f">恒河</text>
+<text x="120" y="322" font-size="19" fill="#3b6a8f">亚穆纳河</text>
+<circle cx="205" cy="292" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="205" y="278" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">曲女城</text>
+<circle cx="268" cy="280" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="268" y="306" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">摩头罗</text>
+<circle cx="338" cy="266" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="338" y="248" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">波罗那伽</text>
+<circle cx="404" cy="300" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="404" y="326" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">华氏城</text>
+<circle cx="432" cy="272" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="446" y="250" font-size="21" font-weight="700" fill="#2a2723">那烂陀</text>
+<circle cx="180" cy="372" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="168" y="378" font-size="20" font-weight="700" fill="#2a2723" text-anchor="end">西印度</text>
+<circle cx="352" cy="540" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="352" y="570" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">瓦卡塔卡（德干）</text>
+<ellipse cx="396" cy="702" rx="30" ry="13" fill="#ece2c9" stroke="#a8874a" stroke-width="1.5"/>
+<text x="396" y="738" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">锡兰</text>
+<text x="140" y="668" font-size="20" fill="#3b6a8f">阿拉伯海</text>
+<text x="600" y="660" font-size="20" fill="#3b6a8f" text-anchor="middle">孟加拉湾</text>
+<text x="545" y="752" font-size="20" fill="#3b6a8f" text-anchor="middle">印度洋</text>
+<path d="M196,470 Q130,440 52,432" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="10 7"/>
+<path d="M60,428 l -14 4 l 9 11 z" fill="#b5322b"/>
+<text x="52" y="406" font-size="18" fill="#b5322b">至阿克苏姆（红海西岸）</text>
+<path d="M498,292 Q560,272 668,262" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="10 7"/>
+<path d="M660,258 l 14 4 l -9 11 z" fill="#b5322b"/>
+<text x="668" y="200" font-size="18" fill="#b5322b" text-anchor="end">至东南亚（爪哇·苏门答腊）</text>
+<path d="M212,236 Q150,212 52,204" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="10 7"/>
+<path d="M60,200 l -14 4 l 9 11 z" fill="#b5322b"/>
+<text x="52" y="180" font-size="18" fill="#b5322b">至萨珊与中亚</text>
+<text x="655" y="160" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">北</text>
+<path d="M655,168 l -8 16 l 8 -5 l 8 5 z" fill="#2a2723"/>
+<text x="40" y="800" font-size="20" font-weight="700" fill="#8a8175">图例</text>
+<rect x="40" y="826" width="28" height="18" fill="#ece2c9" stroke="#a8874a" stroke-width="1.5"/>
+<text x="80" y="842" font-size="19" fill="#2a2723">王朝核心区（摩揭陀—恒河流域）</text>
+<line x1="40" y1="875" x2="68" y2="875" stroke="#8a8175" stroke-width="6" stroke-opacity="0.55"/>
+<text x="80" y="882" font-size="19" fill="#2a2723">北方山地边界（喜马拉雅山麓，示意）</text>
+<line x1="40" y1="912" x2="68" y2="912" stroke="#3b6a8f" stroke-width="3.5"/>
+<text x="80" y="919" font-size="19" fill="#2a2723">恒河与亚穆纳河</text>
+<circle cx="54" cy="952" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="80" y="959" font-size="19" fill="#2a2723">铭文与《佛国记》涉及的城市</text>
+<line x1="40" y1="992" x2="68" y2="992" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="10 7"/>
+<text x="80" y="999" font-size="19" fill="#2a2723">海上贸易航路</text>
+<text x="40" y="1120" font-size="17" fill="#8a8175">示意图 · 据笈多王朝铭文、钱币出土地与法显《佛国记》所记行程绘制</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1150" viewBox="0 0 720 1150" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1150" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1130" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">安第斯中北部的舞台</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">查文德万塔尔与海岸、高地之间 · 方位示意，非等比地图</text>
+<rect x="40" y="125" width="640" height="860" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<rect x="40" y="125" width="110" height="860" fill="#3b6a8f" fill-opacity="0.08"/>
+<path d="M150,135 L300,135 L420,980 L150,980 Z" fill="#a8874a" fill-opacity="0.12"/>
+<path d="M300,135 L560,135 L620,560 L420,980 Z" fill="#8a8175" fill-opacity="0.10"/>
+<path d="M560,135 L680,135 L680,980 L420,980 L620,560 Z" fill="#3d6b5e" fill-opacity="0.10"/>
+<path d="M150,140 C145,300 160,470 150,650 C145,800 158,900 150,975" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<text x="95" y="430" font-size="22" fill="#3b6a8f" text-anchor="middle">太平洋</text>
+<text x="95" y="790" font-size="19" fill="#5c554a" text-anchor="middle">海岸荒漠</text>
+<text x="215" y="852" font-size="19" fill="#5c554a" text-anchor="middle">西部山地与河谷</text>
+<text x="520" y="230" font-size="19" fill="#5c554a" text-anchor="middle">普纳旱草原</text>
+<text x="600" y="900" font-size="19" fill="#5c554a" text-anchor="middle">亚马逊林地</text>
+<ellipse cx="400" cy="460" rx="175" ry="115" fill="none" stroke="#b5322b" stroke-width="2.5" stroke-dasharray="9 6"/>
+<text x="200" y="640" font-size="18" fill="#b5322b" text-anchor="middle">查文图像影响范围</text>
+<circle cx="152" cy="220" r="6" fill="#2a2723"/>
+<text x="152" y="190" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">卡拉尔</text>
+<text x="152" y="214" font-size="17" fill="#5c554a" text-anchor="middle">前3000—前1800</text>
+<circle cx="300" cy="180" r="6" fill="#2a2723"/>
+<text x="300" y="156" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">卡哈马卡</text>
+<ellipse cx="245" cy="270" rx="42" ry="22" fill="#3b6a8f" fill-opacity="0.3" stroke="#3b6a8f" stroke-width="2"/>
+<text x="245" y="312" font-size="20" fill="#3b6a8f" text-anchor="middle">胡宁湖</text>
+<circle cx="140" cy="560" r="6" fill="#2a2723"/>
+<text x="130" y="556" font-size="20" font-weight="700" fill="#2a2723" text-anchor="end">利马</text>
+<circle cx="154" cy="700" r="6" fill="#2a2723"/>
+<text x="154" y="676" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">帕拉卡斯半岛</text>
+<text x="154" y="726" font-size="17" fill="#5c554a" text-anchor="middle">前700—前200</text>
+<circle cx="455" cy="560" r="6" fill="#2a2723"/>
+<text x="440" y="538" font-size="21" font-weight="700" fill="#2a2723" text-anchor="end">阿亚库乔</text>
+<text x="440" y="570" font-size="17" fill="#5c554a" text-anchor="end">黑曜石产地基斯皮萨</text>
+<circle cx="520" cy="700" r="6" fill="#2a2723"/>
+<text x="520" y="676" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">库斯科</text>
+<text x="520" y="726" font-size="17" fill="#5c554a" text-anchor="middle">南方高原门户</text>
+<ellipse cx="565" cy="790" rx="48" ry="22" fill="#3b6a8f" fill-opacity="0.3" stroke="#3b6a8f" stroke-width="2"/>
+<text x="565" y="762" font-size="20" fill="#3b6a8f" text-anchor="middle">的的喀喀湖</text>
+<circle cx="330" cy="330" r="10" fill="#b5322b"/>
+<circle cx="330" cy="330" r="17" fill="none" stroke="#b5322b" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="360" y="282" font-size="24" font-weight="700" fill="#b5322b">查文德万塔尔</text>
+<text x="360" y="308" font-size="18" fill="#5c554a">海拔约3150米</text>
+<text x="360" y="334" font-size="18" fill="#5c554a">前900—前200</text>
+<path d="M162,498 C220,470 270,410 316,346" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="10 7"/>
+<path d="M322,336 l-16,6 l8,14 z" fill="#b5322b"/>
+<text x="150" y="534" font-size="18" fill="#b5322b">紫海菊蛤</text>
+<path d="M450,552 C408,486 368,406 336,348" fill="none" stroke="#3d6b5e" stroke-width="3.5" stroke-dasharray="10 7"/>
+<path d="M330,340 l-4,16 l14,-6 z" fill="#3d6b5e"/>
+<text x="352" y="474" font-size="18" fill="#3d6b5e" text-anchor="middle">黑曜石</text>
+<path d="M160,230 C220,250 270,290 316,316" fill="none" stroke="#a8874a" stroke-width="3.5"/>
+<path d="M322,314 l-14,8 l10,12 z" fill="#a8874a"/>
+<text x="162" y="262" font-size="18" fill="#a8874a">棉花</text>
+<path d="M512,690 C470,600 410,480 344,354" fill="none" stroke="#a8874a" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M338,346 l-2,16 l14,-8 z" fill="#a8874a"/>
+<text x="300" y="600" font-size="18" fill="#a8874a">骆马与玉米</text>
+<path d="M655,930 C625,830 590,720 548,632" fill="none" stroke="#8a8175" stroke-width="2.5" stroke-dasharray="6 6"/>
+<path d="M540,620 l14,-4 l-6,14 z" fill="#8a8175"/>
+<text x="660" y="952" font-size="18" fill="#8a8175" text-anchor="end">古柯与林地物产</text>
+<rect x="40" y="1005" width="640" height="95" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="62" y="1030" font-size="20" font-weight="700" fill="#2a2723">图例</text>
+<line x1="62" y1="1053" x2="112" y2="1053" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="10 7"/>
+<text x="122" y="1060" font-size="18" fill="#2a2723">向神庙流动的贡品</text>
+<line x1="300" y1="1053" x2="350" y2="1053" stroke="#3d6b5e" stroke-width="3.5" stroke-dasharray="10 7"/>
+<text x="360" y="1060" font-size="18" fill="#2a2723">产地来的石料与作物</text>
+<line x1="545" y1="1053" x2="595" y2="1053" stroke="#8a8175" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="605" y="1060" font-size="18" fill="#2a2723">林地来的</text>
+<circle cx="68" cy="1087" r="7" fill="#b5322b"/>
+<text x="84" y="1094" font-size="18" fill="#2a2723">查文德万塔尔</text>
+<circle cx="230" cy="1087" r="6" fill="#2a2723"/>
+<text x="246" y="1094" font-size="18" fill="#2a2723">同期遗址</text>
+<ellipse cx="400" cy="1087" rx="22" ry="10" fill="none" stroke="#b5322b" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="432" y="1094" font-size="18" fill="#2a2723">图像影响范围（估计）</text>
+<text x="40" y="1128" font-size="17" fill="#8a8175">示意图 · 据考古地层与碳十四断代绘制，方位与范围为学界估计</text>
+</svg>

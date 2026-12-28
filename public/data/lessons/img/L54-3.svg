@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="58" font-size="34" font-weight="700" fill="#2a2723">两种佛相：犍陀罗与马图拉</text>
+<text x="40" y="90" font-size="20" fill="#5c554a">公元1世纪末至2世纪初 · 线描示意，非复制具体作品</text>
+<rect x="40" y="112" width="310" height="546" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<rect x="370" y="112" width="310" height="546" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="64" y="148" font-size="24" font-weight="700" fill="#2a2723">犍陀罗</text>
+<text x="64" y="174" font-size="18" fill="#5c554a">灰蓝片岩 · 印度河上游西北</text>
+<text x="394" y="148" font-size="24" font-weight="700" fill="#2a2723">马图拉</text>
+<text x="394" y="174" font-size="18" fill="#5c554a">红砂岩 · 恒河中游</text>
+<g fill="none" stroke="#2a2723" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="195" cy="285" r="76" stroke="#a8874a" stroke-width="2"/>
+<path d="M195 225 Q172 228 168 248 Q164 268 176 278 L176 296 Q176 306 186 308 L204 308 Q214 306 214 296 L214 278 Q226 268 222 248 Q218 228 195 225 Z"/>
+<path d="M172 250 Q195 236 218 250"/>
+<path d="M180 246 Q186 260 182 272"/>
+<path d="M210 246 Q204 260 208 272"/>
+<path d="M186 308 L186 322 L204 322 L204 308"/>
+<path d="M176 322 Q150 328 140 350 L132 436 L258 436 L250 350 Q240 328 214 322"/>
+<path d="M176 322 L214 322"/>
+<path d="M150 332 L168 340 M240 332 L222 340"/>
+<path d="M146 356 L244 356"/>
+<path d="M142 382 L248 382"/>
+<path d="M139 408 L251 408"/>
+<path d="M132 436 L258 436"/>
+<path d="M156 356 L150 436 M176 356 L170 436 M196 356 L192 436 M216 356 L220 436 M236 356 L242 436"/>
+</g>
+<g fill="none" stroke="#2a2723" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="525" cy="285" r="76" stroke="#a8874a" stroke-width="2"/>
+<path d="M525 224 Q500 226 494 248 Q490 270 502 280 L504 296 Q506 306 518 308 L532 308 Q544 306 546 296 L548 280 Q560 270 556 248 Q550 226 525 224 Z"/>
+<path d="M502 244 Q525 230 548 244"/>
+<path d="M508 238 Q525 248 542 238"/>
+<path d="M518 308 L518 322 L532 322 L532 308"/>
+<path d="M504 322 Q484 330 478 352 L470 436 L586 432 L580 350 Q572 328 546 320"/>
+<path d="M504 322 L546 320"/>
+<path d="M482 344 Q526 362 576 340"/>
+<path d="M478 380 Q528 396 582 376"/>
+<path d="M470 436 L586 432"/>
+<path d="M500 306 L500 292 M525 302 L525 288 M550 306 L550 292"/>
+</g>
+<circle cx="525" cy="228" r="7" fill="#a8874a"/>
+<circle cx="510" cy="372" r="6" fill="#a8874a"/>
+<circle cx="540" cy="368" r="6" fill="#a8874a"/>
+<circle cx="525" cy="396" r="6" fill="#a8874a"/>
+<text x="64" y="482" font-size="18" fill="#2a2723">厚重的褶襔长袍，衣纹直线垂落</text>
+<text x="64" y="510" font-size="18" fill="#2a2723">柱形直立，躯体轮廓被遮住</text>
+<text x="64" y="538" font-size="18" fill="#2a2723">波浪卷发，深目高鼻</text>
+<text x="64" y="566" font-size="18" fill="#2a2723">左肩斜垂的衣带与垂袖</text>
+<text x="394" y="482" font-size="18" fill="#2a2723">薄纱贴体，衣下轮廓透出</text>
+<text x="394" y="510" font-size="18" fill="#2a2723">身体微向右倾，腰身分明</text>
+<text x="394" y="538" font-size="18" fill="#2a2723">头饰、璎珞与胸前珠宝</text>
+<text x="394" y="566" font-size="18" fill="#2a2723">神情内敛，双臂自然下垂</text>
+<text x="64" y="614" font-size="17" fill="#8a8175">线描只示意体量与衣纹倾向</text>
+<text x="394" y="614" font-size="17" fill="#8a8175">线描只示意体量与衣纹倾向</text>
+<line x1="40" y1="686" x2="680" y2="686" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="40" y="722" font-size="24" font-weight="700" fill="#2a2723">争论焦点</text>
+<text x="40" y="758" font-size="18" fill="#2a2723">· 19世纪以来，犍陀罗艺术被称为「希腊化佛教艺术」</text>
+<text x="40" y="788" font-size="18" fill="#2a2723">· 20世纪后半叶起，印度学界主张造像的思想前提出自本土</text>
+<text x="40" y="818" font-size="18" fill="#2a2723">· 两地近乎同时出现人像，单向输入的解释难以成立</text>
+<text x="40" y="848" font-size="18" fill="#2a2723">· 较稳妥的解释：外来提供格式，本土提供题材与需求</text>
+<text x="40" y="886" font-size="18" fill="#5c554a">· 帝国不在之后，玄奘仍见乌仗那「旧有一千四百伽蓝，多已荒芜」</text>
+<text x="40" y="916" font-size="18" fill="#5c554a">· 3世纪起萨珊与嚈哒压来，犍陀罗造像传统一度中断</text>
+<text x="40" y="962" font-size="17" fill="#8a8175">示意图 · 据犍陀罗与马图拉造像的公开图录与研究绘制</text>
+</svg>

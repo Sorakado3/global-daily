@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1080" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1060" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">神庙的账：贡品如何流动</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">以查文德万塔尔为轴的朝圣与交换网络 · 箭头为贡物流向</text>
+<rect x="265" y="370" width="190" height="130" fill="#b5322b" fill-opacity="0.10" stroke="#b5322b" stroke-width="2"/>
+<text x="360" y="412" font-size="24" font-weight="700" fill="#b5322b" text-anchor="middle">查文德万塔尔</text>
+<text x="360" y="442" font-size="17" fill="#5c554a" text-anchor="middle">海拔约3150米</text>
+<text x="360" y="466" font-size="17" fill="#5c554a" text-anchor="middle">神庙与公共广场</text>
+<rect x="45" y="230" width="180" height="95" fill="#fbf7ec" stroke="#8a8175" stroke-width="1.5"/>
+<text x="135" y="262" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">海岸渔村</text>
+<text x="135" y="290" font-size="17" fill="#5c554a" text-anchor="middle">供：紫海菊蛤</text>
+<text x="135" y="314" font-size="17" fill="#5c554a" text-anchor="middle">喇叭贝、鱼干</text>
+<rect x="45" y="545" width="180" height="95" fill="#fbf7ec" stroke="#8a8175" stroke-width="1.5"/>
+<text x="135" y="577" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">高地谷地农庄</text>
+<text x="135" y="605" font-size="17" fill="#5c554a" text-anchor="middle">供：玉米与薯</text>
+<text x="135" y="629" font-size="17" fill="#5c554a" text-anchor="middle">骆马、织物</text>
+<rect x="495" y="230" width="180" height="95" fill="#fbf7ec" stroke="#8a8175" stroke-width="1.5"/>
+<text x="585" y="262" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">阿亚库乔高地</text>
+<text x="585" y="290" font-size="17" fill="#5c554a" text-anchor="middle">供：黑曜石</text>
+<text x="585" y="314" font-size="17" fill="#5c554a" text-anchor="middle">回：石工与图像</text>
+<rect x="495" y="545" width="180" height="95" fill="#fbf7ec" stroke="#8a8175" stroke-width="1.5"/>
+<text x="585" y="577" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">东部林地</text>
+<text x="585" y="605" font-size="17" fill="#5c554a" text-anchor="middle">供：古柯与树脂</text>
+<text x="585" y="629" font-size="17" fill="#5c554a" text-anchor="middle">羽鹦鹉、蜂蜡</text>
+<rect x="270" y="140" width="180" height="95" fill="#fbf7ec" stroke="#8a8175" stroke-width="1.5"/>
+<text x="360" y="172" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">北部高原牧场</text>
+<text x="360" y="200" font-size="17" fill="#5c554a" text-anchor="middle">供：骆马与盐</text>
+<text x="360" y="224" font-size="17" fill="#5c554a" text-anchor="middle">羊驼毛、乳品</text>
+<path d="M225,278 C250,300 258,330 260,378" fill="none" stroke="#b5322b" stroke-width="3"/>
+<path d="M262,392 l-10,-16 l14,4 z" fill="#b5322b"/>
+<text x="215" y="336" font-size="18" fill="#b5322b" text-anchor="end">贝壳</text>
+<path d="M225,592 C250,560 258,520 260,472" fill="none" stroke="#b5322b" stroke-width="3"/>
+<path d="M262,458 l-10,16 l14,-4 z" fill="#b5322b"/>
+<text x="215" y="530" font-size="18" fill="#b5322b" text-anchor="end">粮食</text>
+<path d="M495,278 C470,300 462,330 460,378" fill="none" stroke="#3d6b5e" stroke-width="3"/>
+<path d="M458,392 l10,-16 l-14,4 z" fill="#3d6b5e"/>
+<text x="470" y="336" font-size="18" fill="#3d6b5e">石料</text>
+<path d="M495,592 C470,560 462,520 460,472" fill="none" stroke="#3d6b5e" stroke-width="3"/>
+<path d="M458,458 l10,16 l-14,-4 z" fill="#3d6b5e"/>
+<text x="470" y="530" font-size="18" fill="#3d6b5e">古柯</text>
+<path d="M360,235 L360,360" fill="none" stroke="#b5322b" stroke-width="3"/>
+<path d="M360,372 l-9,-16 l18,0 z" fill="#b5322b"/>
+<text x="372" y="300" font-size="18" fill="#b5322b">牲畜</text>
+<line x1="40" y1="686" x2="680" y2="686" stroke="#d9cfb8" stroke-width="2"/>
+<text x="45" y="716" font-size="21" font-weight="700" fill="#b5322b">往神庙去的</text>
+<text x="375" y="716" font-size="21" font-weight="700" fill="#3d6b5e">从神庙流出的</text>
+<rect x="48" y="751" width="8" height="8" fill="#b5322b"/>
+<text x="66" y="760" font-size="18" fill="#2a2723">海洋贝壳与盐</text>
+<rect x="48" y="781" width="8" height="8" fill="#b5322b"/>
+<text x="66" y="790" font-size="18" fill="#2a2723">黑曜石与矿石</text>
+<rect x="48" y="811" width="8" height="8" fill="#b5322b"/>
+<text x="66" y="820" font-size="18" fill="#2a2723">玉米、马铃薯与藜麦</text>
+<rect x="48" y="841" width="8" height="8" fill="#b5322b"/>
+<text x="66" y="850" font-size="18" fill="#2a2723">棉花与织物</text>
+<rect x="48" y="871" width="8" height="8" fill="#b5322b"/>
+<text x="66" y="880" font-size="18" fill="#2a2723">骆马、羊驼与乳品</text>
+<rect x="48" y="901" width="8" height="8" fill="#b5322b"/>
+<text x="66" y="910" font-size="18" fill="#2a2723">古柯、树脂与羽鹦鹉</text>
+<rect x="48" y="931" width="8" height="8" fill="#b5322b"/>
+<text x="66" y="940" font-size="18" fill="#2a2723">劳役与供餐的人手</text>
+<rect x="378" y="751" width="8" height="8" fill="#3d6b5e"/>
+<text x="396" y="760" font-size="18" fill="#2a2723">复合图像的母题</text>
+<rect x="378" y="781" width="8" height="8" fill="#3d6b5e"/>
+<text x="396" y="790" font-size="18" fill="#2a2723">织物上的图样</text>
+<rect x="378" y="811" width="8" height="8" fill="#3d6b5e"/>
+<text x="396" y="820" font-size="18" fill="#2a2723">石工与陶工技艺</text>
+<rect x="378" y="841" width="8" height="8" fill="#3d6b5e"/>
+<text x="396" y="850" font-size="18" fill="#2a2723">仪式程序与禁忌</text>
+<rect x="378" y="871" width="8" height="8" fill="#3d6b5e"/>
+<text x="396" y="880" font-size="18" fill="#2a2723">口传神话与歌</text>
+<rect x="378" y="901" width="8" height="8" fill="#3d6b5e"/>
+<text x="396" y="910" font-size="18" fill="#2a2723">结绳与计数的方法</text>
+<rect x="378" y="931" width="8" height="8" fill="#3d6b5e"/>
+<text x="396" y="940" font-size="18" fill="#2a2723">朝圣路线本身</text>
+<rect x="45" y="965" width="630" height="70" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="165" y="997" font-size="26" font-weight="700" fill="#b5322b" text-anchor="middle">约九成</text>
+<text x="165" y="1022" font-size="17" fill="#5c554a" text-anchor="middle">贝壳多为暖水种（一说）</text>
+<text x="360" y="997" font-size="26" font-weight="700" fill="#2a2723" text-anchor="middle">约100米</text>
+<text x="360" y="1022" font-size="17" fill="#5c554a" text-anchor="middle">最长地下通道</text>
+<text x="555" y="997" font-size="26" font-weight="700" fill="#3d6b5e" text-anchor="middle">3150米</text>
+<text x="555" y="1022" font-size="17" fill="#5c554a" text-anchor="middle">神庙所在海拔</text>
+<text x="40" y="1062" font-size="17" fill="#8a8175">示意图 · 据查文德万塔尔考古报告与交换研究绘制，数量为学界估计</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1150" viewBox="0 0 720 1150" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1150" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1130" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">阿拉伯半岛的舞台</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">绿洲、商路与战场 · 节点按方位摆放，非等比地图</text>
+<rect x="40" y="125" width="640" height="700" fill="#f3ecdb" stroke="#d9cfb8" stroke-width="1.5"/>
+<rect x="40" y="125" width="640" height="47" fill="#dde8ee"/>
+<text x="360" y="156" font-size="20" font-weight="700" fill="#3b6a8f" text-anchor="middle">地中海</text>
+<path d="M 40 172 L 150 182 L 165 265 L 190 345 L 220 435 L 260 525 L 300 605 L 340 658 L 360 825 L 40 825 Z" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<path d="M 150 182 L 165 265 L 190 345 L 220 435 L 260 525 L 300 605 L 340 658 L 372 662 L 345 600 L 305 520 L 275 440 L 250 350 L 232 270 L 218 240 Z" fill="#dde8ee" stroke="#3b6a8f" stroke-width="1.5"/>
+<path d="M 632 305 L 628 390 L 600 478 L 520 562 L 440 640 L 398 668 L 360 825 L 680 825 L 680 272 Z" fill="#dde8ee" stroke="#3b6a8f" stroke-width="1.5"/>
+<path d="M 515 228 L 580 240 L 625 272 L 645 300 L 600 285 L 550 258 L 515 240 Z" fill="#dde8ee" stroke="#3b6a8f" stroke-width="1.5"/>
+<path d="M 218 240 L 250 225 L 330 222 L 420 228 L 490 222 L 520 232 L 555 262 L 600 288 L 632 300 L 628 390 L 600 478 L 520 562 L 440 640 L 398 668 L 372 662 L 345 600 L 305 520 L 275 440 L 250 350 L 232 270 Z" fill="#f6f1e3" stroke="#8a8175" stroke-width="2"/>
+<text x="248" y="458" font-size="18" font-weight="700" fill="#3b6a8f" text-anchor="middle">红海</text>
+<text x="600" y="288" font-size="18" font-weight="700" fill="#3b6a8f" text-anchor="middle">波斯湾</text>
+<text x="570" y="620" font-size="18" font-weight="700" fill="#3b6a8f" text-anchor="middle">阿拉伯海</text>
+<text x="430" y="470" font-size="24" font-weight="700" fill="#8a8175" text-anchor="middle">阿拉伯半岛</text>
+<text x="95" y="330" font-size="20" font-weight="700" fill="#8a8175" text-anchor="middle">埃及</text>
+<text x="150" y="540" font-size="18" font-weight="700" fill="#8a8175" text-anchor="middle">努比亚</text>
+<text x="330" y="196" font-size="18" font-weight="700" fill="#8a8175" text-anchor="middle">叙利亚</text>
+<path d="M 315 392 Q 288 358 302 336" fill="none" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="9 6"/>
+<path d="M 302 326 Q 306 272 344 228" fill="none" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="9 6"/>
+<path d="M 320 404 Q 344 492 394 564" fill="none" stroke="#3b6a8f" stroke-width="3" stroke-dasharray="3 6"/>
+<path d="M 398 580 Q 396 622 391 650" fill="none" stroke="#3b6a8f" stroke-width="3" stroke-dasharray="3 6"/>
+<path d="M 514 254 Q 440 300 325 392" fill="none" stroke="#3b6a8f" stroke-width="3" stroke-dasharray="3 6"/>
+<path d="M 296 324 L 283 244" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="10 7"/>
+<path d="M 288 240 Q 380 268 462 292" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="10 7"/>
+<path d="M 478 292 Q 545 248 598 218" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="10 7"/>
+<circle cx="80" cy="195" r="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="94" y="200" font-size="18" font-weight="700" fill="#5c554a">亚历山大里亚</text>
+<circle cx="110" cy="255" r="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="124" y="272" font-size="20" font-weight="700" fill="#2a2723">福斯塔特</text>
+<circle cx="350" cy="222" r="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="336" y="228" font-size="20" font-weight="700" fill="#2a2723" text-anchor="end">大马士革</text>
+<circle cx="280" cy="238" r="8" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="292" y="256" font-size="20" font-weight="700" fill="#b5322b">耶尔穆克</text>
+<circle cx="300" cy="330" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="314" y="336" font-size="22" font-weight="700" fill="#2a2723">麦地那</text>
+<circle cx="315" cy="398" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="329" y="404" font-size="24" font-weight="700" fill="#2a2723">麦加</text>
+<circle cx="470" cy="295" r="8" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="484" y="300" font-size="22" font-weight="700" fill="#2a2723">卡迪西亚</text>
+<circle cx="520" cy="250" r="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="534" y="256" font-size="20" font-weight="700" fill="#2a2723">巴士拉</text>
+<circle cx="605" cy="215" r="7" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="593" y="212" font-size="20" font-weight="700" fill="#b5322b" text-anchor="end">纳哈万德</text>
+<circle cx="400" cy="570" r="7" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="414" y="576" font-size="22" font-weight="700" fill="#2a2723">萨那</text>
+<circle cx="390" cy="660" r="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="402" y="672" font-size="18" font-weight="700" fill="#2a2723">亚丁</text>
+<rect x="40" y="845" width="640" height="96" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<line x1="60" y1="872" x2="110" y2="872" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="9 6"/>
+<text x="120" y="878" font-size="19" fill="#2a2723">北上商路 · 麦加至叙利亚</text>
+<line x1="330" y1="872" x2="380" y2="872" stroke="#3b6a8f" stroke-width="3" stroke-dasharray="3 6"/>
+<text x="390" y="878" font-size="19" fill="#2a2723">海上与南方商路</text>
+<line x1="60" y1="908" x2="110" y2="908" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="10 7"/>
+<text x="120" y="914" font-size="19" fill="#2a2723">扩张进军方向</text>
+<circle cx="330" cy="908" r="6" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="346" y="914" font-size="19" fill="#2a2723">关键战场</text>
+<circle cx="480" cy="908" r="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="496" y="914" font-size="19" fill="#2a2723">城邑</text>
+<text x="40" y="975" font-size="19" fill="#2a2723">麦加至麦地那约450公里，需十余天骆驼行程；半岛可耕地不足十分之一</text>
+<text x="40" y="1005" font-size="19" fill="#2a2723">也门是半岛唯一靠雨耕种的农业区，525年曾被阿克苏姆王国攻占</text>
+<text x="40" y="1035" font-size="19" fill="#2a2723">巴士拉约636年、库法约638年、福斯塔特641年设营，皆为军镇城市</text>
+<text x="40" y="1095" font-size="17" fill="#8a8175">示意图 · 据阿拉伯编年史、拜占庭史料与钱币出土记录绘制</text>
+</svg>

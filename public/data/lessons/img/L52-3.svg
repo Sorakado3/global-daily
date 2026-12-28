@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1150" viewBox="0 0 720 1150" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1150" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1130" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">账本与等级</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">迪万登记、四类税源与三方人群的负担分布</text>
+<rect x="200" y="126" width="320" height="76" fill="#fbf0e8" stroke="#b5322b" stroke-width="2.5"/>
+<text x="360" y="158" font-size="26" font-weight="700" fill="#b5322b" text-anchor="middle">哈里发与迪万</text>
+<text x="360" y="184" font-size="18" fill="#5c554a" text-anchor="middle">登记土地、灌溉、纳税义务与军饷名册</text>
+<line x1="360" y1="202" x2="360" y2="232" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M360 236 l -6 -10 l 12 0 z" fill="#2a2723"/>
+<rect x="60" y="240" width="280" height="76" fill="#fffdf8" stroke="#a8874a" stroke-width="2.5"/>
+<text x="200" y="272" font-size="24" font-weight="700" fill="#a8874a" text-anchor="middle">土地税</text>
+<text x="200" y="298" font-size="18" fill="#5c554a" text-anchor="middle">按灌溉面积与作物折算</text>
+<rect x="380" y="240" width="280" height="76" fill="#fffdf8" stroke="#a8874a" stroke-width="2.5"/>
+<text x="520" y="272" font-size="24" font-weight="700" fill="#a8874a" text-anchor="middle">天课与五分之一</text>
+<text x="520" y="298" font-size="18" fill="#5c554a" text-anchor="middle">来自战利品与年度盈余</text>
+<line x1="200" y1="316" x2="200" y2="346" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M200 350 l -6 -10 l 12 0 z" fill="#2a2723"/>
+<line x1="520" y1="316" x2="520" y2="346" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M520 350 l -6 -10 l 12 0 z" fill="#2a2723"/>
+<rect x="40" y="354" width="290" height="86" fill="#f7f1df" stroke="#a8874a" stroke-width="2"/>
+<text x="185" y="386" font-size="23" font-weight="700" fill="#2a2723" text-anchor="middle">什一之税</text>
+<text x="185" y="412" font-size="18" fill="#5c554a" text-anchor="middle">向受保护的非穆斯林征收</text>
+<text x="185" y="432" font-size="17" fill="#8a8175" text-anchor="middle">依《古兰经》第九章</text>
+<rect x="390" y="354" width="290" height="86" fill="#f7f1df" stroke="#a8874a" stroke-width="2"/>
+<text x="535" y="386" font-size="23" font-weight="700" fill="#2a2723" text-anchor="middle">吉兹亚人头税</text>
+<text x="535" y="412" font-size="18" fill="#5c554a" text-anchor="middle">有经人保留信仰的对价</text>
+<text x="535" y="432" font-size="17" fill="#8a8175" text-anchor="middle">免于兵役，按财产分等</text>
+<line x1="185" y1="440" x2="185" y2="486" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M185 490 l -6 -10 l 12 0 z" fill="#2a2723"/>
+<line x1="535" y1="440" x2="535" y2="486" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M535 490 l -6 -10 l 12 0 z" fill="#2a2723"/>
+<rect x="40" y="494" width="640" height="72" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="360" y="522" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">三方人群 · 负担与权利的不对称</text>
+<text x="360" y="550" font-size="18" fill="#5c554a" text-anchor="middle">税收是账本上的数字，账本决定谁被视为纳税人</text>
+<rect x="40" y="586" width="196" height="150" fill="#fffdf8" stroke="#3d6b5e" stroke-width="2.5"/>
+<text x="138" y="618" font-size="24" font-weight="700" fill="#3d6b5e" text-anchor="middle">阿拉伯穆斯林</text>
+<text x="138" y="648" font-size="18" fill="#2a2723" text-anchor="middle">缴天课，服兵役</text>
+<text x="138" y="674" font-size="18" fill="#2a2723" text-anchor="middle">分战利品与军饷</text>
+<text x="138" y="700" font-size="18" fill="#5c554a" text-anchor="middle">在伊拉克、叙利亚</text>
+<text x="138" y="722" font-size="18" fill="#5c554a" text-anchor="middle">多居军镇与城市</text>
+<rect x="262" y="586" width="196" height="150" fill="#fffdf8" stroke="#8a8175" stroke-width="2.5"/>
+<text x="360" y="618" font-size="24" font-weight="700" fill="#5c554a" text-anchor="middle">马瓦里</text>
+<text x="360" y="648" font-size="18" fill="#2a2723" text-anchor="middle">非阿拉伯穆斯林</text>
+<text x="360" y="674" font-size="18" fill="#2a2723" text-anchor="middle">依附阿拉伯保护人</text>
+<text x="360" y="700" font-size="18" fill="#5c554a" text-anchor="middle">任行政与商业之职</text>
+<text x="360" y="722" font-size="18" fill="#5c554a" text-anchor="middle">战利品份额受限</text>
+<rect x="484" y="586" width="196" height="150" fill="#fffdf8" stroke="#b5322b" stroke-width="2.5"/>
+<text x="582" y="618" font-size="24" font-weight="700" fill="#b5322b" text-anchor="middle">受保护民</text>
+<text x="582" y="648" font-size="18" fill="#2a2723" text-anchor="middle">基督徒、犹太人</text>
+<text x="582" y="674" font-size="18" fill="#2a2723" text-anchor="middle">保留信仰与教团</text>
+<text x="582" y="700" font-size="18" fill="#5c554a" text-anchor="middle">缴吉兹亚，免兵役</text>
+<text x="582" y="722" font-size="18" fill="#5c554a" text-anchor="middle">身份被制度化固定</text>
+<rect x="40" y="756" width="640" height="118" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="58" y="784" font-size="21" font-weight="700" fill="#2a2723">税落到谁身上</text>
+<text x="58" y="812" font-size="18" fill="#2a2723">农民承担土地税与灌溉义务，村落按册登记、书记员下乡核对</text>
+<text x="58" y="836" font-size="18" fill="#2a2723">商人缴什一之税，跨城贸易在关卡逐道查验</text>
+<text x="58" y="860" font-size="18" fill="#2a2723">受保护民按财产分等纳吉兹亚，换取人身与教产的安全</text>
+<rect x="40" y="894" width="640" height="118" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="58" y="922" font-size="21" font-weight="700" fill="#2a2723">军镇长成城市</text>
+<text x="58" y="950" font-size="18" fill="#2a2723">巴士拉约636年 · 库法约638年 · 福斯塔特641年</text>
+<text x="58" y="974" font-size="18" fill="#5c554a">清真寺、营房、市集沿主街排开，军人以军饷换耕地收益</text>
+<text x="58" y="998" font-size="18" fill="#5c554a">商人、工匠与定居者随后聚集，城市才从军营长出来</text>
+<text x="40" y="1095" font-size="17" fill="#8a8175">示意图 · 据阿拉伯编年史、埃及出土税收登记与《古兰经》第九章绘制</text>
+</svg>

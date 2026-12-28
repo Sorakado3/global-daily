@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1300" viewBox="0 0 720 1300" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1300" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1280" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">320—550：笈多与同时代的世界</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">左栏为印度笈多王朝，右栏为同期其他文明 · 年份为学界通行估计</text>
+<line x1="360" y1="150" x2="360" y2="1200" stroke="#8a8175" stroke-width="2.5"/>
+<text x="340" y="140" font-size="19" font-weight="700" fill="#8a8175" text-anchor="end">笈多印度</text>
+<text x="384" y="140" font-size="19" font-weight="700" fill="#8a8175">同时代的其他文明</text>
+<circle cx="360" cy="180" r="9" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="40" y="188" font-size="24" font-weight="700" fill="#b5322b">320</text>
+<text x="40" y="214" font-size="20" fill="#2a2723">旃陀罗·笈多一世立国</text>
+<text x="40" y="238" font-size="17" fill="#5c554a">摩揭陀小国与离车毗联姻后崛起</text>
+<text x="390" y="188" font-size="20" fill="#2a2723">324 君士坦丁即位</text>
+<text x="390" y="214" font-size="17" fill="#5c554a">拜占庭帝国的奠基之年</text>
+<circle cx="360" cy="264" r="9" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="40" y="272" font-size="24" font-weight="700" fill="#b5322b">330</text>
+<text x="40" y="298" font-size="20" fill="#2a2723">沙摩陀罗·笈多即位</text>
+<text x="40" y="322" font-size="17" fill="#5c554a">约330—379年在位，向南北用兵</text>
+<text x="390" y="272" font-size="20" fill="#2a2723">约330 埃扎纳王即位</text>
+<text x="390" y="298" font-size="17" fill="#5c554a">阿克苏姆转向基督教信仰</text>
+<circle cx="360" cy="348" r="9" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="40" y="356" font-size="24" font-weight="700" fill="#b5322b">约350</text>
+<text x="40" y="382" font-size="20" fill="#2a2723">阿拉哈巴德石柱铭文</text>
+<text x="40" y="406" font-size="17" fill="#5c554a">借阿育王旧柱颂「征服四方」</text>
+<text x="390" y="356" font-size="20" fill="#2a2723">344 鸠摩罗什入长安</text>
+<text x="390" y="382" font-size="17" fill="#5c554a">译《法华经》《金刚经》《中论》</text>
+<circle cx="360" cy="432" r="9" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="40" y="440" font-size="24" font-weight="700" fill="#b5322b">约375</text>
+<text x="40" y="466" font-size="20" fill="#2a2723">旃陀罗·笈多二世即位</text>
+<text x="40" y="490" font-size="17" fill="#5c554a">号超日王，向西北卡提亚瓦尔用兵</text>
+<text x="390" y="440" font-size="20" fill="#2a2723">笈多—瓦卡塔卡联姻</text>
+<text x="390" y="466" font-size="17" fill="#5c554a">德干成为王朝的稳定后方</text>
+<circle cx="360" cy="516" r="9" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="40" y="524" font-size="24" font-weight="700" fill="#b5322b">约400</text>
+<text x="40" y="550" font-size="20" fill="#2a2723">法显进入中天竺</text>
+<text x="40" y="574" font-size="17" fill="#5c554a">巡礼佛迹、居留僧团约六年</text>
+<text x="390" y="524" font-size="20" fill="#2a2723">云冈石窟开凿</text>
+<text x="390" y="550" font-size="17" fill="#5c554a">北魏在平城开山造像</text>
+<circle cx="360" cy="600" r="9" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="40" y="608" font-size="24" font-weight="700" fill="#b5322b">约410</text>
+<text x="40" y="634" font-size="20" fill="#2a2723">《佛国记》记那烂陀与摩竭提</text>
+<text x="40" y="658" font-size="17" fill="#5c554a">「丰乐」「殷盛」的寺国描述</text>
+<text x="390" y="608" font-size="20" fill="#2a2723">约412 法显自海路归国</text>
+<text x="390" y="634" font-size="17" fill="#5c554a">漂泊至崂山登陆，前后十四年</text>
+<circle cx="360" cy="684" r="9" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="40" y="692" font-size="24" font-weight="700" fill="#b5322b">约455</text>
+<text x="40" y="718" font-size="20" fill="#2a2723">曼多尔石柱铭文</text>
+<text x="40" y="742" font-size="17" fill="#5c554a">记东印度笈多支系的武功</text>
+<text x="390" y="692" font-size="20" fill="#2a2723">439 北魏统一黄河流域</text>
+<text x="390" y="718" font-size="17" fill="#5c554a">中亚强邻在南亚西侧成形</text>
+<circle cx="360" cy="768" r="9" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="40" y="776" font-size="24" font-weight="700" fill="#b5322b">约480</text>
+<text x="40" y="802" font-size="20" fill="#2a2723">阿旃陀第16窟壁画</text>
+<text x="40" y="826" font-size="17" fill="#5c554a">佛传故事被画成宫廷场面</text>
+<text x="390" y="776" font-size="20" fill="#2a2723">494 北魏迁都洛阳</text>
+<text x="390" y="802" font-size="17" fill="#5c554a">中原佛教进入鼎盛期</text>
+<circle cx="360" cy="852" r="9" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="40" y="860" font-size="24" font-weight="700" fill="#b5322b">499</text>
+<text x="40" y="886" font-size="20" fill="#2a2723">《阿耶波多历数书》</text>
+<text x="40" y="910" font-size="17" fill="#5c554a">位值制、零与十进制记数入算学</text>
+<text x="390" y="860" font-size="20" fill="#2a2723">萨珊的银币仍在西线流通</text>
+<text x="390" y="886" font-size="17" fill="#5c554a">东西方财富流向的另一条路</text>
+<circle cx="360" cy="936" r="9" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="40" y="944" font-size="24" font-weight="700" fill="#b5322b">约500</text>
+<text x="40" y="970" font-size="20" fill="#2a2723">耆那教两派正式分裂</text>
+<text x="40" y="994" font-size="17" fill="#5c554a">白衣派与天衣派对峙</text>
+<text x="390" y="944" font-size="20" fill="#2a2723">527 查士丁尼即位</text>
+<text x="390" y="970" font-size="17" fill="#5c554a">拜占庭进入法典化时代</text>
+<circle cx="360" cy="1020" r="9" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="40" y="1028" font-size="24" font-weight="700" fill="#b5322b">约510</text>
+<text x="40" y="1054" font-size="20" fill="#2a2723">埃兰石柱</text>
+<text x="40" y="1078" font-size="17" fill="#5c554a">匈奴首领托拉曼那称王</text>
+<text x="390" y="1028" font-size="20" fill="#2a2723">565 查士丁尼去世</text>
+<text x="390" y="1054" font-size="17" fill="#5c554a">西部旧秩序同时崩解</text>
+<circle cx="360" cy="1104" r="9" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="40" y="1112" font-size="24" font-weight="700" fill="#b5322b">约550</text>
+<text x="40" y="1138" font-size="20" fill="#2a2723">笈多时代在北印度终结</text>
+<text x="40" y="1162" font-size="17" fill="#5c554a">后笈多只余东印度残部</text>
+<text x="390" y="1112" font-size="20" fill="#2a2723">梵语与医学传统继续流传</text>
+<text x="390" y="1138" font-size="17" fill="#5c554a">被周边王朝接手与重述</text>
+<circle cx="52" cy="1222" r="9" fill="#b5322b"/>
+<text x="72" y="1229" font-size="19" fill="#2a2723">笈多王朝</text>
+<circle cx="242" cy="1222" r="9" fill="#a8874a"/>
+<text x="262" y="1229" font-size="19" fill="#2a2723">同期其他文明</text>
+<text x="40" y="1272" font-size="17" fill="#8a8175">示意图 · 据笈多王朝纪年、铭文与同期中国、波斯、红海史料对照绘制</text>
+</svg>

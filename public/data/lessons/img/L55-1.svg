@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1200" viewBox="0 0 720 1200" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1200" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1180" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">查士丁尼的地中海：三条进军路线</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">方位示意图，距离非等比 · 527—554年的东地中海</text>
+<rect x="40" y="125" width="640" height="900" fill="#cfdfe6" stroke="#d9cfb8" stroke-width="2"/>
+<path d="M40 125 L680 125 L680 240 L610 232 L540 258 L470 240 L400 262 L330 240 L262 258 L192 234 L120 252 L40 236 Z" fill="#e6d7b4" stroke="#a8874a" stroke-width="2"/>
+<path d="M40 560 L120 545 L200 530 L280 535 L340 545 L400 530 L470 556 L540 535 L610 560 L680 540 L680 1025 L40 1025 Z" fill="#e6d7b4" stroke="#a8874a" stroke-width="2"/>
+<path d="M92 210 L92 160" fill="none" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M92 150 l -8 14 l 16 0 z" fill="#2a2723"/>
+<text x="92" y="140" font-size="19" fill="#2a2723" text-anchor="middle">北</text>
+<path d="M112 545 L300 542 L300 606 L112 610 Z" fill="#3d6b5e" opacity="0.55"/>
+<text x="206" y="584" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">汪达尔</text>
+<path d="M178 300 L246 302 L242 344 L226 410 L200 386 L192 336 Z" fill="#a8874a" opacity="0.8" stroke="#8a6f34" stroke-width="2"/>
+<text x="212" y="378" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">东哥特</text>
+<path d="M114 539 L302 537" fill="none" stroke="#b5322b" stroke-width="3" stroke-dasharray="10 7"/>
+<path d="M182 298 L250 300" fill="none" stroke="#b5322b" stroke-width="3" stroke-dasharray="10 7"/>
+<path d="M578 244 C440 300 340 410 270 492" fill="none" stroke="#b5322b" stroke-width="4"/>
+<path d="M274 486 l -14 18 l 22 2 z" fill="#b5322b"/>
+<rect x="252" y="396" width="200" height="34" fill="#f6f1e3" opacity="0.92"/>
+<text x="352" y="420" font-size="20" font-weight="700" fill="#b5322b" text-anchor="middle">533—534 汪达尔战争</text>
+<path d="M572 230 C480 262 360 300 248 328" fill="none" stroke="#b5322b" stroke-width="4" stroke-dasharray="12 8"/>
+<path d="M252 320 l -18 12 l 21 5 z" fill="#b5322b"/>
+<rect x="292" y="238" width="200" height="34" fill="#f6f1e3" opacity="0.92"/>
+<text x="392" y="262" font-size="20" font-weight="700" fill="#b5322b" text-anchor="middle">535—553 哥特战争</text>
+<path d="M244 508 C198 462 160 410 128 342" fill="none" stroke="#b5322b" stroke-width="4"/>
+<path d="M124 350 l -10 -18 l 18 6 z" fill="#b5322b"/>
+<rect x="58" y="404" width="184" height="34" fill="#f6f1e3" opacity="0.92"/>
+<text x="150" y="428" font-size="20" font-weight="700" fill="#b5322b" text-anchor="middle">552—553 西班牙</text>
+<path d="M606 234 L664 234" fill="none" stroke="#3d6b5e" stroke-width="4"/>
+<path d="M662 226 l 14 8 l -14 8 z" fill="#3d6b5e"/>
+<text x="596" y="292" font-size="17" fill="#3d6b5e" text-anchor="middle">532 和平 · 541 再战</text>
+<circle cx="585" cy="214" r="11" fill="#f6f1e3" stroke="#b5322b" stroke-width="4"/>
+<text x="572" y="180" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">君士坦丁堡</text>
+<text x="688" y="140" font-size="22" font-weight="700" fill="#3d6b5e" text-anchor="end">萨珊波斯</text>
+<circle cx="600" cy="430" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="600" y="402" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">安条克</text>
+<circle cx="566" cy="556" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="566" y="592" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">亚历山大里亚</text>
+<circle cx="255" cy="516" r="11" fill="#f6f1e3" stroke="#b5322b" stroke-width="4"/>
+<text x="236" y="492" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">迦太基</text>
+<circle cx="216" cy="320" r="8" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="206" y="288" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">罗马</text>
+<circle cx="166" cy="286" r="6" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="142" y="262" font-size="19" fill="#2a2723" text-anchor="middle">拉文纳</text>
+<circle cx="112" cy="318" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="96" y="376" font-size="19" fill="#2a2723" text-anchor="middle">西班牙</text>
+<text x="400" y="470" font-size="20" fill="#3b6a8f" text-anchor="middle">地 中 海</text>
+<rect x="60" y="690" width="600" height="280" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="86" y="728" font-size="24" font-weight="700" fill="#2a2723">再征服的账目</text>
+<text x="86" y="758" font-size="17" fill="#5c554a">三组年份，说明这一课的因果</text>
+<text x="86" y="798" font-size="22" font-weight="700" fill="#b5322b">533—534</text>
+<text x="196" y="798" font-size="19" fill="#2a2723">汪达尔北非覆灭，迦太基重为粮仓与税源</text>
+<text x="86" y="832" font-size="22" font-weight="700" fill="#b5322b">535—553</text>
+<text x="196" y="832" font-size="19" fill="#2a2723">罗马两度陷落，552年后才收复意大利</text>
+<text x="86" y="866" font-size="22" font-weight="700" fill="#b5322b">554</text>
+<text x="196" y="866" font-size="19" fill="#2a2723">设意大利行省；568年伦巴第人渡波河重来</text>
+<text x="86" y="900" font-size="22" font-weight="700" fill="#b5322b">541—549</text>
+<text x="196" y="900" font-size="19" fill="#2a2723">大瘟疫：城市与税基同时失血</text>
+<text x="86" y="934" font-size="22" font-weight="700" fill="#b5322b">568</text>
+<text x="196" y="934" font-size="19" fill="#2a2723">突厥使团抵达君士坦丁堡，罗马转向草原</text>
+<rect x="40" y="1043" width="640" height="104" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<circle cx="70" cy="1072" r="9" fill="#b5322b"/><text x="88" y="1079" font-size="17" fill="#2a2723">都城</text>
+<rect x="168" y="1064" width="14" height="14" fill="#3d6b5e" opacity="0.75"/><text x="190" y="1079" font-size="17" fill="#2a2723">汪达尔（至533）</text>
+<rect x="356" y="1064" width="14" height="14" fill="#a8874a" opacity="0.85"/><text x="378" y="1079" font-size="17" fill="#2a2723">东哥特（至553）</text>
+<line x1="556" y1="1072" x2="596" y2="1072" stroke="#b5322b" stroke-width="3" stroke-dasharray="9 6"/><text x="604" y="1079" font-size="17" fill="#2a2723">收复边界</text>
+<line x1="62" y1="1114" x2="112" y2="1114" stroke="#b5322b" stroke-width="4"/><text x="120" y="1120" font-size="17" fill="#2a2723">进军路线</text>
+<line x1="240" y1="1114" x2="290" y2="1114" stroke="#3d6b5e" stroke-width="4"/><text x="298" y="1120" font-size="17" fill="#2a2723">东线：与萨珊的边界</text>
+<circle cx="500" cy="1114" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/><text x="516" y="1120" font-size="17" fill="#2a2723">港口与驻点</text>
+<text x="40" y="1176" font-size="17" fill="#8a8175">示意图 · 据普罗科匹厄斯《战争史》《建筑记》绘制，方位简化</text>
+</svg>

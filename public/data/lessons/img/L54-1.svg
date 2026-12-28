@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1150" viewBox="0 0 720 1150" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1150" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1130" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="60" font-size="34" font-weight="700" fill="#2a2723">贵霜的十字路口</text>
+<text x="40" y="94" font-size="20" fill="#5c554a">巴克特里亚、犍陀罗与北印度 · 方位示意，非等比地图</text>
+<rect x="40" y="120" width="640" height="620" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M40 505 L200 520 L340 555 L680 505 L680 740 L40 740 Z" fill="#3b6a8f" fill-opacity="0.13"/>
+<path d="M40 292 L78 300 L74 400 L40 420 Z" fill="#3b6a8f" fill-opacity="0.16"/>
+<text x="44" y="440" font-size="17" fill="#3b6a8f">地中海</text>
+<text x="130" y="600" font-size="19" fill="#3b6a8f" text-anchor="middle">阿拉伯海</text>
+<text x="600" y="600" font-size="19" fill="#3b6a8f" text-anchor="middle">孟加拉湾</text>
+<path d="M280 200 L380 165 L470 190 L560 230 L640 300 L640 420 L520 442 L430 400 L350 350 L285 270 Z" fill="#a8874a" fill-opacity="0.16" stroke="#a8874a" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="322" y="412" font-size="18" fill="#a8874a" text-anchor="middle">贵霜版图</text>
+<g fill="#8a8175" fill-opacity="0.55">
+<path d="M190 145 L204 121 L218 145 Z"/><path d="M222 147 L236 123 L250 147 Z"/><path d="M254 143 L268 119 L282 143 Z"/><path d="M286 147 L300 123 L314 147 Z"/>
+<path d="M330 225 L344 201 L358 225 Z"/><path d="M362 229 L376 205 L390 229 Z"/><path d="M394 223 L408 199 L422 223 Z"/>
+<path d="M470 470 L484 446 L498 470 Z"/><path d="M502 474 L516 450 L530 474 Z"/><path d="M534 468 L548 444 L562 468 Z"/><path d="M566 472 L580 448 L594 472 Z"/>
+</g>
+<text x="140" y="168" font-size="17" fill="#8a8175">帕米尔·天山</text>
+<text x="376" y="247" font-size="17" fill="#8a8175" text-anchor="middle">兴都库什</text>
+<text x="462" y="466" font-size="17" fill="#8a8175" text-anchor="end">喜马拉雅</text>
+<path d="M655 160 L600 235 L520 235 L455 220 L450 300 L410 345 L330 300 L300 255 L215 350 L160 430 L105 300" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M330 175 L455 220" fill="none" stroke="#8a8175" stroke-width="2.5" stroke-dasharray="9 6"/>
+<path d="M330 175 L245 265 L160 430" fill="none" stroke="#8a8175" stroke-width="2.5" stroke-dasharray="9 6"/>
+<path d="M566 500 L400 546 L260 556 L62 380" fill="none" stroke="#3b6a8f" stroke-width="3" stroke-dasharray="11 7"/>
+<path d="M574 494 l -16 -4 l 6 15 z" fill="#3b6a8f"/>
+<text x="300" y="610" font-size="17" fill="#3b6a8f" text-anchor="middle">季风海路（印度西岸—红海）</text>
+<text x="432" y="168" font-size="17" fill="#8a8175" text-anchor="middle">北线·草原道</text>
+<circle cx="105" cy="300" r="6" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="44" y="282" font-size="24" font-weight="700" fill="#2a2723">大秦·罗马</text>
+<rect x="38" y="302" width="150" height="22" fill="#fbf7ec" fill-opacity="0.92"/><text x="44" y="318" font-size="17" fill="#5c554a">166年遣使至洛阳</text>
+<circle cx="160" cy="430" r="6" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="160" y="460" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">木鹿</text>
+<circle cx="215" cy="350" r="6" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<rect x="72" y="322" width="132" height="26" fill="#fbf7ec" fill-opacity="0.92"/><text x="200" y="342" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">安息·帕提亚</text>
+<circle cx="330" cy="175" r="6" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="330" y="157" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">撒马尔罕</text>
+<circle cx="300" cy="255" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="286" y="248" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">蓝氏城</text>
+<text x="286" y="272" font-size="17" fill="#5c554a" text-anchor="end">巴克特里亚</text>
+<circle cx="330" cy="300" r="6" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="318" y="292" font-size="21" font-weight="700" fill="#2a2723" text-anchor="end">贝格拉姆</text>
+<circle cx="390" cy="400" r="6" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="390" y="428" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">哈达</text>
+<circle cx="410" cy="345" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="396" y="338" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">布路沙布逻</text>
+<text x="396" y="362" font-size="17" fill="#5c554a" text-anchor="end">犍陀罗王城</text>
+<circle cx="450" cy="300" r="6" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="450" y="278" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">呾叉始罗</text>
+<circle cx="455" cy="220" r="6" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="455" y="198" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">罽宾</text>
+<circle cx="520" cy="235" r="6" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="520" y="262" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">于阗</text>
+<circle cx="600" cy="235" r="6" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="600" y="212" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">龟兹</text>
+<circle cx="655" cy="160" r="6" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="690" y="138" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">洛阳</text>
+<circle cx="545" cy="395" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="545" y="372" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">马图拉</text>
+<circle cx="605" cy="425" r="6" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="605" y="452" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">华氏城</text>
+<rect x="40" y="750" width="640" height="330" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="64" y="786" font-size="24" font-weight="700" fill="#2a2723">图例与三个数字</text>
+<line x1="64" y1="812" x2="126" y2="812" stroke="#b5322b" stroke-width="3.5"/>
+<text x="142" y="818" font-size="17" fill="#2a2723">陆上丝路主线（东段）：洛阳—龟兹—于阗—罽宾—呾叉始罗</text>
+<line x1="64" y1="840" x2="126" y2="840" stroke="#b5322b" stroke-width="3.5"/>
+<text x="142" y="846" font-size="17" fill="#2a2723">（西段）：布路沙布逻—贝格拉姆—蓝氏城—安息—木鹿—大秦</text>
+<line x1="64" y1="868" x2="126" y2="868" stroke="#8a8175" stroke-width="2.5" stroke-dasharray="9 6"/>
+<text x="142" y="874" font-size="17" fill="#2a2723">北线·草原道：撒马尔罕—罽宾／木鹿</text>
+<line x1="64" y1="896" x2="126" y2="896" stroke="#3b6a8f" stroke-width="3" stroke-dasharray="11 7"/>
+<text x="142" y="902" font-size="17" fill="#2a2723">季风海路：印度西岸—阿拉伯海—红海—地中海</text>
+<rect x="64" y="920" width="62" height="15" fill="#a8874a" fill-opacity="0.3" stroke="#a8874a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="142" y="934" font-size="17" fill="#2a2723">贵霜版图（约1—2世纪）</text>
+<path d="M64 956 L76 940 L88 956 Z" fill="#8a8175" fill-opacity="0.55"/>
+<text x="142" y="960" font-size="17" fill="#2a2723">山脉与山口：帕米尔、兴都库什、喜马拉雅</text>
+<line x1="64" y1="978" x2="656" y2="978" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="64" y="1006" font-size="17" fill="#5c554a">《后汉书·西域传》记大月氏国：户十万，口四十万，胜兵十余万人</text>
+<text x="64" y="1034" font-size="17" fill="#5c554a">居蓝氏城，去洛阳一万六千三百七十里，西接安息，四十九日行</text>
+<text x="64" y="1062" font-size="17" fill="#5c554a">97年班超遣甘英使大秦，至条支临海，被安息船人以风期之险劝止</text>
+<text x="40" y="1118" font-size="17" fill="#8a8175">示意图 · 据《后汉书·西域传》《大唐西域记》与考古发现绘制</text>
+</svg>

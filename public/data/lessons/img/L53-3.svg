@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1200" viewBox="0 0 720 1200" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1200" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1180" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">从王都到村落：权力与钱的流向</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">笈多统治结构与印度洋贸易 · 依铜板地契与《佛国记》所记绘制</text>
+<text x="40" y="152" font-size="22" font-weight="700" fill="#2a2723">一、统治层级：文书如何走到田边</text>
+<rect x="255" y="172" width="210" height="64" fill="#ece2c9" stroke="#b5322b" stroke-width="2"/>
+<text x="360" y="212" font-size="23" font-weight="700" fill="#2a2723" text-anchor="middle">国王与中央</text>
+<line x1="360" y1="236" x2="360" y2="284" stroke="#b5322b" stroke-width="3"/>
+<path d="M352,278 l8 12 l 8 -12 z" fill="#b5322b"/>
+<text x="374" y="264" font-size="17" fill="#8a8175">册封·贡赋·军役</text>
+<rect x="45" y="290" width="190" height="60" fill="#fbf7ec" stroke="#a8874a" stroke-width="1.5"/>
+<text x="140" y="316" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">行省（bhukti）</text>
+<text x="140" y="338" font-size="17" fill="#5c554a" text-anchor="middle">王室成员或高官出任</text>
+<rect x="265" y="290" width="190" height="60" fill="#fbf7ec" stroke="#a8874a" stroke-width="1.5"/>
+<text x="360" y="316" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">行省（bhukti）</text>
+<text x="360" y="338" font-size="17" fill="#5c554a" text-anchor="middle">掌一区之政与军</text>
+<rect x="485" y="290" width="190" height="60" fill="#fbf7ec" stroke="#a8874a" stroke-width="1.5"/>
+<text x="580" y="316" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">行省（bhukti）</text>
+<text x="580" y="338" font-size="17" fill="#5c554a" text-anchor="middle">边地与南方常为世袭</text>
+<line x1="140" y1="350" x2="140" y2="404" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M133,398 l7 12 l 7 -12 z" fill="#2a2723"/>
+<text x="150" y="386" font-size="17" fill="#8a8175">公文·铜牌·官吏</text>
+<line x1="580" y1="350" x2="580" y2="404" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M573,398 l7 12 l 7 -12 z" fill="#2a2723"/>
+<rect x="45" y="410" width="290" height="90" fill="#fbf7ec" stroke="#3d6b5e" stroke-width="1.5"/>
+<text x="190" y="444" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">城市与行会</text>
+<text x="190" y="470" font-size="17" fill="#5c554a" text-anchor="middle">市集·商行·手工行会定价</text>
+<text x="190" y="490" font-size="17" fill="#5c554a" text-anchor="middle">城门税与市税在此征收</text>
+<rect x="385" y="410" width="290" height="90" fill="#fbf7ec" stroke="#3d6b5e" stroke-width="1.5"/>
+<text x="530" y="444" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">村社与议会</text>
+<text x="530" y="470" font-size="17" fill="#5c554a" text-anchor="middle">灌溉·婚丧·祭日由村议定</text>
+<text x="530" y="490" font-size="17" fill="#5c554a" text-anchor="middle">纳税与出工也由村议摊派</text>
+<line x1="300" y1="410" x2="300" y2="356" stroke="#a8874a" stroke-width="2.5"/>
+<path d="M293,364 l7 -12 l 7 12 z" fill="#a8874a"/>
+<text x="310" y="392" font-size="17" fill="#8a8175">关税·市税</text>
+<line x1="470" y1="410" x2="470" y2="356" stroke="#a8874a" stroke-width="2.5"/>
+<path d="M463,364 l7 -12 l 7 12 z" fill="#a8874a"/>
+<text x="480" y="384" font-size="17" fill="#8a8175">税赋·役·忠顺</text>
+<rect x="45" y="530" width="630" height="80" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="62" y="562" font-size="19" fill="#2a2723">法显所记：「无户籍官法，唯耕王地者乃输地利」——中央不登记人丁，</text>
+<text x="62" y="592" font-size="19" fill="#2a2723">也不派常驻官，村社与行会因此保留了处理本地事务的权力。</text>
+<text x="40" y="672" font-size="22" font-weight="700" fill="#2a2723">二、贸易与税源：钱和货物往哪走</text>
+<rect x="45" y="700" width="170" height="120" fill="#fbf7ec" stroke="#a8874a" stroke-width="1.5"/>
+<text x="130" y="734" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">印度货源</text>
+<text x="130" y="762" font-size="17" fill="#5c554a" text-anchor="middle">胡椒·棉布</text>
+<text x="130" y="786" font-size="17" fill="#5c554a" text-anchor="middle">宝石·象牙</text>
+<rect x="265" y="700" width="190" height="120" fill="#fbf7ec" stroke="#a8874a" stroke-width="1.5"/>
+<text x="360" y="734" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">港口与海路</text>
+<text x="360" y="762" font-size="17" fill="#5c554a" text-anchor="middle">恒河口·孟加拉</text>
+<text x="360" y="786" font-size="17" fill="#5c554a" text-anchor="middle">科罗曼德尔海岸</text>
+<rect x="490" y="684" width="185" height="56" fill="#fbf7ec" stroke="#8a8175" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="582" y="718" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">地中海与罗马</text>
+<rect x="490" y="764" width="185" height="56" fill="#fbf7ec" stroke="#b5322b" stroke-width="1.5"/>
+<text x="582" y="798" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">萨珊与波斯湾</text>
+<rect x="490" y="844" width="185" height="56" fill="#fbf7ec" stroke="#b5322b" stroke-width="2"/>
+<text x="582" y="878" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">东南亚与爪哇</text>
+<path d="M455,712 Q472,712 486,712" fill="none" stroke="#8a8175" stroke-width="2.5" stroke-dasharray="7 5"/>
+<path d="M480,706 l 12 6 l -12 6 z" fill="#8a8175"/>
+<path d="M455,760 Q472,780 486,790" fill="none" stroke="#b5322b" stroke-width="2.5"/>
+<path d="M480,784 l 12 8 l -13 4 z" fill="#b5322b"/>
+<path d="M455,790 Q472,860 486,872" fill="none" stroke="#b5322b" stroke-width="4"/>
+<path d="M480,866 l 12 6 l -12 8 z" fill="#b5322b"/>
+<text x="45" y="932" font-size="18" fill="#8a8175">细虚线：3世纪后收缩的西线　粗线：同期加密的东线</text>
+<text x="45" y="972" font-size="19" fill="#2a2723">王地收成的常见分法（铜板地契所记）</text>
+<rect x="45" y="990" width="105" height="44" fill="#2a2723"/>
+<rect x="150" y="990" width="105" height="44" fill="#a8874a"/>
+<rect x="255" y="990" width="105" height="44" fill="#3d6b5e"/>
+<rect x="360" y="990" width="105" height="44" fill="#8a8175"/>
+<rect x="465" y="990" width="105" height="44" fill="#8a8175"/>
+<rect x="570" y="990" width="105" height="44" fill="#8a8175"/>
+<text x="97" y="1018" font-size="17" fill="#f6f1e3" text-anchor="middle">国王</text>
+<text x="202" y="1018" font-size="17" fill="#f6f1e3" text-anchor="middle">婆罗门</text>
+<text x="307" y="1018" font-size="17" fill="#f6f1e3" text-anchor="middle">寺院</text>
+<text x="412" y="1018" font-size="17" fill="#2a2723" text-anchor="middle">受赐者</text>
+<text x="517" y="1018" font-size="17" fill="#2a2723" text-anchor="middle">村社</text>
+<text x="622" y="1018" font-size="17" fill="#2a2723" text-anchor="middle">灾备</text>
+<text x="45" y="1070" font-size="17" fill="#5c554a">同一份产出被切成六份：地契越多、免税越多，落在耕作者身上的份额就越重。</text>
+<text x="40" y="1150" font-size="17" fill="#8a8175">示意图 · 据笈多王朝铜板地契、法显《佛国记》所记制度与钱币出土地绘制</text>
+</svg>

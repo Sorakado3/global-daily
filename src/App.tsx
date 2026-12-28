@@ -195,8 +195,9 @@ export default function App() {
     [openLessonId, sortedLessons],
   );
   const openIdx = openCourse ? sortedLessons.findIndex((l) => l.id === openCourse.id) : -1;
-  const prevLesson = openIdx > 0 ? sortedLessons[openIdx - 1] : null;
-  const nextLesson = openIdx >= 0 && openIdx < sortedLessons.length - 1 ? sortedLessons[openIdx + 1] : null;
+  // 按课号顺序：上一课 = 更早的年代（编号更小），下一课 = 更晚的年代（编号更大）
+  const prevLesson = openIdx >= 0 && openIdx < sortedLessons.length - 1 ? sortedLessons[openIdx + 1] : null;
+  const nextLesson = openIdx > 0 ? sortedLessons[openIdx - 1] : null;
   const openLane: Lane =
     (openCourse && data?.timeline.lanes.find((l) => l.id === openCourse.lane)) || FALLBACK_LANE;
 

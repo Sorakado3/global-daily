@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1120" viewBox="0 0 720 1120" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1120" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1100" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">从启示到巴格达</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">610—762年关键节点 · 与同期拜占庭、唐朝对照</text>
+<rect x="40" y="125" width="640" height="96" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="58" y="152" font-size="19" font-weight="700" fill="#8a8175">拜占庭</text>
+<line x1="58" y1="176" x2="662" y2="176" stroke="#8a8175" stroke-width="2"/>
+<rect x="100" y="166" width="170" height="20" fill="#3b6a8f"/>
+<text x="185" y="206" font-size="17" font-weight="700" fill="#3b6a8f" text-anchor="middle">希拉克略在位 610—641</text>
+<text x="300" y="164" font-size="17" fill="#5c554a">641 君士坦斯二世即位</text>
+<text x="300" y="204" font-size="17" fill="#5c554a">655 船桅之战惨败</text>
+<rect x="40" y="235" width="640" height="96" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="58" y="262" font-size="19" font-weight="700" fill="#8a8175">唐</text>
+<line x1="58" y1="286" x2="662" y2="286" stroke="#8a8175" stroke-width="2"/>
+<rect x="160" y="276" width="140" height="20" fill="#a8874a"/>
+<text x="230" y="316" font-size="17" font-weight="700" fill="#a8874a" text-anchor="middle">贞观 627—649</text>
+<text x="320" y="272" font-size="17" fill="#5c554a">629 玄奘西行 · 645 归长安</text>
+<text x="320" y="314" font-size="17" fill="#5c554a">645 同年远征高句丽</text>
+<line x1="250" y1="355" x2="250" y2="940" stroke="#2a2723" stroke-width="3"/>
+<circle cx="250" cy="375" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="381" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">610</text>
+<text x="276" y="370" font-size="22" font-weight="700" fill="#b5322b">麦加希拉山洞的启示</text>
+<text x="276" y="394" font-size="17" fill="#5c554a">受命传教，十三年间受压</text>
+<circle cx="250" cy="435" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="441" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">622</text>
+<text x="276" y="430" font-size="22" font-weight="700" fill="#b5322b">希吉拉，迁往麦地那</text>
+<text x="276" y="454" font-size="17" fill="#5c554a">乌马共同体建立，纪元起点</text>
+<circle cx="250" cy="495" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="501" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">630</text>
+<text x="276" y="490" font-size="22" font-weight="700" fill="#b5322b">收复麦加</text>
+<text x="276" y="514" font-size="17" fill="#5c554a">先知回到出生之城，两年后去世</text>
+<circle cx="250" cy="555" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="561" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">632—633</text>
+<text x="276" y="550" font-size="22" font-weight="700" fill="#b5322b">里达战争清剿反叛</text>
+<text x="276" y="574" font-size="17" fill="#5c554a">阿布·伯克尔继位，麦地那兵力耗尽</text>
+<circle cx="250" cy="615" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="621" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">636</text>
+<text x="276" y="610" font-size="22" font-weight="700" fill="#b5322b">耶尔穆克与卡迪西亚</text>
+<text x="276" y="634" font-size="17" fill="#5c554a">拜占庭主力覆没，波斯统帅阵亡</text>
+<circle cx="250" cy="675" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="681" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">642</text>
+<text x="276" y="670" font-size="22" font-weight="700" fill="#b5322b">亚历山大里亚陷落</text>
+<text x="276" y="694" font-size="17" fill="#5c554a">埃及易手，拜占庭失去粮仓与面包税</text>
+<circle cx="250" cy="735" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="741" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">651</text>
+<text x="276" y="730" font-size="22" font-weight="700" fill="#b5322b">萨珊末王被杀</text>
+<text x="276" y="754" font-size="17" fill="#5c554a">四百年的伊朗帝国终结，行政传统被接管</text>
+<circle cx="250" cy="795" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="801" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">656—661</text>
+<text x="276" y="790" font-size="22" font-weight="700" fill="#b5322b">骆驼之战、绥芬、阿里遇刺</text>
+<text x="276" y="814" font-size="17" fill="#5c554a">661 穆阿威叶在叙利亚称哈里发</text>
+<circle cx="250" cy="855" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="226" y="861" font-size="23" font-weight="700" fill="#2a2723" text-anchor="end">750—762</text>
+<text x="276" y="850" font-size="22" font-weight="700" fill="#b5322b">阿拔斯革命，巴格达建城</text>
+<text x="276" y="874" font-size="17" fill="#5c554a">762 曼苏尔在底格里斯河畔营建圆城新都</text>
+<rect x="40" y="906" width="640" height="80" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<circle cx="62" cy="932" r="7" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="78" y="938" font-size="19" fill="#2a2723">阿拉伯方面的关键年份</text>
+<text x="78" y="966" font-size="18" fill="#5c554a">十三年间：半岛统一、叙利亚与埃及易手、萨珊覆亡</text>
+<text x="40" y="1020" font-size="18" fill="#5c554a">628—629 拜占庭与萨珊停战、归还耶路撒冷；651 波斯帝国终结</text>
+<text x="40" y="1070" font-size="17" fill="#8a8175">示意图 · 据阿拉伯编年史、拜占庭编年史与《新唐书》对照绘制</text>
+</svg>

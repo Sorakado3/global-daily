@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1150" viewBox="0 0 720 1150" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1150" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1130" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">朝圣者的路径</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">老神庙、新神庙与地下画廊 · 结构与路线示意</text>
+<rect x="40" y="125" width="640" height="620" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<line x1="60" y1="470" x2="660" y2="470" stroke="#8a8175" stroke-width="2.5"/>
+<rect x="95" y="300" width="175" height="170" fill="#e9e2cf" stroke="#8a8175" stroke-width="2"/>
+<ellipse cx="182" cy="395" rx="58" ry="38" fill="#fbf7ec" stroke="#8a8175" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="182" y="256" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">老神庙</text>
+<text x="182" y="282" font-size="17" fill="#5c554a" text-anchor="middle">约前1200—前900</text>
+<path d="M330,470 L360,235 L610,235 L645,470 Z" fill="#e9e2cf" stroke="#8a8175" stroke-width="2"/>
+<rect x="395" y="300" width="120" height="170" fill="#fbf7ec" stroke="#8a8175" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="480" y="196" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">新神庙</text>
+<text x="480" y="220" font-size="17" fill="#5c554a" text-anchor="middle">约前900—前200（一说自前500起）</text>
+<rect x="470" y="330" width="38" height="140" fill="#8a8175" fill-opacity="0.30" stroke="#2a2723" stroke-width="1.5"/>
+<circle cx="480" cy="352" r="4" fill="#2a2723"/>
+<circle cx="498" cy="352" r="4" fill="#2a2723"/>
+<path d="M479,368 L489,382 L499,368 Z" fill="#f6f1e3" stroke="#2a2723" stroke-width="1"/>
+<text x="489" y="266" font-size="17" fill="#5c554a" text-anchor="middle">高约4.53米 · 花岗岩独石</text>
+<text x="489" y="290" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">兰松石柱</text>
+<rect x="420" y="470" width="185" height="120" fill="#f6f1e3" stroke="#2a2723" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="512" y="516" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">地下画廊</text>
+<text x="512" y="542" font-size="17" fill="#5c554a" text-anchor="middle">最长约100米 · 低矮曲折</text>
+<path d="M58,405 L120,400 L180,396 L255,378 L335,348 L395,318 L450,310 L462,420 L458,520" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="10 7"/>
+<path d="M468,534 l-8,-16 l16,2 z" fill="#b5322b"/>
+<text x="60" y="640" font-size="20" font-weight="700" fill="#b5322b">朝圣路线</text>
+<text x="60" y="674" font-size="18" fill="#2a2723">① 山道与公共广场</text>
+<text x="60" y="706" font-size="18" fill="#2a2723">② 朝圣队伍在广场集合</text>
+<text x="380" y="674" font-size="18" fill="#2a2723">③ 曲折通道与暗室</text>
+<text x="380" y="706" font-size="18" fill="#2a2723">④ 面对兰松石柱</text>
+<text x="380" y="640" font-size="18" fill="#5c554a">雨季石渠奔流，声音被当作豹吼</text>
+<rect x="40" y="775" width="640" height="325" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="62" y="808" font-size="21" font-weight="700" fill="#2a2723">要点</text>
+<rect x="62" y="833" width="8" height="8" fill="#b5322b"/>
+<text x="80" y="842" font-size="18" fill="#2a2723">兰松石柱高约4.53米，由约18公里外的花岗岩凿出后人力运来</text>
+<rect x="62" y="878" width="8" height="8" fill="#b5322b"/>
+<text x="80" y="887" font-size="18" fill="#2a2723">特略方尖碑高2.52米、宽0.32米，四面浅浮雕，1919年由特略发现</text>
+<rect x="62" y="923" width="8" height="8" fill="#b5322b"/>
+<text x="80" y="932" font-size="18" fill="#2a2723">地下画廊低矮、曲折、多岔路，最长一段约100米，2013年公布</text>
+<rect x="62" y="968" width="8" height="8" fill="#b5322b"/>
+<text x="80" y="977" font-size="18" fill="#2a2723">朝圣者多来自数百公里外，须自带口粮并携带贡品</text>
+<rect x="62" y="1013" width="8" height="8" fill="#b5322b"/>
+<text x="80" y="1022" font-size="18" fill="#2a2723">神庙下发现大量骆马与羊驼骨骼，人骨多为随葬与陪祭</text>
+<text x="40" y="1128" font-size="17" fill="#8a8175">示意图 · 据查文德万塔尔建筑与发掘报告绘制，非等比剖面</text>
+</svg>

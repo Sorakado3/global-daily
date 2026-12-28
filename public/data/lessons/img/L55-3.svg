@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1200" viewBox="0 0 720 1200" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1200" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1180" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">一台国家机器：三根支柱与两张账单</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">谁收税、谁养兵、谁立法，账单最后落在谁身上</text>
+<rect x="230" y="126" width="260" height="78" fill="#efe6d2" stroke="#b5322b" stroke-width="2.5"/>
+<text x="360" y="158" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">皇帝 · 罗马人的皇帝</text>
+<text x="360" y="186" font-size="17" fill="#5c554a" text-anchor="middle">查士丁尼一世 527—565</text>
+<path d="M360 204 L360 226 L135 226 L135 250" fill="none" stroke="#8a8175" stroke-width="2"/>
+<path d="M360 204 L360 226 L360 226 L360 250" fill="none" stroke="#8a8175" stroke-width="2"/>
+<path d="M360 204 L360 226 L585 226 L585 250" fill="none" stroke="#8a8175" stroke-width="2"/>
+<rect x="40" y="250" width="190" height="88" fill="#e6d7b4" stroke="#a8874a" stroke-width="2.5"/>
+<text x="135" y="286" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">官僚与行省</text>
+<text x="135" y="314" font-size="17" fill="#5c554a" text-anchor="middle">总督、秘书、财政官</text>
+<rect x="265" y="250" width="190" height="88" fill="#dfe9e4" stroke="#3d6b5e" stroke-width="2.5"/>
+<text x="360" y="286" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">教会与五牧首</text>
+<text x="360" y="314" font-size="17" fill="#5c554a" text-anchor="middle">公会议与教义裁定</text>
+<rect x="490" y="250" width="190" height="88" fill="#dde5ee" stroke="#3b6a8f" stroke-width="2.5"/>
+<text x="585" y="286" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">《民法大全》</text>
+<text x="585" y="314" font-size="17" fill="#5c554a" text-anchor="middle">法典·汇纂·阶梯·新律</text>
+<path d="M135 338 L135 358 L360 358 L360 380" fill="none" stroke="#8a8175" stroke-width="2"/>
+<path d="M360 338 L360 358 L360 358 L360 380" fill="none" stroke="#8a8175" stroke-width="2"/>
+<path d="M585 338 L585 358 L360 358 L360 380" fill="none" stroke="#8a8175" stroke-width="2"/>
+<rect x="40" y="380" width="640" height="76" fill="#f0e4d0" stroke="#a8874a" stroke-width="2.5"/>
+<text x="360" y="412" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">国库：土地税 · 关税 · 专卖 · 军功免税地产</text>
+<text x="360" y="440" font-size="17" fill="#5c554a" text-anchor="middle">埃及法尤姆的6世纪纸草税册，记录着这些钱从哪里来</text>
+<path d="M360 456 L360 478" fill="none" stroke="#8a8175" stroke-width="2"/>
+<rect x="40" y="478" width="640" height="106" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="360" y="512" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">钱花到哪里去</text>
+<text x="360" y="548" font-size="24" fill="#2a2723" text-anchor="middle">军队与边防军区 · 官僚与驿站 · 教堂与工程 · 救济与面包</text>
+<text x="360" y="574" font-size="17" fill="#5c554a" text-anchor="middle">免税名册与世代服役 · 薪俸与文书 · 圣索菲亚与引水渠 · 配给与麦粥济贫</text>
+<path d="M360 584 L360 604" fill="none" stroke="#8a8175" stroke-width="2"/>
+<rect x="40" y="604" width="640" height="196" fill="#f7e9e5" stroke="#b5322b" stroke-width="2.5"/>
+<text x="66" y="640" font-size="24" font-weight="700" fill="#b5322b">账单落到谁身上</text>
+<circle cx="74" cy="670" r="4" fill="#b5322b"/>
+<text x="90" y="676" font-size="18" fill="#2a2723">隶农与庄园农户：税册合并，常常替大庄园背税</text>
+<circle cx="74" cy="698" r="4" fill="#b5322b"/>
+<text x="90" y="704" font-size="18" fill="#2a2723">城市贫民：靠面包配给与麦粥救济过活</text>
+<circle cx="74" cy="726" r="4" fill="#b5322b"/>
+<text x="90" y="732" font-size="18" fill="#2a2723">工匠与作坊：官定价格，交付日期由合同决定</text>
+<circle cx="74" cy="754" r="4" fill="#b5322b"/>
+<text x="90" y="760" font-size="18" fill="#2a2723">战俘与被奴役者：意大利与北非的战后清洗</text>
+<circle cx="74" cy="782" r="4" fill="#b5322b"/>
+<text x="90" y="788" font-size="18" fill="#2a2723">病死者：541—549年，死后无人再交税</text>
+<rect x="40" y="820" width="640" height="94" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<rect x="40" y="820" width="7" height="94" fill="#b5322b"/>
+<text x="66" y="858" font-size="21" fill="#2a2723">「皇帝的威严光荣不但依靠兵器，而且须用法律来巩固。」</text>
+<text x="66" y="892" font-size="17" fill="#5c554a">——《法学阶梯》序言，533年</text>
+<rect x="40" y="934" width="640" height="190" fill="#eef1f2" stroke="#3b6a8f" stroke-width="2.5"/>
+<text x="66" y="968" font-size="24" font-weight="700" fill="#2a2723">这份遗产被重新发现的时刻</text>
+<text x="66" y="1006" font-size="19" fill="#2a2723">6世纪：只是帝国东半部的现行法</text>
+<text x="66" y="1036" font-size="19" fill="#2a2723">11世纪：博洛尼亚注释法学派重新发现它</text>
+<text x="66" y="1066" font-size="19" fill="#2a2723">16世纪：被统称为《民法大全》</text>
+<text x="66" y="1096" font-size="19" fill="#2a2723">近代：进入大学与大陆法系的民法典</text>
+<text x="40" y="1160" font-size="17" fill="#8a8175">示意图 · 据《法学阶梯》序言、普罗科匹厄斯《秘史》与法尤姆税册整理</text>
+</svg>
