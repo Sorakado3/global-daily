@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1200" viewBox="0 0 720 1200" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1200" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1180" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="64" font-size="34" font-weight="700" fill="#2a2723">从黄金之国到黄金的终点</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">加纳、马里与桑海的兴替</text>
+<rect x="40" y="124" width="640" height="172" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="58" y="150" font-size="19" font-weight="700" fill="#8a8175">同期对照</text>
+<g font-size="17" fill="#2a2723"><text x="58" y="182">欧洲中世纪盛期</text><text x="58" y="212">蒙古帝国</text><text x="58" y="242">马穆鲁克埃及</text></g>
+<rect x="253" y="170" width="188" height="14" fill="#3b6a8f"/>
+<rect x="382" y="200" width="34" height="14" fill="#a8874a"/>
+<rect x="409" y="230" width="168" height="14" fill="#b5322b"/>
+<g font-size="17" fill="#5c554a"><text x="450" y="182">约1000—1300</text><text x="424" y="212">1206—1260</text><text x="586" y="242">1250—1517</text></g>
+<line x1="190" y1="254" x2="660" y2="254" stroke="#8a8175" stroke-width="1.5"/>
+<g stroke="#8a8175" stroke-width="1.5"><path d="M253,254 L253,260 M409,254 L409,260 M566,254 L566,260"/></g>
+<g font-size="17" fill="#8a8175" text-anchor="middle"><text x="253" y="276">1000</text><text x="409" y="276">1250</text><text x="566" y="276">1500</text></g>
+<text x="58" y="276" font-size="17" fill="#8a8175">时段按年代比例</text>
+<line x1="250" y1="332" x2="250" y2="990" stroke="#2a2723" stroke-width="3"/>
+<g fill="#f6f1e3" stroke="#2a2723" stroke-width="3"><circle cx="250" cy="340" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/><circle cx="250" cy="398" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/><circle cx="250" cy="456" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/><circle cx="250" cy="514" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/><circle cx="250" cy="572" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/><circle cx="250" cy="630" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/><circle cx="250" cy="688" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/><circle cx="250" cy="746" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/><circle cx="250" cy="804" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/><circle cx="250" cy="862" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/><circle cx="250" cy="920" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/><circle cx="250" cy="978" r="9" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/></g>
+<g font-size="23" font-weight="700" fill="#2a2723" text-anchor="end"><text x="226" y="346">约750年</text><text x="226" y="404">约1000年</text><text x="226" y="462">1054年</text><text x="226" y="520">约1076年</text><text x="226" y="578">约1200年</text><text x="226" y="636">约1235年</text><text x="226" y="694">1235—1255年</text><text x="226" y="752">1312年</text><text x="226" y="810">1324年</text><text x="226" y="868">约1352年</text><text x="226" y="926">1464年</text><text x="226" y="984">1591年</text></g>
+<g font-size="24" font-weight="700" fill="#2a2723"><text x="276" y="334">加纳王国兴起</text><text x="276" y="392">加纳的黄金贸易达到顶点</text><text x="276" y="450">柏柏尔人阿尔莫拉维德王朝</text><text x="276" y="508">加纳被阿尔莫拉维德人攻破</text><text x="276" y="566">苏苏王国控制尼日尔河上游</text><text x="276" y="624">松迪亚塔·凯塔在基里纳战役</text><text x="276" y="682">库鲁坎·富加在位</text><text x="276" y="740">曼萨·穆萨即位</text><text x="276" y="798">曼萨·穆萨率队抵达开罗</text><text x="276" y="856">伊本·白图泰进入马里宫廷</text><text x="276" y="914">桑海人苏尼·阿里夺取廷巴克图</text><text x="276" y="972">摩洛哥军队在通迪比击败桑海</text></g>
+<g font-size="17" fill="#5c554a"><text x="276" y="362">桑尼科人建立瓦加杜</text><text x="276" y="420">库姆比萨利赫成为都城</text><text x="276" y="478">劫掠奥达古斯特</text><text x="276" y="536">帝国崩解，南方诸城重归分散</text><text x="276" y="594">的黄金产区，贸易中心随之南移</text><text x="276" y="652">击败苏曼古鲁，马里崛起</text><text x="276" y="710">王权与税制成形，商队税收成为国本</text><text x="276" y="768">马里进入鼎盛</text><text x="276" y="826">滞留后赴麦加朝觐</text><text x="276" y="884">记录当地生活</text><text x="276" y="942">与杰内，桑海成为新的西非霸主</text><text x="276" y="1000">加奥陷落，西非陆路霸权终结</text></g>
+<rect x="40" y="1026" width="640" height="112" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<g font-size="18" fill="#2a2723"><text x="60" y="1060">同一片沙漠上的三个政权交替统治黄金流向</text><text x="60" y="1092">每次易手都改变了谁向商队征税</text><text x="60" y="1124">陆路黄金在海路时代逐渐让位于印度洋贸易</text></g>
+<text x="40" y="1172" font-size="17" fill="#8a8175">示意图 · 据伊本·白图泰《游记》与柏柏尔史家记载绘制</text>
+</svg>

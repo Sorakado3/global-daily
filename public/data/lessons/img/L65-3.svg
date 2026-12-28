@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1080" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1060" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="66" font-size="36" font-weight="700" fill="#2a2723">基尔瓦苏丹国的权力结构</text>
+<text x="40" y="102" font-size="21" fill="#5c554a">宫廷、清真寺、港口与内陆之间的牵引</text>
+
+<rect x="40" y="128" width="640" height="780" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<rect x="250" y="160" width="220" height="80" fill="#b5322b" stroke="#2a2723" stroke-width="2"/>
+<text x="360" y="196" font-size="23" font-weight="700" text-anchor="middle" fill="#f6f1e3">苏丹与宫廷</text>
+<text x="360" y="224" font-size="18" text-anchor="middle" fill="#f6f1e3">特许、裁决、护商</text>
+<rect x="60" y="300" width="220" height="80" fill="#3d6b5e" stroke="#2a2723" stroke-width="2"/>
+<text x="170" y="336" font-size="22" font-weight="700" text-anchor="middle" fill="#f6f1e3">清真寺与法庭</text>
+<text x="170" y="364" font-size="18" text-anchor="middle" fill="#f6f1e3">公证、契约、教书</text>
+<rect x="440" y="300" width="220" height="80" fill="#3b6a8f" stroke="#2a2723" stroke-width="2"/>
+<text x="550" y="336" font-size="22" font-weight="700" text-anchor="middle" fill="#f6f1e3">商人与船队</text>
+<text x="550" y="364" font-size="18" text-anchor="middle" fill="#f6f1e3">货、贷、税、人</text>
+<rect x="250" y="470" width="220" height="80" fill="#a8874a" stroke="#2a2723" stroke-width="2"/>
+<text x="360" y="506" font-size="22" font-weight="700" text-anchor="middle" fill="#f6f1e3">本地长老与头人</text>
+<text x="360" y="534" font-size="18" text-anchor="middle" fill="#f6f1e3">土地、水源、婚丧</text>
+<rect x="60" y="620" width="220" height="76" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="170" y="654" font-size="21" font-weight="700" text-anchor="middle" fill="#2a2723">内陆牧民与农人</text>
+<text x="170" y="682" font-size="17" text-anchor="middle" fill="#5c554a">牛、象牙、劳役</text>
+<rect x="440" y="620" width="220" height="76" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="550" y="654" font-size="21" font-weight="700" text-anchor="middle" fill="#2a2723">工匠、渔民与妇女</text>
+<text x="550" y="682" font-size="17" text-anchor="middle" fill="#5c554a">织、陶、渔、账</text>
+<line x1="360" y1="240" x2="360" y2="470" stroke="#8a8175" stroke-width="2.5"/>
+<line x1="280" y1="340" x2="280" y2="240" stroke="#8a8175" stroke-width="2.5"/>
+<line x1="440" y1="340" x2="440" y2="240" stroke="#8a8175" stroke-width="2.5"/>
+<line x1="170" y1="380" x2="170" y2="620" stroke="#8a8175" stroke-width="2.5"/>
+<line x1="550" y1="380" x2="550" y2="620" stroke="#8a8175" stroke-width="2.5"/>
+<line x1="280" y1="470" x2="170" y2="470" stroke="#8a8175" stroke-width="2.5"/>
+<line x1="440" y1="470" x2="550" y2="470" stroke="#8a8175" stroke-width="2.5"/>
+<text x="392" y="266" font-size="17" fill="#8a8175">任命与保护</text>
+<text x="62" y="470" font-size="17" fill="#8a8175">头人自治</text>
+<text x="452" y="470" font-size="17" fill="#8a8175">头人自治</text>
+<rect x="60" y="740" width="600" height="150" fill="#f2ece0" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="80" y="774" font-size="20" font-weight="700" fill="#2a2723">两套规则并行的代价</text>
+<text x="80" y="806" font-size="17" fill="#5c554a">大宗贸易走清真寺法庭，本地纠纷走长老会议；</text>
+<text x="80" y="834" font-size="17" fill="#5c554a">苏丹保护商人换抽成，商人则用信贷与声誉制约苏丹；</text>
+<text x="80" y="862" font-size="17" fill="#b5322b">一旦利益相左，封锁港口与吊销特许都会立刻发生。</text>
+<text x="40" y="1054" font-size="16" fill="#8a8175">示意图 · 据基尔瓦苏丹国、清真寺司法与港口经济研究绘制</text>
+</svg>

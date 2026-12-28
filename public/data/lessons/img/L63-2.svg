@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1240" viewBox="0 0 720 1240" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1240" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1220" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">从特许状到大宪章</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">1088—1265年：城市自治、大学与议会三条线索的并行推进（时间轴）</text>
+<line x1="132" y1="140" x2="132" y2="1040" stroke="#2a2723" stroke-width="2.6"/>
+<circle cx="132" cy="162" r="7" fill="#3b6a8f" stroke="#f6f1e3" stroke-width="1.8"/>
+<text x="112" y="168" font-size="21" font-weight="700" fill="#2a2723" text-anchor="end">1088</text>
+<text x="158" y="168" font-size="19" fill="#2a2723">博洛尼亚法学生结成学团体</text>
+<rect x="158" y="178" width="56" height="23" fill="#3b6a8f" opacity=".16"/>
+<text x="167" y="195" font-size="16" font-weight="600" fill="#3b6a8f">大学</text>
+<circle cx="132" cy="234" r="7" fill="#3d6b5e" stroke="#f6f1e3" stroke-width="1.8"/>
+<text x="112" y="240" font-size="21" font-weight="700" fill="#2a2723" text-anchor="end">1122</text>
+<text x="158" y="240" font-size="19" fill="#2a2723">沃尔姆斯宗教协定：授职权之争暂告平息</text>
+<rect x="158" y="250" width="56" height="23" fill="#3d6b5e" opacity=".16"/>
+<text x="167" y="267" font-size="16" font-weight="600" fill="#3d6b5e">教会</text>
+<circle cx="132" cy="306" r="7" fill="#3b6a8f" stroke="#f6f1e3" stroke-width="1.8"/>
+<text x="112" y="312" font-size="21" font-weight="700" fill="#2a2723" text-anchor="end">1150</text>
+<text x="158" y="312" font-size="19" fill="#2a2723">巴黎教师结成团体，艺学院成形</text>
+<rect x="158" y="322" width="56" height="23" fill="#3b6a8f" opacity=".16"/>
+<text x="167" y="339" font-size="16" font-weight="600" fill="#3b6a8f">大学</text>
+<circle cx="132" cy="378" r="7" fill="#3b6a8f" stroke="#f6f1e3" stroke-width="1.8"/>
+<text x="112" y="384" font-size="21" font-weight="700" fill="#2a2723" text-anchor="end">1158</text>
+<text x="158" y="384" font-size="19" fill="#2a2723">腓特烈一世颁发《认证法令》，承认博洛尼亚大学</text>
+<rect x="158" y="394" width="56" height="23" fill="#3b6a8f" opacity=".16"/>
+<text x="167" y="411" font-size="16" font-weight="600" fill="#3b6a8f">大学</text>
+<circle cx="132" cy="450" r="7" fill="#b5322b" stroke="#f6f1e3" stroke-width="1.8"/>
+<text x="112" y="456" font-size="21" font-weight="700" fill="#2a2723" text-anchor="end">1166</text>
+<text x="158" y="456" font-size="19" fill="#2a2723">《克拉伦登令》：英格兰确立陪审式审判与巡回法官</text>
+<rect x="158" y="466" width="113" height="23" fill="#b5322b" opacity=".16"/>
+<text x="167" y="483" font-size="16" font-weight="600" fill="#b5322b">王权与议会</text>
+<circle cx="132" cy="522" r="7" fill="#a8874a" stroke="#f6f1e3" stroke-width="1.8"/>
+<text x="112" y="528" font-size="21" font-weight="700" fill="#2a2723" text-anchor="end">1185</text>
+<text x="158" y="528" font-size="19" fill="#2a2723">威尼斯与热那亚海上贸易扩张，街区与行会成形</text>
+<rect x="158" y="538" width="113" height="23" fill="#a8874a" opacity=".16"/>
+<text x="167" y="555" font-size="16" font-weight="600" fill="#a8874a">城市与商业</text>
+<circle cx="132" cy="594" r="7" fill="#3b6a8f" stroke="#f6f1e3" stroke-width="1.8"/>
+<text x="112" y="600" font-size="21" font-weight="700" fill="#2a2723" text-anchor="end">1200</text>
+<text x="158" y="600" font-size="19" fill="#2a2723">巴黎大学获王权正式特许</text>
+<rect x="158" y="610" width="56" height="23" fill="#3b6a8f" opacity=".16"/>
+<text x="167" y="627" font-size="16" font-weight="600" fill="#3b6a8f">大学</text>
+<circle cx="132" cy="666" r="7" fill="#3d6b5e" stroke="#f6f1e3" stroke-width="1.8"/>
+<text x="112" y="672" font-size="21" font-weight="700" fill="#2a2723" text-anchor="end">1209</text>
+<text x="158" y="672" font-size="19" fill="#2a2723">阿尔比十字军：法国南部信仰冲突转为军事镇压</text>
+<rect x="158" y="682" width="56" height="23" fill="#3d6b5e" opacity=".16"/>
+<text x="167" y="699" font-size="16" font-weight="600" fill="#3d6b5e">教会</text>
+<circle cx="132" cy="738" r="7" fill="#b5322b" stroke="#f6f1e3" stroke-width="1.8"/>
+<text x="112" y="744" font-size="21" font-weight="700" fill="#2a2723" text-anchor="end">1215</text>
+<text x="158" y="744" font-size="19" fill="#2a2723">《大宪章》：国王承诺按议会征税并受法律约束</text>
+<rect x="158" y="754" width="113" height="23" fill="#b5322b" opacity=".16"/>
+<text x="167" y="771" font-size="16" font-weight="600" fill="#b5322b">王权与议会</text>
+<circle cx="132" cy="810" r="7" fill="#3d6b5e" stroke="#f6f1e3" stroke-width="1.8"/>
+<text x="112" y="816" font-size="21" font-weight="700" fill="#2a2723" text-anchor="end">1229</text>
+<text x="158" y="816" font-size="19" fill="#2a2723">教廷设立宗教裁判所，异端审判成为常设制度</text>
+<rect x="158" y="826" width="56" height="23" fill="#3d6b5e" opacity=".16"/>
+<text x="167" y="843" font-size="16" font-weight="600" fill="#3d6b5e">教会</text>
+<circle cx="132" cy="882" r="7" fill="#3b6a8f" stroke="#f6f1e3" stroke-width="1.8"/>
+<text x="112" y="888" font-size="21" font-weight="700" fill="#2a2723" text-anchor="end">1233</text>
+<text x="158" y="888" font-size="19" fill="#2a2723">巴黎大学获准自行设立学位，国王与教师协会妥协</text>
+<rect x="158" y="898" width="56" height="23" fill="#3b6a8f" opacity=".16"/>
+<text x="167" y="915" font-size="16" font-weight="600" fill="#3b6a8f">大学</text>
+<circle cx="132" cy="954" r="7" fill="#b5322b" stroke="#f6f1e3" stroke-width="1.8"/>
+<text x="112" y="960" font-size="21" font-weight="700" fill="#2a2723" text-anchor="end">1265</text>
+<text x="158" y="960" font-size="19" fill="#2a2723">西蒙·德·孟福尔召集议会，代表按郡与城镇分派席位</text>
+<rect x="158" y="970" width="113" height="23" fill="#b5322b" opacity=".16"/>
+<text x="167" y="987" font-size="16" font-weight="600" fill="#b5322b">王权与议会</text>
+<rect x="40" y="1060" width="640" height="132" fill="#f3ecdb" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="62" y="1092" font-size="20" font-weight="700" fill="#2a2723">三条线索为何互相咬合</text>
+<text x="62" y="1122" font-size="17" fill="#5f584c">城市有了钱，才有资格花钱办大学；大学有了文凭，才有资格做官；</text>
+<text x="62" y="1150" font-size="17" fill="#5f584c">王国需要官员，官员需要法律，法律需要大学——特许状、学位与议会互相加固。</text>
+<text x="40" y="1218" font-size="17" fill="#7a7264">示意图 · 据中世纪欧洲史、大学史与宪政史研究整理，年份以通行纪年为准</text>
+</svg>

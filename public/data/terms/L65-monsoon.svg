@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="8" y="8" width="624" height="424" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="30" y="52" font-size="26" font-weight="700" fill="#2a2723">季风：一年两次的航运窗口</text>
+<text x="30" y="80" font-size="17" fill="#5c554a">印度洋南北向季风与东西向航路</text>
+<rect x="30" y="98" width="580" height="300" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="52" y="128" font-size="18" fill="#5c554a">东非海岸</text>
+<text x="252" y="128" font-size="18" fill="#5c554a">阿拉伯海</text>
+<text x="500" y="128" font-size="18" fill="#5c554a">印度西岸</text>
+<text x="228" y="168" font-size="19" font-weight="700" fill="#3b6a8f">东北季风：东非 → 印度</text>
+<text x="228" y="192" font-size="16" fill="#5c554a">约11月至次年3月，帆船东行</text>
+<path d="M70 246 Q 300 196 570 208" fill="none" stroke="#3b6a8f" stroke-width="4"/>
+<path d="M570 208 l -16 -7 l 3 15 z" fill="#3b6a8f"/>
+<line x1="60" y1="288" x2="580" y2="288" stroke="#8a8175" stroke-width="1.5"/>
+<circle cx="70" cy="288" r="7" fill="#a8874a" stroke="#2a2723" stroke-width="2"/>
+<text x="70" y="316" font-size="16" text-anchor="middle" fill="#5c554a">桑给巴尔</text>
+<circle cx="570" cy="288" r="7" fill="#a8874a" stroke="#2a2723" stroke-width="2"/>
+<text x="570" y="316" font-size="16" text-anchor="middle" fill="#5c554a">古吉拉特</text>
+<path d="M570 330 Q 300 392 76 320" fill="none" stroke="#b5322b" stroke-width="4"/>
+<path d="M76 320 l 16 7 l -3 -15 z" fill="#b5322b"/>
+<text x="222" y="360" font-size="19" font-weight="700" fill="#b5322b">西南季风：印度 → 东非</text>
+<text x="222" y="384" font-size="16" fill="#5c554a">约5月至9月，帆船西归</text>
+<text x="30" y="418" font-size="15" fill="#8a8175">示意图 · 据斯瓦希里海岸航行季节与季风方向绘制</text>
+</svg>

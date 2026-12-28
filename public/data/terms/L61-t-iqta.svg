@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+
+<text x="36" y="52" font-size="26" font-weight="700" fill="#2a2723">伊克塔（军功采邑）</text>
+<text x="36" y="78" font-size="16" fill="#7a7264">把土地税收与服役义务绑在一起的中世纪接口</text>
+<rect x="40" y="104" width="130" height="66" fill="#e3ded1" stroke="#8a8175" stroke-width="1.8"/>
+<text x="105" y="132" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">授予采邑</text>
+<text x="105" y="156" font-size="14" fill="#5c554a" text-anchor="middle">苏丹分封采地</text>
+<rect x="205" y="104" width="130" height="66" fill="#e3ded1" stroke="#8a8175" stroke-width="1.8"/>
+<text x="270" y="132" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">将领驻军</text>
+<text x="270" y="156" font-size="14" fill="#5c554a" text-anchor="middle">自带骑兵</text>
+<rect x="370" y="104" width="130" height="66" fill="#e3ded1" stroke="#8a8175" stroke-width="1.8"/>
+<text x="435" y="132" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">就地征税</text>
+<text x="435" y="156" font-size="14" fill="#5c554a" text-anchor="middle">折算军饷</text>
+<rect x="535" y="104" width="70" height="66" fill="#e3ded1" stroke="#8a8175" stroke-width="1.8"/>
+<text x="570" y="132" font-size="16" font-weight="700" fill="#2a2723" text-anchor="middle">解职</text>
+<text x="570" y="156" font-size="14" fill="#5c554a" text-anchor="middle">收回</text>
+<path d="M170,137 L205,137 M335,137 L370,137 M500,137 L535,137" stroke="#b5322b" stroke-width="2.5"/>
+<polygon points="200,131 214,137 200,143" fill="#b5322b"/>
+<polygon points="365,131 379,137 365,143" fill="#b5322b"/>
+<polygon points="530,131 544,137 530,143" fill="#b5322b"/>
+<rect x="40" y="210" width="560" height="150" fill="#f0e8d6" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="240" font-size="19" font-weight="700" fill="#2a2723">它解决了什么</text>
+<text x="60" y="270" font-size="16" fill="#5c554a">· 征服者不必自带粮饷，边镇将领可就地维持一支骑兵</text>
+<text x="60" y="296" font-size="16" fill="#5c554a">· 中央用税收折军费，避免赏赐失控与赤字</text>
+<text x="60" y="322" font-size="16" fill="#5c554a">· 采地不可世袭，官员离职与失势即被收回</text>
+<text x="60" y="346" font-size="16" fill="#8a6a2f">代价：土地与税收逐渐脱离中央，边镇将领得以自建军队</text>
+<text x="36" y="424" font-size="13" fill="#8a8175">示意图 · 据剑桥伊斯兰史相关研究整理绘制</text>
+</svg>

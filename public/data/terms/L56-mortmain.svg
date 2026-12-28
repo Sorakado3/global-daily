@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">不可转让性</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">地产一旦归修院，便不能自由买卖，也难被世俗法庭没收</text>
+<rect x="28" y="250" width="584" height="162" fill="#e9e2cf"/>
+<path d="M28 250H612" stroke="#2a2723" stroke-width="2.2"/>
+<rect x="40" y="290" width="110" height="70" fill="#e3d3b4" stroke="#2a2723" stroke-width="2"/>
+<text x="58" y="322" font-size="14" font-weight="700" fill="#2a2723">贵族</text>
+<text x="52" y="344" font-size="12" fill="#7a7264">捐赠田产</text>
+<path d="M154 322H236" stroke="#2a2723" stroke-width="2.2"/>
+<path d="M230 316l10 6-10 6z" fill="#2a2723"/>
+<rect x="250" y="268" width="150" height="110" fill="#ded5bd" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M250 268h150l-75 -44z" fill="#e3d3b4" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M318 224v-20M310 210h16" stroke="#2a2723" stroke-width="2.4"/>
+<rect x="300" y="306" width="28" height="72" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.6"/>
+<text x="278" y="300" font-size="15" font-weight="700" fill="#2a2723">修院</text>
+<path d="M404 300H488" stroke="#b5322b" stroke-width="2.4"/>
+<path d="M482 294l12 6-12 6z" fill="#b5322b"/>
+<g stroke="#b5322b" stroke-width="3" fill="none">
+<path d="M462 286l36 30M498 286l-36 30"/>
+</g>
+<text x="424" y="266" font-size="14" font-weight="700" fill="#b5322b">不得自由转让</text>
+<rect x="500" y="290" width="92" height="52" fill="#f0e8d6" stroke="#2a2723" stroke-width="2"/>
+<text x="512" y="322" font-size="13" fill="#2a2723">世俗买家</text>
+<path d="M326 378v16" stroke="#2a2723" stroke-width="2"/>
+<path d="M326 394q-30 12 -60 0" stroke="#2a2723" stroke-width="2" fill="none"/>
+<path d="M326 394q30 12 60 0" stroke="#2a2723" stroke-width="2" fill="none"/>
+<path d="M266 394l-8 -8M266 394l-8 8M386 394l8 -8M386 394l8 8" stroke="#2a2723" stroke-width="1.8" fill="none"/>
+<text x="398" y="400" font-size="13" fill="#2a2723">修院之间流转</text>
+<text x="48" y="286" font-size="12" fill="#7a7264">一次交付，换取死后祈祷的担保</text>
+</svg>

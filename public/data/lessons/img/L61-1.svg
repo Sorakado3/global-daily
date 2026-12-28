@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1150" viewBox="0 0 720 1150" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1150" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1130" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">十一世纪的伊斯兰世界</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">阿拔斯 · 白益 · 塞尔柱：权力的分裂与重组（方位示意，非等比地图）</text>
+<rect x="40" y="118" width="640" height="700" fill="#f3ecdb" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M70,140 L240,140 L255,190 L180,215 L75,200 Z" fill="#dde8ee" stroke="#3b6a8f" stroke-width="1.5"/>
+<text x="150" y="175" font-size="18" font-weight="700" fill="#3b6a8f" text-anchor="middle">黑海</text>
+<path d="M600,140 L665,165 L658,320 L590,310 Z" fill="#dde8ee" stroke="#3b6a8f" stroke-width="1.5"/>
+<text x="626" y="235" font-size="18" font-weight="700" fill="#3b6a8f" text-anchor="middle">里海</text>
+<path d="M40,760 L200,745 L330,780 L680,760 L680,818 L40,818 Z" fill="#dde8ee" stroke="#3b6a8f" stroke-width="1.5"/>
+<text x="110" y="796" font-size="19" font-weight="700" fill="#3b6a8f">地中海</text>
+<path d="M300,118 L680,118 L680,660 L430,690 L330,630 L350,420 L300,320 Z" fill="#efe3c9" stroke="#a8874a" stroke-width="1.5"/>
+<text x="480" y="152" font-size="22" font-weight="700" fill="#8a6a2f" text-anchor="middle">塞尔柱核心区（1037—1194）</text>
+<path d="M330,235 L455,225 L475,285 L435,300 L330,295 Z" fill="#e3ded1" stroke="#8a8175" stroke-width="1.2"/>
+<text x="390" y="270" font-size="17" font-weight="700" fill="#5c554a" text-anchor="middle">白益（945—1055）</text>
+
+<path d="M40,620 L290,610 L320,745 L40,745 Z" fill="#e7ded0" stroke="#8a8175" stroke-width="1.2"/>
+<text x="165" y="688" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">法蒂玛（909—1171）</text>
+<text x="165" y="714" font-size="15" fill="#5c554a" text-anchor="middle">北非 · 埃及 · 什叶派</text>
+<path d="M170,270 L265,260 L280,315 L185,325 L158,296 Z" fill="#e9dcd6" stroke="#b5322b" stroke-width="1.5"/>
+<text x="215" y="318" font-size="15" font-weight="700" fill="#b5322b" text-anchor="middle">罗姆苏丹国</text>
+<text x="215" y="340" font-size="13" fill="#b5322b" text-anchor="middle">1077 起</text>
+<path d="M540,300 L620,288 L636,346 L566,358 Z" fill="#dde5df" stroke="#3d6b5e" stroke-width="1.5"/>
+<text x="588" y="320" font-size="16" font-weight="700" fill="#3d6b5e" text-anchor="middle">阿萨辛派</text>
+<text x="588" y="342" font-size="14" fill="#3d6b5e" text-anchor="middle">1090 起</text>
+<path d="M180,215 L250,205 L292,228 L316,258" fill="none" stroke="#8a8175" stroke-width="2.5"/>
+<text x="300" y="215" font-size="16" fill="#7a7264">托罗斯山脉</text>
+<circle cx="92" cy="330" r="5" fill="#f6f1e3" stroke="#8a8175" stroke-width="2.5"/>
+<text x="102" y="336" font-size="17" fill="#2a2723">罗马</text>
+<circle cx="118" cy="252" r="5" fill="#f6f1e3" stroke="#8a8175" stroke-width="2.5"/>
+<text x="128" y="258" font-size="17" fill="#2a2723">君士坦丁堡</text>
+<circle cx="198" cy="296" r="5" fill="#f6f1e3" stroke="#8a8175" stroke-width="2.5"/>
+<text x="208" y="284" font-size="17" fill="#2a2723">尼西亚</text>
+<circle cx="285" cy="300" r="5" fill="#f6f1e3" stroke="#8a8175" stroke-width="2.5"/>
+<text x="295" y="306" font-size="17" fill="#2a2723">安卡拉</text>
+<circle cx="340" cy="244" r="7" fill="#f6f1e3" stroke="#b5322b" stroke-width="3"/>
+<text x="354" y="240" font-size="19" font-weight="700" fill="#b5322b">曼齐刻尔特</text>
+<circle cx="392" cy="290" r="5" fill="#f6f1e3" stroke="#8a8175" stroke-width="2.5"/>
+<text x="402" y="296" font-size="17" fill="#2a2723">埃迪斯纳</text>
+<circle cx="392" cy="350" r="5" fill="#f6f1e3" stroke="#8a8175" stroke-width="2.5"/>
+<text x="402" y="346" font-size="17" fill="#2a2723">阿勒颇</text>
+<circle cx="392" cy="390" r="5" fill="#f6f1e3" stroke="#8a8175" stroke-width="2.5"/>
+<text x="402" y="396" font-size="17" fill="#2a2723">大马士革</text>
+<circle cx="352" cy="404" r="5" fill="#f6f1e3" stroke="#8a8175" stroke-width="2.5"/>
+<text x="300" y="418" font-size="17" fill="#2a2723" text-anchor="end">耶路撒冷</text>
+<circle cx="462" cy="432" r="8" fill="#b5322b" stroke="#b5322b" stroke-width="2.5"/>
+<text x="476" y="438" font-size="24" font-weight="700" fill="#b5322b">巴格达</text>
+<circle cx="556" cy="478" r="7" fill="#f6f1e3" stroke="#b5322b" stroke-width="3"/>
+<text x="568" y="484" font-size="21" font-weight="700" fill="#b5322b">伊斯法罕</text>
+<circle cx="600" cy="400" r="5" fill="#f6f1e3" stroke="#8a8175" stroke-width="2.5"/>
+<text x="610" y="406" font-size="17" fill="#2a2723">内沙布尔</text>
+<circle cx="640" cy="300" r="5" fill="#f6f1e3" stroke="#8a8175" stroke-width="2.5"/>
+<text x="630" y="292" font-size="17" fill="#2a2723" text-anchor="end">木鹿</text>
+<path d="M628,312 C580,362 520,410 472,428" fill="none" stroke="#a8874a" stroke-width="3" stroke-dasharray="10 7"/>
+<polygon points="478,424 464,428 478,434" fill="#a8874a"/>
+<path d="M452,424 C414,398 376,320 350,254" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="12 8"/>
+<polygon points="354,248 342,258 356,264" fill="#b5322b"/>
+<path d="M330,252 C290,264 250,286 210,296" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="12 8"/>
+<polygon points="216,290 202,296 216,302" fill="#b5322b"/>
+<rect x="40" y="840" width="640" height="270" fill="#f3ecdb" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="874" font-size="24" font-weight="700" fill="#2a2723">图例与关键节点</text>
+<rect x="60" y="894" width="26" height="18" fill="#efe3c9" stroke="#a8874a" stroke-width="1.5"/>
+<text x="96" y="909" font-size="18" fill="#2a2723">塞尔柱核心区（1037—1194）：军功采邑、维齐尔与经学院</text>
+<rect x="60" y="924" width="26" height="18" fill="#e3ded1" stroke="#8a8175" stroke-width="1.2"/>
+<text x="96" y="939" font-size="18" fill="#2a2723">白益核心（945—1055）：先于塞尔柱把持阿拔斯朝政</text>
+<rect x="60" y="954" width="26" height="18" fill="#e7ded0" stroke="#8a8175" stroke-width="1.2"/>
+<text x="96" y="969" font-size="18" fill="#2a2723">法蒂玛（909—1171）：北非与埃及的什叶派政权</text>
+<rect x="60" y="984" width="26" height="18" fill="#dde5df" stroke="#3d6b5e" stroke-width="1.5"/>
+<text x="96" y="999" font-size="18" fill="#2a2723">阿萨辛派（1090 起）：波斯山地的伊斯玛仪派据点</text>
+<rect x="60" y="1014" width="26" height="18" fill="#e9dcd6" stroke="#b5322b" stroke-width="1.5"/>
+<text x="96" y="1029" font-size="18" fill="#2a2723">罗姆苏丹国（1077 起）：以尼西亚为中心的西部政权</text>
+<path d="M60,1044 L94,1034" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="12 8"/>
+<text x="104" y="1044" font-size="18" fill="#2a2723">1037 呼罗珊崛起 · 1055 图格里勒·贝格入巴格达</text>
+<path d="M60,1076 L94,1066" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="12 8"/>
+<text x="104" y="1076" font-size="18" fill="#2a2723">1071 曼齐刻尔特之战 · 1090 尼西亚陷落</text>
+<text x="40" y="1134" font-size="17" fill="#8a8175">示意图 · 据《剑桥伊斯兰史》等研究绘制，疆界与距离非按比例</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">城邦</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">一个城市及其周边的农业与资源领地，彼此各自为政</text>
+<rect x="40" y="110" width="260" height="300" fill="#e9e2cf" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="170" y="136" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">城邦内部的权力层级</text>
+<polygon points="170,152 292,206 48,206" fill="#d9c39a" stroke="#2a2723" stroke-width="2"/>
+<text x="170" y="196" font-size="14" fill="#2a2723" text-anchor="middle">王与祭司集团</text>
+<rect x="74" y="216" width="192" height="62" fill="#e0d3b4" stroke="#2a2723" stroke-width="2"/>
+<text x="170" y="242" font-size="14" fill="#2a2723" text-anchor="middle">贵族与抄写者</text>
+<text x="170" y="264" font-size="12" fill="#7a7264" text-anchor="middle">掌碑铭、历法与账目</text>
+<rect x="74" y="288" width="192" height="62" fill="#efe8d8" stroke="#2a2723" stroke-width="2"/>
+<text x="170" y="314" font-size="14" fill="#2a2723" text-anchor="middle">普通居民与农人</text>
+<text x="170" y="336" font-size="12" fill="#7a7264" text-anchor="middle">纳税、服役、纳贡</text>
+<rect x="40" y="374" width="260" height="36" fill="#efe8d8" stroke="#d9cfb8" stroke-width="1.2"/>
+<text x="170" y="398" font-size="13" fill="#7a7264" text-anchor="middle">文字是权力：不会读写的人也被写下的账目支配</text>
+<rect x="330" y="110" width="272" height="300" fill="#f0e8d6" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="466" y="136" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">城邦之上的不稳定超权力</text>
+<circle cx="466" cy="220" r="52" fill="#d9c39a" stroke="#2a2723" stroke-width="2.2"/>
+<text x="466" y="214" font-size="14" font-weight="700" fill="#2a2723" text-anchor="middle">霸权城</text>
+<text x="466" y="236" font-size="12" fill="#7a7264" text-anchor="middle">蒂卡尔 / 卡拉克穆尔</text>
+<circle cx="360" cy="330" r="26" fill="#efe8d8" stroke="#2a2723" stroke-width="1.8"/>
+<circle cx="466" cy="360" r="26" fill="#efe8d8" stroke="#2a2723" stroke-width="1.8"/>
+<circle cx="572" cy="330" r="26" fill="#efe8d8" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M420 250L378 306M512 250L468 336M520 250L560 306" stroke="#2a2723" stroke-width="1.6" fill="none"/>
+<text x="360" y="335" font-size="12" fill="#2a2723" text-anchor="middle">小城</text>
+<text x="466" y="365" font-size="12" fill="#2a2723" text-anchor="middle">附庸城</text>
+<text x="572" y="335" font-size="12" fill="#2a2723" text-anchor="middle">小城</text>
+<text x="466" y="392" font-size="12" fill="#7a7264" text-anchor="middle">联姻 · 册封 · 盟约 · 军事干预</text>
+<text x="466" y="404" font-size="12" fill="#7a7264" text-anchor="middle">强王一死，联盟随即松动</text>
+</svg>

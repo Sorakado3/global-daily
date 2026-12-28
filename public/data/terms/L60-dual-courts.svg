@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">双轨法庭</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">德里苏丹国：伊斯兰法与村社旧例并行运作</text>
+<rect x="28" y="96" width="284" height="216" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="48" y="126" font-size="17" font-weight="700" fill="#2a2723">上层：卡迪法庭</text>
+<text x="48" y="150" font-size="13" fill="#7a7264">名义上适用伊斯兰法</text>
+<rect x="48" y="166" width="244" height="34" fill="#f6f1e3" stroke="#b5322b" stroke-width="1.6"/>
+<text x="60" y="188" font-size="14" fill="#2a2723">卡迪主持，伊斯兰法断案</text>
+<rect x="48" y="210" width="244" height="34" fill="#f6f1e3" stroke="#b5322b" stroke-width="1.6"/>
+<text x="60" y="232" font-size="14" fill="#2a2723">苏丹敕令为其背书</text>
+<rect x="48" y="254" width="244" height="42" fill="#f6f1e3" stroke="#b5322b" stroke-width="1.6"/>
+<text x="60" y="272" font-size="14" fill="#2a2723">城市、军队与</text>
+<text x="60" y="290" font-size="14" fill="#2a2723">穆斯林事务</text>
+<rect x="328" y="96" width="284" height="216" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="348" y="126" font-size="17" font-weight="700" fill="#2a2723">下层：村社旧例</text>
+<text x="348" y="150" font-size="13" fill="#7a7264">世代相传的惯例与地方议会</text>
+<rect x="348" y="166" width="244" height="34" fill="#f6f1e3" stroke="#ac843a" stroke-width="1.6"/>
+<text x="360" y="188" font-size="14" fill="#2a2723">婆罗门头人主持</text>
+<rect x="348" y="210" width="244" height="34" fill="#f6f1e3" stroke="#ac843a" stroke-width="1.6"/>
+<text x="360" y="232" font-size="14" fill="#2a2723">地方议会共同议处</text>
+<rect x="348" y="254" width="244" height="42" fill="#f6f1e3" stroke="#ac843a" stroke-width="1.6"/>
+<text x="360" y="272" font-size="14" fill="#2a2723">继承、婚嫁、水利</text>
+<text x="360" y="290" font-size="14" fill="#2a2723">与轻罪纠纷</text>
+<path d="M318 204H322" stroke="#2a2723" stroke-width="2"/>
+<rect x="28" y="332" width="584" height="76" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.6"/>
+<text x="48" y="360" font-size="14" fill="#2a2723">苏丹敕令承认村社惯例在一定范围内有效，两轨并行而非互相取代</text>
+<text x="48" y="386" font-size="13" fill="#7a7264">权力由法庭、账册与宗教组织三层拼合，没有一层能单独维持国家</text>
+</svg>

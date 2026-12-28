@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">长纪历</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">从固定原点累计天数：二十进制中插入十八进制</text>
+<rect x="28" y="96" width="584" height="150" fill="#e9e2cf" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="44" y="120" font-size="15" font-weight="700" fill="#2a2723">位值单位（自右向左进位）</text>
+<rect x="48" y="136" width="104" height="86" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<rect x="152" y="136" width="104" height="86" fill="#f0e8d6" stroke="#2a2723" stroke-width="2"/>
+<rect x="256" y="136" width="104" height="86" fill="#e8e1cd" stroke="#2a2723" stroke-width="2"/>
+<rect x="360" y="136" width="104" height="86" fill="#e0d3b4" stroke="#2a2723" stroke-width="2"/>
+<rect x="464" y="136" width="132" height="86" fill="#d9c39a" stroke="#2a2723" stroke-width="2"/>
+<text x="100" y="164" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">金</text>
+<text x="204" y="164" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">乌因尔</text>
+<text x="308" y="164" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">顿</text>
+<text x="412" y="164" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">卡顿</text>
+<text x="530" y="164" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">巴克顿</text>
+<text x="100" y="190" font-size="13" fill="#7a7264" text-anchor="middle">1 天</text>
+<text x="204" y="190" font-size="13" fill="#7a7264" text-anchor="middle">20 天</text>
+<text x="308" y="190" font-size="13" fill="#7a7264" text-anchor="middle">360 天</text>
+<text x="412" y="190" font-size="13" fill="#7a7264" text-anchor="middle">7200 天</text>
+<text x="530" y="190" font-size="13" fill="#7a7264" text-anchor="middle">144000 天</text>
+<text x="308" y="236" font-size="13" fill="#7a7264" text-anchor="middle">十八进制：1 卡顿 = 18 顿，其余均为二十进制</text>
+<rect x="28" y="262" width="584" height="72" fill="#efe8d8" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="44" y="286" font-size="15" font-weight="700" fill="#2a2723">创世纪原点</text>
+<text x="44" y="310" font-size="14" fill="#2a2723">13 巴克顿 0 卡顿 0 顿 0 乌因尔 0 金 · 4 阿豪 8 库姆库</text>
+<text x="44" y="328" font-size="13" fill="#7a7264">换算为公历：公元前3114年8月11日</text>
+<rect x="28" y="352" width="584" height="58" fill="#e4dcc6"/>
+<text x="44" y="376" font-size="14" fill="#2a2723">好处：不必轮转，任何一天都能得到唯一编号</text>
+<text x="44" y="398" font-size="13" fill="#7a7264">零以空位符号写入，是位值制而非缺页</text>
+</svg>

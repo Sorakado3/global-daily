@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1200" viewBox="0 0 720 1200" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1200" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1180" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="64" font-size="34" font-weight="700" fill="#2a2723">撒哈拉黄金之路</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">跨撒哈拉商路与马里帝国的空间</text>
+<rect x="40" y="124" width="640" height="736" fill="#f3ecdb" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M128,620 L250,600 L340,630 L450,650 L540,640 L640,640 L662,700 L672,860 L95,860 L105,700 Z" fill="#e9e2cf" stroke="#8a8175" stroke-width="1.2"/>
+<path d="M130,215 L260,190 L420,180 L560,196 L640,230 L645,340 L615,450 L585,540 L560,610 L440,650 L300,640 L200,600 L145,500 L128,380 Z" fill="#efe4cd" stroke="#8a8175" stroke-width="1.2"/>
+<path d="M40,124 L115,124 L118,210 L120,300 L118,420 L105,560 L95,700 L88,860 L40,860 Z" fill="#dde8ee" stroke="#3b6a8f" stroke-width="1.5"/>
+<path d="M230,124 L680,124 L680,200 L600,208 L520,200 L430,190 L340,178 L270,168 L230,160 Z" fill="#dde8ee" stroke="#3b6a8f" stroke-width="1.5"/>
+<path d="M600,205 L680,205 L680,320 L652,300 L624,250 Z" fill="#dde8ee" stroke="#3b6a8f" stroke-width="1.5"/>
+<path d="M300,845 C350,815 400,775 450,745 C480,725 497,706 505,700 C540,680 570,665 600,652" fill="none" stroke="#3b6a8f" stroke-width="4"/>
+<g fill="none" stroke="#cdbf9e" stroke-width="1.6">
+<path d="M148,292 q 45,-14 90,0"/>
+<path d="M156,362 q 45,-14 90,0"/>
+<path d="M152,442 q 45,-14 90,0"/>
+<path d="M470,344 q 45,-14 90,0"/>
+<path d="M520,352 q 45,-14 90,0"/>
+<path d="M470,250 q 45,-14 90,0"/>
+</g>
+<g stroke="#8a8175" stroke-width="1.4">
+<path d="M140,838 L140,852 M180,838 L180,852 M220,838 L220,852 M340,838 L340,852 M380,838 L380,852 M420,838 L420,852 M460,838 L460,852 M500,838 L500,852 M540,838 L540,852 M580,838 L580,852 M620,838 L620,852 M660,838 L660,852"/>
+<path d="M470,800 L470,814 M510,800 L510,814 M550,800 L550,814 M590,800 L590,814 M630,800 L630,814"/>
+</g>
+<path d="M165,700 C198,622 258,498 340,415 C341,378 330,318 313,252 C295,222 268,192 238,170" fill="none" stroke="#b5322b" stroke-width="5" stroke-linecap="round"/>
+<polygon points="238,170 254,173 246,185" fill="#b5322b"/>
+<path d="M445,400 C442,470 442,540 445,604" fill="none" stroke="#3b6a8f" stroke-width="5" stroke-linecap="round"/>
+<polygon points="445,610 438,593 452,593" fill="#3b6a8f"/>
+<path d="M306,258 C285,330 272,420 300,505 C375,595 465,645 503,696" fill="none" stroke="#3b6a8f" stroke-width="5" stroke-linecap="round"/>
+<polygon points="506,700 491,692 503,684" fill="#3b6a8f"/>
+<path d="M480,772 C452,700 405,620 368,545 C350,490 345,440 345,412 C345,380 352,318 342,256 C400,232 455,208 513,191 C525,187 550,172 578,155 L604,142" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="10 7" stroke-linecap="round"/>
+<polygon points="612,136 602,149 596,137" fill="#b5322b"/>
+<g fill="#f6f1e3" stroke="#8a8175" stroke-width="3">
+<circle cx="215" cy="232" r="6"/>
+<circle cx="312" cy="252" r="6"/>
+<circle cx="345" cy="412" r="6"/>
+<circle cx="445" cy="400" r="6"/>
+<circle cx="445" cy="610" r="6"/>
+<circle cx="600" cy="652" r="6"/>
+<circle cx="505" cy="700" r="6"/>
+<circle cx="480" cy="772" r="6"/>
+<circle cx="110" cy="744" r="6"/>
+<circle cx="515" cy="190" r="6"/>
+<circle cx="610" cy="140" r="6"/>
+<circle cx="165" cy="700" r="6"/>
+</g>
+<g font-weight="700" fill="#2a2723">
+<text x="203" y="226" font-size="24" text-anchor="end">摩洛哥</text>
+<text x="372" y="300" font-size="24">锡吉勒马萨</text>
+<text x="365" y="418" font-size="24">瓦拉塔</text>
+<text x="459" y="406" font-size="24">特加扎</text>
+<text x="459" y="616" font-size="24">廷巴克图</text>
+<text x="612" y="656" font-size="24">加奥</text>
+<text x="517" y="706" font-size="24">杰内</text>
+<text x="492" y="778" font-size="24">尼亚尼</text>
+<text x="124" y="750" font-size="24">昆比萨利赫</text>
+<text x="501" y="176" font-size="24" text-anchor="end">开罗</text>
+<text x="622" y="147" font-size="24">麦加</text>
+</g>
+<g fill="#5c554a">
+<text x="203" y="250" font-size="17" text-anchor="end">(马拉喀什)</text>
+<text x="365" y="440" font-size="17">(Oualata)</text>
+<text x="459" y="428" font-size="17">(Taghaza salt mine)</text>
+<text x="124" y="772" font-size="17">(Koumbi Saleh)</text>
+</g>
+<text x="177" y="724" font-size="19" font-weight="700" fill="#2a2723">巴姆布克与布雷金矿区</text>
+<text x="145" y="300" font-size="19" font-weight="700" fill="#8a8175">撒哈拉沙漠</text>
+<text x="400" y="735" font-size="19" font-weight="700" fill="#8a8175">萨赫勒</text>
+<text x="54" y="290" font-size="20" font-weight="700" fill="#3b6a8f">大西洋</text>
+<text x="300" y="150" font-size="20" font-weight="700" fill="#3b6a8f">地中海</text>
+<text x="632" y="268" font-size="17" font-weight="700" fill="#3b6a8f">红海</text>
+<text x="325" y="782" font-size="19" font-weight="700" fill="#3b6a8f">尼日尔河</text>
+<text x="250" y="585" font-size="19" font-weight="700" fill="#b5322b">黄金北运</text>
+<text x="452" y="540" font-size="19" font-weight="700" fill="#3b6a8f">盐南下</text>
+<path d="M92,186 L92,150" fill="none" stroke="#5c554a" stroke-width="1.6"/>
+<polygon points="92,142 86,154 98,154" fill="#8a8175"/>
+<text x="60" y="204" font-size="17" fill="#2a2723">北方在上</text>
+<text x="100" y="812" font-size="17" fill="#8a8175">每段商队行程约三十至五十天</text>
+<rect x="40" y="874" width="310" height="50" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="56" y="906" font-size="17" fill="#5c554a">撒哈拉沙漠（盐与绿洲的王国）</text>
+<rect x="362" y="874" width="318" height="50" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="378" y="906" font-size="17" fill="#5c554a">萨赫勒（黄金、牧群与农耕地带）</text>
+<rect x="40" y="938" width="640" height="166" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="968" font-size="21" font-weight="700" fill="#2a2723">图例</text>
+<line x1="62" y1="996" x2="100" y2="996" stroke="#b5322b" stroke-width="4.5"/>
+<text x="112" y="1004" font-size="18" fill="#2a2723">朱红=黄金北运路线</text>
+<line x1="62" y1="1026" x2="100" y2="1026" stroke="#3b6a8f" stroke-width="4.5"/>
+<text x="112" y="1034" font-size="18" fill="#2a2723">蓝=盐南下路线</text>
+<line x1="62" y1="1056" x2="100" y2="1056" stroke="#b5322b" stroke-width="4.5" stroke-dasharray="10 7"/>
+<text x="112" y="1064" font-size="18" fill="#2a2723">虚线朱红=1324年朝觐路线</text>
+<circle cx="81" cy="1086" r="6" fill="#8a8175"/>
+<text x="112" y="1094" font-size="18" fill="#2a2723">灰点=城镇</text>
+<text x="40" y="1140" font-size="17" fill="#8a8175">示意图 · 据伊本·白图泰《游记》、曼萨·穆萨传记与柏柏尔地理记载绘制</text>
+</svg>

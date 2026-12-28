@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="26" font-weight="700" fill="#2a2723">复式记账的雏形</text>
+<text x="36" y="78" font-size="16" fill="#6b6456">每笔交易同时记在货物与金钱两侧</text>
+<rect x="36" y="100" width="568" height="130" fill="#f3ecdb" stroke="#2a2723" stroke-width="2"/>
+<line x1="320" y1="100" x2="320" y2="230" stroke="#2a2723" stroke-width="1.6"/>
+<line x1="36" y1="140" x2="604" y2="140" stroke="#2a2723" stroke-width="1.4"/>
+<text x="178" y="126" font-size="19" font-weight="700" fill="#3b6a8f" text-anchor="middle">借方：货物付出</text>
+<text x="462" y="126" font-size="19" font-weight="700" fill="#b5322b" text-anchor="middle">贷方：银钱收入</text>
+<text x="60" y="172" font-size="16" fill="#3a352d">亚麻布 12 匹</text>
+<text x="60" y="202" font-size="16" fill="#3a352d">商人 A 应付</text>
+<text x="344" y="172" font-size="16" fill="#3a352d">银锭 40 先令</text>
+<text x="344" y="202" font-size="16" fill="#3a352d">商人 B 应付</text>
+
+
+<text x="320" y="256" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">一笔交易，两处记载</text>
+<rect x="36" y="272" width="568" height="98" fill="#f0e8d4" stroke="#d9cfb8" stroke-width="1.4"/>
+<text x="52" y="298" font-size="17" font-weight="700" fill="#2a2723">为什么这是制度而不只是记账</text>
+<text x="52" y="324" font-size="16" fill="#4a443a">合伙企业在合伙人不在场时仍能运转；远距离的信用可以逐笔核对；</text>
+<text x="52" y="348" font-size="16" fill="#4a443a">数字能被复核，信任就能被制度化。13世纪它在意大利商业城市扩散。</text>
+<text x="36" y="398" font-size="16" fill="#5f584c">它的成熟形态要到13世纪后才定型；</text>
+<text x="36" y="422" font-size="16" fill="#5f584c">把它完整写进教科书的是1494年帕契奥利的《算术、几何、比例与比例论》</text>
+<text x="36" y="436" font-size="13" fill="#7a7264">示意图 · 据商业史与会计史研究绘制</text>
+</svg>

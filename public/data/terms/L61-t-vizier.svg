@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+
+<text x="36" y="52" font-size="26" font-weight="700" fill="#2a2723">维齐尔</text>
+<text x="36" y="78" font-size="16" fill="#7a7264">塞尔柱的首相职位：军、财、法、人事集中于一身</text>
+<rect x="220" y="100" width="200" height="56" fill="#efe3c9" stroke="#a8874a" stroke-width="2.2"/>
+<text x="320" y="134" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">维齐尔</text>
+<path d="M320,156 L320,182" stroke="#2a2723" stroke-width="2"/>
+<path d="M100,182 L540,182" stroke="#2a2723" stroke-width="2"/>
+<path d="M100,182 L100,206 M253,182 L253,206 M387,182 L387,206 M540,182 L540,206" stroke="#2a2723" stroke-width="2"/>
+<rect x="52" y="206" width="96" height="76" fill="#e3ded1" stroke="#8a8175" stroke-width="1.8"/>
+<text x="100" y="236" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">军</text>
+<text x="100" y="260" font-size="14" fill="#5c554a" text-anchor="middle">军饷</text>
+<text x="100" y="278" font-size="14" fill="#5c554a" text-anchor="middle">将领任免</text>
+<rect x="205" y="206" width="96" height="76" fill="#e3ded1" stroke="#8a8175" stroke-width="1.8"/>
+<text x="253" y="236" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">财</text>
+<text x="253" y="260" font-size="14" fill="#5c554a" text-anchor="middle">土地税</text>
+<text x="253" y="278" font-size="14" fill="#5c554a" text-anchor="middle">商税关卡</text>
+<rect x="339" y="206" width="96" height="76" fill="#e3ded1" stroke="#8a8175" stroke-width="1.8"/>
+<text x="387" y="236" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">法</text>
+<text x="387" y="260" font-size="14" fill="#5c554a" text-anchor="middle">卡迪任免</text>
+<text x="387" y="278" font-size="14" fill="#5c554a" text-anchor="middle">教团关系</text>
+<rect x="492" y="206" width="96" height="76" fill="#e3ded1" stroke="#8a8175" stroke-width="1.8"/>
+<text x="540" y="236" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">人事</text>
+<text x="540" y="260" font-size="14" fill="#5c554a" text-anchor="middle">书记提拔</text>
+<text x="540" y="278" font-size="14" fill="#5c554a" text-anchor="middle">文书与印信</text>
+<rect x="52" y="306" width="536" height="76" fill="#e9e2cf" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="72" y="332" font-size="16" fill="#2a2723">设计者尼扎姆·穆尔克（1063—1092）主张四权互相牵制：</text>
+<text x="72" y="358" font-size="16" fill="#5c554a">任何一方独大，都会毁掉另一方；1092 年遇刺后，这套平衡随即散架。</text>
+<text x="36" y="424" font-size="13" fill="#8a8175">示意图 · 据《治国策》整理绘制</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="8" y="8" width="624" height="424" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="30" y="50" font-size="26" font-weight="700" fill="#2a2723">胡苏尼·库布瓦宫：平面与庭院</text>
+<text x="30" y="78" font-size="17" fill="#5c554a">基尔瓦岛上的苏丹宫室，约1310—1333年</text>
+<rect x="30" y="96" width="580" height="300" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<rect x="150" y="140" width="200" height="170" fill="none" stroke="#2a2723" stroke-width="2"/>
+<text x="250" y="132" font-size="17" text-anchor="middle" fill="#2a2723">南院</text>
+<rect x="185" y="175" width="130" height="100" fill="#f2ece0" stroke="#8a8175" stroke-width="1.5"/>
+<text x="250" y="228" font-size="16" text-anchor="middle" fill="#5c554a">下沉庭院</text>
+<circle cx="250" cy="196" r="22" fill="none" stroke="#3b6a8f" stroke-width="2.5"/>
+<text x="250" y="266" font-size="15" text-anchor="middle" fill="#3b6a8f">八角形浴池</text>
+<rect x="330" y="175" width="90" height="45" fill="#ded5bd" stroke="#8a8175" stroke-width="1.5"/>
+<text x="375" y="203" font-size="15" text-anchor="middle" fill="#5c554a">觐见庭</text>
+<text x="60" y="200" font-size="16" fill="#5c554a">客房与</text>
+<text x="60" y="224" font-size="16" fill="#5c554a">库房</text>
+<text x="470" y="200" font-size="16" fill="#5c554a">临海</text>
+<text x="470" y="224" font-size="16" fill="#5c554a">崖壁</text>
+<path d="M330 310 L420 310 L420 342" fill="none" stroke="#b5322b" stroke-width="3"/>
+<path d="M420 342 l -7 -12 l 14 0 z" fill="#b5322b"/>
+<text x="436" y="336" font-size="15" fill="#b5322b">下崖阶梯</text>
+<text x="436" y="358" font-size="15" fill="#b5322b">通往海滩</text>
+<text x="60" y="378" font-size="15" fill="#5c554a">一百余间房与露台，占地近万平方米</text>
+<text x="30" y="418" font-size="15" fill="#8a8175">示意图 · 据胡苏尼·库布瓦宫考古测绘绘制</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">松迪亚塔·凯塔</text>
+<text x="36" y="78" font-size="17" fill="#8a8175">马里的缔造者，卒于约1255年</text>
+<rect x="258" y="384" width="124" height="14" fill="#e8d9b2" stroke="#2a2723" stroke-width="1.8"/>
+<rect x="278" y="170" width="84" height="212" rx="20" fill="#f6f1e3" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M302 192L302 360M338 192L338 360" stroke="#d9c39a" stroke-width="2" fill="none"/>
+<circle cx="320" cy="140" r="26" fill="#f6f1e3" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M306 118A26 26 0 0 1 334 118" stroke="#a8874a" stroke-width="3.4" fill="none"/>
+<path d="M308 100L311 106M320 88L320 96M332 100L329 106" stroke="#a8874a" stroke-width="2.2" fill="none"/>
+<text x="44" y="136" font-size="17" font-weight="700" fill="#2a2723">王冠与「曼萨」称号</text>
+<path d="M200 130L292 120" stroke="#8a8175" stroke-width="1.2" fill="none"/>
+<circle cx="256" cy="248" r="10" fill="#e8d9b2" stroke="#2a2723" stroke-width="1.8"/>
+<text x="44" y="252" font-size="17" fill="#2a2723">建国（约1235）</text>
+<path d="M168 246L244 248" stroke="#8a8175" stroke-width="1.2" fill="none"/>
+<circle cx="256" cy="326" r="10" fill="#e8d9b2" stroke="#2a2723" stroke-width="1.8"/>
+<text x="44" y="330" font-size="17" fill="#2a2723">汇编《松迪亚塔》</text>
+<path d="M184 324L244 326" stroke="#8a8175" stroke-width="1.2" fill="none"/>
+<circle cx="384" cy="258" r="10" fill="#e8d9b2" stroke="#2a2723" stroke-width="1.8"/>
+<text x="430" y="262" font-size="17" fill="#2a2723">黄金与盐的商路</text>
+<path d="M398 258L418 258" stroke="#8a8175" stroke-width="1.2" fill="none"/>
+</svg>

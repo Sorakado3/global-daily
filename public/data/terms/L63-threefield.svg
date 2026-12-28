@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="26" font-weight="700" fill="#2a2723">三田制</text>
+<text x="36" y="78" font-size="16" fill="#6b6456">一块地分成春播、秋播、休耕三块，轮作而非年年重耕</text>
+<rect x="36" y="98" width="568" height="150" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<rect x="40" y="102" width="182" height="142" fill="#3d6b5e" opacity=".17" stroke="#2a2723" stroke-width="1.6"/>
+<text x="131" y="140" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">春播地</text>
+<text x="131" y="168" font-size="16" fill="#3a352d" text-anchor="middle">冬小麦</text>
+<path d="M54 186 L208 186" stroke="#3d6b5e" stroke-width="2" opacity=".55"/>
+<path d="M54 197 L208 197" stroke="#3d6b5e" stroke-width="2" opacity=".55"/>
+<path d="M54 208 L208 208" stroke="#3d6b5e" stroke-width="2" opacity=".55"/>
+<path d="M54 219 L208 219" stroke="#3d6b5e" stroke-width="2" opacity=".55"/>
+<path d="M54 230 L208 230" stroke="#3d6b5e" stroke-width="2" opacity=".55"/>
+<rect x="230" y="102" width="182" height="142" fill="#a8874a" opacity=".17" stroke="#2a2723" stroke-width="1.6"/>
+<text x="321" y="140" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">秋播地</text>
+<text x="321" y="168" font-size="16" fill="#3a352d" text-anchor="middle">春大麦</text>
+<path d="M244 186 L398 186" stroke="#a8874a" stroke-width="2" opacity=".55"/>
+<path d="M244 197 L398 197" stroke="#a8874a" stroke-width="2" opacity=".55"/>
+<path d="M244 208 L398 208" stroke="#a8874a" stroke-width="2" opacity=".55"/>
+<path d="M244 219 L398 219" stroke="#a8874a" stroke-width="2" opacity=".55"/>
+<path d="M244 230 L398 230" stroke="#a8874a" stroke-width="2" opacity=".55"/>
+<rect x="420" y="102" width="182" height="142" fill="#b5322b" opacity=".17" stroke="#2a2723" stroke-width="1.6"/>
+<text x="511" y="140" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">休耕地</text>
+<text x="511" y="168" font-size="16" fill="#3a352d" text-anchor="middle">牧草与恢复地力</text>
+<path d="M442 224 q8 -10 16 0 q8 10 16 0" stroke="#b5322b" stroke-width="2" fill="none" opacity=".8"/>
+<path d="M482 224 q8 -10 16 0 q8 10 16 0" stroke="#b5322b" stroke-width="2" fill="none" opacity=".8"/>
+<path d="M522 224 q8 -10 16 0 q8 10 16 0" stroke="#b5322b" stroke-width="2" fill="none" opacity=".8"/>
+<path d="M562 224 q8 -10 16 0 q8 10 16 0" stroke="#b5322b" stroke-width="2" fill="none" opacity=".8"/>
+<text x="36" y="274" font-size="19" font-weight="700" fill="#2a2723">地力怎么轮回来</text>
+<path d="M104 288 a20 20 0 1 1 6 14" fill="none" stroke="#3b6a8f" stroke-width="2.6"/>
+<path d="M110 302 l-2 -11 l10 6 z" fill="#3b6a8f"/>
+<text x="150" y="312" font-size="17" fill="#3a352d">秋播地 → 休耕地 → 春播地 → 秋播地，</text>
+<text x="150" y="338" font-size="17" fill="#3a352d">三年一轮，地力与牧草交替</text>
+<rect x="36" y="356" width="568" height="52" fill="#f0e8d4" stroke="#d9cfb8" stroke-width="1.4"/>
+<text x="52" y="378" font-size="16" fill="#4a443a">前提：各家的耕地相邻、牲口能协调、纠纷有人裁决——</text>
+<text x="52" y="399" font-size="16" fill="#4a443a">轮作因此也是一份合作契约</text>
+<text x="36" y="426" font-size="13" fill="#7a7264">示意图 · 据三田制农业史研究绘制</text>
+</svg>

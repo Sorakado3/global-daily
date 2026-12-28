@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">羊皮纸</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">从兽皮到书页：修院里多种工种接力的整条工艺链</text>
+<text x="48" y="150" font-size="13" fill="#7a7264">一份抄本 = 土地产出之外的第二份财富</text>
+<rect x="28" y="170" width="584" height="130" fill="#e9e2cf"/>
+<rect x="34" y="190" width="86" height="76" rx="4" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="77" y="222" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">刮毛</text>
+<text x="77" y="244" font-size="11" fill="#7a7264" text-anchor="middle">兽皮去毛</text>
+<path d="M120 228H123" stroke="#2a2723" stroke-width="2" fill="none"/><path d="M131 228l-9 -5v10z" fill="#2a2723"/><rect x="131" y="190" width="86" height="76" rx="4" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="174" y="222" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">鞣制</text>
+<text x="174" y="244" font-size="11" fill="#7a7264" text-anchor="middle">石灰浸软</text>
+<path d="M217 228H220" stroke="#2a2723" stroke-width="2" fill="none"/><path d="M228 228l-9 -5v10z" fill="#2a2723"/><rect x="228" y="190" width="86" height="76" rx="4" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="271" y="222" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">划栏</text>
+<text x="271" y="244" font-size="11" fill="#7a7264" text-anchor="middle">压出栏线</text>
+<path d="M314 228H317" stroke="#2a2723" stroke-width="2" fill="none"/><path d="M325 228l-9 -5v10z" fill="#2a2723"/><rect x="325" y="190" width="86" height="76" rx="4" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="368" y="222" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">涂蜡</text>
+<text x="368" y="244" font-size="11" fill="#7a7264" text-anchor="middle">备书写面</text>
+<path d="M411 228H414" stroke="#2a2723" stroke-width="2" fill="none"/><path d="M422 228l-9 -5v10z" fill="#2a2723"/><rect x="422" y="190" width="86" height="76" rx="4" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="465" y="222" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">装订</text>
+<text x="465" y="244" font-size="11" fill="#7a7264" text-anchor="middle">书脊缝合</text>
+<path d="M508 228H511" stroke="#2a2723" stroke-width="2" fill="none"/><path d="M519 228l-9 -5v10z" fill="#2a2723"/><rect x="519" y="190" width="86" height="76" rx="4" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="562" y="222" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">成书</text>
+<text x="562" y="244" font-size="11" fill="#7a7264" text-anchor="middle">入柜上锁</text>
+
+<path d="M420 290v22" stroke="#2a2723" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<rect x="120" y="312" width="180" height="56" rx="4" fill="#e3d3b4" stroke="#2a2723" stroke-width="2"/>
+<text x="210" y="338" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">抄写 · 校对 · 装帧</text>
+<text x="210" y="358" font-size="11" fill="#7a7264" text-anchor="middle">抄工、校对与装订各司其职</text>
+<path d="M306 340h58" stroke="#2a2723" stroke-width="2" fill="none"/>
+<path d="M356 340l-9 -5v10z" fill="#2a2723"/>
+<rect x="372" y="312" width="200" height="56" rx="4" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="472" y="338" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">造柜 · 上锁 · 保管</text>
+<text x="472" y="358" font-size="11" fill="#7a7264" text-anchor="middle">只抄有用的书，剩下的被放弃</text>
+<text x="48" y="404" font-size="12" fill="#7a7264">整条链条由院内多种工种分担，一部抄本因此可被复制</text>
+</svg>

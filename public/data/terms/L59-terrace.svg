@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">梯田与水利</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">雨林边缘的玉米农业：石砌台地、人工水库与运河</text>
+<path d="M28 250L300 250L300 412L28 412Z" fill="#efe8d8"/>
+<path d="M28 250L300 250" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M300 250L612 250" stroke="#2a2723" stroke-width="2.4"/>
+<rect x="60" y="268" width="220" height="26" fill="#e0d3b4" stroke="#2a2723" stroke-width="1.8"/>
+<rect x="88" y="302" width="220" height="26" fill="#e0d3b4" stroke="#2a2723" stroke-width="1.8"/>
+<rect x="116" y="336" width="220" height="26" fill="#e0d3b4" stroke="#2a2723" stroke-width="1.8"/>
+<rect x="144" y="370" width="220" height="26" fill="#e0d3b4" stroke="#2a2723" stroke-width="1.8"/>
+<g fill="#ac843a">
+<circle cx="86" cy="281" r="4"/><circle cx="112" cy="281" r="4"/><circle cx="138" cy="281" r="4"/><circle cx="164" cy="281" r="4"/><circle cx="190" cy="281" r="4"/><circle cx="216" cy="281" r="4"/><circle cx="242" cy="281" r="4"/>
+<circle cx="114" cy="315" r="4"/><circle cx="140" cy="315" r="4"/><circle cx="166" cy="315" r="4"/><circle cx="192" cy="315" r="4"/><circle cx="218" cy="315" r="4"/><circle cx="244" cy="315" r="4"/><circle cx="270" cy="315" r="4"/>
+<circle cx="142" cy="349" r="4"/><circle cx="168" cy="349" r="4"/><circle cx="194" cy="349" r="4"/><circle cx="220" cy="349" r="4"/><circle cx="246" cy="349" r="4"/><circle cx="272" cy="349" r="4"/><circle cx="298" cy="349" r="4"/>
+</g>
+<text x="46" y="238" font-size="15" font-weight="700" fill="#2a2723">坡地台地</text>
+<path d="M300 232L340 214" stroke="#2a2723" stroke-width="1.2"/>
+<text x="392" y="238" font-size="15" font-weight="700" fill="#2a2723">旱季水最紧张</text>
+<path d="M344 250L376 272" stroke="#2a2723" stroke-width="1.2"/>
+<rect x="470" y="286" width="130" height="70" fill="#cfe0d2" stroke="#2a2723" stroke-width="2"/>
+<path d="M470 286Q535 268 600 286" fill="#cfe0d2" stroke="#2a2723" stroke-width="2"/>
+<text x="535" y="322" font-size="13" fill="#2a2723" text-anchor="middle">人工水库</text>
+<text x="535" y="340" font-size="12" fill="#7a7264" text-anchor="middle">瓦卡（埃尔皮拉尔）</text>
+<rect x="380" y="336" width="90" height="34" fill="#ded5bd" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M380 348H470" stroke="#2a2723" stroke-width="2"/>
+<text x="425" y="366" font-size="12" fill="#2a2723" text-anchor="middle">堤坝与沟渠</text>
+<path d="M470 340H470M470 356H470" stroke="#2a2723" stroke-width="0"/>
+<path d="M425 336V300" stroke="#2a2723" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="46" y="428" font-size="13" fill="#7a7264">水库容量大的城人口就多；玉米是主食但扛不住旱灾</text>
+</svg>

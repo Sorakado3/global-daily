@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1180" viewBox="0 0 720 1180" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1180" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1160" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">哥特式教堂的剖面逻辑</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">十二世纪后期起：飞扶壁把重量导向墩柱，腾出墙面装彩窗（线描示意）</text>
+<line x1="56" y1="930" x2="664" y2="930" stroke="#2a2723" stroke-width="2.5"/>
+<rect x="56" y="930" width="608" height="14" fill="#e3dcc8" stroke="#2a2723" stroke-width="1.6"/>
+<rect x="250" y="630" width="220" height="300" fill="#f3ecdb" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M250 630 L250 370 L360 285 L470 370 L470 630 Z" fill="#efe7d2" stroke="#2a2723" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M320 930 L320 840 L360 798 L400 840 L400 930 Z" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<path d="M332 930 L332 834 L360 806 L388 834 L388 930 Z" fill="#efe6d2" stroke="#2a2723" stroke-width="1.4"/>
+<circle cx="360" cy="425" r="44" fill="#c3d4dc" stroke="#2a2723" stroke-width="2.4"/>
+<circle cx="360" cy="425" r="13" fill="#b5322b" stroke="#2a2723" stroke-width="1.8"/>
+<line x1="373.0" y1="425.0" x2="404.0" y2="425.0" stroke="#2a2723" stroke-width="1.5"/>
+<line x1="371.3" y1="431.5" x2="398.1" y2="447.0" stroke="#2a2723" stroke-width="1.5"/>
+<line x1="366.5" y1="436.3" x2="382.0" y2="463.1" stroke="#2a2723" stroke-width="1.5"/>
+<line x1="360.0" y1="438.0" x2="360.0" y2="469.0" stroke="#2a2723" stroke-width="1.5"/>
+<line x1="353.5" y1="436.3" x2="338.0" y2="463.1" stroke="#2a2723" stroke-width="1.5"/>
+<line x1="348.7" y1="431.5" x2="321.9" y2="447.0" stroke="#2a2723" stroke-width="1.5"/>
+<line x1="347.0" y1="425.0" x2="316.0" y2="425.0" stroke="#2a2723" stroke-width="1.5"/>
+<line x1="348.7" y1="418.5" x2="321.9" y2="403.0" stroke="#2a2723" stroke-width="1.5"/>
+<line x1="353.5" y1="413.7" x2="338.0" y2="386.9" stroke="#2a2723" stroke-width="1.5"/>
+<line x1="360.0" y1="412.0" x2="360.0" y2="381.0" stroke="#2a2723" stroke-width="1.5"/>
+<line x1="366.5" y1="413.7" x2="382.0" y2="386.9" stroke="#2a2723" stroke-width="1.5"/>
+<line x1="371.3" y1="418.5" x2="398.1" y2="403.0" stroke="#2a2723" stroke-width="1.5"/>
+<circle cx="360" cy="425" r="29" fill="none" stroke="#2a2723" stroke-width="1.2" opacity=".7"/>
+<path d="M275 525 L275 595 L300 625 L325 595 L325 525 Z" fill="#c3d4dc" stroke="#2a2723" stroke-width="2"/>
+<line x1="300" y1="525" x2="300" y2="625" stroke="#2a2723" stroke-width="1.1" opacity=".8"/>
+<path d="M395 525 L395 595 L420 625 L445 595 L445 525 Z" fill="#c3d4dc" stroke="#2a2723" stroke-width="2"/>
+<line x1="420" y1="525" x2="420" y2="625" stroke="#2a2723" stroke-width="1.1" opacity=".8"/>
+<rect x="120" y="780" width="130" height="150" fill="#f3ecdb" stroke="#2a2723" stroke-width="2"/>
+<path d="M120 780 L185 712 L250 780" fill="none" stroke="#2a2723" stroke-width="2"/>
+<path d="M470 600 L560 410 L560 370 L470 550 Z" fill="#e3dcc8" stroke="#2a2723" stroke-width="2.2"/>
+<rect x="540" y="330" width="40" height="240" fill="#e3dcc8" stroke="#2a2723" stroke-width="2.2"/>
+<path d="M540 330 L548 288 L560 266 L572 288 L580 330 Z" fill="#d9cfb8" stroke="#2a2723" stroke-width="1.8"/>
+<rect x="556" y="310" width="8" height="180" fill="#2a2723" opacity=".5"/>
+<path d="M272 370 L293 310" stroke="#a8874a" stroke-width="1.3" opacity=".85" fill="none"/>
+<path d="M316 368 L337 308" stroke="#a8874a" stroke-width="1.3" opacity=".85" fill="none"/>
+<path d="M360 366 L381 306" stroke="#a8874a" stroke-width="1.3" opacity=".85" fill="none"/>
+<path d="M404 364 L425 304" stroke="#a8874a" stroke-width="1.3" opacity=".85" fill="none"/>
+<path d="M448 362 L469 302" stroke="#a8874a" stroke-width="1.3" opacity=".85" fill="none"/>
+<rect x="40" y="128" width="640" height="82" fill="#f3ecdb" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="62" y="162" font-size="24" font-weight="600" fill="#2a2723" text-anchor="start">结构剖面：墙、拱与光</text>
+<text x="62" y="194" font-size="17" font-weight="600" fill="#5c554a" text-anchor="start">罗马式以厚墙小窗遮蔽，哥特式以骨架承重换取满墙彩窗</text>
+<path d="M360 381 L300 244" stroke="#b5322b" stroke-width="1.2"/>
+<circle cx="360" cy="381" r="3" fill="#b5322b"/>
+<text x="300" y="232" font-size="19" font-weight="600" fill="#b5322b" text-anchor="middle">玫瑰窗：城市教区的信仰地标</text>
+<path d="M445 573 L520 344 L590 372" stroke="#3b6a8f" stroke-width="1.2" fill="none"/>
+<circle cx="445" cy="573" r="3" fill="#3b6a8f"/>
+<text x="696" y="354" font-size="19" font-weight="600" fill="#3b6a8f" text-anchor="end">高侧窗</text><text x="696" y="376" font-size="15" fill="#3b6a8f" text-anchor="end">把经文放进光里</text>
+<path d="M516 475 L540 296 L594 296" stroke="#3d6b5e" stroke-width="1.2" fill="none"/>
+<circle cx="516" cy="475" r="3" fill="#3d6b5e"/>
+<text x="696" y="292" font-size="19" font-weight="600" fill="#3d6b5e" text-anchor="end">飞扶壁</text><text x="696" y="312" font-size="15" fill="#3d6b5e" text-anchor="end">把推力引向墩柱</text>
+<path d="M560 290 L600 268 L624 260" stroke="#a8874a" stroke-width="1.2" fill="none"/>
+<circle cx="560" cy="290" r="3" fill="#a8874a"/>
+<text x="696" y="236" font-size="19" font-weight="600" fill="#a8874a" text-anchor="end">尖顶</text><text x="696" y="256" font-size="15" fill="#a8874a" text-anchor="end">飞扶壁压顶</text>
+<path d="M300 300 L214 316" stroke="#a8874a" stroke-width="1.2"/>
+<circle cx="300" cy="300" r="3" fill="#a8874a"/>
+<text x="214" y="304" font-size="19" font-weight="600" fill="#a8874a" text-anchor="end">屋架与肋架拱顶</text>
+<path d="M150 740 L132 690" stroke="#3b6a8f" stroke-width="1.2"/>
+<circle cx="150" cy="740" r="3" fill="#3b6a8f"/>
+<text x="132" y="678" font-size="19" font-weight="600" fill="#3b6a8f" text-anchor="middle">侧廊：香客与市井穿行</text>
+<path d="M400 798 L690 800" stroke="#2a2723" stroke-width="1.2"/>
+<circle cx="400" cy="798" r="3" fill="#2a2723"/>
+<text x="686" y="788" font-size="19" font-weight="600" fill="#2a2723" text-anchor="end">尖券大门：人流与货物的门</text>
+<rect x="56" y="964" width="120" height="8" fill="#2a2723"/>
+<rect x="56" y="964" width="2" height="14" fill="#2a2723"/>
+<rect x="86" y="964" width="2" height="14" fill="#2a2723"/>
+<rect x="116" y="964" width="2" height="14" fill="#2a2723"/>
+<rect x="146" y="964" width="2" height="14" fill="#2a2723"/>
+<text x="56" y="998" font-size="17" font-weight="600" fill="#6b6456" text-anchor="start">比例尺：约0—24米（示意，非实测）</text>
+<rect x="40" y="1022" width="640" height="94" fill="#f3ecdb" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="62" y="1054" font-size="19" font-weight="600" fill="#2a2723" text-anchor="start">为什么教会愿意花钱造这种建筑</text>
+<text x="62" y="1082" font-size="17" font-weight="600" fill="#5f584c" text-anchor="start">主教座堂既是城市身份的门面，也是主教与市议会争夺主导权的舞台；</text>
+<text x="62" y="1106" font-size="17" font-weight="600" fill="#5f584c" text-anchor="start">飞扶壁让石匠有活干，彩窗让玻璃匠与画家进入城市经济。</text>
+<text x="40" y="1160" font-size="17" fill="#7a7264">示意图 · 据哥特建筑结构通识绘制，为原理示意而非具体教堂实测复原</text>
+</svg>

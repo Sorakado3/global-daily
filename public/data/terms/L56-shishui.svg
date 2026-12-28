@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">什一税</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">农产品十分之一归教会：修院从领主收成里分走的一份</text>
+<rect x="28" y="250" width="584" height="162" fill="#e9e2cf"/>
+<path d="M28 250H612" stroke="#2a2723" stroke-width="2.2"/>
+<rect x="52" y="278" width="180" height="100" fill="#e3d3b4" stroke="#2a2723" stroke-width="2"/>
+<path d="M52 300H232M52 322H232M52 344H232" stroke="#b3a482" stroke-width="1.3"/>
+<g fill="#c9ab77" stroke="#2a2723" stroke-width="1.2">
+<path d="M70 296q8 -14 16 0z"/><path d="M100 296q8 -14 16 0z"/><path d="M130 296q8 -14 16 0z"/><path d="M160 296q8 -14 16 0z"/><path d="M190 296q8 -14 16 0z"/>
+<path d="M70 318q8 -14 16 0z"/><path d="M100 318q8 -14 16 0z"/><path d="M130 318q8 -14 16 0z"/><path d="M160 318q8 -14 16 0z"/><path d="M190 318q8 -14 16 0z"/>
+<path d="M70 340q8 -14 16 0z"/><path d="M100 340q8 -14 16 0z"/><path d="M130 340q8 -14 16 0z"/><path d="M160 340q8 -14 16 0z"/><path d="M190 340q8 -14 16 0z"/>
+</g>
+<text x="62" y="278" font-size="14" font-weight="700" fill="#2a2723">农田收成（十份）</text>
+<rect x="278" y="292" width="70" height="34" fill="#b5322b" stroke="#2a2723" stroke-width="1.8"/>
+<text x="288" y="315" font-size="13" fill="#f6f1e3">其中一份</text>
+<text x="272" y="348" font-size="13" fill="#7a7264">九份归领主</text>
+<path d="M236 320H270" stroke="#2a2723" stroke-width="2.2"/>
+<path d="M266 314l10 6-10 6z" fill="#2a2723"/>
+<rect x="396" y="262" width="176" height="104" fill="#ded5bd" stroke="#2a2723" stroke-width="2.2"/>
+<path d="M396 262h176l-88 -46z" fill="#e3d3b4" stroke="#2a2723" stroke-width="2.2"/>
+<path d="M470 216v-22M462 202h16" stroke="#2a2723" stroke-width="2.4"/>
+<rect x="452" y="302" width="26" height="64" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.6"/>
+<path d="M352 310H390" stroke="#2a2723" stroke-width="2.2"/>
+<path d="M384 304l10 6-10 6z" fill="#2a2723"/>
+<text x="430" y="392" font-size="14" font-weight="700" fill="#2a2723">修院粮仓</text>
+<text x="52" y="396" font-size="13" fill="#7a7264">什一税与什一献礼并行：教会免税在前，先例在后</text>
+</svg>

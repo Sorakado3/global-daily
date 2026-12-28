@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1060" viewBox="0 0 720 1060" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1060" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1040" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">曼齐刻尔特与安纳托利亚门户</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">1071 年的胜负如何变成一条进军的通道</text>
+<rect x="40" y="118" width="640" height="600" fill="#f3ecdb" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M40,640 L200,628 L330,660 L680,640 L680,718 L40,718 Z" fill="#dde8ee" stroke="#3b6a8f" stroke-width="1.5"/>
+<text x="120" y="688" font-size="19" font-weight="700" fill="#3b6a8f">地中海</text>
+<path d="M150,150 L250,150 L262,196 L180,214 L140,190 Z" fill="#dde8ee" stroke="#3b6a8f" stroke-width="1.5"/>
+<text x="200" y="180" font-size="17" font-weight="700" fill="#3b6a8f" text-anchor="middle">黑海</text>
+<path d="M60,235 L160,215 L210,250 L250,300 L300,330 L320,400 L250,420 L150,390 L80,320 Z" fill="#efe4cd" stroke="#8a8175" stroke-width="1.4"/>
+<text x="132" y="300" font-size="21" font-weight="700" fill="#5c554a">安纳托利亚</text>
+<text x="140" y="326" font-size="17" fill="#7a7264">高原与盐湖</text>
+<path d="M330,230 L620,215 L660,420 L520,500 L380,470 L320,350 Z" fill="#efe3c9" stroke="#a8874a" stroke-width="1.6"/>
+<text x="480" y="250" font-size="22" font-weight="700" fill="#8a6a2f" text-anchor="middle">塞尔柱控制区</text>
+<circle cx="360" cy="300" r="8" fill="#f6f1e3" stroke="#b5322b" stroke-width="3.5"/>
+<text x="374" y="294" font-size="22" font-weight="700" fill="#b5322b">曼齐刻尔特</text>
+<text x="374" y="320" font-size="17" fill="#8a8175">1071.8.26 · 凡湖西南</text>
+<circle cx="255" cy="360" r="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="2.5"/>
+<text x="265" y="366" font-size="18" fill="#2a2723">安卡拉</text>
+<circle cx="200" cy="330" r="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="2.5"/>
+<text x="210" y="318" font-size="18" fill="#2a2723">尼西亚</text>
+<text x="208" y="344" font-size="16" fill="#b5322b">1090 陷落</text>
+<circle cx="270" cy="420" r="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="2.5"/>
+<text x="280" y="426" font-size="18" fill="#2a2723">埃迪斯纳</text>
+<circle cx="120" cy="470" r="6" fill="#f6f1e3" stroke="#3b6a8f" stroke-width="2.5"/>
+<text x="130" y="476" font-size="18" fill="#2a2723">阿索斯（拜占庭）</text>
+<circle cx="85" cy="255" r="6" fill="#f6f1e3" stroke="#3b6a8f" stroke-width="2.5"/>
+<text x="95" y="240" font-size="18" fill="#2a2723">君士坦丁堡</text>
+<path d="M372,306 C330,330 300,344 268,352" fill="none" stroke="#b5322b" stroke-width="4" stroke-dasharray="12 8"/>
+<polygon points="272,346 256,352 272,360" fill="#b5322b"/>
+<path d="M262,362 C238,378 216,392 192,402" fill="none" stroke="#b5322b" stroke-width="4" stroke-dasharray="12 8"/>
+<polygon points="196,396 180,404 196,412" fill="#b5322b"/>
+<path d="M366,286 C420,330 470,400 500,470" fill="none" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="10 7"/>
+<polygon points="496,464 512,472 496,482" fill="#a8874a"/>
+<text x="430" y="545" font-size="18" font-weight="700" fill="#a8874a">1110 年代的推进方向</text>
+<path d="M600,520 C540,560 440,590 340,610" fill="none" stroke="#3d6b5e" stroke-width="3.5" stroke-dasharray="6 8"/>
+<polygon points="346,604 330,612 346,620" fill="#3d6b5e"/>
+<text x="300" y="590" font-size="18" font-weight="700" fill="#3d6b5e" text-anchor="end">向叙利亚海岸的商路</text>
+<rect x="40" y="740" width="640" height="270" fill="#f3ecdb" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="774" font-size="24" font-weight="700" fill="#2a2723">一条因果链</text>
+<text x="60" y="808" font-size="18" fill="#2a2723">① 罗曼努斯四世宣战，阿尔普·阿尔斯兰以劫掠与拖延消耗对手</text>
+<text x="60" y="838" font-size="18" fill="#2a2723">② 决战时佯退引诱，两翼骑兵合围，拜占庭中央被击溃</text>
+<text x="60" y="868" font-size="18" fill="#2a2723">③ 皇帝被俘，拜占庭随即内战，1081 年才重新稳定</text>
+<text x="60" y="898" font-size="18" fill="#2a2723">④ 小亚细亚屏障消失：1077 罗姆苏丹国，1090 尼西亚陷落</text>
+<text x="60" y="928" font-size="18" fill="#2a2723">⑤ 安纳托利亚门户洞开，边境政权与商路路线随之西移</text>
+<text x="60" y="972" font-size="17" fill="#8a8175">示意图 · 据拜占庭与阿拉伯史料及现代研究整理绘制，非等比地图</text>
+</svg>

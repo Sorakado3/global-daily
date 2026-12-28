@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+
+<text x="36" y="52" font-size="26" font-weight="700" fill="#2a2723">瓦克夫（宗教基金）</text>
+<text x="36" y="78" font-size="16" fill="#7a7264">捐赠形成基金，收益供养机构，机构因此独立于王朝更替</text>
+<rect x="46" y="106" width="120" height="64" fill="#e3ded1" stroke="#8a8175" stroke-width="1.8"/>
+<text x="106" y="134" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">捐赠</text>
+<text x="106" y="158" font-size="14" fill="#5c554a" text-anchor="middle">土地·店铺·现金</text>
+<rect x="260" y="106" width="120" height="64" fill="#efe3c9" stroke="#a8874a" stroke-width="2"/>
+<text x="320" y="134" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">基金</text>
+<text x="320" y="158" font-size="14" fill="#5c554a" text-anchor="middle">条款写入文书</text>
+<rect x="474" y="106" width="120" height="64" fill="#e3ded1" stroke="#8a8175" stroke-width="1.8"/>
+<text x="534" y="134" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">收益</text>
+<text x="534" y="158" font-size="14" fill="#5c554a" text-anchor="middle">不可随意动用</text>
+<path d="M166,138 L260,138 M380,138 L474,138" stroke="#b5322b" stroke-width="2.5"/>
+<polygon points="256,132 270,138 256,144" fill="#b5322b"/>
+<polygon points="470,132 484,138 470,144" fill="#b5322b"/>
+<path d="M534,170 L534,200 L320,200 L320,226" fill="none" stroke="#3d6b5e" stroke-width="2.5"/>
+<polygon points="314,222 320,236 326,222" fill="#3d6b5e"/>
+<rect x="200" y="236" width="240" height="62" fill="#dde5df" stroke="#3d6b5e" stroke-width="2"/>
+<text x="320" y="264" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">机构：清真寺·经学院</text>
+<text x="320" y="288" font-size="15" fill="#5c554a" text-anchor="middle">旅舍·医院·法官·苏非道团</text>
+<rect x="46" y="322" width="548" height="76" fill="#f0e8d6" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="66" y="350" font-size="16" fill="#2a2723">1065 年伊斯法罕尼扎米亚经学院由瓦克夫供养：</text>
+<text x="66" y="376" font-size="16" fill="#5c554a">薪俸、食宿与津贴都有稳定来源，学问因此能在王朝竞争中延续。</text>
+<text x="36" y="424" font-size="13" fill="#8a8175">示意图 · 据伊斯兰社会史相关研究整理绘制</text>
+</svg>

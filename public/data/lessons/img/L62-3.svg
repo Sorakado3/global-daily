@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="900" viewBox="0 0 720 900" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="900" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="880" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="54" font-size="34" font-weight="700" fill="#2a2723">围城的机械与地貌</text>
+<text x="34" y="84" font-size="19" fill="#7a7264">1098 年安条克 · 一场决定东征成败的工程学问题</text>
+<g stroke="#2a2723" stroke-width="2.6" fill="none">
+<path d="M40 600 H680"/>
+<path d="M40 600 C62 574 92 570 114 596 C136 622 158 622 180 596 C204 570 234 570 258 598"/>
+</g>
+<text x="40" y="646" font-size="17" fill="#6b6357">壕沟：切断守军出击与反扑的通道</text>
+<g stroke="#2a2723" stroke-width="2.6" fill="none">
+<path d="M60 600 V250 H210 V600"/>
+<path d="M60 250 H210"/>
+<path d="M60 330 H210"/>
+<path d="M60 410 H210"/>
+<path d="M80 250 V600"/>
+<path d="M135 250 V600"/>
+<path d="M190 250 V600"/>
+</g>
+<rect x="66" y="200" width="140" height="42" fill="#b5322b"/>
+<text x="86" y="228" font-size="19" font-weight="700" fill="#f6f1e3">穆斯林城墙</text>
+<text x="60" y="676" font-size="17" fill="#6b6357">城墙塔楼密集，安条克逾四百座塔</text>
+<g stroke="#2a2723" stroke-width="2.6" fill="none">
+<path d="M310 600 V440"/>
+<path d="M276 600 L310 440 L344 600"/>
+<path d="M256 600 L310 470 L364 600"/>
+</g>
+<circle cx="310" cy="404" r="10" fill="#b5322b"/>
+<text x="270" y="356" font-size="21" font-weight="700" fill="#2a2723">投石机</text>
+<text x="222" y="382" font-size="16" fill="#6b6357">配重抛射 · 石弹数十公斤</text>
+<text x="262" y="706" font-size="16" fill="#6b6357">攻城者所立木架</text>
+<g stroke="#2a2723" stroke-width="2.6" fill="none">
+<path d="M460 600 V320 H540 V600"/>
+<path d="M460 320 L500 282 L540 320"/>
+<path d="M480 390 H520"/>
+<path d="M480 460 H520"/>
+<path d="M480 530 H520"/>
+<circle cx="500" cy="352" r="8"/>
+</g>
+<text x="440" y="262" font-size="21" font-weight="700" fill="#2a2723">攻城塔</text>
+<text x="424" y="242" font-size="16" fill="#6b6357">木构数层 · 覆皮防箭</text>
+<text x="430" y="636" font-size="17" fill="#6b6357">贴墙推进的移动木塔</text>
+<g stroke="#2a2723" stroke-width="2.2" fill="none">
+<path d="M614 600 V330"/>
+<path d="M592 330 L614 302 L636 330"/>
+<path d="M600 358 H628"/>
+<path d="M600 392 H628"/>
+</g>
+<text x="576" y="288" font-size="19" font-weight="700" fill="#2a2723">云梯</text>
+<text x="580" y="672" font-size="16" fill="#6b6357">贴墙攀登</text>
+<rect x="34" y="748" width="652" height="92" fill="#e9e2cf" stroke="#8a8175" stroke-width="1.4"/>
+<text x="50" y="780" font-size="19" font-weight="700" fill="#2a2723">攻城八个月的实际账目</text>
+<text x="50" y="806" font-size="17" fill="#2a2723">攻城塔被守军烧毁 · 水井被封 · 痢疾与坏疽流行 ·</text>
+<text x="50" y="830" font-size="17" fill="#2a2723">战马宰食殆尽 · 破城靠守门人菲鲁兹开门，而非强攻</text>
+<text x="34" y="878" font-size="16" fill="#8a8175">示意图 · 据 William of Tyure 等编年史记载的攻城要素绘制</text>
+</svg>

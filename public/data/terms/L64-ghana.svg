@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">加纳帝国</text>
+<text x="36" y="78" font-size="17" fill="#8a8175">桑尼科人的黄金之国，约750—1076年</text>
+<rect x="100" y="92" width="300" height="48" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.8"/>
+<text x="115" y="122" font-size="17" fill="#2a2723">撒哈拉以北：盐、布匹与阿拉伯商人</text>
+<ellipse cx="280" cy="280" rx="185" ry="92" fill="#e8d9b2" stroke="#2a2723" stroke-width="2.4"/>
+<rect x="185" y="168" width="200" height="30" fill="#efe7d2" stroke="#2a2723" stroke-width="1.6"/>
+<text x="285" y="189" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">跨撒哈拉商路</text>
+<path d="M285 166L285 150" stroke="#b5322b" stroke-width="2.2" fill="none"/>
+<path d="M278 150L292 150L285 141Z" fill="#b5322b"/>
+<text x="280" y="226" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">加纳帝国</text>
+<text x="132" y="256" font-size="17" font-weight="700" fill="#2a2723">黄金产地</text>
+<circle cx="142" cy="276" r="6" fill="#d9c39a" stroke="#2a2723" stroke-width="1.4"/>
+<circle cx="142" cy="302" r="6" fill="#d9c39a" stroke="#2a2723" stroke-width="1.4"/>
+<text x="158" y="281" font-size="17" fill="#2a2723">巴姆布克</text>
+<text x="158" y="307" font-size="17" fill="#2a2723">布雷</text>
+<path d="M362 252L380 236L398 252Z" fill="#b5322b" stroke="#2a2723" stroke-width="1.6"/>
+<rect x="368" y="252" width="24" height="26" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.6"/>
+<text x="398" y="302" font-size="17" font-weight="700" fill="#2a2723" text-anchor="end">首都 库姆比萨利赫</text>
+<circle cx="470" cy="250" r="9" fill="#b5322b" stroke="#2a2723" stroke-width="1.6"/>
+<text x="486" y="256" font-size="17" font-weight="700" fill="#2a2723">苏苏（索苏）</text>
+<path d="M458 254L410 262" stroke="#2a2723" stroke-width="2" fill="none"/>
+<path d="M398 262L410 254L410 270Z" fill="#2a2723"/>
+<text x="420" y="292" font-size="17" fill="#b5322b">加纳崩解后</text>
+<path d="M430 282L446 266" stroke="#8a8175" stroke-width="1.1" fill="none"/>
+</svg>

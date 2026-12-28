@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1240" viewBox="0 0 720 1240" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1240" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1220" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="66" font-size="36" font-weight="700" fill="#2a2723">印度洋贸易的骨架</text>
+<text x="40" y="102" font-size="21" fill="#5c554a">季风、港口与两条方向的货物流</text>
+<rect x="40" y="128" width="640" height="700" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<rect x="60" y="156" width="230" height="132" fill="#e6dcc4" stroke="#a8874a" stroke-width="1.5"/>
+<text x="175" y="192" font-size="22" font-weight="700" text-anchor="middle" fill="#5c554a">非洲东岸</text>
+<text x="175" y="222" font-size="18" text-anchor="middle" fill="#8a8175">斯瓦希里海岸</text>
+<text x="175" y="248" font-size="18" text-anchor="middle" fill="#8a8175">与内陆高原</text>
+<rect x="430" y="156" width="230" height="132" fill="#e6dcc4" stroke="#a8874a" stroke-width="1.5"/>
+<text x="545" y="192" font-size="22" font-weight="700" text-anchor="middle" fill="#5c554a">印度西岸</text>
+<text x="545" y="222" font-size="18" text-anchor="middle" fill="#8a8175">与波斯湾</text>
+<text x="545" y="248" font-size="18" text-anchor="middle" fill="#8a8175">阿拉伯半岛</text>
+<rect x="285" y="392" width="150" height="150" fill="#efe7d3" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="360" y="440" font-size="20" font-weight="700" text-anchor="middle" fill="#5c554a">阿拉伯海</text>
+<text x="360" y="470" font-size="16" text-anchor="middle" fill="#8a8175">季风横渡区</text>
+<text x="360" y="496" font-size="16" text-anchor="middle" fill="#8a8175">往返数月</text>
+<circle cx="110" cy="322" r="9" fill="#b5322b" stroke="#2a2723" stroke-width="2"/>
+<text x="110" y="312" font-size="17" text-anchor="middle" fill="#2a2723">摩加迪沙</text>
+<circle cx="176" cy="336" r="8" fill="#b5322b" stroke="#2a2723" stroke-width="2"/>
+<text x="176" y="358" font-size="16" text-anchor="middle" fill="#2a2723">蒙巴萨</text>
+<circle cx="230" cy="344" r="8" fill="#b5322b" stroke="#2a2723" stroke-width="2"/>
+<text x="230" y="366" font-size="16" text-anchor="middle" fill="#2a2723">拉穆</text>
+<circle cx="278" cy="358" r="9" fill="#b5322b" stroke="#2a2723" stroke-width="2"/>
+<text x="278" y="380" font-size="16" text-anchor="middle" fill="#2a2723">基尔瓦</text>
+<circle cx="140" cy="470" r="9" fill="#b5322b" stroke="#2a2723" stroke-width="2"/>
+<text x="140" y="492" font-size="17" text-anchor="middle" fill="#2a2723">索法拉</text>
+<circle cx="178" cy="546" r="8" fill="#8a8175" stroke="#2a2723" stroke-width="2"/>
+<text x="178" y="568" font-size="16" text-anchor="middle" fill="#5c554a">马蓬古布韦</text>
+<circle cx="110" cy="648" r="9" fill="#a8874a" stroke="#2a2723" stroke-width="2"/>
+<text x="110" y="670" font-size="17" text-anchor="middle" fill="#2a2723">大津巴布韦</text>
+<circle cx="480" cy="322" r="9" fill="#3b6a8f" stroke="#2a2723" stroke-width="2"/>
+<text x="480" y="310" font-size="17" text-anchor="middle" fill="#2a2723">古吉拉特</text>
+<circle cx="566" cy="306" r="8" fill="#3b6a8f" stroke="#2a2723" stroke-width="2"/>
+<text x="566" y="292" font-size="16" text-anchor="middle" fill="#2a2723">喀拉拉</text>
+<circle cx="648" cy="290" r="9" fill="#3b6a8f" stroke="#2a2723" stroke-width="2"/>
+<text x="648" y="272" font-size="17" text-anchor="middle" fill="#2a2723">波斯湾</text>
+<path d="M130 312 Q 320 246 470 310" fill="none" stroke="#3b6a8f" stroke-width="4"/>
+<path d="M470 310 l -16 -7 l 3 15 z" fill="#3b6a8f"/>
+<text x="300" y="200" font-size="19" font-weight="700" fill="#3b6a8f">东北季风</text>
+<text x="300" y="226" font-size="16" fill="#5c554a">东非东行</text>
+<text x="300" y="250" font-size="16" fill="#8a8175">约11月至次年3月</text>
+<path d="M470 344 Q 330 420 236 366" fill="none" stroke="#b5322b" stroke-width="4"/>
+<path d="M236 366 l 16 7 l -3 -15 z" fill="#b5322b"/>
+<text x="452" y="418" font-size="19" font-weight="700" fill="#b5322b">西南季风</text>
+<text x="452" y="444" font-size="16" fill="#5c554a">西归东非</text>
+<text x="452" y="468" font-size="16" fill="#8a8175">约5月至9月</text>
+<path d="M110 648 Q 104 570 140 482" fill="none" stroke="#a8874a" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="196" y="600" font-size="17" fill="#8a8175">高原黄金</text>
+<text x="196" y="624" font-size="17" fill="#8a8175">驮队南下</text>
+<text x="470" y="760" font-size="17" fill="#8a8175">海岸线全长约一千五百海里</text>
+<rect x="40" y="852" width="640" height="330" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="888" font-size="21" font-weight="700" fill="#2a2723">图例与货流</text>
+<line x1="60" y1="918" x2="120" y2="918" stroke="#3b6a8f" stroke-width="4"/>
+<text x="134" y="925" font-size="18" fill="#5c554a">东北季风航路，约11月至次年3月</text>
+<line x1="60" y1="956" x2="120" y2="956" stroke="#b5322b" stroke-width="4"/>
+<text x="134" y="963" font-size="18" fill="#5c554a">西南季风航路，约5月至9月</text>
+<line x1="60" y1="994" x2="120" y2="994" stroke="#a8874a" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="134" y="1001" font-size="18" fill="#5c554a">内陆商道：黄金、象牙、犀角、龟甲下行</text>
+<circle cx="90" cy="1034" r="8" fill="#b5322b" stroke="#2a2723" stroke-width="2"/>
+<text x="134" y="1041" font-size="18" fill="#5c554a">东非港口城</text>
+<circle cx="90" cy="1074" r="8" fill="#3b6a8f" stroke="#2a2723" stroke-width="2"/>
+<text x="134" y="1081" font-size="18" fill="#5c554a">亚洲与波斯湾港口</text>
+<circle cx="90" cy="1114" r="8" fill="#a8874a" stroke="#2a2723" stroke-width="2"/>
+<text x="134" y="1121" font-size="18" fill="#5c554a">内陆产区与高原遗址</text>
+<text x="60" y="1158" font-size="17" fill="#5c554a">西行输出：黄金、象牙、珍珠、龟甲、红木</text>
+<text x="60" y="1184" font-size="17" fill="#5c554a">东行输入：青花瓷、布匹、釉陶、玻璃珠</text>
+<text x="40" y="1214" font-size="16" fill="#8a8175">示意图 · 据斯瓦希里海岸港口分布、季风方向与索法拉黄金贸易研究绘制</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">基里纳之战</text>
+<text x="36" y="78" font-size="17" fill="#8a8175">约1235年，马里对苏苏的决战</text>
+<text x="135" y="124" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">马里联军（松迪亚塔）</text>
+<text x="500" y="124" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">苏苏军（苏曼古鲁）</text>
+<path d="M40 285L232 285" stroke="#2a2723" stroke-width="1.6"/>
+<path d="M408 285L600 285" stroke="#2a2723" stroke-width="1.6"/>
+<path d="M55 172L55 250M95 172L95 250M135 172L135 250M175 172L175 250M215 172L215 250" stroke="#2a2723" stroke-width="2" fill="none"/>
+<path d="M51 178L55 166L59 178Z" fill="#2a2723"/>
+<path d="M91 178L95 166L99 178Z" fill="#2a2723"/>
+<path d="M131 178L135 166L139 178Z" fill="#2a2723"/>
+<path d="M171 178L175 166L179 178Z" fill="#2a2723"/>
+<path d="M211 178L215 166L219 178Z" fill="#2a2723"/>
+<circle cx="55" cy="262" r="13" fill="#e8d9b2" stroke="#2a2723" stroke-width="1.8"/>
+<circle cx="95" cy="262" r="13" fill="#e8d9b2" stroke="#2a2723" stroke-width="1.8"/>
+<circle cx="135" cy="262" r="13" fill="#e8d9b2" stroke="#2a2723" stroke-width="1.8"/>
+<circle cx="175" cy="262" r="13" fill="#e8d9b2" stroke="#2a2723" stroke-width="1.8"/>
+<circle cx="215" cy="262" r="13" fill="#e8d9b2" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M440 172L440 246M480 172L480 246M520 172L520 246M560 172L560 246" stroke="#2a2723" stroke-width="2" fill="none"/>
+<path d="M436 178L440 166L444 178Z" fill="#2a2723"/>
+<path d="M476 178L480 166L484 178Z" fill="#2a2723"/>
+<path d="M516 178L520 166L524 178Z" fill="#2a2723"/>
+<path d="M556 178L560 166L564 178Z" fill="#2a2723"/>
+<path d="M426 275L440 250L454 275Z" fill="#d9c39a" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M466 275L480 250L494 275Z" fill="#d9c39a" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M506 275L520 250L534 275Z" fill="#d9c39a" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M546 275L560 250L574 275Z" fill="#d9c39a" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M285 175L355 300M355 175L285 300" stroke="#2a2723" stroke-width="2.4" fill="none"/>
+<circle cx="320" cy="238" r="30" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.6"/>
+<text x="320" y="246" font-size="19" font-weight="700" fill="#b5322b" text-anchor="middle">决战</text>
+<path d="M240 312L284 312" stroke="#2a2723" stroke-width="2" fill="none"/>
+<path d="M292 312L281 305L281 319Z" fill="#2a2723"/>
+<path d="M400 312L356 312" stroke="#2a2723" stroke-width="2" fill="none"/>
+<path d="M348 312L359 305L359 319Z" fill="#2a2723"/>
+<rect x="95" y="336" width="450" height="54" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="320" y="370" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">联盟：凯塔氏族、巴马纳与孔科人</text>
+</svg>

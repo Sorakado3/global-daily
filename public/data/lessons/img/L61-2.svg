@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">塞尔柱体制怎么运转</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">苏丹 · 维齐尔 · 伊克塔 · 瓦克夫：一条自上而下的统治链</text>
+<rect x="240" y="130" width="240" height="62" fill="#e9dcd6" stroke="#b5322b" stroke-width="2"/>
+<text x="360" y="158" font-size="24" font-weight="700" fill="#b5322b" text-anchor="middle">苏丹（突厥出身）</text>
+<text x="360" y="182" font-size="17" fill="#5c554a" text-anchor="middle">哈里发仅为宗教象征</text>
+<rect x="240" y="232" width="240" height="62" fill="#efe3c9" stroke="#a8874a" stroke-width="2"/>
+<text x="360" y="260" font-size="20" font-weight="700" fill="#8a6a2f" text-anchor="middle">维齐尔（尼扎姆·穆尔克）</text>
+<text x="360" y="284" font-size="15" fill="#5c554a" text-anchor="middle">1063 年起掌军、财、法、人事</text>
+<path d="M360,294 L360,330" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M120,330 L600,330" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M120,330 L120,364 M360,330 L360,364 M600,330 L600,364" stroke="#2a2723" stroke-width="2.5"/>
+<rect x="46" y="364" width="148" height="70" fill="#e3ded1" stroke="#8a8175" stroke-width="1.6"/>
+<text x="120" y="392" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">军队</text>
+<text x="120" y="416" font-size="17" fill="#5c554a" text-anchor="middle">突厥骑兵</text>
+<rect x="286" y="364" width="148" height="70" fill="#e3ded1" stroke="#8a8175" stroke-width="1.6"/>
+<text x="360" y="392" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">财政</text>
+<text x="360" y="416" font-size="17" fill="#5c554a" text-anchor="middle">波斯书记与税册</text>
+<rect x="526" y="364" width="148" height="70" fill="#e3ded1" stroke="#8a8175" stroke-width="1.6"/>
+<text x="600" y="392" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">司法</text>
+<text x="600" y="416" font-size="17" fill="#5c554a" text-anchor="middle">卡迪与教团</text>
+<rect x="46" y="490" width="148" height="76" fill="#f0e8d6" stroke="#a8874a" stroke-width="1.6"/>
+<text x="120" y="518" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">伊克塔</text>
+<text x="120" y="542" font-size="16" fill="#5c554a" text-anchor="middle">采邑换服役</text>
+<text x="120" y="562" font-size="16" fill="#5c554a" text-anchor="middle">采地税收折军饷</text>
+<rect x="286" y="490" width="148" height="76" fill="#f0e8d6" stroke="#a8874a" stroke-width="1.6"/>
+<text x="360" y="518" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">土地税与什一税</text>
+<text x="360" y="542" font-size="16" fill="#5c554a" text-anchor="middle">灌溉区与旱地分等</text>
+<text x="360" y="562" font-size="16" fill="#5c554a" text-anchor="middle">什一税供宗教用途</text>
+<rect x="526" y="490" width="148" height="76" fill="#f0e8d6" stroke="#a8874a" stroke-width="1.6"/>
+<text x="600" y="518" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">瓦克夫</text>
+<text x="600" y="542" font-size="16" fill="#5c554a" text-anchor="middle">捐赠基金养机构</text>
+<text x="600" y="562" font-size="14" fill="#5c554a" text-anchor="middle">清真寺·经学院·旅舍</text>
+<path d="M120,434 L120,490 M360,434 L360,490 M600,434 L600,490" stroke="#8a8175" stroke-width="1.8"/>
+<path d="M120,566 L120,610 L600,610 L600,566" fill="none" stroke="#8a8175" stroke-width="1.8"/>
+<rect x="286" y="610" width="148" height="70" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.8"/>
+<text x="360" y="638" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">乡村与城镇</text>
+<text x="360" y="662" font-size="16" fill="#5c554a" text-anchor="middle">税、行会、市集与驿站</text>
+<rect x="40" y="716" width="640" height="230" fill="#f3ecdb" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="750" font-size="24" font-weight="700" fill="#2a2723">制度的两面</text>
+<text x="60" y="784" font-size="18" fill="#2a2723">· 军功采邑把土地与税收从中央剥离，边镇将领得以自建军队</text>
+<text x="60" y="814" font-size="18" fill="#2a2723">· 瓦克夫使清真寺与经学院免于王朝更替的清算，宗教成为国家伙伴</text>
+<text x="60" y="844" font-size="18" fill="#2a2723">· 维齐尔要同时压住军与财，一旦人亡政息，1080—1090 年代迅速失序</text>
+<text x="60" y="874" font-size="18" fill="#2a2723">· 地方分权让城市更繁荣，也让中央几乎无法集中资源应对大患</text>
+<text x="60" y="918" font-size="17" fill="#8a8175">示意图 · 据《治国策》与剑桥伊斯兰史相关研究整理绘制</text>
+</svg>

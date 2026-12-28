@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="54" font-size="34" font-weight="700" fill="#2a2723">第一次十字军的路线与战场</text>
+<text x="34" y="84" font-size="19" fill="#7a7264">1096—1099 · 从克莱蒙到耶路撒冷：陆路穿越小亚细亚，海路取道爱琴海</text>
+<rect x="30" y="104" width="660" height="620" fill="#e9e2cf" stroke="#8a8175" stroke-width="1.6"/>
+<path d="M30 300 H150 C230 330 250 420 220 470 C190 520 230 580 200 620 C180 660 190 700 170 724 L30 724 Z" fill="#cfe0d2" stroke="#3d6b5e" stroke-width="2"/>
+<path d="M250 180 C330 200 400 190 470 210" fill="none" stroke="#b5322b" stroke-width="4" stroke-dasharray="14 8"/>
+<path d="M470 210 C520 280 480 330 430 380 C400 410 380 430 360 470" fill="none" stroke="#b5322b" stroke-width="4" stroke-dasharray="14 8"/>
+<circle cx="140" cy="148" r="9" fill="#2a2723"/>
+<text x="86" y="126" font-size="20" fill="#2a2723">克莱蒙</text>
+<text x="86" y="180" font-size="16" fill="#6b6357">1095 布道</text>
+<circle cx="470" cy="210" r="9" fill="#b5322b"/>
+<text x="490" y="200" font-size="21" fill="#2a2723">君士坦丁堡</text>
+<text x="490" y="228" font-size="16" fill="#6b6357">1097 渡海</text>
+<circle cx="330" cy="196" r="9" fill="#b5322b"/>
+<text x="196" y="252" font-size="21" fill="#2a2723">尼西亚</text>
+<text x="196" y="278" font-size="16" fill="#6b6357">1097.6 攻城</text>
+<circle cx="392" cy="188" r="9" fill="#b5322b"/>
+<text x="418" y="140" font-size="21" fill="#2a2723">多利莱乌姆</text>
+<text x="418" y="166" font-size="16" fill="#6b6357">1097.7 野战</text>
+<circle cx="430" cy="380" r="10" fill="#a8874a"/>
+<text x="452" y="374" font-size="22" fill="#2a2723">安条克</text>
+<text x="452" y="400" font-size="16" fill="#6b6357">1098 围城八月</text>
+<circle cx="360" cy="470" r="10" fill="#b5322b"/>
+<text x="378" y="466" font-size="22" fill="#2a2723">耶路撒冷</text>
+<text x="378" y="492" font-size="16" fill="#6b6357">1099.7.15 陷落</text>
+<circle cx="580" cy="130" r="8" fill="#3d6b5e"/>
+<text x="598" y="136" font-size="17" fill="#2a2723">大马士革</text>
+<circle cx="600" cy="300" r="8" fill="#3d6b5e"/>
+<text x="618" y="306" font-size="17" fill="#2a2723">阿勒颇</text>
+<circle cx="530" cy="560" r="8" fill="#3d6b5e"/>
+<text x="548" y="566" font-size="17" fill="#2a2723">开罗</text>
+<circle cx="280" cy="440" r="8" fill="#3d6b5e"/>
+<text x="298" y="446" font-size="17" fill="#2a2723">雅法港</text>
+<circle cx="246" cy="566" r="8" fill="#3d6b5e"/>
+<text x="196" y="596" font-size="17" fill="#2a2723">加沙</text>
+<circle cx="540" cy="420" r="8" fill="#3d6b5e"/>
+<text x="558" y="426" font-size="17" fill="#2a2723">的黎波里</text>
+<circle cx="616" cy="480" r="8" fill="#3d6b5e"/>
+<text x="634" y="486" font-size="17" fill="#2a2723">阿卡</text>
+<path d="M50 360 C110 400 170 420 260 440" fill="none" stroke="#3b6a8f" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="44" y="336" font-size="19" fill="#3b6a8f">爱琴海</text>
+<text x="44" y="500" font-size="19" fill="#3b6a8f">地中海</text>
+<text x="44" y="392" font-size="16" fill="#3b6a8f">海路补给</text>
+<rect x="30" y="748" width="660" height="42" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.4"/>
+<text x="44" y="776" font-size="17" fill="#2a2723">图例：朱红 = 十字军陆路推进　蓝色虚线 = 海运补给　青色圆点 = 穆斯林城市</text>
+<text x="34" y="828" font-size="24" font-weight="700" fill="#2a2723">四个拉丁政权的形成</text>
+<rect x="34" y="846" width="300" height="34" fill="#e0b3a8" stroke="#8a8175" stroke-width="1.4"/>
+<text x="48" y="869" font-size="17" fill="#2a2723">1098 安条克公国 · 博希蒙德</text>
+<rect x="356" y="846" width="320" height="34" fill="#e0b3a8" stroke="#8a8175" stroke-width="1.4"/>
+<text x="370" y="869" font-size="17" fill="#2a2723">1098 埃德萨伯国 · 鲍德温</text>
+<rect x="34" y="890" width="300" height="34" fill="#e0b3a8" stroke="#8a8175" stroke-width="1.4"/>
+<text x="48" y="913" font-size="17" fill="#2a2723">1100 耶路撒冷王国 · 鲍德温一世</text>
+<rect x="356" y="890" width="320" height="34" fill="#e0b3a8" stroke="#8a8175" stroke-width="1.4"/>
+<text x="370" y="913" font-size="17" fill="#2a2723">1109 的黎波里伯国 · 雷蒙父子</text>
+<text x="34" y="962" font-size="16" fill="#8a8175">示意图 · 据拉丁与阿拉伯编年史所记行程与地名绘制，非等比例地图</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+
+<text x="36" y="52" font-size="26" font-weight="700" fill="#2a2723">塞尔柱体制</text>
+<text x="36" y="78" font-size="16" fill="#7a7264">1037—1194：军事采邑、官僚中枢与宗教复兴的三角结构</text>
+<rect x="40" y="300" width="560" height="110" fill="#e9e2cf" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M300,170 L150,300 M300,170 L470,300 M320,410 L320,300" fill="none" stroke="#8a8175" stroke-width="2"/>
+<rect x="210" y="112" width="190" height="62" fill="#efe3c9" stroke="#a8874a" stroke-width="2.2"/>
+<text x="305" y="140" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">苏丹与突厥军队</text>
+<text x="305" y="164" font-size="15" fill="#5c554a" text-anchor="middle">忠诚来自战利品与采邑</text>
+<rect x="60" y="300" width="180" height="70" fill="#e3ded1" stroke="#8a8175" stroke-width="2"/>
+<text x="150" y="330" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">伊克塔采邑</text>
+<text x="150" y="354" font-size="15" fill="#5c554a" text-anchor="middle">以税收换服役</text>
+<rect x="270" y="300" width="180" height="70" fill="#e3ded1" stroke="#8a8175" stroke-width="2"/>
+<text x="360" y="330" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">维齐尔与税册</text>
+<text x="360" y="354" font-size="15" fill="#5c554a" text-anchor="middle">波斯书记记账</text>
+<rect x="470" y="300" width="130" height="70" fill="#e3ded1" stroke="#8a8175" stroke-width="2"/>
+<text x="535" y="330" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">瓦克夫</text>
+<text x="535" y="354" font-size="15" fill="#5c554a" text-anchor="middle">学校与清真寺</text>
+<text x="60" y="390" font-size="16" fill="#5c554a">三角的稳定取决于三者互不独大；1092 年后失衡，塞尔柱遂分裂</text>
+<text x="36" y="424" font-size="13" fill="#8a8175">示意图 · 据《治国策》与剑桥伊斯兰史相关研究绘制</text>
+</svg>

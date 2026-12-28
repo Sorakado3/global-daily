@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">平信徒兄弟</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">修院内部的等级：越靠近下层，劳动力越贴近农事与厨房</text>
+<text x="52" y="126" font-size="13" fill="#7a7264">等级不是荣誉榜，而是责任表</text>
+<g stroke="#2a2723" stroke-width="2">
+<rect x="222" y="146" width="196" height="50" fill="#e3d3b4"/>
+<rect x="194" y="200" width="252" height="50" fill="#e0d3b4"/>
+<rect x="166" y="254" width="308" height="50" fill="#e9e2cf"/>
+<rect x="138" y="308" width="364" height="50" fill="#c9ab77"/>
+<rect x="110" y="362" width="420" height="50" fill="#ded5bd"/>
+</g>
+<g font-size="14" font-weight="700" fill="#2a2723" text-anchor="middle">
+<text x="320" y="176">院长与副本院长</text>
+<text x="320" y="230">有铎职的司铎修士</text>
+<text x="320" y="284">读书修士</text>
+<text x="320" y="338" fill="#f6f1e3">平信徒兄弟</text>
+<text x="320" y="392">依附劳役者</text>
+</g>
+<path d="M502 333h56" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M552 333l-12 -6v12z" fill="#2a2723"/>
+<text x="508" y="316" font-size="13" font-weight="700" fill="#2a2723">不发誓</text>
+<text x="508" y="352" font-size="12" fill="#7a7264">农事·厨房·畜牧</text>
+<text x="508" y="370" font-size="12" fill="#7a7264">照护病人</text>
+<text x="52" y="424" font-size="12" fill="#7a7264">世俗修士与献身儿童补充人手</text>
+</svg>

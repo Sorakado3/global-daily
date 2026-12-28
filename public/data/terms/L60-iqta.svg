@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">军功采邑（伊克塔）</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">13—15世纪：把某地税收折算成军饷授予将领的制度</text>
+<rect x="40" y="104" width="150" height="62" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="56" y="130" font-size="15" font-weight="700" fill="#2a2723">① 清丈土地</text>
+<text x="56" y="152" font-size="12.5" fill="#7a7264">登记可耕地与灌溉</text>
+<rect x="245" y="104" width="150" height="62" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="261" y="130" font-size="15" font-weight="700" fill="#2a2723">② 核定税率</text>
+<text x="261" y="152" font-size="12.5" fill="#7a7264">按土地质量分级</text>
+<rect x="450" y="104" width="150" height="62" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="466" y="130" font-size="15" font-weight="700" fill="#2a2723">③ 折算军饷</text>
+<text x="466" y="152" font-size="12.5" fill="#7a7264">收益权授予将领</text>
+<path d="M192 135H241M397 135H446" stroke="#b5322b" stroke-width="2.4"/>
+<path d="M234 129L243 135L234 141M439 129L448 135L439 141" stroke="#b5322b" stroke-width="2.4" fill="none"/>
+<rect x="450" y="212" width="150" height="62" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="466" y="238" font-size="15" font-weight="700" fill="#2a2723">④ 将领驻守</text>
+<text x="466" y="260" font-size="12.5" fill="#7a7264">就地取饷并守土</text>
+<rect x="245" y="212" width="150" height="62" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="261" y="238" font-size="15" font-weight="700" fill="#2a2723">⑤ 维持军力</text>
+<text x="261" y="260" font-size="12.5" fill="#7a7264">骑兵、堡垒与驿传</text>
+<rect x="40" y="212" width="150" height="62" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="56" y="238" font-size="15" font-weight="700" fill="#2a2723">⑥ 归入常备军</text>
+<text x="56" y="260" font-size="12.5" fill="#7a7264">中央直接供养</text>
+<path d="M446 243H399M241 243H194" stroke="#b5322b" stroke-width="2.4"/>
+<path d="M406 237L397 243L406 249M201 237L192 243L201 249" stroke="#b5322b" stroke-width="2.4" fill="none"/>
+<path d="M115 274V312H525V278" stroke="#b5322b" stroke-width="2" fill="none" stroke-dasharray="7 5"/>
+<text x="320" y="330" font-size="12.5" fill="#7a7264" text-anchor="middle">收益在中央与将领之间循环，苏丹以账册而非战利品维系职业化骑兵</text>
+<rect x="28" y="346" width="584" height="62" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.6"/>
+<text x="48" y="374" font-size="14" fill="#2a2723">取代早期征服者按部落分享战利品的旧办法，使征税权与军事指挥权分离</text>
+<text x="48" y="396" font-size="13" fill="#7a7264">其模式在莫卧儿时期被重做</text>
+</svg>

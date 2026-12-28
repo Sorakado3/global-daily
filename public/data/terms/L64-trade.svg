@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">黄金与盐的交换</text>
+<text x="36" y="78" font-size="17" fill="#8a8175">跨撒哈라商路：南北两支货流</text>
+<rect x="60" y="96" width="520" height="60" fill="#e3dcc8" stroke="#2a2723" stroke-width="2"/>
+<text x="320" y="133" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">北：地中海与马格里布港口（锡吉勒马萨、马拉喀什）</text>
+<rect x="100" y="196" width="440" height="60" fill="#efe7d2" stroke="#2a2723" stroke-width="2"/>
+<text x="320" y="233" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">撒哈拉绿洲城市（瓦拉塔、杰内、廷巴克图）</text>
+<rect x="140" y="296" width="360" height="60" fill="#e8d9b2" stroke="#2a2723" stroke-width="2"/>
+<text x="320" y="333" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">南：黄金产区（巴姆布克、布雷）</text>
+<path d="M240 296L240 266" stroke="#b5322b" stroke-width="2.6" fill="none"/>
+<path d="M233 264L247 264L240 253Z" fill="#b5322b"/>
+<text x="258" y="282" font-size="17" fill="#b5322b">金砂与金锭</text>
+<path d="M400 196L400 170" stroke="#3b6a8f" stroke-width="2.6" fill="none"/>
+<path d="M393 168L407 168L400 157Z" fill="#3b6a8f"/>
+<text x="374" y="182" font-size="17" fill="#3b6a8f" text-anchor="end">盐块与布匹、铜器</text>
+<path d="M414 166L422 176L414 186L406 176Z" fill="#3b6a8f"/>
+<text x="428" y="182" font-size="17" fill="#2a2723">撒哈拉盐矿：特加扎</text>
+<path d="M580 126L600 126L600 400L516 400L516 326" stroke="#2a2723" stroke-width="2" fill="none"/>
+<path d="M506 326L518 318L518 334Z" fill="#2a2723"/>
+<text x="330" y="386" font-size="17" fill="#2a2723">商人、骆驼与关税</text>
+</svg>

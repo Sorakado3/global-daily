@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="50" font-size="23" font-weight="700" fill="#2a2723">网格街道与亡灵大道</text>
+<text x="36" y="74" font-size="13" fill="#7a7264">约公元150年：偏离正北15.5度的南北轴线，切开整齐街坊</text>
+<rect x="40" y="90" width="560" height="310" fill="#efe7d4" stroke="#d9cfb8" stroke-width="1.5"/>
+<g stroke="#c9bda2" stroke-width="1.2">
+<path d="M100 90V400M160 90V400M220 90V400M280 90V400M340 90V400M400 90V400M460 90V400M520 90V400M580 90V400"/>
+<path d="M40 130H600M40 175H600M40 220H600M40 265H600M40 310H600M40 355H600"/>
+</g>
+<path d="M345 90L315 400" stroke="#b5322b" stroke-width="26" opacity="0.9"/>
+<path d="M345 90L315 400" stroke="#f6f1e3" stroke-width="2" stroke-dasharray="7 7"/>
+<rect x="322" y="96" width="46" height="34" fill="#d9cfb8" stroke="#2a2723" stroke-width="2"/>
+<path d="M322 130L345 104L368 130Z" fill="#c9bda2" stroke="#2a2723" stroke-width="2"/>
+<text x="376" y="118" font-size="14" font-weight="700" fill="#2a2723">月亮金字塔</text>
+<path d="M368 226L432 190L496 226L432 262Z" fill="#e0b3a8" stroke="#2a2723" stroke-width="2.2"/>
+<path d="M368 226V254L432 292V262Z" fill="#c9bda2" stroke="#2a2723" stroke-width="2"/>
+<path d="M496 226V254L432 292V262Z" fill="#d9cfb8" stroke="#2a2723" stroke-width="2"/>
+<text x="502" y="236" font-size="14" font-weight="700" fill="#2a2723">太阳金字塔</text>
+<text x="502" y="254" font-size="12" fill="#7a7264">偏置于轴线东侧</text>
+<rect x="288" y="352" width="54" height="40" fill="#d9cfb8" stroke="#2a2723" stroke-width="2"/>
+<text x="352" y="378" font-size="14" font-weight="700" fill="#2a2723">城堡</text>
+<text x="150" y="200" font-size="14" font-weight="700" fill="#2a2723">网格街坊</text>
+<text x="132" y="220" font-size="12" fill="#7a7264">院落面向街道封闭</text>
+<text x="196" y="332" font-size="14" font-weight="700" fill="#b5322b">亡灵大道</text>
+<path d="M252 328L306 312" stroke="#b5322b" stroke-width="1.4"/>
+<g stroke="#2a2723" stroke-width="1.6"><path d="M576 104V138"/></g>
+<path d="M576 98L571 110L581 110Z" fill="#2a2723"/>
+<text x="562" y="152" font-size="12" fill="#7a7264">北</text>
+<text x="36" y="424" font-size="12" fill="#7a7264">轴线全长约2.4—4公里，宽约40米；两侧街坊按固定网格切分</text>
+</svg>

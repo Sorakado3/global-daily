@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="50" font-size="23" font-weight="700" fill="#2a2723">梯田与灌溉</text>
+<text x="36" y="74" font-size="13" fill="#7a7264">高原干旱、暴雨集中：水从山麓泉眼引到一块块田台</text>
+<path d="M60 400L150 110L250 400Z" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<g stroke="#2a2723" stroke-width="1.6">
+<path d="M84 330H219M99 282H209M113 236H199M126 194H190M137 156H180"/>
+</g>
+<g fill="#cfe0d2" stroke="#2a2723" stroke-width="1.2">
+<rect x="146" y="316" width="14" height="12"/><rect x="176" y="316" width="14" height="12"/>
+<rect x="146" y="268" width="14" height="12"/><rect x="176" y="268" width="14" height="12"/>
+<rect x="142" y="222" width="14" height="12"/><rect x="172" y="222" width="14" height="12"/>
+</g>
+<circle cx="152" cy="120" r="7" fill="#8fb6cf" stroke="#2a2723" stroke-width="2"/>
+<text x="166" y="114" font-size="13" font-weight="700" fill="#2a2723">泉眼</text>
+<path d="M152 127C150 170 168 200 186 226C210 258 250 268 300 276" stroke="#3f7fa6" stroke-width="3.5" fill="none"/>
+<text x="196" y="212" font-size="13" font-weight="700" fill="#2a2723">渠道</text>
+<path d="M230 208L205 218" stroke="#3f7fa6" stroke-width="1.4"/>
+<text x="286" y="214" font-size="12" fill="#7a7264">水自山麓引到田里</text>
+<path d="M300 222L252 236" stroke="#7a7264" stroke-width="1.2"/>
+<rect x="300" y="250" width="270" height="150" fill="#efe7d4" stroke="#d9cfb8" stroke-width="1.5"/>
+<g stroke="#c9bda2" stroke-width="1.1">
+<path d="M300 300H570M300 340H570M300 375H570"/>
+</g>
+<g fill="#d9b95f" stroke="#a8873c" stroke-width="0.9">
+<rect x="316" y="262" width="10" height="24"/><rect x="336" y="262" width="10" height="24"/><rect x="356" y="262" width="10" height="24"/><rect x="376" y="262" width="10" height="24"/><rect x="396" y="262" width="10" height="24"/><rect x="416" y="262" width="10" height="24"/><rect x="436" y="262" width="10" height="24"/><rect x="456" y="262" width="10" height="24"/><rect x="476" y="262" width="10" height="24"/><rect x="496" y="262" width="10" height="24"/><rect x="516" y="262" width="10" height="24"/><rect x="536" y="262" width="10" height="24"/>
+</g>
+<text x="316" y="314" font-size="15" font-weight="700" fill="#2a2723">玉米田</text>
+<text x="316" y="336" font-size="12" fill="#7a7264">玉米、豆、南瓜构成主食三角</text>
+<text x="316" y="356" font-size="12" fill="#7a7264">粮食总量并不宽裕</text>
+<text x="36" y="424" font-size="12" fill="#7a7264">耕地靠梯田与渠道整治，城市因此必须靠外来商品补足</text>
+</svg>

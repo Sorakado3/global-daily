@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="50" font-size="23" font-weight="700" fill="#2a2723">复合院落</text>
+<text x="36" y="74" font-size="13" fill="#7a7264">约两千座院落：房间围合中央庭院，不向街面开门</text>
+<path d="M40 396H600" stroke="#c9bda2" stroke-width="14"/>
+<text x="56" y="424" font-size="13" fill="#7a7264">街道</text>
+<rect x="150" y="110" width="340" height="270" fill="none" stroke="#2a2723" stroke-width="6"/>
+<g fill="#e9e2cf" stroke="#2a2723" stroke-width="1.6">
+<rect x="150" y="110" width="340" height="34"/>
+<rect x="150" y="346" width="340" height="34"/>
+<rect x="150" y="144" width="34" height="202"/>
+<rect x="456" y="144" width="34" height="202"/>
+</g>
+<g stroke="#b5322b" stroke-width="1.6">
+<path d="M186 110V144M222 110V144M258 110V144M294 110V144M330 110V144M366 110V144M402 110V144M438 110V144M474 110V144"/>
+<path d="M186 346V380M222 346V380M258 346V380M294 346V380M330 346V380M366 346V380M402 346V380M438 346V380M474 346V380"/>
+<path d="M150 184H184M150 224H184M150 264H184M150 304H184M456 184H490M456 224H490M456 264H490M456 304H490"/>
+</g>
+<rect x="214" y="196" width="212" height="96" fill="#e0b3a8" stroke="#2a2723" stroke-width="2"/>
+<text x="268" y="250" font-size="16" font-weight="700" fill="#2a2723">中央庭院</text>
+<text x="252" y="272" font-size="12" fill="#6b5f52">炊煮、储粮与家祭</text>
+<path d="M414 346h30v34h-30z" fill="#f6f1e3" stroke="#b5322b" stroke-width="2"/>
+<text x="398" y="336" font-size="13" font-weight="700" fill="#b5322b">入口</text>
+<path d="M428 332L429 344" stroke="#b5322b" stroke-width="1.4"/>
+<text x="196" y="136" font-size="13" font-weight="700" fill="#2a2723">房间</text>
+<path d="M240 130L214 148" stroke="#2a2723" stroke-width="1.2"/>
+<text x="60" y="160" font-size="13" font-weight="700" fill="#2a2723">临街封闭墙</text>
+<path d="M152 172L126 160" stroke="#2a2723" stroke-width="1.2"/>
+<text x="56" y="250" font-size="12" fill="#7a7264">街坊之间安静，</text>
+<text x="56" y="268" font-size="12" fill="#7a7264">祭典时才热闹</text>
+</svg>

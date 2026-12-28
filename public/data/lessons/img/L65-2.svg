@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1100" viewBox="0 0 720 1100" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1100" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1080" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="66" font-size="36" font-weight="700" fill="#2a2723">黄金如何变成信用</text>
+<text x="40" y="102" font-size="21" fill="#5c554a">从高原矿砂到基尔瓦的珊瑚石城墙</text>
+
+<rect x="40" y="128" width="640" height="800" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<rect x="70" y="160" width="250" height="80" fill="#a8874a" stroke="#2a2723" stroke-width="2"/>
+<text x="195" y="196" font-size="23" font-weight="700" text-anchor="middle" fill="#f6f1e3">高原与河谷</text>
+<text x="195" y="224" font-size="18" text-anchor="middle" fill="#f6f1e3">金矿、象牙、牧群</text>
+<path d="M320 200 L430 200" stroke="#b5322b" stroke-width="3.5"/>
+<path d="M430 200 l -14 -8 l 0 16 z" fill="#b5322b"/>
+<text x="375" y="186" font-size="17" text-anchor="middle" fill="#5c554a">驮队</text>
+<rect x="430" y="160" width="220" height="80" fill="#c9a86a" stroke="#2a2723" stroke-width="2"/>
+<text x="540" y="196" font-size="23" font-weight="700" text-anchor="middle" fill="#2a2723">索法拉</text>
+<text x="540" y="224" font-size="18" text-anchor="middle" fill="#2a2723">装船与定价</text>
+<path d="M540 240 L540 300" stroke="#3b6a8f" stroke-width="3.5"/>
+<path d="M540 300 l -8 -14 l 16 0 z" fill="#3b6a8f"/>
+<text x="562" y="276" font-size="17" fill="#3b6a8f">转装东行</text>
+<rect x="430" y="300" width="220" height="80" fill="#3d6b5e" stroke="#2a2723" stroke-width="2"/>
+<text x="540" y="336" font-size="23" font-weight="700" text-anchor="middle" fill="#f6f1e3">基尔瓦</text>
+<text x="540" y="364" font-size="18" text-anchor="middle" fill="#f6f1e3">抽成、放贷、铸币</text>
+<path d="M430 340 L320 340" stroke="#b5322b" stroke-width="3.5"/>
+<path d="M320 340 l 14 -8 l 0 16 z" fill="#b5322b"/>
+<text x="375" y="326" font-size="17" text-anchor="middle" fill="#5c554a">信用</text>
+<rect x="70" y="300" width="250" height="80" fill="#3b6a8f" stroke="#2a2723" stroke-width="2"/>
+<text x="195" y="336" font-size="23" font-weight="700" text-anchor="middle" fill="#f6f1e3">商人与城市</text>
+<text x="195" y="364" font-size="18" text-anchor="middle" fill="#f6f1e3">港口、清真寺、府邸</text>
+<path d="M195 380 L195 430" stroke="#3d6b5e" stroke-width="3.5"/>
+<path d="M195 430 l -8 -14 l 16 0 z" fill="#3d6b5e"/>
+<rect x="70" y="430" width="250" height="76" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="195" y="464" font-size="22" font-weight="700" text-anchor="middle" fill="#2a2723">珊瑚石与灰浆</text>
+<text x="195" y="492" font-size="18" text-anchor="middle" fill="#5c554a">清真寺、城墙、宫室</text>
+<path d="M540 380 L540 560" stroke="#8a8175" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="430" y="560" width="220" height="140" fill="#f2ece0" stroke="#8a8175" stroke-width="2"/>
+<text x="540" y="596" font-size="21" font-weight="700" text-anchor="middle" fill="#2a2723">另一端的账本</text>
+<text x="540" y="628" font-size="17" text-anchor="middle" fill="#5c554a">内陆以牛、象牙、</text>
+<text x="540" y="652" font-size="17" text-anchor="middle" fill="#5c554a">劳役换取盐与铁器</text>
+<text x="540" y="682" font-size="17" text-anchor="middle" fill="#b5322b">人被计入货品</text>
+<rect x="70" y="540" width="300" height="160" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="90" y="572" font-size="20" font-weight="700" fill="#2a2723">三条并行的线</text>
+<text x="90" y="604" font-size="17" fill="#5c554a">一是货物流：黄金东行，瓷布西来</text>
+<text x="90" y="632" font-size="17" fill="#5c554a">二是人流：驮队、船员、俘虏与移民</text>
+<text x="90" y="660" font-size="17" fill="#5c554a">三是信息流：契约、账册、祈祷与谣言</text>
+<rect x="70" y="726" width="580" height="170" fill="#f2ece0" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="90" y="760" font-size="20" font-weight="700" fill="#2a2723">这链条为何脆弱</text>
+<text x="90" y="792" font-size="17" fill="#5c554a">内陆一旦旱灾，牛群与驮队缩减，港口货价随即上涨；</text>
+<text x="90" y="820" font-size="17" fill="#5c554a">钻石与象牙来源一旦改道，另一座港口立刻取代基尔瓦；</text>
+<text x="90" y="848" font-size="17" fill="#5c554a">战争与瘟疫切断航路时，等待风季的人先受冲击。</text>
+<text x="40" y="1074" font-size="16" fill="#8a8175">示意图 · 据索法拉黄金贸易、基尔瓦港口经济与斯瓦希里社会研究绘制</text>
+</svg>
