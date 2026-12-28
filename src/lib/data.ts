@@ -168,8 +168,13 @@ export interface SourceRef {
 /** 实时索引的一条术语：term 为正文原样子串，fig 为展示图号（1 起，按正文出现顺序） */
 export interface TermRef {
   term: string;
-  fig: number;
+  /** 借用课文展示图号（1–3）；只有注释、没有专属图的术语可省略 */
+  fig?: number;
   note?: string;
+  /** 术语专属插图（v13.1）：有则弹层优先用这张图，不再借用课文 Fig. */
+  img?: string;
+  /** 术语专属图的图注 */
+  caption?: string;
 }
 
 export interface FullArticle {

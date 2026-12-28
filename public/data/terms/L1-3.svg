@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1L10 5L0 9z" fill="#b5322b"/></marker>
+</defs>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">乌鲁克扩张</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">约前3500年起 · 幼发拉底河下游的据点与殖民网络</text>
+<rect x="28" y="95" width="584" height="258" fill="#f1ead7" stroke="#d9cfb8" stroke-width="1"/>
+<path d="M28 290C90 288 150 294 196 302C204 320 178 336 150 344L28 350Z" fill="#cfe0ea" stroke="#2f5876" stroke-width="2"/>
+<text x="52" y="328" font-size="14" fill="#2f5876">波斯湾</text>
+<path d="M348 95C340 132 302 160 288 200C274 240 236 268 196 300C180 314 170 322 162 330" stroke="#bcd6e4" stroke-width="13" fill="none" stroke-linecap="round"/>
+<path d="M348 95C340 132 302 160 288 200C274 240 236 268 196 300C180 314 170 322 162 330" stroke="#7ea8c4" stroke-width="1.4" fill="none"/>
+<text x="192" y="216" font-size="14" fill="#2f5876">幼发拉底河</text>
+<text x="92" y="120" font-size="14" fill="#7a7264">叙利亚</text>
+<text x="456" y="122" font-size="14" fill="#7a7264">伊朗高原</text>
+<rect x="322" y="120" width="15" height="15" fill="#2f6b55" stroke="#2a2723" stroke-width="1.6"/>
+<text x="346" y="134" font-size="14" fill="#2a2723">哈布巴·卡比拉</text>
+<path d="M335 206L335 142" stroke="#b5322b" stroke-width="2" stroke-dasharray="7 4" fill="none" marker-end="url(#ar)"/>
+<text x="350" y="176" font-size="14" fill="#b5322b">移民与殖民</text>
+<circle cx="335" cy="230" r="23" fill="#f0d3cd" stroke="#b5322b" stroke-width="2.5"/>
+<path d="M320 242V231H326V220H332V209H338V220H344V231H350V242Z" fill="#b5322b" stroke="#8e2620" stroke-width="1"/>
+<text x="364" y="224" font-size="16" font-weight="700" fill="#b5322b">乌鲁克</text>
+<text x="364" y="244" font-size="13" fill="#2a2723">埃安那神庙</text>
+<path d="M358 226L504 182" stroke="#b5322b" stroke-width="2" stroke-dasharray="7 4" fill="none" marker-end="url(#ar)"/>
+<text x="438" y="232" font-size="14" fill="#b5322b">贸易据点</text>
+<path d="M520 167L531 178L520 189L509 178Z" fill="#ac843a" stroke="#2a2723" stroke-width="1.8"/>
+<text x="498" y="160" font-size="14" fill="#2a2723">苏萨</text>
+<path d="M330 254L348 292" stroke="#b5322b" stroke-width="2" stroke-dasharray="7 4" fill="none" marker-end="url(#ar)"/>
+<rect x="341" y="290" width="14" height="14" fill="#2f6b55" stroke="#2a2723" stroke-width="1.6"/>
+<text x="296" y="326" font-size="13" fill="#2f6b55">海路贸易</text>
+<path d="M28 358H612" stroke="#d9cfb8" stroke-width="1"/>
+<text x="36" y="386" font-size="13" fill="#7a7264">非等比示意 · 箭头表示影响、贸易与人员流动的方向</text>
+</svg>

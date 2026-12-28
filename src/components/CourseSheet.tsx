@@ -167,11 +167,14 @@ function TermPopup({
   term,
   img,
   no,
+  custom,
   onClose,
 }: {
   term: TermRef;
-  img: ArticleImage;
+  img: ArticleImage | null;
   no: number;
+  /** true = 术语专属插图（不是课文 Fig.） */
+  custom?: boolean;
   onClose: () => void;
 }) {
   useEffect(() => {
@@ -181,8 +184,9 @@ function TermPopup({
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [onClose]);
-  const raw = img.src ?? img.dataUrl ?? img.url;
-  if (!raw) return null;
+  const raw = img ? (img.src ?? img.dataUrl ?? img.url) : undefined;
+  if (!raw && !term.note) return null;
+  const kicker = custom ? '实时索引 · 术语图解' : raw ? `实时索引 · Fig. ${no}` : '实时索引 · 术语注释';
   return createPortal(
     <div
       className="term-pop-backdrop"
@@ -190,30 +194,34 @@ function TermPopup({
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="term-pop" role="dialog" aria-modal="true" aria-label={`${term.term} · 图示`}>
+      <div className={`term-pop${raw ? '' : ' is-note'}`} role="dialog" aria-modal="true" aria-label={`${term.term} · 术语`}>
         <div className="term-pop-head">
           <div>
-            <div className="term-pop-kicker">实时索引 · Fig. {no}</div>
+            <div className="term-pop-kicker">{kicker}</div>
             <div className="term-pop-term">{term.term}</div>
           </div>
-          <button type="button" className="term-pop-close" aria-label="关闭图示" onClick={onClose}>
+          <button type="button" className="term-pop-close" aria-label="关闭" onClick={onClose}>
             <X size={16} />
           </button>
         </div>
         {term.note && <p className="term-pop-note">{term.note}</p>}
-        <div className="term-pop-img">
-          <img src={assetUrl(raw)} alt={img.caption || term.term} loading="lazy" decoding="async" />
-        </div>
-        {(img.caption || img.credit) && (
-          <p className="term-pop-cap">
-            {img.caption && (
-              <>
-                <span className="fig-no">Fig. {no}</span>
-                {img.caption}
-              </>
+        {raw && img && (
+          <>
+            <div className="term-pop-img">
+              <img src={assetUrl(raw)} alt={img.caption || term.term} loading="lazy" decoding="async" />
+            </div>
+            {(img.caption || img.credit) && (
+              <p className="term-pop-cap">
+                {img.caption && (
+                  <>
+                    {!custom && <span className="fig-no">Fig. {no}</span>}
+                    {img.caption}
+                  </>
+                )}
+                {img.credit && <span className="term-pop-credit"> · {img.credit}</span>}
+              </p>
             )}
-            {img.credit && <span className="term-pop-credit"> · {img.credit}</span>}
-          </p>
+          </>
         )}
       </div>
     </div>,
@@ -261,7 +269,7 @@ export default function CourseSheet({
   const [miniOn, setMiniOn] = useState(false);
   const [stamped, setStamped] = useState(false);
   const [rate, setRate] = useState(1);
-  const [termPop, setTermPop] = useState<{ term: TermRef; img: ArticleImage; no: number } | null>(null);
+  const [termPop, setTermPop] = useState<{ term: TermRef; img: ArticleImage | null; no: number; custom?: boolean } | null>(null);
   const sheetRef = useRef<HTMLElement | null>(null);
   const headRef = useRef<HTMLElement | null>(null);
   const progressRef = useRef<HTMLSpanElement | null>(null);
@@ -387,14 +395,28 @@ export default function CourseSheet({
           (t) =>
             !!t &&
             !!t.term &&
-            !!figByNo[t.fig] &&
+            (!!t.img || (typeof t.fig === 'number' && !!figByNo[t.fig]) || !!t.note) &&
             (full.blocks.some((b) => b.p.includes(t.term) || b.h.includes(t.term)) ||
               !!full.thought?.includes(t.term)),
         )
       : [];
   const openTerm = (t: TermRef) => {
-    const img = figByNo[t.fig];
-    if (img) setTermPop({ term: t, img, no: t.fig });
+    // 术语专属插图优先（用户要求：每个术语配一张对应的图，不借用课文总图）
+    if (t.img) {
+      setTermPop({
+        term: t,
+        img: { src: t.img, caption: t.caption, credit: '原创示意图 · 世界历史长卷' },
+        no: 0,
+        custom: true,
+      });
+      return;
+    }
+    if (typeof t.fig === 'number' && figByNo[t.fig]) {
+      setTermPop({ term: t, img: figByNo[t.fig], no: t.fig });
+      return;
+    }
+    // 只有注释的术语（人物、地名、古物、方法等）：弹层只显示解释，不配图
+    if (t.note) setTermPop({ term: t, img: null, no: 0 });
   };
   const fullReady = fullOpen && full && full !== 'loading' && full !== 'error' ? full : null;
 
@@ -660,7 +682,7 @@ export default function CourseSheet({
                   <div className="full-kicker">THE FULL STORY · {course.title}</div>
                   {artTerms.length > 0 && (
                     <div className="term-hint">
-                      <span className="term-hint-sample">蓝色下划线</span>是实时索引，点开可看配图
+                      <span className="term-hint-sample">蓝色下划线</span>是实时索引，点开可看注释与配图
                     </div>
                   )}
                   {full.blocks.map((b, i) => (
@@ -785,6 +807,7 @@ export default function CourseSheet({
           term={termPop.term}
           img={termPop.img}
           no={termPop.no}
+          custom={termPop.custom}
           onClose={() => setTermPop(null)}
         />
       )}

@@ -4335,3 +4335,8 @@ html[data-theme="dark"] .term-hint-sample { color: #8fb8ee; text-decoration-colo
   .term-pop-backdrop, .term-pop { animation: none; }
   .term-link { transition: none; }
 }
+
+
+/* ---------- v13.1 实时索引：术语专属插图 & 纯注释弹层 ---------- */
+.term-pop.is-note { padding-bottom: 18px; }
+.term-pop.is-note .term-pop-note { margin-bottom: 2px; }

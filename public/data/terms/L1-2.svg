@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs>
+<g id="fish"><ellipse cx="0" cy="0" rx="15" ry="8" fill="#2a2723"/><path d="M14 0l13 -7v14z" fill="#2a2723"/><circle cx="-7" cy="-2" r="1.7" fill="#e0b3a8"/></g>
+</defs>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">仰韶文化</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">约前5000年 · 黄河中游：彩陶、粟作与半地穴聚落</text>
+<rect x="28" y="300" width="584" height="112" fill="#e9e2cf"/>
+<path d="M28 300H396M540 300H612" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M65 196C70 252 100 296 145 298C190 296 220 252 225 196Z" fill="#e0b3a8" stroke="#2a2723" stroke-width="2.5"/>
+<ellipse cx="145" cy="196" rx="80" ry="14" fill="#edd3c8" stroke="#b5322b" stroke-width="3"/>
+<path d="M78 234l9 -15l9 15zM98 236l9 -15l9 15zM118 237l9 -15l9 15zM138 237l9 -15l9 15zM158 236l9 -15l9 15zM178 234l9 -15l9 15z" fill="#2a2723"/>
+<use href="#fish" transform="translate(106 264) rotate(-14)"/>
+<use href="#fish" transform="translate(178 252) rotate(12)"/>
+<use href="#fish" transform="translate(146 284) rotate(-4)"/>
+<text x="88" y="168" font-size="15" font-weight="700" fill="#2a2723">彩陶盆</text>
+<path d="M106 172L106 180" stroke="#2a2723" stroke-width="1.2"/>
+<path d="M292 300C290 266 290 228 288 190" stroke="#2a2723" stroke-width="2.2" fill="none"/>
+<path d="M288 188C268 206 268 250 288 268C308 250 308 206 288 188Z" fill="#e8d9b2" stroke="#2a2723" stroke-width="1.8"/>
+<ellipse cx="280" cy="212" rx="4.5" ry="3.4" fill="#ac843a"/>
+<ellipse cx="296" cy="212" rx="4.5" ry="3.4" fill="#ac843a"/>
+<ellipse cx="280" cy="228" rx="4.5" ry="3.4" fill="#ac843a"/>
+<ellipse cx="296" cy="228" rx="4.5" ry="3.4" fill="#ac843a"/>
+<ellipse cx="280" cy="244" rx="4.5" ry="3.4" fill="#ac843a"/>
+<ellipse cx="296" cy="244" rx="4.5" ry="3.4" fill="#ac843a"/>
+<ellipse cx="288" cy="256" rx="4.5" ry="3.4" fill="#ac843a"/>
+<path d="M290 254C266 244 250 248 240 257C258 263 277 261 290 254Z" fill="#cfe0d2" stroke="#2a2723" stroke-width="1.4"/>
+<path d="M290 278C310 268 326 272 334 281C317 287 299 285 290 278Z" fill="#cfe0d2" stroke="#2a2723" stroke-width="1.4"/>
+<ellipse cx="248" cy="308" rx="7.5" ry="5.5" fill="#ac843a" stroke="#2a2723" stroke-width="1.2"/>
+<ellipse cx="266" cy="318" rx="7.5" ry="5.5" fill="#ac843a" stroke="#2a2723" stroke-width="1.2"/>
+<ellipse cx="280" cy="305" rx="7.5" ry="5.5" fill="#ac843a" stroke="#2a2723" stroke-width="1.2"/>
+<text x="232" y="226" font-size="15" font-weight="700" fill="#2a2723">粟</text>
+<path d="M264 220L282 210" stroke="#2a2723" stroke-width="1.2"/>
+<path d="M396 352V258L468 222L540 258V352Z" fill="#f6f1e3" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M382 260L468 216L554 260" stroke="#2a2723" stroke-width="2" fill="none"/>
+<path d="M396 258H540M468 222V258" stroke="#2a2723" stroke-width="1.6" fill="none"/>
+<path d="M396 352H540" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M398 318H420M398 334H420" stroke="#2a2723" stroke-width="1.4"/>
+<circle cx="506" cy="340" r="11" fill="none" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M500 344c4 4 10 4 13 -1" stroke="#b5322b" stroke-width="1.6" fill="none"/>
+<path d="M396 300H540" stroke="#7a7264" stroke-width="1.4" stroke-dasharray="6 5" fill="none"/>
+<text x="548" y="296" font-size="13" fill="#7a7264">地面</text>
+<text x="404" y="212" font-size="15" font-weight="700" fill="#2a2723">半地穴房屋</text>
+<path d="M432 216L452 224" stroke="#2a2723" stroke-width="1.2"/>
+<text x="290" y="352" font-size="13" fill="#7a7264">地下</text>
+<path d="M312 348L330 320" stroke="#7a7264" stroke-width="1.1"/>
+</svg>

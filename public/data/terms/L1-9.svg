@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs>
+<pattern id="rb" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="13" height="13" fill="#dcd3bb"/>
+<path d="M0 0V13" stroke="#a99e85" stroke-width="1"/>
+</pattern>
+</defs>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">公共工程</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">乌鲁克运河与良渚堤坝：把水变成全村共享的财富</text>
+<rect x="28" y="250" width="584" height="162" fill="#e9e2cf"/>
+<path d="M28 250H612" stroke="#2a2723" stroke-width="2.2"/>
+<rect x="462" y="190" width="150" height="60" fill="#e3dcc8" stroke="#2a2723" stroke-width="2"/>
+<path d="M462 190v-9h14v9h18v-9h14v9h18v-9h14v9h18v-9h14v9h18v-9h14v9h16v-9h14v9" fill="#e3dcc8" stroke="#2a2723" stroke-width="1.6"/>
+<path d="M482 190V168a22 22 0 0 1 44 0v22z" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<path d="M486 182h36" stroke="#b3a482" stroke-width="1.2"/>
+<text x="470" y="152" font-size="13" fill="#2a2723">城墙与粮仓</text>
+<rect x="28" y="300" width="304" height="62" fill="#bcd6e4"/>
+<path d="M28 300H332" stroke="#2f5876" stroke-width="1.8"/>
+<path d="M60 316q14 -7 28 0t28 0" stroke="#7ea8c4" stroke-width="1.2" fill="none"/>
+<rect x="420" y="330" width="192" height="32" fill="#bcd6e4"/>
+<path d="M452 348q14 -7 28 0t28 0t28 0" stroke="#7ea8c4" stroke-width="1.2" fill="none"/>
+<path d="M420 330H612" stroke="#2f5876" stroke-width="1.8"/>
+<path d="M332 215H414L432 362H314Z" fill="url(#rb)" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M332 215H414" stroke="#2a2723" stroke-width="3"/>
+<path d="M346 215V230M400 215V230" stroke="#2a2723" stroke-width="3"/>
+<rect x="338" y="198" width="70" height="12" fill="#c9ab77" stroke="#2a2723" stroke-width="1.8"/>
+<rect x="348" y="230" width="48" height="12" fill="#c9ab77" stroke="#2a2723" stroke-width="1.8"/>
+<rect x="354" y="242" width="36" height="48" fill="#d9c39a" stroke="#2a2723" stroke-width="2"/>
+<path d="M354 254H390M354 266H390M354 278H390" stroke="#a08a5f" stroke-width="1.2"/>
+<path d="M354 290H390L402 330H342Z" fill="#bcd6e4"/>
+<path d="M404 220L410 258L424 296L430 326" stroke="#bcd6e4" stroke-width="13" fill="none"/>
+<path d="M403 242L414 246M406 266L420 270M412 292L426 296" stroke="#f6f1e3" stroke-width="2"/>
+<path d="M404 220L410 258L424 296L430 326" stroke="#2f5876" stroke-width="1.1" fill="none" opacity=".55"/>
+<text x="436" y="302" font-size="13" fill="#2f5876">溢流口</text>
+<path d="M434 296L420 282" stroke="#2a2723" stroke-width="1.1"/>
+<text x="330" y="180" font-size="15" font-weight="700" fill="#2a2723">水闸/堤坝</text>
+<path d="M368 184L370 212" stroke="#2a2723" stroke-width="1.2"/>
+<text x="104" y="336" font-size="15" font-weight="700" fill="#2a2723">运河</text>
+<path d="M120 318L124 336" stroke="#2a2723" stroke-width="1.2"/>
+<path d="M118 250L123 200L143 200L148 250Z" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<circle cx="133" cy="192" r="8" fill="#efe6d2" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M143 210L172 246" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M168 240l14 10l-14 6z" fill="#8a8175" stroke="#2a2723" stroke-width="1.4"/>
+<path d="M196 250L201 208L219 208L224 250Z" fill="#e3d3b4" stroke="#2a2723" stroke-width="1.8"/>
+<circle cx="210" cy="200" r="7" fill="#e3d3b4" stroke="#2a2723" stroke-width="1.6"/>
+<path d="M244 250L249 208L267 208L272 250Z" fill="#e3d3b4" stroke="#2a2723" stroke-width="1.8"/>
+<circle cx="258" cy="200" r="7" fill="#e3d3b4" stroke="#2a2723" stroke-width="1.6"/>
+<path d="M192 202H276" stroke="#2a2723" stroke-width="2"/>
+<path d="M224 202v10q0 11 10 11h0q10 0 10 -11v-10" stroke="#2a2723" stroke-width="1.8" fill="none"/>
+<text x="38" y="214" font-size="15" font-weight="700" fill="#2a2723">集体劳动</text>
+<path d="M100 210L114 200" stroke="#2a2723" stroke-width="1.2"/>
+<text x="36" y="404" font-size="13" fill="#7a7264">开渠、筑坝、设闸都要全村出工，并由神庙与首领掌水权</text>
+</svg>

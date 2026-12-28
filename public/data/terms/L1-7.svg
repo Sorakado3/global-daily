@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">祭司</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">神庙的专职人员：掌土地、粮仓、收支与仪式</text>
+<rect x="28" y="300" width="584" height="112" fill="#e9e2cf"/>
+<path d="M28 300H612" stroke="#2a2723" stroke-width="2.5"/>
+<rect x="450" y="255" width="140" height="45" fill="#ded5bd" stroke="#2a2723" stroke-width="2.2"/>
+<rect x="470" y="210" width="100" height="45" fill="#ded5bd" stroke="#2a2723" stroke-width="2.2"/>
+<rect x="492" y="168" width="56" height="42" fill="#ded5bd" stroke="#2a2723" stroke-width="2.2"/>
+<rect x="508" y="192" width="24" height="18" fill="#2a2723"/>
+<path d="M510 258h12v-10h-12zM510 248h12v-10h-12zM510 238h12v-10h-12z" stroke="#2a2723" stroke-width="1.2" fill="#e8e1cd"/>
+<text x="498" y="146" font-size="15" font-weight="700" fill="#2a2723">神庙</text>
+<path d="M520 150L520 164" stroke="#2a2723" stroke-width="1.2"/>
+<path d="M62 300V258A40 40 0 0 1 142 258V300Z" fill="#e3d3b4" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M66 270H138M64 282H140" stroke="#b3a482" stroke-width="1.2"/>
+<rect x="92" y="272" width="16" height="28" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.4"/>
+<path d="M150 300l6 -20h18l6 20zM184 300l5 -16h15l5 16z" fill="#d9c8a4" stroke="#2a2723" stroke-width="1.8"/>
+<text x="66" y="198" font-size="15" font-weight="700" fill="#2a2723">粮仓</text>
+<path d="M92 202L102 216" stroke="#2a2723" stroke-width="1.2"/>
+<path d="M206 300L213 240L237 240L245 300Z" fill="#f0e8d6" stroke="#2a2723" stroke-width="2.2"/>
+<circle cx="225" cy="230" r="10" fill="#f0e8d6" stroke="#2a2723" stroke-width="2"/>
+<path d="M211 264H239M224 240L221 300" stroke="#b3a482" stroke-width="1.2" fill="none"/>
+<path d="M214 226q11 -9 22 0l-2 4h-18z" fill="#d9c39a" stroke="#2a2723" stroke-width="1.4"/>
+<path d="M237 250L272 256" stroke="#2a2723" stroke-width="2"/>
+<path d="M266 250h18l-3 8h-12z" fill="#e0d3b4" stroke="#2a2723" stroke-width="1.6"/>
+<text x="192" y="184" font-size="15" font-weight="700" fill="#2a2723">祭司</text>
+<path d="M214 190L220 214" stroke="#2a2723" stroke-width="1.2"/>
+<rect x="290" y="255" width="70" height="45" fill="#ded5bd" stroke="#2a2723" stroke-width="2.2"/>
+<path d="M290 258H360" stroke="#2a2723" stroke-width="1.4"/>
+<path d="M304 255v-14h12v14z" fill="#e8e1cd" stroke="#2a2723" stroke-width="1.6"/>
+<path d="M336 255l-9 -16h18z" fill="#ac843a" stroke="#2a2723" stroke-width="1.4"/>
+<path d="M322 252q8 -12 16 0z" fill="#b5322b" stroke="#8e2620" stroke-width="1.2"/>
+<text x="300" y="232" font-size="15" font-weight="700" fill="#2a2723">祭品</text>
+<path d="M330 236L330 240" stroke="#2a2723" stroke-width="1.2"/>
+<path d="M372 300l5 -42h14l5 42z" fill="#e3d3b4" stroke="#2a2723" stroke-width="1.8"/>
+<circle cx="384" cy="250" r="7" fill="#e3d3b4" stroke="#2a2723" stroke-width="1.6"/>
+<path d="M420 300l5 -42h14l5 42z" fill="#e3d3b4" stroke="#2a2723" stroke-width="1.8"/>
+<circle cx="432" cy="250" r="7" fill="#e3d3b4" stroke="#2a2723" stroke-width="1.6"/>
+<path d="M368 262H440" stroke="#2a2723" stroke-width="2"/>
+<ellipse cx="404" cy="276" rx="20" ry="15" fill="#cdb98f" stroke="#2a2723" stroke-width="1.8"/>
+</svg>

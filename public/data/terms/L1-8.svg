@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs>
+<path id="w" d="M-5 0H5L0 -7Z" fill="#2a2723"/>
+<path id="w2" d="M-4 0H4L0 7Z" fill="#2a2723"/>
+<path id="d" d="M-7 0H7" stroke="#2a2723" stroke-width="2.2"/>
+</defs>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">泥板</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">楔形文字 · 神庙与宫殿的账簿、契约与凭据</text>
+<path d="M28 352H612" stroke="#d9cfb8" stroke-width="1.2"/>
+<rect x="170" y="138" width="300" height="200" rx="34" fill="#dcc9a4" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M210 152V324M250 152V324M290 152V324M330 152V324M370 152V324M410 152V324" stroke="#a08a5f" stroke-width="0.9"/>
+<path d="M186 168H454M186 198H454M186 228H454M186 258H454M186 288H454M186 318H454" stroke="#a08a5f" stroke-width="0.9"/>
+<use href="#w" x="222" y="180"/><use href="#w2" x="238" y="180"/>
+<use href="#d" x="222" y="196"/><use href="#w" x="238" y="196"/>
+<use href="#w2" x="262" y="180"/><use href="#w" x="278" y="180"/>
+<use href="#d" x="262" y="196"/><use href="#d" x="278" y="196"/>
+<use href="#w" x="302" y="180"/><use href="#w2" x="318" y="180"/>
+<use href="#d" x="302" y="196"/><use href="#w" x="318" y="196"/>
+<use href="#w2" x="342" y="180"/><use href="#w" x="358" y="180"/>
+<use href="#w" x="342" y="196"/><use href="#d" x="358" y="196"/>
+<use href="#d" x="382" y="180"/><use href="#w2" x="398" y="180"/>
+<use href="#w" x="382" y="196"/><use href="#w" x="398" y="196"/>
+<use href="#w" x="222" y="212"/><use href="#d" x="238" y="212"/>
+<use href="#w2" x="262" y="212"/><use href="#w" x="278" y="212"/>
+<use href="#d" x="302" y="212"/><use href="#w2" x="318" y="212"/>
+<use href="#w" x="342" y="212"/><use href="#d" x="358" y="212"/>
+<use href="#w2" x="382" y="212"/><use href="#w" x="398" y="212"/>
+<use href="#w2" x="222" y="244"/><use href="#w" x="238" y="244"/>
+<use href="#d" x="262" y="244"/><use href="#w" x="278" y="244"/>
+<use href="#w" x="302" y="244"/><use href="#w2" x="318" y="244"/>
+<use href="#d" x="342" y="244"/><use href="#d" x="358" y="244"/>
+<use href="#w" x="382" y="244"/><use href="#w2" x="398" y="244"/>
+<use href="#w" x="222" y="276"/><use href="#w2" x="238" y="276"/>
+<use href="#d" x="262" y="276"/><use href="#w2" x="278" y="276"/>
+<use href="#w2" x="302" y="276"/><use href="#d" x="318" y="276"/>
+<use href="#w" x="342" y="276"/><use href="#w" x="358" y="276"/>
+<use href="#w2" x="382" y="276"/><use href="#w" x="398" y="276"/>
+<use href="#w2" x="222" y="308"/><use href="#d" x="238" y="308"/>
+<use href="#w" x="262" y="308"/><use href="#w2" x="278" y="308"/>
+<use href="#d" x="302" y="308"/><use href="#w" x="318" y="308"/>
+<use href="#w2" x="342" y="308"/><use href="#w" x="358" y="308"/>
+<use href="#w" x="382" y="308"/><use href="#w2" x="398" y="308"/>
+<path d="M196 344l14 3l-9 7zM214 349l11 1l-7 7zM236 345l13 3l-8 7z" fill="#c9b48a" stroke="#a08a5f" stroke-width="0.8"/>
+<text x="172" y="126" font-size="15" font-weight="700" fill="#2a2723">泥板账簿</text>
+<path d="M200 130L200 136" stroke="#2a2723" stroke-width="1.2"/>
+<path d="M76 348L96 348L126 150L110 146Z" fill="#d9c39a" stroke="#2a2723" stroke-width="2"/>
+<path d="M110 146L126 150L120 126Z" fill="#2a2723"/>
+<path d="M88 290l12 3M96 230l11 3" stroke="#a08a5f" stroke-width="1.2"/>
+<text x="36" y="112" font-size="15" font-weight="700" fill="#2a2723">芦苇笔</text>
+<path d="M84 114L108 142" stroke="#2a2723" stroke-width="1.2"/>
+<rect x="500" y="300" width="70" height="34" fill="#2f5876" stroke="#1d3a4f" stroke-width="2"/>
+<ellipse cx="535" cy="300" rx="35" ry="10" fill="#3d6e91" stroke="#1d3a4f" stroke-width="2"/>
+<ellipse cx="535" cy="334" rx="35" ry="10" fill="#2a5273" stroke="#1d3a4f" stroke-width="2"/>
+<path d="M500 317H570" stroke="#ac843a" stroke-width="1.6"/>
+<path d="M514 306l6 -2l2 5l-6 2zM546 310l6 -2l2 5l-6 2z" fill="#ac843a"/>
+<text x="508" y="374" font-size="15" font-weight="700" fill="#2a2723">滚印</text>
+<path d="M528 350L530 344" stroke="#2a2723" stroke-width="1.2"/>
+</svg>
