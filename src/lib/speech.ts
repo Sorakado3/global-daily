@@ -186,6 +186,9 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
   voiceRef.current = picked.voice;
   const pitchRef = useRef(preset.pitch);
   pitchRef.current = preset.pitch;
+  /** 本机缺少目标性别语音时，用更强的音调偏移做近似：男声用女声降调，女声用男声升调 */
+  const simScaleRef = useRef(1);
+  simScaleRef.current = picked.simulated ? (preset.gender === 'male' ? 0.62 : 1.28) : 1;
   const factorRef = useRef(preset.rateFactor);
   factorRef.current = preset.rateFactor;
   const idxRef = useRef(idx);
@@ -239,7 +242,7 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
       currentUtt.current = u;
       u.voice = voice;
       u.rate = Math.max(0.5, Math.min(2, effectiveRate));
-      u.pitch = pitchRef.current;
+      u.pitch = Math.max(0.1, Math.min(2, pitchRef.current * simScaleRef.current));
       u.lang = voice.lang;
       const startedAt = Date.now();
       let fellBack = false;
@@ -376,7 +379,7 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
   const voiceNote = !picked.voice
     ? '本机没有可用中文语音，将按计时逐段高亮'
     : picked.simulated
-      ? `本机未找到${preset.gender === 'male' ? '男声' : '女声'}语音，已用变调近似`
+      ? `本机未找到${preset.gender === 'male' ? '男声' : '女声'}语音，已用${preset.gender === 'male' ? '降调' : '升调'}模拟（音调约 ${Math.round(preset.pitch * (preset.gender === 'male' ? 0.62 : 1.28) * 100)}%）`
       : undefined;
 
   return {
