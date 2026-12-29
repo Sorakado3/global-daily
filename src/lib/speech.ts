@@ -60,6 +60,8 @@ export const VOICE_PRESETS: VoicePresetDef[] = [
 const VOICE_PREF_KEY = 'hqd:voice';
 const ENGINE_KEY = 'hqd:voiceEngine';
 const ONLINE_URL_KEY = 'hqd:ttsUrl';
+/** 默认在线语音 Worker（用户部署的 wangwangit/tts） */
+const ONLINE_DEFAULT = 'https://world-tts.yubanhonglin.workers.dev';
 export type VoiceEngine = 'system' | 'online';
 /** 在线神经语音（Edge TTS / Cloudflare Worker）声线映射 */
 export const ONLINE_VOICE: Record<VoicePresetId, string> = {
@@ -77,7 +79,7 @@ function readEngine(): VoiceEngine {
 }
 function readOnlineUrl(): string {
   try {
-    return (localStorage.getItem(ONLINE_URL_KEY) || '').trim().replace(/\/+$/, '');
+    return (localStorage.getItem(ONLINE_URL_KEY) || ONLINE_DEFAULT).trim().replace(/\/+$/, '');
   } catch {
     return '';
   }
@@ -297,8 +299,11 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
         style: 'general',
       });
       const alive = () => !cancelled.current && myGen === gen.current && idxRef.current === i;
-      fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body })
+      const ctl = new AbortController();
+      const timer = setTimeout(() => ctl.abort(), 6000);
+      fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body, signal: ctl.signal })
         .then((r) => {
+          clearTimeout(timer);
           if (!r.ok) throw new Error(`tts ${r.status}`);
           return r.blob();
         })
@@ -323,6 +328,7 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
           });
         })
         .catch(() => {
+          clearTimeout(timer);
           if (alive()) speakFrom(i, true);
         });
       return;
@@ -485,23 +491,8 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
       if (playingRef.current) restartCurrent();
       return;
     }
-    let url = onlineUrlRef.current;
-    if (!url) {
-      const input = typeof window !== 'undefined' ? window.prompt('粘贴你的 TTS Worker 地址（形如 https://world-tts.xxx.workers.dev）') : null;
-      if (!input) return;
-      url = input.trim().replace(/\/+$/, '');
-      if (!/^https?:\/\//i.test(url)) {
-        window.alert('地址需以 https:// 开头');
-        return;
-      }
-      onlineUrlRef.current = url;
-      setOnlineUrl(url);
-      try {
-        localStorage.setItem(ONLINE_URL_KEY, url);
-      } catch {
-        /* ignore */
-      }
-    }
+    const url = onlineUrlRef.current;
+    if (!url) return;
     engineRef.current = 'online';
     setEngine('online');
     try {
