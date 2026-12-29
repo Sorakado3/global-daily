@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/><rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="52" font-size="24" font-weight="700" fill="#2a2723">马拉战车：部件与站位</text>
+<text x="34" y="78" font-size="15" fill="#7a7264">第二中间期进入埃及的近东式双轮战车</text>
+<g transform="translate(44,0)">
+<ellipse cx="140" cy="230" rx="52" ry="28" fill="#e0b3a8" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M192 220L236 196L242 210L202 236Z" fill="#e0b3a8" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M180 244L214 282L204 292L168 254Z" fill="#e0b3a8" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M96 196L92 268" stroke="#2a2723" stroke-width="5"/>
+<path d="M92 196L132 192M92 268L132 272" stroke="#8a6a2f" stroke-width="4"/>
+</g>
+<text x="30" y="196" font-size="16" fill="#2a2723">马与颈轭</text>
+<text x="30" y="222" font-size="16" fill="#2a2723">两马牵引</text>
+<rect x="300" y="170" width="150" height="60" fill="#e4dcc4" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M300 170L322 146L322 170Z" fill="#e4dcc4" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M450 170L428 146L428 170Z" fill="#e4dcc4" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M324 206V272" stroke="#2a2723" stroke-width="6"/><path d="M428 206V272" stroke="#2a2723" stroke-width="6"/>
+<circle cx="324" cy="298" r="38" fill="none" stroke="#2a2723" stroke-width="3.5"/>
+<circle cx="428" cy="298" r="38" fill="none" stroke="#2a2723" stroke-width="3.5"/>
+<path d="M324 262V334M324 298H288M324 298H360" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M428 262V334M428 298H392M428 298H464" stroke="#2a2723" stroke-width="2.5"/>
+<circle cx="364" cy="150" r="9" fill="#2a2723"/><path d="M364 159V186" stroke="#2a2723" stroke-width="5"/>
+<circle cx="404" cy="150" r="9" fill="#2a2723"/><path d="M404 159V186" stroke="#2a2723" stroke-width="5"/>
+<path d="M404 156L428 138" stroke="#b5322b" stroke-width="2.5"/>
+<text x="452" y="142" font-size="16" fill="#b5322b">射手</text>
+<text x="300" y="360" font-size="16" fill="#2a2723">车手与射手并列站位</text>
+<text x="300" y="386" font-size="16" fill="#7a7264">四辐轮；新王国后普遍改为六辐</text>
+<text x="34" y="412" font-size="14" fill="#8a8175">示意图 · 据考古复原与武器学资料绘制</text>
+</svg>

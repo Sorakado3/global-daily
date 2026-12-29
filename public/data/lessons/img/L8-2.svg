@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1080" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1060" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="60" font-size="32" font-weight="700" fill="#2a2723">关键年表与因果链</text>
+<text x="40" y="92" font-size="19" fill="#5c554a">从结盟挡埃兰到石碑落入苏萨 · 约前1894—前1595年</text>
+<line x1="92" y1="140" x2="92" y2="880" stroke="#8a8175" stroke-width="3"/>
+<g>
+<circle cx="92" cy="160" r="10" fill="#2a2723"/>
+<text x="124" y="152" font-size="23" font-weight="700" fill="#2a2723">约前1894年</text>
+<text x="124" y="180" font-size="18" fill="#5c554a">阿摩利特人辛穆巴利特在巴比伦立国，第一王朝开始</text>
+</g>
+<g>
+<circle cx="92" cy="230" r="12" fill="#b5322b"/>
+<text x="124" y="222" font-size="23" font-weight="700" fill="#b5322b">前1792年</text>
+<text x="124" y="250" font-size="18" fill="#5c554a">汉谟拉比即位：清债田界、修渠、重整神庙捐税</text>
+</g>
+<g>
+<circle cx="92" cy="300" r="10" fill="#2a2723"/>
+<text x="124" y="292" font-size="23" font-weight="700" fill="#2a2723">前1770年代中期</text>
+<text x="124" y="320" font-size="18" fill="#5c554a">与马里国王兹姆里-里姆结盟，两河击退东来的埃兰军队</text>
+</g>
+<g>
+<circle cx="92" cy="370" r="10" fill="#2a2723"/>
+<text x="124" y="362" font-size="23" font-weight="700" fill="#2a2723">约前1763年</text>
+<text x="124" y="390" font-size="18" fill="#5c554a">围城破拉尔萨：切断水权，夺取两河南部最后的王国</text>
+</g>
+<g>
+<circle cx="92" cy="440" r="10" fill="#2a2723"/>
+<text x="124" y="432" font-size="23" font-weight="700" fill="#2a2723">约前1761年</text>
+<text x="124" y="460" font-size="18" fill="#5c554a">荡平马里：盟友变为猎物，王宫档案约两万五千块泥板被掠</text>
+</g>
+<g>
+<circle cx="92" cy="510" r="10" fill="#2a2723"/>
+<text x="124" y="502" font-size="23" font-weight="700" fill="#2a2723">前1750年</text>
+<text x="124" y="530" font-size="18" fill="#5c554a">汉谟拉比去世，萨姆苏伊卢纳继位，统一事业随即松动</text>
+</g>
+<g>
+<circle cx="92" cy="580" r="10" fill="#2a2723"/>
+<text x="124" y="572" font-size="23" font-weight="700" fill="#2a2723">约前1595年</text>
+<text x="124" y="600" font-size="18" fill="#5c554a">赫梯王穆尔西里一世攻陷巴比伦，第一王朝终结</text>
+</g>
+<g>
+<circle cx="92" cy="650" r="10" fill="#a8874a"/>
+<text x="124" y="642" font-size="23" font-weight="700" fill="#8a6a2f">约前1150年前后</text>
+<text x="124" y="670" font-size="18" fill="#5c554a">埃兰王把法典石柱作为战利品运回苏萨</text>
+</g>
+<g>
+<circle cx="92" cy="720" r="10" fill="#a8874a"/>
+<text x="124" y="712" font-size="23" font-weight="700" fill="#8a6a2f">1901年12月</text>
+<text x="124" y="740" font-size="18" fill="#5c554a">法国考古队在苏萨神庙废墟起出石柱，今藏卢浮宫</text>
+</g>
+<rect x="40" y="790" width="640" height="230" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="828" font-size="22" font-weight="700" fill="#2a2723">因果链的三环</text>
+<rect x="62" y="848" width="150" height="60" rx="5" fill="#f1e9d8" stroke="#3d6b5e" stroke-width="2"/>
+<text x="78" y="876" font-size="18" font-weight="700" fill="#3d6b5e">结盟与孤立</text>
+<text x="78" y="898" font-size="16" fill="#5c554a">先断外援</text>
+<text x="220" y="884" font-size="24" fill="#8a8175">→</text>
+<rect x="248" y="848" width="150" height="60" rx="5" fill="#f1e9d8" stroke="#a8874a" stroke-width="2"/>
+<text x="264" y="876" font-size="18" font-weight="700" fill="#8a6a2f">攻城与夺取</text>
+<text x="264" y="898" font-size="16" fill="#5c554a">占地、夺水</text>
+<text x="406" y="884" font-size="24" fill="#8a8175">→</text>
+<rect x="434" y="848" width="150" height="60" rx="5" fill="#f1e9d8" stroke="#b5322b" stroke-width="2"/>
+<text x="450" y="876" font-size="18" font-weight="700" fill="#b5322b">文书化统治</text>
+<text x="450" y="898" font-size="16" fill="#5c554a">征税、立约</text>
+<text x="62" y="946" font-size="18" fill="#2a2723">两次战争带来领土，也带来治理难题：新臣属、旧城邦与旧水权</text>
+<text x="62" y="974" font-size="18" fill="#2a2723">都要靠泥板文书重新安排，这也是法典真正登场的地方</text>
+<text x="40" y="1058" font-size="16" fill="#8a8175">示意图 · 据两河年代学与出土文献绘制</text>
+</svg>

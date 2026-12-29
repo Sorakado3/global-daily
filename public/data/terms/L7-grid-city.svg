@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="50" font-size="24" font-weight="700" fill="#2a2723">网格状都城规划</text>
+<text x="36" y="74" font-size="14" fill="#7a7264">二里头宫城中心区 · 井字形干道（示意）</text>
+<rect x="60" y="100" width="520" height="260" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<rect x="312" y="100" width="16" height="260" fill="#d9cfb8"/>
+<rect x="60" y="222" width="520" height="16" fill="#d9cfb8"/>
+<rect x="96" y="124" width="180" height="80" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.5"/>
+<text x="140" y="172" font-size="16" font-weight="700" fill="#2a2723">宫殿区</text>
+<rect x="364" y="124" width="180" height="80" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.5"/>
+<text x="408" y="172" font-size="16" font-weight="700" fill="#2a2723">作坊区</text>
+<rect x="96" y="256" width="180" height="80" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.5"/>
+<text x="140" y="304" font-size="16" font-weight="700" fill="#2a2723">居民区</text>
+<rect x="364" y="256" width="180" height="80" fill="#e7e0cd" stroke="#3d6b5e" stroke-width="1.5"/>
+<text x="398" y="304" font-size="16" font-weight="700" fill="#2a2723">墓葬区</text>
+<text x="336" y="118" font-size="15" fill="#2a2723">南北大道 宽约10.4米</text>
+<text x="72" y="214" font-size="15" fill="#2a2723">东西大道</text>
+<text x="344" y="214" font-size="15" fill="#2a2723">宽约12米</text>
+<text x="36" y="392" font-size="15" fill="#2a2723">宫城约10.8万平方米 · 网格布局见于其后的商代都城</text>
+<text x="36" y="416" font-size="14" fill="#8a8175">示意图 · 据二里头宫殿区发掘资料绘制</text>
+</svg>

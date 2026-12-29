@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/><rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="52" font-size="24" font-weight="700" fill="#2a2723">围城六年：两个王朝接力</text>
+<text x="34" y="78" font-size="15" fill="#7a7264">卡摩斯与阿赫摩斯一世的北伐与阿瓦里斯陷落</text>
+<rect x="34" y="110" width="572" height="150" fill="#e9e2cf" stroke="#d9cfb8" stroke-width="2"/>
+<rect x="60" y="150" width="170" height="34" fill="#b5322b"/>
+<text x="72" y="173" font-size="16" fill="#f6f1e3">卡摩斯围城三年</text>
+<rect x="230" y="150" width="170" height="34" fill="#c96a63"/>
+<text x="242" y="173" font-size="16" fill="#f6f1e3">卡摩斯去世</text>
+<rect x="400" y="150" width="180" height="34" fill="#3d6b5e"/>
+<text x="412" y="173" font-size="16" fill="#f6f1e3">阿赫摩斯再围三年</text>
+<path d="M60 212H580" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M580 212L566 205M580 212L566 219" stroke="#2a2723" stroke-width="2.5" fill="none"/>
+<text x="60" y="240" font-size="16" fill="#5c554a">阿瓦里斯：城墙、壕沟与要塞使强攻失败，转为封锁陆路断粮</text>
+<text x="34" y="300" font-size="18" font-weight="700" fill="#2a2723">战争留下的东西</text>
+<text x="34" y="330" font-size="16" fill="#5c554a">· 埃及获得以战车与复合弓为核心的常备军</text>
+<text x="34" y="358" font-size="16" fill="#5c554a">· 南北税关撤销，底比斯与三角洲经济重新接通</text>
+<text x="34" y="386" font-size="16" fill="#5c554a">· 代价：围城六年的粮秣、役畜与人力压在农户身上</text>
+<text x="34" y="412" font-size="14" fill="#8a8175">示意图 · 据卡摩斯石碑与阿巴纳自传整理</text>
+</svg>

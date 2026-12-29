@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/><rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="52" font-size="24" font-weight="700" fill="#2a2723">「外邦的统治者」如何变成「牧羊人的王」</text>
+<text x="34" y="78" font-size="15" fill="#7a7264">一个词的三次转写</text>
+<rect x="34" y="100" width="172" height="120" fill="#e9e2cf" stroke="#8a8175" stroke-width="2"/>
+<text x="48" y="130" font-size="17" font-weight="700" fill="#2a2723">埃及语原词</text>
+<text x="48" y="160" font-size="16" fill="#2a2723">ḥqꜣ ḫꜣswt</text>
+<text x="48" y="188" font-size="15" fill="#5c554a">统治异邦者的首领</text>
+<rect x="234" y="100" width="172" height="120" fill="#e9e2cf" stroke="#8a8175" stroke-width="2"/>
+<text x="248" y="130" font-size="17" font-weight="700" fill="#2a2723">希腊语转写</text>
+<text x="248" y="160" font-size="16" fill="#2a2723">Ὑκσώς（Hyksos）</text>
+<text x="248" y="188" font-size="15" fill="#5c554a">音译，含义已模糊</text>
+<rect x="434" y="100" width="172" height="120" fill="#f0e0dc" stroke="#b5322b" stroke-width="2"/>
+<text x="448" y="130" font-size="17" font-weight="700" fill="#b5322b">曼涅托的误释</text>
+<text x="448" y="160" font-size="16" fill="#2a2723">「牧羊人的王」</text>
+<text x="448" y="188" font-size="15" fill="#5c554a">敌意的历史标签</text>
+<path d="M206 160H230" stroke="#2a2723" stroke-width="2.5"/><path d="M230 160L220 154M230 160L220 166" stroke="#2a2723" stroke-width="2.5" fill="none"/>
+<path d="M406 160H430" stroke="#2a2723" stroke-width="2.5"/><path d="M430 160L420 154M430 160L420 166" stroke="#2a2723" stroke-width="2.5" fill="none"/>
+<rect x="34" y="248" width="572" height="112" fill="#f6f1e3" stroke="#d9cfb8" stroke-width="2"/>
+<text x="50" y="280" font-size="17" font-weight="700" fill="#2a2723">这段链条的后果</text>
+<text x="50" y="308" font-size="15" fill="#5c554a">埃及人并未称他们为牧人；这一称呼出自晚出一千多年</text>
+<text x="50" y="332" font-size="15" fill="#5c554a">的希腊语摘要，再经宗教读物与民族主义史学放大。</text>
+<text x="34" y="412" font-size="14" fill="#8a8175">示意图 · 据埃及语词源研究与约瑟夫斯转述绘制</text>
+</svg>

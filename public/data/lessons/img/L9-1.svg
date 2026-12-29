@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1100" viewBox="0 0 720 1100" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1100" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1080" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="66" font-size="34" font-weight="700" fill="#2a2723">尼罗河与近东：喜克索斯时代的舞台</text>
+<text x="40" y="102" font-size="20" fill="#5c554a">约前1650年 · 尼罗河三角洲、上埃及与黎凡特</text>
+<rect x="40" y="126" width="640" height="86" fill="#dbe6ec"/>
+<text x="52" y="158" font-size="20" font-weight="700" fill="#3b6a8f">地中海</text>
+<text x="52" y="188" font-size="17" fill="#5c554a">腓尼基沿岸 · 塞浦路斯 · 爱琴海</text>
+<path d="M40 470C150 430 250 400 330 300C380 240 430 214 520 212C580 211 620 218 680 232L680 470Z" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M330 300C300 420 290 560 300 700C306 800 300 900 290 1010L346 1010C356 900 362 800 356 700C348 560 358 420 386 300Z" fill="#cfe0d2" stroke="#2a2723" stroke-width="2"/>
+<path d="M240 1010C246 880 250 760 258 640C266 520 288 400 330 300C372 400 394 520 402 640C410 760 414 880 420 1010Z" fill="none" stroke="#8a8175" stroke-width="1.6" stroke-dasharray="7 6"/>
+<text x="150" y="470" font-size="19" fill="#7a7264">尼罗河三角洲</text>
+<text x="150" y="496" font-size="17" fill="#7a7264">东西约240公里</text>
+<path d="M470 250L560 250L640 400L470 330Z" fill="#e4dcc4" stroke="#2a2723" stroke-width="2"/>
+<text x="482" y="288" font-size="19" font-weight="700" fill="#8a6a2f">西奈半岛</text>
+<text x="482" y="316" font-size="16" fill="#7a7264">马哈拉·提姆纳铜矿</text>
+<text x="536" y="150" font-size="20" font-weight="700" fill="#3d6b5e">黎凡特</text>
+<text x="536" y="180" font-size="16" fill="#5c554a">雪松 · 紫贝 · 锡矿</text>
+<circle cx="356" cy="300" r="9" fill="#b5322b"/>
+<text x="372" y="294" font-size="19" font-weight="700" fill="#b5322b">孟斐斯</text>
+<circle cx="452" cy="250" r="11" fill="#b5322b"/>
+<text x="472" y="240" font-size="21" font-weight="700" fill="#b5322b">阿瓦里斯</text>
+<text x="472" y="264" font-size="16" fill="#7a7264">泰勒·达巴</text>
+<circle cx="320" cy="930" r="11" fill="#3d6b5e"/>
+<text x="340" y="926" font-size="21" font-weight="700" fill="#3d6b5e">底比斯</text>
+<text x="340" y="950" font-size="16" fill="#7a7264">沿河约700公里</text>
+<path d="M470 250C430 244 392 262 368 288" stroke="#a8874a" stroke-width="3" fill="none" stroke-dasharray="9 6"/>
+<path d="M368 288L382 286M368 288L376 300" stroke="#a8874a" stroke-width="3" fill="none"/>
+<path d="M540 240C500 236 470 238 462 248" stroke="#a8874a" stroke-width="3" fill="none" stroke-dasharray="9 6"/>
+<path d="M462 248L476 242M462 248L474 256" stroke="#a8874a" stroke-width="3" fill="none"/>
+<path d="M322 912C356 800 396 640 434 330" stroke="#b5322b" stroke-width="3" fill="none" stroke-dasharray="12 8"/>
+<path d="M434 330L426 352M434 330L446 350" stroke="#b5322b" stroke-width="3" fill="none"/>
+<text x="96" y="640" font-size="18" fill="#b5322b">底比斯方面北伐</text>
+<text x="96" y="666" font-size="16" fill="#7a7264">卡摩斯→阿赫摩斯</text>
+<rect x="40" y="1020" width="640" height="52" fill="#e9e2cf" stroke="#d9cfb8"/>
+<text x="56" y="1052" font-size="16" fill="#2a2723">图例：</text>
+<path d="M104 1046H150" stroke="#a8874a" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="158" y="1052" font-size="16" fill="#5c554a">铜、锡等原料与商品流向</text>
+<path d="M380 1046H426" stroke="#b5322b" stroke-width="3" stroke-dasharray="12 8"/>
+<text x="434" y="1052" font-size="16" fill="#5c554a">军事进军方向</text>
+<text x="40" y="1082" font-size="15" fill="#8a8175">示意图 · 据公开地理与考古研究绘制</text>
+</svg>

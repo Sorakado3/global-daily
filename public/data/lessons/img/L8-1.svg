@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="32" font-weight="700" fill="#2a2723">两河下游与巴比伦的位置</text>
+<text x="40" y="94" font-size="19" fill="#5c554a">约公元前1792年 · 示意，非等比</text>
+<rect x="40" y="120" width="640" height="560" fill="#eae3d0" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M 120 200 Q 150 340 120 470 Q 100 570 140 640" fill="none" stroke="#3b6a8f" stroke-width="13" stroke-linecap="round"/>
+<path d="M 430 150 Q 400 300 440 430 Q 470 550 440 650" fill="none" stroke="#3b6a8f" stroke-width="13" stroke-linecap="round"/>
+<path d="M 300 600 Q 370 590 440 600" fill="none" stroke="#3b6a8f" stroke-width="8"/>
+<path d="M 240 300 Q 330 290 430 300" fill="none" stroke="#3b6a8f" stroke-width="7"/>
+<path d="M 200 460 Q 320 450 440 455" fill="none" stroke="#3b6a8f" stroke-width="7"/>
+<text x="66" y="300" font-size="19" fill="#3b6a8f" transform="rotate(-80 66 300)">底格里斯河</text>
+<text x="496" y="440" font-size="19" fill="#3b6a8f" transform="rotate(-80 496 440)">幼发拉底河</text>
+<polygon points="90,650 210,620 260,660 140,682" fill="#3d6b5e" stroke="#2a2723" stroke-width="2"/>
+<text x="118" y="660" font-size="17" fill="#f6f1e3">波斯湾</text>
+<circle cx="330" cy="330" r="15" fill="#b5322b" stroke="#2a2723" stroke-width="2.5"/>
+<text x="196" y="318" font-size="24" font-weight="700" fill="#b5322b">巴比伦</text>
+<text x="196" y="342" font-size="17" fill="#5c554a">汉谟拉比之都</text>
+<circle cx="205" cy="470" r="10" fill="#2a2723"/>
+<text x="150" y="500" font-size="20" fill="#2a2723">拉尔萨</text>
+<circle cx="375" cy="195" r="10" fill="#2a2723"/>
+<text x="392" y="200" font-size="20" fill="#2a2723">马里</text>
+<circle cx="560" cy="245" r="10" fill="#2a2723"/>
+<text x="578" y="250" font-size="20" fill="#2a2723">埃什努纳</text>
+<circle cx="585" cy="500" r="10" fill="#a8874a"/>
+<text x="516" y="545" font-size="20" fill="#8a6a2f">苏萨（埃兰）</text>
+<circle cx="520" cy="120" r="10" fill="#2a2723"/>
+<text x="538" y="118" font-size="20" fill="#2a2723">亚述</text>
+<circle cx="300" cy="600" r="8" fill="#8a8175"/>
+<text x="236" y="585" font-size="18" fill="#5c554a">乌尔</text>
+<rect x="40" y="700" width="640" height="250" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="742" font-size="22" font-weight="700" fill="#2a2723">图例与要点</text>
+<rect x="62" y="762" width="26" height="26" fill="#b5322b" stroke="#2a2723" stroke-width="2"/>
+<text x="104" y="782" font-size="18" fill="#2a2723">巴比伦：两河下游最大的政治中心</text>
+<rect x="62" y="800" width="26" height="26" fill="#3b6a8f" stroke="#2a2723" stroke-width="2"/>
+<text x="104" y="820" font-size="18" fill="#2a2723">河流与灌溉渠：农业与争水的根源</text>
+<rect x="62" y="838" width="26" height="26" fill="#a8874a" stroke="#2a2723" stroke-width="2"/>
+<text x="104" y="858" font-size="18" fill="#2a2723">苏萨：法典石柱被掠往之地</text>
+<text x="62" y="896" font-size="18" fill="#2a2723">汉谟拉比在位约42年，约前1763年破拉尔萨</text>
+<text x="62" y="924" font-size="18" fill="#2a2723">约前1761年毁马里并夺取王宫泥板档案</text>
+<text x="40" y="978" font-size="16" fill="#8a8175">示意图 · 据两河地理与出土文献绘制</text>
+</svg>

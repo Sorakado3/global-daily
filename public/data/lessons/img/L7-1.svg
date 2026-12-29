@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1180" viewBox="0 0 720 1180" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1180" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1160" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">二里头的地理舞台与资源网络</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">约前1900—前1520年 · 洛阳盆地与四周的资源流向</text>
+
+<rect x="40" y="120" width="640" height="700" fill="#ece5d2" stroke="#d9cfb8" stroke-width="1.5"/>
+<ellipse cx="400" cy="480" rx="205" ry="145" fill="#e5dcc6" opacity="0.8"/>
+<text x="252" y="452" font-size="17" fill="#5c554a">洛阳盆地</text>
+
+<path d="M 60 190 C 220 172 380 176 520 200 C 610 214 660 232 680 248" fill="none" stroke="#3b6a8f" stroke-width="5"/>
+<text x="606" y="222" font-size="17" fill="#2f5876">黄河</text>
+<path d="M 380 250 C 392 320 406 380 420 432" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<text x="330" y="348" font-size="17" fill="#2f5876">洛河</text>
+<path d="M 472 502 C 520 546 566 580 604 622" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<text x="612" y="618" font-size="17" fill="#2f5876">伊河</text>
+
+<rect x="418" y="396" width="142" height="20" fill="#d8c79e" stroke="#8a8175" stroke-width="1.5"/>
+<text x="570" y="412" font-size="17" fill="#4a4438">邙山</text>
+
+<rect x="150" y="235" width="230" height="67" fill="#e7e0cd" stroke="#3d6b5e" stroke-width="2"/>
+<text x="162" y="268" font-size="24" font-weight="700" fill="#2a2723">陶寺</text>
+<text x="162" y="292" font-size="17" fill="#5c554a">襄汾 · 前2300—前1900</text>
+
+<rect x="85" y="330" width="205" height="67" fill="#e7e0cd" stroke="#3d6b5e" stroke-width="2"/>
+<text x="97" y="363" font-size="24" font-weight="700" fill="#2a2723">石峁</text>
+<text x="97" y="387" font-size="17" fill="#5c554a">神木 · 前2300—前1800</text>
+
+<rect x="525" y="650" width="155" height="67" fill="#e7e0cd" stroke="#3d6b5e" stroke-width="2"/>
+<text x="537" y="683" font-size="24" font-weight="700" fill="#2a2723">良渚</text>
+<text x="537" y="707" font-size="17" fill="#5c554a">余杭 · 良渚古城</text>
+
+<circle cx="215" cy="508" r="6" fill="#5c554a"/>
+<text x="228" y="513" font-size="17" fill="#5c554a">西安</text>
+<circle cx="556" cy="345" r="6" fill="#5c554a"/>
+<text x="570" y="350" font-size="17" fill="#5c554a">新砿</text>
+<circle cx="664" cy="392" r="6" fill="#5c554a"/>
+<text x="654" y="398" font-size="17" fill="#5c554a" text-anchor="end">阜阳</text>
+
+<rect x="412" y="438" width="134" height="52" fill="#f7e3dc" stroke="#b5322b" stroke-width="2.5"/>
+<text x="424" y="472" font-size="24" font-weight="700" fill="#2a2723">二里头</text>
+
+<rect x="66" y="744" width="26" height="26" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="104" y="764" font-size="17" fill="#2a2723">二里头遗址（核心）</text>
+<rect x="330" y="744" width="26" height="26" fill="#e7e0cd" stroke="#3d6b5e" stroke-width="2"/>
+<text x="368" y="764" font-size="17" fill="#2a2723">同期城址</text>
+<line x1="66" y1="790" x2="92" y2="790" stroke="#3b6a8f" stroke-width="4"/>
+<text x="104" y="796" font-size="17" fill="#2a2723">水系</text>
+<rect x="330" y="782" width="26" height="16" fill="#d8c79e" stroke="#8a8175" stroke-width="1.5"/>
+<text x="368" y="796" font-size="17" fill="#2a2723">山岭</text>
+
+<rect x="40" y="840" width="640" height="292" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="64" y="884" font-size="24" font-weight="700" fill="#2a2723">资源网络：四路输入与一路输出</text>
+<rect x="608" y="912" width="56" height="196" rx="6" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="636" y="972" font-size="24" font-weight="700" fill="#b5322b" text-anchor="middle">二</text>
+<text x="636" y="1010" font-size="24" font-weight="700" fill="#b5322b" text-anchor="middle">里</text>
+<text x="636" y="1048" font-size="24" font-weight="700" fill="#b5322b" text-anchor="middle">头</text>
+<text x="636" y="1084" font-size="17" fill="#5c554a" text-anchor="middle">核心</text>
+
+<rect x="70" y="906" width="26" height="18" fill="#f7e3dc" stroke="#b5322b" stroke-width="1.5"/>
+<text x="108" y="922" font-size="20" font-weight="700" fill="#2a2723">牙璋南下</text>
+<text x="212" y="922" font-size="17" fill="#5c554a">玉礼器传至越南、闽粤</text>
+<line x1="400" y1="915" x2="560" y2="915" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="4 8"/>
+<path d="M 570 915 L 558 909 L 558 921 Z" fill="#b5322b"/>
+
+<rect x="70" y="962" width="26" height="18" fill="#cfe0d2" stroke="#3d6b5e" stroke-width="1.5"/>
+<text x="108" y="978" font-size="20" font-weight="700" fill="#2a2723">绿松石</text>
+<text x="212" y="978" font-size="17" fill="#5c554a">郧阳云盖寺等矿区</text>
+<line x1="400" y1="971" x2="560" y2="971" stroke="#3d6b5e" stroke-width="3.5" stroke-dasharray="10 7"/>
+<path d="M 570 971 L 558 965 L 558 977 Z" fill="#3d6b5e"/>
+
+<rect x="70" y="1004" width="26" height="18" fill="#e3d5b8" stroke="#a8874a" stroke-width="1.5"/>
+<text x="108" y="1020" font-size="20" font-weight="700" fill="#2a2723">铜、锡料</text>
+<text x="212" y="1020" font-size="17" fill="#5c554a">长江中游，来源尚有争议</text>
+<line x1="400" y1="1013" x2="560" y2="1013" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="10 7"/>
+<path d="M 570 1013 L 558 1007 L 558 1019 Z" fill="#a8874a"/>
+
+<rect x="70" y="1046" width="26" height="18" fill="#d9cfb8" stroke="#8a8175" stroke-width="1.5"/>
+<text x="108" y="1062" font-size="20" font-weight="700" fill="#2a2723">玉料</text>
+<text x="212" y="1062" font-size="17" fill="#5c554a">本地、陕南与辽东</text>
+<line x1="400" y1="1055" x2="560" y2="1055" stroke="#8a8175" stroke-width="3.5" stroke-dasharray="10 7"/>
+<path d="M 570 1055 L 558 1049 L 558 1061 Z" fill="#8a8175"/>
+
+<rect x="70" y="1088" width="26" height="18" fill="#bcd6e4" stroke="#3b6a8f" stroke-width="1.5"/>
+<text x="108" y="1104" font-size="20" font-weight="700" fill="#2a2723">海贝</text>
+<text x="212" y="1104" font-size="17" fill="#5c554a">南洋与印度洋沿岸</text>
+<line x1="400" y1="1097" x2="560" y2="1097" stroke="#3b6a8f" stroke-width="3.5" stroke-dasharray="10 7"/>
+<path d="M 570 1097 L 558 1091 L 558 1103 Z" fill="#3b6a8f"/>
+
+<text x="40" y="1160" font-size="16" fill="#8a8175">示意图 · 据二里头遗址、二里头文化分布与资源来源研究绘制</text>
+</svg>

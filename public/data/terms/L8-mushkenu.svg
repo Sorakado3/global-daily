@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="'Noto Serif CJK SC','Source Han Serif SC','Songti SC','SimSun',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs>
+<marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9c3a3a"/></marker>
+</defs>
+<text x="36" y="56" font-size="25" fill="#3a342c" text-anchor="start" font-weight="700">平民一层的处境</text>
+<text x="36" y="84" font-size="14" fill="#7a7160" text-anchor="start">穆什根努：无财产依附，却最容易被债务拖垮</text>
+<rect x="36" y="112" width="150" height="72" rx="6" fill="#f1e9d8" stroke="#a8874a" stroke-width="1.8"/>
+<text x="52" y="140" font-size="18" fill="#8a6a2f" font-weight="700">歉收</text>
+<text x="52" y="166" font-size="14" fill="#3a342c">口粮与税粮同时告急</text>
+<path d="M 196 148 L 246 148" fill="none" stroke="#9c3a3a" stroke-width="2.4" marker-end="url(#arr2)"/>
+<rect x="256" y="112" width="150" height="72" rx="6" fill="#f1e9d8" stroke="#a8874a" stroke-width="1.8"/>
+<text x="272" y="140" font-size="18" fill="#8a6a2f" font-weight="700">举债</text>
+<text x="272" y="166" font-size="14" fill="#3a342c">向神庙或商会借大麦</text>
+<path d="M 416 148 L 466 148" fill="none" stroke="#9c3a3a" stroke-width="2.4" marker-end="url(#arr2)"/>
+<rect x="470" y="112" width="134" height="72" rx="6" fill="#f7e3dc" stroke="#b5322b" stroke-width="1.8"/>
+<text x="482" y="140" font-size="18" fill="#9c3a3a" font-weight="700">失地</text>
+<text x="482" y="166" font-size="13" fill="#3a342c">先卖牲口，再卖田</text>
+<path d="M 540 194 L 540 224 L 320 224 L 320 254" fill="none" stroke="#9c3a3a" stroke-width="2.4" marker-end="url(#arr2)"/>
+<rect x="230" y="264" width="180" height="76" rx="6" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="320" y="294" font-size="18" fill="#9c3a3a" text-anchor="middle" font-weight="700">卖身还债</text>
+<text x="320" y="320" font-size="14" fill="#3a342c" text-anchor="middle">成为瓦尔杜</text>
+<rect x="36" y="264" width="170" height="76" rx="6" fill="#f1e9d8" stroke="#3d6b5e" stroke-width="1.8"/>
+<text x="52" y="292" font-size="17" fill="#3d6b5e" font-weight="700">法典的回应</text>
+<text x="52" y="316" font-size="13.5" fill="#3a342c">禁止债主扣押妻儿</text>
+<text x="52" y="334" font-size="13.5" fill="#3a342c">限制利息上限</text>
+<text x="36" y="382" font-size="14" fill="#3a342c">保护的是债权人与债务人之间的边界</text>
+<text x="36" y="404" font-size="14" fill="#3a342c">而不是债务本身的消失</text>
+<text x="36" y="428" font-size="11" fill="#7a7160" text-anchor="start">示意图 · 世界历史长卷</text>
+</svg>

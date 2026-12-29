@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="60" font-size="32" font-weight="700" fill="#2a2723">法典石碑与授命浮雕</text>
+<text x="40" y="92" font-size="19" fill="#5c554a">石柱高约2.25米 · 顶端沙马什授予汉谟拉比权杖与环</text>
+<rect x="40" y="120" width="240" height="700" fill="#e6e0cf" stroke="#2a2723" stroke-width="3"/>
+<path d="M 60 140 L 260 140 L 260 296 Q 160 322 60 296 Z" fill="#efe8d6" stroke="#2a2723" stroke-width="2"/>
+<g stroke="#2a2723" stroke-width="2" fill="none">
+<path d="M 84 176 L 84 278 M 84 196 L 116 196 M 84 218 L 116 218 M 84 240 L 116 240"/>
+<path d="M 136 172 L 136 280 M 136 196 L 168 196 M 136 218 L 168 218 M 136 242 L 168 242"/>
+<path d="M 186 172 L 186 280 M 186 196 L 218 196 M 186 218 L 218 218 M 186 242 L 218 242"/>
+</g>
+<path d="M 74 322 L 246 322 L 246 800 L 74 800 Z" fill="#f3ecda" stroke="#2a2723" stroke-width="2"/>
+<g stroke="#2a2723" stroke-width="1.6" fill="none">
+<path d="M 88 350 L 92 372 M 100 348 L 104 372 M 88 386 L 92 408 M 100 384 L 104 408"/>
+<path d="M 124 348 L 128 372 M 136 346 L 140 372 M 124 384 L 128 408 M 136 382 L 140 408"/>
+<path d="M 162 348 L 166 372 M 174 346 L 178 372 M 162 384 L 166 408 M 174 382 L 178 408"/>
+<path d="M 200 348 L 204 372 M 212 346 L 216 372 M 200 384 L 204 408 M 212 382 L 216 408"/>
+</g>
+<text x="88" y="446" font-size="17" fill="#5c554a">楔形文字：</text>
+<text x="88" y="472" font-size="17" fill="#5c554a">序言 · 282条 · 结语</text>
+<text x="88" y="508" font-size="17" fill="#5c554a">约3500行，一柱到底</text>
+<rect x="330" y="120" width="350" height="330" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="350" y="152" font-size="22" font-weight="700" fill="#2a2723">授命浮雕（线描）</text>
+<line x1="470" y1="176" x2="470" y2="290" stroke="#2a2723" stroke-width="2.5"/>
+<polygon points="470,176 506,190 506,209 470,196" fill="#f1e9d8" stroke="#2a2723" stroke-width="2"/>
+<path d="M 470 196 L 452 178 L 440 190 L 466 206 Z" fill="#f1e9d8" stroke="#2a2723" stroke-width="2"/>
+<circle cx="470" cy="168" r="16" fill="#f1e9d8" stroke="#2a2723" stroke-width="2"/>
+<path d="M 452 216 L 490 216 L 490 272 L 452 272 Z" fill="#f1e9d8" stroke="#2a2723" stroke-width="2"/>
+<circle cx="471" cy="203" r="15" fill="#f1e9d8" stroke="#2a2723" stroke-width="2"/>
+<path d="M 452 226 L 434 246 L 442 256 L 456 238 Z" fill="#f1e9d8" stroke="#2a2723" stroke-width="2"/>
+<path d="M 452 272 L 452 300 M 490 272 L 490 300 M 438 302 L 504 302" fill="none" stroke="#2a2723" stroke-width="2.5"/>
+<text x="516" y="186" font-size="19" font-weight="700" fill="#b5322b">沙马什</text>
+<text x="516" y="210" font-size="16" fill="#5c554a">太阳与正义之神</text>
+<text x="516" y="240" font-size="19" font-weight="700" fill="#3d6b5e">汉谟拉比</text>
+<text x="516" y="264" font-size="16" fill="#5c554a">举手受杖</text>
+<text x="350" y="352" font-size="18" fill="#2a2723">神授王权：法典的正当性写在浮雕里</text>
+<text x="350" y="380" font-size="17" fill="#5c554a">而非来自任何立法机关的表决</text>
+<text x="350" y="408" font-size="17" fill="#5c554a">王受神命执法，法典同时是统治宣言</text>
+<rect x="330" y="470" width="350" height="350" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="350" y="504" font-size="22" font-weight="700" fill="#2a2723">柱上写了什么</text>
+<text x="350" y="540" font-size="18" fill="#2a2723">序言：神把王权交给人间，</text>
+<text x="350" y="564" font-size="18" fill="#2a2723">王以正义之名治理，让强者</text>
+<text x="350" y="588" font-size="18" fill="#2a2723">不欺压弱者，替孤儿寡妇</text>
+<text x="350" y="612" font-size="18" fill="#2a2723">主持公道</text>
+<text x="350" y="650" font-size="18" fill="#2a2723">正文282条：诉讼、财产、</text>
+<text x="350" y="674" font-size="18" fill="#2a2723">契约、伤害、婚姻、继承、</text>
+<text x="350" y="698" font-size="18" fill="#2a2723">劳工与奴隶</text>
+<text x="350" y="736" font-size="18" fill="#2a2723">结语：把碑竖在神庙前，</text>
+<text x="350" y="760" font-size="18" fill="#2a2723">让受冤者来王像前读它</text>
+<text x="350" y="792" font-size="17" fill="#5c554a">第196条：打瞎自由民的眼睛，</text>
+<text x="350" y="814" font-size="17" fill="#5c554a">就要赔上一双眼睛</text>
+<text x="40" y="978" font-size="16" fill="#8a8175">示意图 · 据卢浮宫藏石柱 SB 8 绘制</text>
+</svg>

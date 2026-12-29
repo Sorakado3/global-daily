@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="64" font-size="34" font-weight="700" fill="#2a2723">两项技术：复合弓与马拉战车</text>
+<text x="40" y="100" font-size="20" fill="#5c554a">第二中间期进入埃及并被标准化</text>
+<rect x="40" y="132" width="640" height="390" fill="#e9e2cf" stroke="#d9cfb8" stroke-width="2"/>
+<text x="64" y="172" font-size="24" font-weight="700" fill="#2a2723">复合弓的层叠结构</text>
+<path d="M120 260C180 190 260 190 320 260" stroke="#8a6a2f" stroke-width="16" fill="none" stroke-linecap="round"/>
+<path d="M120 260C180 210 260 210 320 260" stroke="#e0b3a8" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M120 260C180 230 260 230 320 260" stroke="#3d6b5e" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M120 260L120 360" stroke="#2a2723" stroke-width="3"/>
+<path d="M320 260L320 360" stroke="#2a2723" stroke-width="3"/>
+<path d="M120 300H320" stroke="#2a2723" stroke-width="1.6" stroke-dasharray="6 5"/>
+<path d="M120 360L320 360" stroke="#2a2723" stroke-width="2"/>
+<text x="352" y="252" font-size="18" font-weight="700" fill="#8a6a2f">木：弓臂骨架</text>
+<text x="352" y="286" font-size="18" font-weight="700" fill="#b5322b">角：受拉一侧的弹性层</text>
+<text x="352" y="320" font-size="18" font-weight="700" fill="#3d6b5e">筋：抗拉纤维层</text>
+<text x="64" y="396" font-size="18" fill="#5c554a">弓臂短而弯，箭镞轻而小：射程远、精度高，适合马上射击</text>
+<text x="64" y="428" font-size="18" fill="#5c554a">早期埃及战车多四辐轮，新王国以后普遍改为六辐</text>
+<text x="64" y="460" font-size="18" fill="#5c554a">两马牵引，车手与射手并列站位，转向笨重、地形适应性差</text>
+<rect x="40" y="548" width="640" height="380" fill="#f6f1e3" stroke="#d9cfb8" stroke-width="2"/>
+<text x="64" y="588" font-size="24" font-weight="700" fill="#2a2723">马拉战车：部件与站位</text>
+<ellipse cx="210" cy="700" rx="66" ry="34" fill="#e0b3a8" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M276 690L330 660L336 676L286 704Z" fill="#e0b3a8" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M262 716L300 760L288 772L246 726Z" fill="#e0b3a8" stroke="#2a2723" stroke-width="2.5"/>
+<circle cx="188" cy="686" r="4" fill="#2a2723"/>
+<path d="M156 660L150 742" stroke="#2a2723" stroke-width="6" fill="none"/>
+<path d="M150 660L196 654" stroke="#8a6a2f" stroke-width="5" fill="none"/>
+<path d="M150 742L196 748" stroke="#8a6a2f" stroke-width="5" fill="none"/>
+<text x="96" y="632" font-size="17" fill="#2a2723">马与颈轭</text>
+<rect x="330" y="596" width="196" height="76" fill="#e4dcc4" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M330 596L356 566L356 596Z" fill="#e4dcc4" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M526 596L500 566L500 596Z" fill="#e4dcc4" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M356 640V724" stroke="#2a2723" stroke-width="7"/>
+<path d="M500 640V724" stroke="#2a2723" stroke-width="7"/>
+<circle cx="356" cy="756" r="46" fill="none" stroke="#2a2723" stroke-width="4"/>
+<circle cx="500" cy="756" r="46" fill="none" stroke="#2a2723" stroke-width="4"/>
+<path d="M356 712V800M356 756H312M356 756H400" stroke="#2a2723" stroke-width="3"/>
+<path d="M500 712V800M500 756H456M500 756H544" stroke="#2a2723" stroke-width="3"/>
+<circle cx="428" cy="610" r="11" fill="#2a2723"/>
+<path d="M428 621V660" stroke="#2a2723" stroke-width="6"/>
+<path d="M428 630L392 616" stroke="#2a2723" stroke-width="4"/>
+<circle cx="486" cy="610" r="11" fill="#2a2723"/>
+<path d="M486 621V660" stroke="#2a2723" stroke-width="6"/>
+<path d="M486 628L516 604" stroke="#2a2723" stroke-width="4"/>
+<path d="M516 604L528 586" stroke="#b5322b" stroke-width="3"/>
+<text x="336" y="866" font-size="17" fill="#2a2723">四辐轮车体与战车手</text>
+<text x="120" y="800" font-size="17" fill="#2a2723">两马牵引</text>
+<text x="548" y="612" font-size="17" fill="#b5322b">复合弓射手</text>
+<text x="40" y="956" font-size="15" fill="#8a8175">示意图 · 据考古复原与武器学资料绘制</text>
+</svg>

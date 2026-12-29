@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="50" font-size="24" font-weight="700" fill="#2a2723">夯土台基的层次</text>
+<text x="36" y="74" font-size="14" fill="#7a7264">柱洞、夯层与护坡（示意）</text>
+<line x1="40" y1="336" x2="600" y2="336" stroke="#5c554a" stroke-width="2"/>
+<path d="M 170 336 L 192 150 L 448 150 L 470 336 Z" fill="#e3d5b8" stroke="#2a2723" stroke-width="2.5"/>
+<line x1="184" y1="196" x2="456" y2="196" stroke="#a8874a" stroke-width="1.6"/>
+<line x1="178" y1="240" x2="462" y2="240" stroke="#a8874a" stroke-width="1.6"/>
+<line x1="173" y1="288" x2="467" y2="288" stroke="#a8874a" stroke-width="1.6"/>
+<circle cx="248" cy="218" r="4" fill="#8a8175"/>
+<circle cx="330" cy="262" r="4" fill="#8a8175"/>
+<circle cx="410" cy="198" r="4" fill="#8a8175"/>
+<circle cx="360" cy="302" r="4" fill="#8a8175"/>
+<rect x="256" y="150" width="22" height="108" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<rect x="382" y="150" width="22" height="108" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<ellipse cx="267" cy="258" rx="16" ry="7" fill="#c9c0aa" stroke="#2a2723" stroke-width="1.8"/>
+<ellipse cx="393" cy="258" rx="16" ry="7" fill="#c9c0aa" stroke="#2a2723" stroke-width="1.8"/>
+<text x="40" y="176" font-size="15" fill="#2a2723">台基顶面</text>
+<path d="M 108 180 L 190 158" stroke="#2a2723" stroke-width="1.4" fill="none"/>
+<text x="40" y="230" font-size="15" fill="#6b5628">夯层</text>
+<path d="M 84 234 L 180 232" stroke="#2a2723" stroke-width="1.4" fill="none"/>
+<text x="486" y="184" font-size="15" fill="#2a2723">柱洞</text>
+<path d="M 484 190 L 410 206" stroke="#2a2723" stroke-width="1.4" fill="none"/>
+<text x="486" y="240" font-size="15" fill="#2a2723">柱础</text>
+<path d="M 484 246 L 412 260" stroke="#2a2723" stroke-width="1.4" fill="none"/>
+<text x="40" y="312" font-size="15" fill="#2a2723">地面与垫土</text>
+<path d="M 126 316 L 172 330" stroke="#2a2723" stroke-width="1.4" fill="none"/>
+<text x="36" y="386" font-size="15" fill="#2a2723">台基高出地面约0.4至1米，抬升木构以避潮防洪</text>
+<text x="36" y="416" font-size="14" fill="#8a8175">示意图 · 据二里头宫殿台基发掘资料绘制</text>
+</svg>

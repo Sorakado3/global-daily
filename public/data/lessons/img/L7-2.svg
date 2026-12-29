@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1120" viewBox="0 0 720 1120" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1120" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1100" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">关键年代与都城结构</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">约前2300—前1500年 · 从陶寺城址到二里头宫城</text>
+
+<rect x="40" y="120" width="640" height="380" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<line x1="80" y1="300" x2="650" y2="300" stroke="#2a2723" stroke-width="3"/>
+<path d="M 650 300 L 636 292 L 636 308 Z" fill="#2a2723"/>
+<text x="80" y="212" font-size="24" font-weight="700" fill="#3d6b5e">陶寺</text>
+<line x1="150" y1="300" x2="150" y2="268" stroke="#3d6b5e" stroke-width="2.5"/>
+<text x="150" y="256" font-size="24" fill="#2a2723" text-anchor="middle">前2300</text>
+<text x="150" y="276" font-size="17" fill="#5c554a" text-anchor="middle">小城始建</text>
+<line x1="250" y1="300" x2="250" y2="268" stroke="#3d6b5e" stroke-width="2.5"/>
+<text x="250" y="256" font-size="24" fill="#2a2723" text-anchor="middle">前2100</text>
+<text x="250" y="276" font-size="17" fill="#5c554a" text-anchor="middle">中期大城</text>
+<line x1="350" y1="300" x2="350" y2="268" stroke="#3d6b5e" stroke-width="2.5"/>
+<text x="350" y="256" font-size="24" fill="#2a2723" text-anchor="middle">前2000</text>
+<text x="350" y="276" font-size="17" fill="#5c554a" text-anchor="middle">城址被平毁</text>
+<text x="80" y="360" font-size="24" font-weight="700" fill="#b5322b">二里头</text>
+<line x1="440" y1="300" x2="440" y2="332" stroke="#b5322b" stroke-width="2.5"/>
+<text x="440" y="356" font-size="24" fill="#2a2723" text-anchor="middle">前1750</text>
+<text x="440" y="376" font-size="17" fill="#5c554a" text-anchor="middle">一期</text>
+<line x1="530" y1="300" x2="530" y2="332" stroke="#b5322b" stroke-width="2.5"/>
+<text x="530" y="356" font-size="24" fill="#2a2723" text-anchor="middle">前1610</text>
+<text x="530" y="376" font-size="17" fill="#5c554a" text-anchor="middle">宫殿区鼎盛</text>
+<line x1="628" y1="300" x2="628" y2="332" stroke="#b5322b" stroke-width="2.5"/>
+<text x="628" y="356" font-size="24" fill="#2a2723" text-anchor="middle">前1530</text>
+<text x="628" y="376" font-size="17" fill="#5c554a" text-anchor="middle">衰落</text>
+<text x="80" y="452" font-size="17" fill="#5c554a">夏商断代工程把商代起点定在前1600年，二里头的年代恰在其前</text>
+<text x="80" y="478" font-size="17" fill="#5c554a">四座城址同期并立，构成「满天星斗」而非一条单线</text>
+
+<rect x="40" y="520" width="640" height="500" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="64" y="562" font-size="24" font-weight="700" fill="#2a2723">宫城与都邑结构</text>
+<rect x="120" y="590" width="460" height="360" fill="#f7e3dc" stroke="#b5322b" stroke-width="2.5"/>
+<rect x="312" y="590" width="16" height="360" fill="#d9cfb8"/>
+<rect x="120" y="762" width="460" height="16" fill="#d9cfb8"/>
+<rect x="150" y="610" width="150" height="130" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.5"/>
+<text x="162" y="648" font-size="24" font-weight="700" fill="#2a2723">宫殿区</text>
+<text x="162" y="676" font-size="17" fill="#5c554a">一号、二号基址</text>
+<rect x="390" y="610" width="150" height="130" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.5"/>
+<text x="402" y="648" font-size="24" font-weight="700" fill="#2a2723">铸铜作坊</text>
+<text x="402" y="676" font-size="17" fill="#5c554a">坩埚、陶范</text>
+<rect x="150" y="800" width="150" height="130" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.5"/>
+<text x="162" y="838" font-size="24" font-weight="700" fill="#2a2723">居民区</text>
+<text x="162" y="866" font-size="17" fill="#5c554a">半地穴房址</text>
+<rect x="390" y="800" width="150" height="130" fill="#e7e0cd" stroke="#3d6b5e" stroke-width="1.5"/>
+<text x="402" y="838" font-size="24" font-weight="700" fill="#2a2723">墓葬区</text>
+<text x="402" y="866" font-size="17" fill="#5c554a">贵族墓与随葬品</text>
+<text x="120" y="978" font-size="17" fill="#5c554a">南北大道 宽约10.4米 · 东西大道 宽约12米</text>
+<text x="120" y="1002" font-size="17" fill="#5c554a">宫城：南北约360米 × 东西约290米，面积约10.8万平方米</text>
+<text x="40" y="1080" font-size="16" fill="#8a8175">示意图 · 据二里头遗址发掘资料与碳十四测年结果绘制</text>
+</svg>

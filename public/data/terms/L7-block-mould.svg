@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="50" font-size="24" font-weight="700" fill="#2a2723">块范法：陶范铸铜</text>
+<text x="36" y="74" font-size="14" fill="#7a7264">从制模到开范取器的工序（示意）</text>
+<rect x="36" y="96" width="170" height="70" fill="#fffdf8" stroke="#a8874a" stroke-width="2"/>
+<text x="58" y="138" font-size="18" font-weight="700" fill="#2a2723">一 制模</text>
+<rect x="235" y="96" width="170" height="70" fill="#fffdf8" stroke="#a8874a" stroke-width="2"/>
+<text x="257" y="138" font-size="18" font-weight="700" fill="#2a2723">二 翻范</text>
+<rect x="434" y="96" width="170" height="70" fill="#fffdf8" stroke="#a8874a" stroke-width="2"/>
+<text x="456" y="138" font-size="18" font-weight="700" fill="#2a2723">三 合范</text>
+<rect x="136" y="236" width="170" height="70" fill="#fffdf8" stroke="#b5322b" stroke-width="2"/>
+<text x="158" y="278" font-size="18" font-weight="700" fill="#2a2723">四 浇注</text>
+<rect x="335" y="236" width="170" height="70" fill="#fffdf8" stroke="#b5322b" stroke-width="2"/>
+<text x="357" y="278" font-size="18" font-weight="700" fill="#2a2723">五 开范</text>
+<path d="M 206 131 L 231 131" stroke="#2a2723" stroke-width="2.5" fill="none"/>
+<path d="M 231 131 L 220 125 L 220 137 Z" fill="#2a2723"/>
+<path d="M 405 131 L 430 131" stroke="#2a2723" stroke-width="2.5" fill="none"/>
+<path d="M 430 131 L 419 125 L 419 137 Z" fill="#2a2723"/>
+<path d="M 560 166 C 560 200 340 196 224 234" stroke="#2a2723" stroke-width="2.5" fill="none"/>
+<path d="M 224 234 L 234 222 L 239 235 Z" fill="#2a2723"/>
+<path d="M 306 271 L 331 271" stroke="#2a2723" stroke-width="2.5" fill="none"/>
+<path d="M 331 271 L 320 265 L 320 277 Z" fill="#2a2723"/>
+<text x="36" y="192" font-size="14" fill="#5c554a">泥模塑形</text>
+<text x="235" y="192" font-size="14" fill="#5c554a">翻出数块范</text>
+<text x="434" y="192" font-size="14" fill="#5c554a">合范定位</text>
+<text x="136" y="332" font-size="14" fill="#5c554a">铜液注入坩埚</text>
+<text x="335" y="332" font-size="14" fill="#5c554a">打碎陶范取器</text>
+<text x="36" y="380" font-size="15" fill="#2a2723">二里头作坊出土坩埚、浇勺、陶范与泥芯</text>
+<text x="36" y="416" font-size="14" fill="#8a8175">示意图 · 据二里头铸铜作坊遗存绘制</text>
+</svg>

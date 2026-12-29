@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/><rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="52" font-size="24" font-weight="700" fill="#2a2723">第二中间期：南北两个王座</text>
+<text x="34" y="78" font-size="15" fill="#7a7264">约前1650—前1550年 · 三角洲与底比斯的对峙</text>
+<rect x="34" y="104" width="256" height="176" fill="#f0e0dc" stroke="#b5322b" stroke-width="2.5"/>
+<text x="52" y="136" font-size="19" font-weight="700" fill="#b5322b">北方：第十五王朝</text>
+<text x="52" y="166" font-size="16" fill="#2a2723">都城阿瓦里斯</text>
+<text x="52" y="194" font-size="16" fill="#2a2723">沿用埃及官僚与神庙</text>
+<text x="52" y="222" font-size="16" fill="#2a2723">带来复合弓与马拉战车</text>
+<text x="52" y="250" font-size="16" fill="#2a2723">统治约一百年</text>
+<rect x="350" y="104" width="256" height="176" fill="#e2ece7" stroke="#3d6b5e" stroke-width="2.5"/>
+<text x="368" y="136" font-size="19" font-weight="700" fill="#3d6b5e">南方：第十七王朝</text>
+<text x="368" y="166" font-size="16" fill="#2a2723">都城底比斯</text>
+<text x="368" y="194" font-size="16" fill="#2a2723">以阿蒙神庙为权力支点</text>
+<text x="368" y="222" font-size="16" fill="#2a2723">缴获战车，重建军队</text>
+<text x="368" y="250" font-size="16" fill="#2a2723">围城三年后陷落</text>
+<text x="320" y="126" font-size="14" fill="#2a2723" text-anchor="middle">谈判</text>
+<path d="M290 150H346" stroke="#2a2723" stroke-width="2.5"/><path d="M346 150L336 144M346 150L336 156" stroke="#2a2723" stroke-width="2.5" fill="none"/>
+
+<path d="M346 232H294" stroke="#b5322b" stroke-width="2.5"/><path d="M294 232L304 226M294 232L304 238" stroke="#b5322b" stroke-width="2.5" fill="none"/>
+<rect x="34" y="300" width="572" height="2" fill="#8a8175"/>
+<circle cx="60" cy="300" r="7" fill="#b5322b"/><circle cx="150" cy="300" r="7" fill="#b5322b"/>
+<circle cx="240" cy="300" r="7" fill="#3d6b5e"/><circle cx="330" cy="300" r="7" fill="#3d6b5e"/>
+<circle cx="420" cy="300" r="7" fill="#a8874a"/><circle cx="510" cy="300" r="7" fill="#a8874a"/>
+<text x="46" y="336" font-size="15" fill="#2a2723">前1650</text><text x="136" y="336" font-size="15" fill="#2a2723">前1600</text>
+<text x="226" y="336" font-size="15" fill="#2a2723">前1550</text><text x="316" y="336" font-size="15" fill="#2a2723">前1545</text>
+<text x="406" y="336" font-size="15" fill="#2a2723">前1540</text><text x="496" y="336" font-size="15" fill="#2a2723">前1530</text>
+<text x="34" y="368" font-size="15" fill="#7a7264">红：喜克索斯在位　绿：底比斯北伐　金：阿瓦里斯陷落、埃及重新统一</text>
+<text x="34" y="412" font-size="14" fill="#8a8175">示意图 · 据学界常用年代绘制</text>
+</svg>

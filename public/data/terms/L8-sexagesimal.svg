@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="'Noto Serif CJK SC','Source Han Serif SC','Songti SC','SimSun',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs>
+<marker id="arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5a5142"/></marker>
+</defs>
+<text x="36" y="56" font-size="25" fill="#3a342c" text-anchor="start" font-weight="700">六十进制下的计量</text>
+<text x="36" y="84" font-size="14" fill="#7a7160" text-anchor="start">因便于分摊而通行：粮、租、息与星辰共用一套数</text>
+<rect x="36" y="106" width="168" height="60" rx="6" fill="#f1e9d8" stroke="#a8874a" stroke-width="1.8"/>
+<text x="120" y="132" font-size="18" fill="#8a6a2f" text-anchor="middle" font-weight="700">60</text>
+<text x="120" y="156" font-size="14" fill="#3a342c" text-anchor="middle">1 舍客勒</text>
+<text x="212" y="140" font-size="20" fill="#8a8175">×60</text>
+<rect x="252" y="106" width="168" height="60" rx="6" fill="#f1e9d8" stroke="#a8874a" stroke-width="1.8"/>
+<text x="336" y="132" font-size="18" fill="#8a6a2f" text-anchor="middle" font-weight="700">3600</text>
+<text x="336" y="156" font-size="14" fill="#3a342c" text-anchor="middle">1 米那</text>
+<text x="426" y="140" font-size="20" fill="#8a8175">×60</text>
+<rect x="468" y="106" width="136" height="60" rx="6" fill="#f7e3dc" stroke="#b5322b" stroke-width="1.8"/>
+<text x="536" y="132" font-size="18" fill="#9c3a3a" text-anchor="middle" font-weight="700">216000</text>
+<text x="536" y="156" font-size="14" fill="#3a342c" text-anchor="middle">1 塔连特</text>
+<rect x="36" y="188" width="280" height="132" rx="6" fill="#fffdf8" stroke="#d9cfb8" stroke-width="1.8"/>
+<text x="56" y="216" font-size="17" fill="#3a342c" font-weight="700">为什么选六十</text>
+<text x="56" y="244" font-size="14" fill="#3a342c">可被 2、3、4、5、6、10、12 整除</text>
+<text x="56" y="268" font-size="14" fill="#3a342c">分摊租粮、利息与工程份额时</text>
+<text x="56" y="292" font-size="14" fill="#3a342c">不必反复出现零头</text>
+<rect x="332" y="188" width="272" height="132" rx="6" fill="#fffdf8" stroke="#d9cfb8" stroke-width="1.8"/>
+<text x="352" y="216" font-size="17" fill="#3a342c" font-weight="700">算术与天文共用一套数</text>
+<text x="352" y="244" font-size="14" fill="#3a342c">倒数表、平方与立方表被编成册</text>
+<text x="352" y="268" font-size="14" fill="#3a342c">天象观测与占兆文本同期积累</text>
+<text x="352" y="292" font-size="14" fill="#3a342c">跨城契约因此仍可复核</text>
+<text x="36" y="360" font-size="14" fill="#3a342c">今天的一小时六十分、一分钟六十秒、圆周三百六十度</text>
+<text x="36" y="386" font-size="14" fill="#3a342c">沿用的正是这套分位方式</text>
+<text x="36" y="424" font-size="11" fill="#7a7160" text-anchor="start">示意图 · 世界历史长卷</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1150" viewBox="0 0 720 1150" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1150" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1130" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">礼器与玉礼器的形状</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">二里头出土 · 铜爵、铜鼎、绿松石龙形器与牙璋</text>
+
+<rect x="40" y="120" width="320" height="460" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="60" y="158" font-size="24" font-weight="700" fill="#2a2723">乳钉纹铜爵</text>
+<path d="M 158 288 L 76 256 L 74 262 L 156 300 Z" fill="#f6f1e3" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M 244 270 L 300 256 L 300 272 L 246 288 Z" fill="#f6f1e3" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M 156 300 L 246 288 L 234 356 L 168 364 Z" fill="#f6f1e3" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M 168 364 L 234 356" stroke="#2a2723" stroke-width="2.5" fill="none"/>
+<rect x="172" y="288" width="9" height="22" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<rect x="220" y="284" width="9" height="22" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<path d="M 174 360 C 168 400 164 432 168 452" fill="none" stroke="#2a2723" stroke-width="3"/>
+<path d="M 200 362 L 200 452" fill="none" stroke="#2a2723" stroke-width="3"/>
+<path d="M 230 358 C 236 398 240 430 236 452" fill="none" stroke="#2a2723" stroke-width="3"/>
+<circle cx="172" cy="318" r="4" fill="#b5322b"/>
+<circle cx="186" cy="317" r="4" fill="#b5322b"/>
+<circle cx="200" cy="316" r="4" fill="#b5322b"/>
+<circle cx="214" cy="315" r="4" fill="#b5322b"/>
+<circle cx="228" cy="314" r="4" fill="#b5322b"/>
+<text x="60" y="500" font-size="17" fill="#5c554a">流长尾翘，三足细长</text>
+<text x="60" y="526" font-size="17" fill="#5c554a">腹部饰乳钉纹</text>
+<text x="60" y="558" font-size="16" fill="#8a8175">二里头最早的一批青铜容器</text>
+
+<rect x="380" y="120" width="300" height="460" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="400" y="158" font-size="24" font-weight="700" fill="#2a2723">绿松石龙形器</text>
+<path d="M 444 256 C 486 226 520 280 566 254 C 604 232 634 250 652 236 L 652 282 C 628 298 602 280 566 296 C 522 320 488 262 444 292 Z" fill="#cfe0d2" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M 402 232 L 446 250 L 446 302 L 402 284 Z" fill="#cfe0d2" stroke="#2a2723" stroke-width="2.5"/>
+<circle cx="418" cy="262" r="8" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<path d="M 402 246 L 386 234 M 402 280 L 386 294" fill="none" stroke="#2a2723" stroke-width="2"/>
+<path d="M 386 240 L 368 248 L 386 256 Z" fill="#cfe0d2" stroke="#2a2723" stroke-width="2"/>
+<path d="M 402 232 L 410 214 M 428 236 L 438 220" fill="none" stroke="#2a2723" stroke-width="2"/>
+<path d="M 468 264 L 468 292 M 496 274 L 496 300 M 526 270 L 526 296 M 556 262 L 556 290 M 586 252 L 586 280 M 616 246 L 616 272" fill="none" stroke="#3d6b5e" stroke-width="2"/>
+<text x="400" y="500" font-size="17" fill="#5c554a">长约64.5厘米</text>
+<text x="400" y="526" font-size="17" fill="#5c554a">2000余片绿松石粘嵌而成</text>
+<text x="400" y="558" font-size="16" fill="#8a8175">出贵族墓葬，与铜铃同出</text>
+
+<rect x="40" y="620" width="320" height="460" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="60" y="658" font-size="24" font-weight="700" fill="#2a2723">网格纹铜鼎</text>
+<path d="M 110 792 L 270 792 L 256 866 L 124 866 Z" fill="#f6f1e3" stroke="#2a2723" stroke-width="2.5"/>
+<rect x="118" y="764" width="28" height="28" fill="none" stroke="#2a2723" stroke-width="2.5"/>
+<rect x="236" y="764" width="28" height="28" fill="none" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M 132 866 L 124 934 M 190 866 L 190 934 M 248 866 L 256 934" fill="none" stroke="#2a2723" stroke-width="3"/>
+<g stroke="#a8874a" stroke-width="1.5" fill="none">
+<path d="M 114 800 L 254 848"/>
+<path d="M 120 826 L 253 858"/>
+<path d="M 253 800 L 127 848"/>
+<path d="M 254 826 L 125 858"/>
+</g>
+<text x="60" y="1000" font-size="17" fill="#5c554a">腹壁饰菱形网格纹</text>
+<text x="60" y="1026" font-size="17" fill="#5c554a">双耳三足，器形稳重</text>
+<text x="60" y="1058" font-size="16" fill="#8a8175">二里头出土的较早一批铜鼎</text>
+
+<rect x="380" y="620" width="300" height="460" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="400" y="658" font-size="24" font-weight="700" fill="#2a2723">牙璋</text>
+<path d="M 512 720 L 552 720 L 546 946 L 518 946 Z" fill="#f6f1e3" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M 496 694 L 568 694 L 552 720 L 512 720 Z" fill="#e8d9b2" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M 508 760 L 496 742 M 554 760 L 566 742 M 510 812 L 498 794 M 552 812 L 564 794" fill="none" stroke="#2a2723" stroke-width="2"/>
+<circle cx="532" cy="700" r="5" fill="#a8874a"/>
+<text x="400" y="1000" font-size="17" fill="#5c554a">长身斜刃，援部有牙</text>
+<text x="400" y="1026" font-size="17" fill="#5c554a">玉礼器，兼作仪仗</text>
+<text x="400" y="1058" font-size="16" fill="#8a8175">向南传至越南、闽粤等地</text>
+
+<text x="40" y="1122" font-size="16" fill="#8a8175">示意图 · 据二里头出土器物形制绘制</text>
+</svg>
