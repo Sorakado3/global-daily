@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 z" fill="#a8543a"/></marker></defs>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">迪万</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">源自波斯语的登记处与登记册：哈里发国家最重要的一件东西是账本</text>
+<rect x="40" y="110" width="170" height="70" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="125" y="150.25" font-size="15" text-anchor="middle" fill="#2a2723">土地与灌溉面积</text>
+<rect x="40" y="200" width="170" height="70" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="125" y="240.25" font-size="15" text-anchor="middle" fill="#2a2723">纳税义务</text>
+<rect x="40" y="290" width="170" height="70" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="125" y="330.25" font-size="15" text-anchor="middle" fill="#2a2723">军饷名册与兵源</text>
+<path d="M210 145 L300 225" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<path d="M210 235 L300 238" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<path d="M210 325 L300 250" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<rect x="300" y="190" width="140" height="90" fill="#d9c39a" stroke="#2a2723" stroke-width="2.2"/>
+<text x="370" y="230.41" font-size="17" text-anchor="middle" fill="#2a2723">迪万</text>
+<text x="370" y="251.66" font-size="17" text-anchor="middle" fill="#2a2723">登记册</text>
+<path d="M440 235 L500 235" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<rect x="498" y="190" width="112" height="90" fill="#ded5bd" stroke="#2a2723" stroke-width="2.2"/>
+<text x="554" y="231.76" font-size="12" text-anchor="middle" fill="#2a2723">总督对账目负责</text>
+<text x="554" y="246.76" font-size="12" text-anchor="middle" fill="#2a2723">中央一份副本</text>
+<text x="320" y="412" font-size="12.5" text-anchor="middle" fill="#7a7264" font-weight="normal">埃及出土的纸草文书与中古波斯语税收登记，把登记制度一直追溯到萨珊</text>
+</svg>

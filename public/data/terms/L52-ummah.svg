@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 z" fill="#a8543a"/></marker></defs>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">乌马</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">麦地那的信仰共同体：以共同礼拜、互助与罚金维系，超越氏族血缘</text>
+<circle cx="320" cy="250" r="52" fill="#e3d3b4" stroke="#2a2723" stroke-width="2.4"/>
+<text x="320" y="245" font-size="18" text-anchor="middle" fill="#2a2723" font-weight="700">乌马</text>
+<text x="320" y="268" font-size="12" text-anchor="middle" fill="#2a2723" font-weight="normal">信仰共同体</text>
+<rect x="40" y="140" width="180" height="58" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="130" y="174.25" font-size="15" text-anchor="middle" fill="#2a2723">共同的礼拜</text>
+<rect x="420" y="140" width="180" height="58" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="510" y="174.25" font-size="15" text-anchor="middle" fill="#2a2723">共同的互助</text>
+<rect x="40" y="310" width="180" height="58" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="130" y="344.25" font-size="15" text-anchor="middle" fill="#2a2723">共同的罚金规则</text>
+<rect x="420" y="310" width="180" height="58" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="510" y="344.25" font-size="15" text-anchor="middle" fill="#2a2723">盟约吸纳部落首领</text>
+<path d="M220 169 L278 212" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<path d="M420 169 L362 212" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<path d="M220 339 L278 290" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<path d="M420 339 L362 290" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<text x="320" y="400" font-size="12.5" text-anchor="middle" fill="#7a7264" font-weight="normal">史家把这种做法概括为「兄弟关系」，是重构出来的概念，不是当时的原话</text>
+</svg>

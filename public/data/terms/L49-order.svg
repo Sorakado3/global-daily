@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">王、集会、祭司与贡赋</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">公元前一千纪中叶的印度 · 没有统一国家，只有大小不等的部族与早期王国</text>
+<rect x="248" y="96" width="144" height="54" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="320.0" y="120" font-size="15" fill="#2a2723" text-anchor="middle">rajan（王）</text>
+<text x="320.0" y="138" font-size="11" fill="#7a7264" text-anchor="middle">主持祭祀 · 分配战利品 · 压制反对</text>
+<path d="M320 150 V182" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M138 182 H502 M138 182 V200 M320 182 V200 M502 182 V200" stroke="#2a2723" stroke-width="2.4" fill="none"/>
+<rect x="64" y="200" width="148" height="56" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="138.0" y="224" font-size="14" fill="#2a2723" text-anchor="middle">sabha（长老会）</text>
+<text x="138.0" y="242" font-size="11" fill="#7a7264" text-anchor="middle">小圈子 · 富人</text>
+<rect x="246" y="200" width="148" height="56" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="320.0" y="224" font-size="13" fill="#2a2723" text-anchor="middle">samiti（族人大会）</text>
+<text x="320.0" y="242" font-size="11" fill="#7a7264" text-anchor="middle">全体族人 · 发言人多</text>
+<rect x="428" y="200" width="148" height="56" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="502.0" y="224" font-size="13" fill="#2a2723" text-anchor="middle">purohita（祭司长）</text>
+<text x="502.0" y="242" font-size="11" fill="#7a7264" text-anchor="middle">掌祭祀程序与国运解读</text>
+<path d="M138 256 V282 M502 256 V282 M138 282 H502 M320 282 V304" stroke="#2a2723" stroke-width="2.4" fill="none"/>
+<rect x="52" y="304" width="118" height="52" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="111.0" y="328" font-size="14" fill="#2a2723" text-anchor="middle">vis（族人）</text>
+<text x="111.0" y="346" font-size="11" fill="#7a7264" text-anchor="middle">耕田纳税</text>
+<rect x="180" y="304" width="118" height="52" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="239.0" y="328" font-size="13" fill="#2a2723" text-anchor="middle">grama（村落）</text>
+<text x="239.0" y="346" font-size="11" fill="#7a7264" text-anchor="middle">聚居与村规</text>
+<rect x="308" y="304" width="142" height="52" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="379.0" y="328" font-size="12" fill="#2a2723" text-anchor="middle">dasa（被征服者）</text>
+<text x="379.0" y="346" font-size="11" fill="#7a7264" text-anchor="middle">共同体之外的最底层</text>
+<rect x="460" y="304" width="124" height="52" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="522.0" y="328" font-size="12" fill="#2a2723" text-anchor="middle">战利品与赋役</text>
+<text x="522.0" y="346" font-size="11" fill="#7a7264" text-anchor="middle">战士以战利品付</text>
+<text x="40" y="388" font-size="13" fill="#b5322b">bali：按季征收的贡赋　　dakshina：祭司酬金（牛、战车、俘虏）</text>
+<text x="40" y="414" font-size="13" fill="#7a7264">王权越强，贡赋越重，族人就往林子里搬——这正是这套结构的弱点</text>
+</svg>

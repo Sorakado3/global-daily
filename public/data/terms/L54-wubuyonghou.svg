@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="50" font-size="23" font-weight="700" fill="#2a2723">五部翕侯：牧民部众与征服者制度</text>
+<text x="36" y="74" font-size="13" fill="#7a7264">《汉书·西域传》所记的五个部落，以及两次 conquered 后留下的统治结构</text>
+<g font-size="16" text-anchor="middle">
+<rect x="26" y="92" width="106" height="50" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="79" y="122" fill="#2a2723">休密</text>
+<rect x="146" y="92" width="106" height="50" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="199" y="122" fill="#2a2723">双靡</text>
+<rect x="266" y="92" width="106" height="50" fill="#e0c98f" stroke="#2a2723" stroke-width="2.4"/>
+<text x="319" y="122" fill="#2a2723">贵霜</text>
+<rect x="386" y="92" width="106" height="50" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="439" y="122" fill="#2a2723">肸顿</text>
+<rect x="506" y="92" width="106" height="50" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="559" y="122" fill="#2a2723">都密</text>
+</g>
+<text x="319" y="164" font-size="12" fill="#7a7264" text-anchor="middle">分置五部翕侯，皆属大月氏</text>
+<path d="M319 168V192" stroke="#2a2723" stroke-width="2"/>
+<path d="M313 186l6 8 6-8" fill="none" stroke="#2a2723" stroke-width="2"/>
+<rect x="120" y="196" width="398" height="54" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="319" y="219" font-size="15" fill="#2a2723" text-anchor="middle">杀大夏之王而置将监领：留城市、税收与手工业</text>
+<text x="319" y="240" font-size="12" fill="#7a7264" text-anchor="middle">牧民被编成部众与兵源，十万户口、十余万可征之兵</text>
+<path d="M319 250V274" stroke="#2a2723" stroke-width="2"/>
+<path d="M313 268l6 8 6-8" fill="none" stroke="#2a2723" stroke-width="2"/>
+<rect x="120" y="278" width="398" height="52" fill="#ded5bd" stroke="#2a2723" stroke-width="2.2"/>
+<text x="319" y="300" font-size="15" fill="#2a2723" text-anchor="middle">丘就却攻灭四翕侯，自立为王，国号贵霜</text>
+<text x="319" y="320" font-size="12" fill="#7a7264" text-anchor="middle">商路两端同时在手：护澡城最靠近犍陀罗</text>
+<path d="M319 330V354" stroke="#2a2723" stroke-width="2"/>
+<path d="M313 348l6 8 6-8" fill="none" stroke="#2a2723" stroke-width="2"/>
+<rect x="120" y="358" width="398" height="52" fill="#e0c98f" stroke="#2a2723" stroke-width="2.2"/>
+<text x="319" y="380" font-size="15" fill="#2a2723" text-anchor="middle">阎膏珍灭濮达、罽宾、天竺，置将一人监领</text>
+<text x="319" y="400" font-size="12" fill="#7a7264" text-anchor="middle">帝国原型：地方自治＋军事征发＋跨国商路控制</text>
+</svg>

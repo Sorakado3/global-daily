@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">册封：笈多的臣属政治</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">samanta 臣属关系：象征性加冕换贡赋与军事义务</text>
+<rect x="48" y="110" width="196" height="126" rx="6" fill="#e0b3a8" stroke="#2a2723" stroke-width="2"/>
+<text x="146" y="142" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">国王</text>
+<text x="146" y="170" font-size="13" fill="#2a2723" text-anchor="middle">加冕与仪式性臣服</text>
+<text x="146" y="194" font-size="13" fill="#2a2723" text-anchor="middle">确认地方首领的地位</text>
+<text x="146" y="218" font-size="13" fill="#2a2723" text-anchor="middle">与特权</text>
+<rect x="396" y="110" width="196" height="126" rx="6" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="494" y="142" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">地方首领</text>
+<text x="494" y="170" font-size="13" fill="#2a2723" text-anchor="middle">送来礼物、献上军队</text>
+<text x="494" y="194" font-size="13" fill="#2a2723" text-anchor="middle">承认王为天下之主</text>
+<text x="494" y="218" font-size="13" fill="#2a2723" text-anchor="middle">继续治理自己的地盘</text>
+<path d="M248 156L392 156" stroke="#2a2723" stroke-width="2"/>
+<path d="M384 149L394 156L384 163" fill="none" stroke="#2a2723" stroke-width="2"/>
+<text x="320" y="146" font-size="14" fill="#2a2723" text-anchor="middle">册封</text>
+<path d="M392 196L248 196" stroke="#2a2723" stroke-width="2"/>
+<path d="M256 189L246 196L256 203" fill="none" stroke="#2a2723" stroke-width="2"/>
+<text x="320" y="222" font-size="14" fill="#2a2723" text-anchor="middle">贡赋与军务</text>
+<rect x="28" y="268" width="278" height="126" fill="#f6f1e3" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="44" y="294" font-size="14" font-weight="700" fill="#2a2723">好处：成本低、扩张快</text>
+<text x="44" y="320" font-size="13" fill="#7a7264">不必收赋、不派常驻官、不干预司法</text>
+<text x="44" y="344" font-size="13" fill="#7a7264">二百多年从恒河上游推到德干与孟加拉</text>
+<text x="44" y="374" font-size="13" fill="#7a7264">村社、行会与宗教捐赠人构成网的另一端</text>
+<rect x="334" y="268" width="278" height="126" fill="#f6f1e3" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="350" y="294" font-size="14" font-weight="700" fill="#2a2723">代价：权力迅速稀释</text>
+<text x="350" y="320" font-size="13" fill="#7a7264">离开都城，王令的强制力随之变弱</text>
+<text x="350" y="344" font-size="13" fill="#7a7264">册封可被另一个更有武力的首领推翻</text>
+<text x="350" y="374" font-size="13" fill="#7a7264">地方更愿接受本地婆罗门与行会首领</text>
+<text x="28" y="418" font-size="12" fill="#9a9384">原创示意图 · 世界历史长卷</text>
+</svg>

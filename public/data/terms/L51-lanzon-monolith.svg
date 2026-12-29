@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="50" font-size="23" font-weight="700" fill="#2a2723">兰松石柱</text>
+<text x="36" y="74" font-size="13" fill="#7a7264">新神庙供奉大厅的花岗岩独石，高约四点五三米（约十五英尺）</text>
+<rect x="222" y="96" width="196" height="292" fill="#4c4740" stroke="#2a2723" stroke-width="2"/>
+<path d="M262 100q14 18 30 0q16 -18 32 0q16 18 30 0q14 -16 28 2" stroke="#d8cfbb" stroke-width="2.4" fill="none"/>
+<text x="196" y="126" font-size="12" fill="#2a2723">蛇形头发</text>
+<ellipse cx="320" cy="182" rx="66" ry="58" fill="#5a544b" stroke="#2a2723" stroke-width="2"/>
+<path d="M288 160q32 -26 64 0" stroke="#2a2723" stroke-width="2" fill="none"/>
+<path d="M292 182l12 26 12 -26" stroke="#e6dfc6" stroke-width="3" fill="none"/>
+<path d="M336 182l12 26 12 -26" stroke="#e6dfc6" stroke-width="3" fill="none"/>
+<text x="60" y="190" font-size="12" fill="#2a2723">猫科人脸与獠牙</text>
+<path d="M62 186h150" stroke="#7a7264" stroke-width="1"/>
+<rect x="236" y="252" width="168" height="30" fill="#6b645a" stroke="#2a2723" stroke-width="1.6"/>
+<text x="250" y="272" font-size="12" fill="#e6dfc6">紧握的双拳与权杖</text>
+<path d="M252 300v58M388 300v58" stroke="#c9ab77" stroke-width="7"/>
+<path d="M252 300v58M388 300v58" stroke="#2a2723" stroke-width="1"/>
+<text x="60" y="330" font-size="12" fill="#2a2723">双手分持权杖</text>
+<path d="M62 326h160" stroke="#7a7264" stroke-width="1"/>
+<path d="M300 330h40M300 352h40" stroke="#8d8578" stroke-width="2"/>
+<text x="440" y="340" font-size="12" fill="#2a2723">卷曲蛇身</text>
+<path d="M436 336h-76" stroke="#7a7264" stroke-width="1"/>
+<text x="36" y="424" font-size="12" fill="#7a7264">整座建筑群没有一处使用文字，权威写在石头与图像里</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">君士坦丁堡：半岛上的巨城</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">三面临水、陆地一侧由狄奥多西城墙封死，粮食全靠海运</text>
+<rect x="70" y="110" width="500" height="290" rx="14" fill="#dfe6e4"/>
+<text x="430" y="136" font-size="14" fill="#3d5a5e">马尔马拉海</text>
+<path d="M150 110 L470 110 L440 165 L180 165 Z" fill="#e6ecea"/>
+<text x="215" y="145" font-size="13" fill="#3d5a5e">博斯普鲁斯海峡</text>
+<path d="M180 165 L440 165 L420 400 L210 400 Z" fill="#f0e8d6" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M198 186 L424 186 L408 382 L222 382 Z" fill="#e6ddc6" stroke="#b3a482" stroke-width="1.4"/>
+<rect x="250" y="250" width="120" height="60" fill="#ded5bd" stroke="#2a2723" stroke-width="2.2"/>
+<text x="256" y="286" font-size="15" font-weight="700" fill="#2a2723">大皇宫</text>
+<circle cx="340" cy="210" r="34" fill="#d9c8a4" stroke="#2a2723" stroke-width="2.2"/>
+<text x="316" y="216" font-size="13" fill="#2a2723">竞技场</text>
+<path d="M120 400 L520 400" stroke="#2a2723" stroke-width="3.5" stroke-dasharray="12 7"/>
+<text x="120" y="392" font-size="14" font-weight="700" fill="#2a2723">狄奥多西城墙（约5.5公里）</text>
+<path d="M96 220 q-46 40 0 80 q20 -40 0 -80z" fill="#cfe0e4" stroke="#5b7b80" stroke-width="1.6"/>
+<text x="42" y="318" font-size="14" fill="#3d5a5e">金角湾</text>
+<text x="86" y="196" font-size="14" fill="#3d5a5e">深水泊地</text>
+<circle cx="120" cy="340" r="7" fill="#b5322b"/>
+<text x="132" y="345" font-size="14" fill="#2a2723">粮船与市场</text>
+</svg>

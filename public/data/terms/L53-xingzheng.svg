@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">行省：笈多的执行层</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">王命如何落到村社：国王 → 行省 → 村社与城市议会 → 耕作者</text>
+<rect x="248" y="96" width="144" height="46" rx="6" fill="#e0b3a8" stroke="#2a2723" stroke-width="2"/>
+<text x="320" y="125" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">国王</text>
+
+<path d="M320 142L320 176" stroke="#2a2723" stroke-width="2"/>
+<path d="M312 168L320 178L328 168" fill="none" stroke="#2a2723" stroke-width="2"/>
+<rect x="228" y="180" width="184" height="50" rx="6" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="320" y="202" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">行省 bhukti</text>
+<text x="320" y="221" font-size="13" fill="#7a7264" text-anchor="middle">王室成员或高官出任长官</text>
+<path d="M320 230L320 264" stroke="#2a2723" stroke-width="2"/>
+<path d="M312 256L320 266L328 256" fill="none" stroke="#2a2723" stroke-width="2"/>
+<rect x="208" y="268" width="224" height="50" rx="6" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="320" y="290" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">村社与城市议会</text>
+<text x="320" y="308" font-size="12" fill="#7a7264" text-anchor="middle">panchayat：被征询，也常拿主意</text>
+<path d="M320 318L320 352" stroke="#2a2723" stroke-width="2"/>
+<path d="M312 344L320 354L328 344" fill="none" stroke="#2a2723" stroke-width="2"/>
+<rect x="248" y="356" width="144" height="44" rx="6" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<text x="320" y="384" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">耕作者</text>
+<rect x="28" y="96" width="168" height="150" fill="#f6f1e3" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="44" y="122" font-size="14" font-weight="700" fill="#2a2723">王命的两条通路</text>
+<text x="44" y="150" font-size="13" fill="#7a7264">盖王印的铜牌</text>
+<text x="44" y="172" font-size="13" fill="#7a7264">刻在石柱上的敕令</text>
+<text x="44" y="194" font-size="13" fill="#7a7264">行省负责执行</text>
+<text x="44" y="222" font-size="13" fill="#b5322b">国家几乎不登记人丁</text>
+<text x="44" y="241" font-size="12" fill="#7a7264">王权的实质是仲裁与授予</text>
+<rect x="444" y="96" width="168" height="150" fill="#f6f1e3" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="460" y="122" font-size="14" font-weight="700" fill="#2a2723">惩罚的实际形态</text>
+<text x="460" y="150" font-size="13" fill="#7a7264">不派常驻官</text>
+<text x="460" y="172" font-size="13" fill="#7a7264">不用强制劳役</text>
+<text x="460" y="194" font-size="13" fill="#7a7264">有罪多罚其钱</text>
+<text x="460" y="222" font-size="13" fill="#b5322b">地方精英与宗教机构</text>
+<text x="460" y="240" font-size="13" fill="#b5322b">因此各有空间</text>
+<text x="28" y="412" font-size="12" fill="#9a9384">原创示意图 · 世界历史长卷</text>
+</svg>

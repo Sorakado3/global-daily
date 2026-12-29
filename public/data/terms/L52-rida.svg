@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 z" fill="#a8543a"/></marker></defs>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">里达战争</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">632至633年清剿半岛反叛：信仰共同体由此转为靠军饷与土地报酬维持的组织</text>
+<rect x="30" y="120" width="190" height="72" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="125" y="152.22" font-size="14" text-anchor="middle" fill="#2a2723">清剿叛离部落</text>
+<text x="125" y="169.72" font-size="14" text-anchor="middle" fill="#2a2723">也门忠诚派几乎被屠灭</text>
+<path d="M220 156 L260 156" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<rect x="260" y="120" width="190" height="72" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="355" y="152.22" font-size="14" text-anchor="middle" fill="#2a2723">登记应征者</text>
+<text x="355" y="169.72" font-size="14" text-anchor="middle" fill="#2a2723">按人头分饷</text>
+<path d="M450 156 L490 156" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<rect x="490" y="120" width="120" height="72" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="550" y="152.49" font-size="13" text-anchor="middle" fill="#2a2723">部落首领</text>
+<text x="550" y="168.74" font-size="13" text-anchor="middle" fill="#2a2723">纳入效忠关系</text>
+<rect x="120" y="250" width="200" height="80" fill="#d9c39a" stroke="#2a2723" stroke-width="2.2"/>
+<text x="220" y="286.22" font-size="14" text-anchor="middle" fill="#2a2723">麦地那自身军事力量</text>
+<text x="220" y="303.72" font-size="14" text-anchor="middle" fill="#2a2723">几乎耗尽</text>
+<text x="220" y="352" font-size="12" text-anchor="middle" fill="#a8543a" font-weight="normal">代价</text>
+<path d="M350 192 L300 245" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<rect x="380" y="250" width="220" height="80" fill="#ded5bd" stroke="#2a2723" stroke-width="2.2"/>
+<text x="490" y="286.76" font-size="12" text-anchor="middle" fill="#2a2723">奥斯曼·本·朱尔朱拜尔被俘后获释</text>
+<text x="490" y="301.76" font-size="12" text-anchor="middle" fill="#2a2723">他后来以奥斯曼之名成为第三任哈里发</text>
+<text x="320" y="412" font-size="12.5" text-anchor="middle" fill="#7a7264" font-weight="normal">一个靠信仰建立的共同体，转成了靠军饷和土地报酬维持的组织</text>
+</svg>

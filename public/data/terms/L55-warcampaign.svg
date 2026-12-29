@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">再征服的时间链：533—554</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">三场连锁战争与两场瘟疫，把帝国推向极限</text>
+<path d="M60 130 H580" stroke="#2a2723" stroke-width="2.5"/>
+<g font-size="13" fill="#2a2723">
+<circle cx="80" cy="130" r="7" fill="#b5322b"/><text x="60" y="112">533</text>
+<circle cx="180" cy="130" r="7" fill="#b5322b"/><text x="163" y="112">535</text>
+<circle cx="280" cy="130" r="7" fill="#2a2723"/><text x="263" y="112">540</text>
+<circle cx="380" cy="130" r="7" fill="#2a2723"/><text x="363" y="112">541</text>
+<circle cx="480" cy="130" r="7" fill="#b5322b"/><text x="463" y="112">552</text>
+</g>
+<rect x="46" y="150" width="150" height="96" rx="8" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="62" y="178" font-size="15" font-weight="700" fill="#2a2723">北非：汪达尔</text>
+<text x="62" y="202" font-size="13" fill="#5c5548">533年出兵</text>
+<text x="62" y="222" font-size="13" fill="#5c5548">年底攻入迦太基</text>
+<rect x="240" y="150" width="150" height="96" rx="8" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="256" y="178" font-size="15" font-weight="700" fill="#2a2723">意大利：哥特</text>
+<text x="256" y="202" font-size="13" fill="#5c5548">535—553年</text>
+<text x="256" y="222" font-size="13" fill="#5c5548">540年罗马陷落三年</text>
+<rect x="434" y="150" width="150" height="96" rx="8" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="450" y="178" font-size="15" font-weight="700" fill="#2a2723">东方：萨珊</text>
+<text x="450" y="202" font-size="13" fill="#5c5548">540—562年</text>
+<text x="450" y="222" font-size="13" fill="#5c5548">拉齐卡战争收场</text>
+<rect x="46" y="280" width="248" height="96" rx="8" fill="#f0e8d6" stroke="#2a2723" stroke-width="2"/>
+<text x="62" y="308" font-size="15" font-weight="700" fill="#2a2723">腺鼠疫 541—549</text>
+<text x="62" y="332" font-size="13" fill="#5c5548">从埃及蔓延到地中海全域</text>
+<text x="62" y="352" font-size="13" fill="#5c5548">意大利战事被趁乱打断</text>
+<rect x="336" y="280" width="248" height="96" rx="8" fill="#f0e8d6" stroke="#2a2723" stroke-width="2"/>
+<text x="352" y="308" font-size="15" font-weight="700" fill="#2a2723">结局 553—554</text>
+<text x="352" y="332" font-size="13" fill="#5c5548">553年东哥特政权崩溃</text>
+<text x="352" y="352" font-size="13" fill="#5c5548">554年设意大利行省</text>
+<text x="46" y="412" font-size="13" fill="#7a7264">代价：568年伦巴第人渡波河，意大利的平静只维持了十四年</text>
+</svg>

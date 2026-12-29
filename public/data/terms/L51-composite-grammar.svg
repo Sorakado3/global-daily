@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="50" font-size="23" font-weight="700" fill="#2a2723">变形语法</text>
+<text x="36" y="74" font-size="13" fill="#7a7264">查文复合形象：固定部件拼装出同一位神的不同面貌</text>
+<rect x="236" y="96" width="168" height="120" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<path d="M252 120q22 -14 44 0t44 0" stroke="#2a2723" stroke-width="1.6" fill="none"/>
+<text x="252" y="150" font-size="12" fill="#2a2723">蛇形头发</text>
+<ellipse cx="320" cy="176" rx="46" ry="34" fill="#e6dfc6" stroke="#2a2723" stroke-width="2"/>
+<text x="252" y="200" font-size="12" fill="#2a2723">凯门鳄的头</text>
+<path d="M300 182l8 12 8 -12" stroke="#2a2723" stroke-width="1.6" fill="none"/>
+<path d="M330 182l8 12 8 -12" stroke="#2a2723" stroke-width="1.6" fill="none"/>
+<path d="M404 150l24 -10v20z" fill="#c9ab77" stroke="#2a2723" stroke-width="1.6"/>
+<text x="440" y="152" font-size="12" fill="#2a2723">鹰的爪</text>
+<path d="M252 206l-22 8v-16z" fill="#c9ab77" stroke="#2a2723" stroke-width="1.6"/>
+<text x="60" y="212" font-size="12" fill="#2a2723">美洲豹的獠牙</text>
+<path d="M236 250H404" stroke="#2a2723" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="236" y="268" font-size="12" fill="#5f5849">部件可互换，图像仍可读</text>
+<rect x="60" y="296" width="180" height="96" fill="#f0e9d8" stroke="#2a2723" stroke-width="1.8"/>
+<text x="72" y="320" font-size="13" font-weight="700" fill="#2a2723">同一套部件</text>
+<text x="72" y="344" font-size="12" fill="#5f5849">鳄头 · 鹰爪 · 豹牙</text>
+<text x="72" y="364" font-size="12" fill="#5f5849">蛇发 · 卷曲躯干</text>
+<text x="72" y="384" font-size="12" fill="#5f5849">权杖 · 束带</text>
+<rect x="260" y="296" width="180" height="96" fill="#f0e9d8" stroke="#2a2723" stroke-width="1.8"/>
+<text x="272" y="320" font-size="13" font-weight="700" fill="#2a2723">拼成不同神祇</text>
+<text x="272" y="344" font-size="12" fill="#5f5849">猫科人脸、卷曲蛇身</text>
+<text x="272" y="364" font-size="12" fill="#5f5849">持权杖的祭司形象</text>
+<text x="272" y="384" font-size="12" fill="#5f5849">祭坛上方的复合神</text>
+<rect x="460" y="296" width="140" height="96" fill="#efe7d4" stroke="#2a2723" stroke-width="1.8"/>
+<text x="472" y="320" font-size="13" font-weight="700" fill="#2a2723">不识字的读者</text>
+<text x="472" y="344" font-size="12" fill="#5f5849">凭部件组合</text>
+<text x="472" y="364" font-size="12" fill="#5f5849">读出仪式含义</text>
+<text x="36" y="424" font-size="12" fill="#7a7264">图像即语法：祭司与朝圣者共享同一套视觉规则</text>
+</svg>

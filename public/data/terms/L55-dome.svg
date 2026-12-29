@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">圣索菲亚大教堂的穹顶</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">直径约31米：四个支墩托起半圆顶，四面开窗采光</text>
+<path d="M60 400 H580" stroke="#2a2723" stroke-width="3"/>
+<path d="M150 400 L190 250 L450 250 L490 400" fill="none" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M190 250 A150 150 0 0 1 450 250 Z" fill="#e3d3b4" stroke="#2a2723" stroke-width="2.6"/>
+<path d="M230 250 A110 110 0 0 1 410 250 Z" fill="#f0e8d6" stroke="#b3a482" stroke-width="1.4"/>
+<circle cx="320" cy="212" r="9" fill="#b5322b"/>
+<path d="M320 203v-26M314 183l6-8 6 8" stroke="#b5322b" stroke-width="2" fill="none"/>
+<text x="336" y="180" font-size="14" fill="#2a2723">穹顶顶点</text>
+<path d="M150 400 L190 250 L250 250 L280 400 Z" fill="#ded5bd" stroke="#2a2723" stroke-width="2.2"/>
+<path d="M490 400 L450 250 L390 250 L360 400 Z" fill="#ded5bd" stroke="#2a2723" stroke-width="2.2"/>
+<path d="M190 250 L230 250 L280 400 L150 400 Z" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<path d="M450 250 L410 250 L360 400 L490 400 Z" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="120" y="384" font-size="14" font-weight="700" fill="#2a2723">支墩</text>
+<text x="452" y="384" font-size="14" font-weight="700" fill="#2a2723">支墩</text>
+<path d="M232 300 L214 336" stroke="#b5322b" stroke-width="2"/>
+<text x="40" y="286" font-size="14" fill="#2a2723">帆拱</text>
+<text x="40" y="306" font-size="13" fill="#7a7264">把圆顶的</text>
+<text x="40" y="324" font-size="13" fill="#7a7264">推力转为</text>
+<text x="40" y="342" font-size="13" fill="#7a7264">竖向压力</text>
+<path d="M398 300 L420 336" stroke="#b5322b" stroke-width="2"/>
+<text x="508" y="286" font-size="14" fill="#2a2723">环窗</text>
+<text x="508" y="306" font-size="13" fill="#7a7264">40多扇窗</text>
+<text x="508" y="324" font-size="13" fill="#7a7264">把光引到</text>
+<text x="508" y="342" font-size="13" fill="#7a7264">中央</text>
+<text x="228" y="424" font-size="13" fill="#7a7264">537年12月落成；558年大地震后重建</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="50" font-size="23" font-weight="700" fill="#2a2723">垂直互补</text>
+<text x="36" y="74" font-size="13" fill="#7a7264">安第斯的三条垂直生态带：查文站在高地与海岸的交点上</text>
+<rect x="60" y="96" width="250" height="300" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.6"/>
+<rect x="60" y="96" width="250" height="46" fill="#e3e6ea" stroke="#2a2723" stroke-width="1.4"/>
+<text x="72" y="118" font-size="13" fill="#2a2723">雪线以上 · 高山冰川</text>
+<rect x="60" y="142" width="250" height="76" fill="#e6dfc6" stroke="#2a2723" stroke-width="1.4"/>
+<text x="72" y="164" font-size="13" font-weight="700" fill="#2a2723">普纳旱草原（高原）</text>
+<text x="72" y="186" font-size="12" fill="#5f5849">玉米 · 马铃薯 · 藜麦</text>
+<text x="72" y="206" font-size="12" fill="#5f5849">骆马 · 羊驼毛</text>
+<rect x="60" y="218" width="250" height="76" fill="#ded5bd" stroke="#2a2723" stroke-width="1.4"/>
+<text x="72" y="240" font-size="13" font-weight="700" fill="#2a2723">克丘亚谷地（约3100米）</text>
+<text x="72" y="262" font-size="12" fill="#5f5849">查文德万塔尔 · 神庙 · 玉米酒</text>
+<text x="72" y="282" font-size="12" fill="#5f5849">结绳与图像记事</text>
+<rect x="60" y="294" width="250" height="56" fill="#dcd8bd" stroke="#2a2723" stroke-width="1.4"/>
+<text x="72" y="316" font-size="13" font-weight="700" fill="#2a2723">东部雨林</text>
+<text x="72" y="336" font-size="12" fill="#5f5849">古柯 · 树脂 · 羽鹦鹉</text>
+<rect x="60" y="350" width="250" height="46" fill="#e8dcc0" stroke="#2a2723" stroke-width="1.4"/>
+<text x="72" y="372" font-size="13" font-weight="700" fill="#2a2723">太平洋海岸荒漠</text>
+<text x="72" y="390" font-size="12" fill="#5f5849">鱼 · 盐 · 紫海菊蛤 · 棉花</text>
+<path d="M330 226C380 226 396 300 442 300" stroke="#2f5876" stroke-width="3" fill="none"/>
+<path d="M330 300C380 300 400 250 442 250" stroke="#b5322b" stroke-width="3" fill="none"/>
+<path d="M330 372C392 372 404 306 442 302" stroke="#2f5876" stroke-width="2" fill="none" stroke-dasharray="6 5"/>
+<path d="M330 336C392 336 404 262 442 254" stroke="#b5322b" stroke-width="2" fill="none" stroke-dasharray="6 5"/>
+<rect x="442" y="236" width="164" height="130" fill="#f0e9d8" stroke="#2a2723" stroke-width="1.8"/>
+<text x="452" y="262" font-size="13" font-weight="700" fill="#2a2723">查文神庙</text>
+<text x="452" y="288" font-size="12" fill="#5f5849">上收：粮食 · 骆马毛</text>
+<text x="452" y="310" font-size="12" fill="#5f5849">上收：古柯 · 树脂</text>
+<text x="452" y="332" font-size="12" fill="#5f5849">下放：盐 · 贝壳 · 织物</text>
+<text x="452" y="354" font-size="12" fill="#5f5849">垂直落差超过四千米</text>
+<text x="36" y="424" font-size="12" fill="#7a7264">没有轮子与马匹，全靠骆马与羊驼驮运：落差越大，交换越必要</text>
+</svg>

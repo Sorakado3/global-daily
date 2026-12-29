@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">阿特兰吉凯拉遗址</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">恒河上游卡利河畔 · 约150公顷 · 前1200—前1000年灰白陶层出铁器</text>
+<rect x="40" y="104" width="270" height="230" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<rect x="62" y="126" width="150" height="86" fill="#e0d3b4" stroke="#7a7264" stroke-width="1.4"/>
+<text x="70" y="148" font-size="13" fill="#2a2723">居住区（数百人聚落）</text>
+<rect x="226" y="126" width="62" height="86" fill="#dfd6c2" stroke="#7a7264" stroke-width="1.4"/>
+<text x="232" y="148" font-size="13" fill="#2a2723">墓地</text>
+<path d="M40 232 H310" stroke="#3f5f7a" stroke-width="2.5"/>
+<text x="40" y="250" font-size="13" fill="#3f5f7a">卡利河</text>
+<rect x="62" y="264" width="120" height="48" fill="#e4dcc6" stroke="#7a7264" stroke-width="1.4"/>
+<text x="70" y="286" font-size="12" fill="#2a2723">作坊与铁器</text>
+<text x="70" y="304" font-size="12" fill="#2a2723">区（最早的铁器）</text>
+<rect x="380" y="104" width="220" height="230" fill="#f2ece0" stroke="#2a2723" stroke-width="2"/>
+<text x="398" y="128" font-size="14" fill="#2a2723">地层柱（示意）</text>
+<rect x="398" y="150" width="184" height="30" fill="#d8cbb0" stroke="#7a7264" stroke-width="1"/>
+<text x="406" y="170" font-size="12" fill="#2a2723">表土层</text>
+<rect x="398" y="182" width="184" height="30" fill="#c9bda1" stroke="#7a7264" stroke-width="1"/>
+<text x="406" y="202" font-size="12" fill="#2a2723">第二期聚落</text>
+<rect x="398" y="214" width="184" height="30" fill="#bfb499" stroke="#7a7264" stroke-width="1"/>
+<text x="406" y="234" font-size="12" fill="#2a2723">灰白陶文化层</text>
+<rect x="398" y="246" width="184" height="30" fill="#a8a189" stroke="#7a7264" stroke-width="1"/>
+<text x="406" y="266" font-size="12" fill="#2a2723">铁器与陶片密集层</text>
+<rect x="398" y="278" width="184" height="30" fill="#9a947e" stroke="#7a7264" stroke-width="1"/>
+<text x="406" y="298" font-size="12" fill="#2a2723">自然淤积</text>
+<text x="398" y="318" font-size="11" fill="#7a7264">1962—1968年由高尔主持发掘</text>
+<text x="40" y="366" font-size="13" fill="#2a2723">遗址面积约150公顷，是恒河平原上规模最大的早期铁器聚落之一；</text>
+<text x="40" y="388" font-size="13" fill="#2a2723">与哈斯蒂纳普尔第二期相比，聚落规模要大得多。</text>
+</svg>

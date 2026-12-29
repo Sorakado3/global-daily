@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 z" fill="#a8543a"/></marker></defs>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">耶尔穆克</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">636年8月中旬耶尔穆克河畔一战，决定了整个黎凡特的归属</text>
+<rect x="30" y="114" width="180" height="76" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="120" y="156.9" font-size="14" text-anchor="middle" fill="#2a2723">634年 艾因贾拉丁</text>
+<text x="120" y="178" font-size="12" text-anchor="middle" fill="#7a7264" font-weight="normal">拜占庭在叙利亚的首败</text>
+<rect x="30" y="215" width="180" height="64" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="120" y="251.9" font-size="14" text-anchor="middle" fill="#2a2723">635年 大马士革陷落</text>
+<rect x="30" y="304" width="180" height="76" fill="#d9c39a" stroke="#2a2723" stroke-width="2.2"/>
+<text x="120" y="346.9" font-size="14" text-anchor="middle" fill="#2a2723">636年 耶尔穆克河畔</text>
+<text x="120" y="368" font-size="12" text-anchor="middle" fill="#7a7264" font-weight="normal">拜占庭野战主力被击溃</text>
+<path d="M210 152 L255 225" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<path d="M210 247 L255 247" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<path d="M210 342 L255 270" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<rect x="255" y="200" width="170" height="90" fill="#ded5bd" stroke="#2a2723" stroke-width="2.2"/>
+<text x="340" y="241.22" font-size="14" text-anchor="middle" fill="#2a2723">帝国撤出叙利亚</text>
+<text x="340" y="258.72" font-size="14" text-anchor="middle" fill="#2a2723">退守托罗斯山脉一线</text>
+<path d="M425 245 L470 245" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<rect x="470" y="200" width="140" height="90" fill="#d9c39a" stroke="#2a2723" stroke-width="2.2"/>
+<text x="540" y="241.22" font-size="14" text-anchor="middle" fill="#2a2723">637—638年</text>
+<text x="540" y="258.72" font-size="14" text-anchor="middle" fill="#2a2723">耶路撒冷投降</text>
+<text x="320" y="412" font-size="12.5" text-anchor="middle" fill="#7a7264" font-weight="normal">拜占庭保住了安纳托利亚防线，却失去了粮仓与面包税所在的埃及</text>
+</svg>

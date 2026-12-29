@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">两条通往解脱的路</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">前800—前500年 · 婆罗门的祭祀之路与森林里的沙门之道</text>
+<rect x="40" y="104" width="270" height="150" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="60" y="132" font-size="17" fill="#b5322b">婆罗门：祭祀之路</text>
+<text x="60" y="160" font-size="14" fill="#2a2723">献祭 → 酬金 → 神恩 → 秩序</text>
+<text x="60" y="186" font-size="13" fill="#7a7264">问题：祭品献给神，</text>
+<text x="60" y="206" font-size="13" fill="#7a7264">能否换回不死的自由？</text>
+<rect x="330" y="104" width="270" height="150" fill="#e4eadb" stroke="#2a2723" stroke-width="2"/>
+<text x="350" y="132" font-size="17" fill="#5b7a4a">沙门：苦行与禅定之路</text>
+<text x="350" y="160" font-size="14" fill="#2a2723">剃发赤足托钵 → 禅定 → 体认自我</text>
+<text x="350" y="186" font-size="13" fill="#7a7264">atman（自我）与 brahman（梵）</text>
+<text x="350" y="206" font-size="13" fill="#7a7264">同一；「tat tvam asi」（你就是那）</text>
+<path d="M175 254 V296 M465 254 V296" stroke="#2a2723" stroke-width="2.2"/>
+<path d="M175 296 H465" stroke="#2a2723" stroke-width="2.2"/>
+<path d="M320 296 V330" stroke="#2a2723" stroke-width="2.2"/>
+<circle cx="320" cy="358" r="44" fill="#e8d9b2" stroke="#2a2723" stroke-width="2.4"/>
+<text x="320" y="352" font-size="17" fill="#2a2723" text-anchor="middle">moksha</text>
+<text x="320" y="376" font-size="14" fill="#2a2723" text-anchor="middle">解脱</text>
+<text x="380" y="362" font-size="13" fill="#7a7264">karma → samsara → moksha</text>
+<text x="40" y="424" font-size="13" fill="#7a7264">neti neti：不是这个，不是那个——层层否定以逼近梵</text>
+</svg>

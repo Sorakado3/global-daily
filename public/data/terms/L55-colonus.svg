@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">隶农：大庄园里的人</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">不能自由离开，也不能独立纳税，由庄园向国家担保</text>
+<rect x="40" y="110" width="560" height="290" fill="#efe8d6" stroke="#2a2723" stroke-width="2.2"/>
+<rect x="40" y="110" width="560" height="46" fill="#ded5bd"/>
+<text x="60" y="140" font-size="16" font-weight="700" fill="#2a2723">大庄园（地主）</text>
+<text x="452" y="140" font-size="14" fill="#5c5548">免税地产</text>
+<rect x="60" y="196" width="230" height="60" fill="#e3d3b4" stroke="#2a2723" stroke-width="2"/>
+<text x="76" y="222" font-size="15" font-weight="700" fill="#2a2723">隶农</text>
+<text x="76" y="244" font-size="13" fill="#5c5548">依附土地，不得自由离开</text>
+<rect x="330" y="196" width="230" height="60" fill="#e3d3b4" stroke="#2a2723" stroke-width="2"/>
+<text x="346" y="222" font-size="15" font-weight="700" fill="#2a2723">庄园属户</text>
+<text x="346" y="244" font-size="13" fill="#5c5548">并入大地主税册</text>
+<path d="M175 256 L175 316" stroke="#2a2723" stroke-width="2"/>
+<path d="M445 256 L445 316" stroke="#2a2723" stroke-width="2"/>
+<path d="M175 316 L445 316" stroke="#2a2723" stroke-width="2"/>
+<path d="M310 316 L310 366" stroke="#b5322b" stroke-width="2.4"/>
+<path d="M302 358 L310 370 L318 358" stroke="#b5322b" stroke-width="2.4" fill="none"/>
+<text x="330" y="372" font-size="15" font-weight="700" fill="#b5322b">庄园代为向国家担保与纳税</text>
+<rect x="40" y="366" width="560" height="34" fill="#dcd3ba"/>
+<text x="60" y="389" font-size="15" font-weight="700" fill="#2a2723">国家：只看见庄园，册上少了很多纳税人的名字</text>
+<text x="52" y="200" font-size="13" fill="#7a7264">六世纪的埃及法尤姆纸草税册记录了这种合并</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 z" fill="#a8543a"/></marker></defs>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">希吉拉</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">622年9月：穆罕默德与信众自麦加迁往雅斯里布（后称麦地那）</text>
+<rect x="40" y="110" width="170" height="58" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="125" y="143.55" font-size="13" text-anchor="middle" fill="#2a2723">乌马：超越氏族的共同体</text>
+<rect x="250" y="110" width="170" height="58" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="335" y="143.55" font-size="13" text-anchor="middle" fill="#2a2723">麦地那宪章（盟约文本）</text>
+<rect x="460" y="110" width="140" height="58" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="530" y="143.55" font-size="13" text-anchor="middle" fill="#2a2723">本地部落首领</text>
+<path d="M210 139 L250 139" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<path d="M420 139 L460 139" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<path d="M180 268 L250 268" stroke="#a8543a" stroke-width="2.4" fill="none" stroke-dasharray="7 5" marker-end="url(#ar)"/>
+<rect x="40" y="232" width="140" height="72" fill="#ded5bd" stroke="#2a2723" stroke-width="2.2"/>
+<text x="110" y="263.95" font-size="15" text-anchor="middle" fill="#2a2723">麦加</text>
+<text x="110" y="282.7" font-size="15" text-anchor="middle" fill="#2a2723">先知出生之城</text>
+<rect x="250" y="232" width="160" height="72" fill="#ded5bd" stroke="#2a2723" stroke-width="2.2"/>
+<text x="330" y="263.95" font-size="15" text-anchor="middle" fill="#2a2723">雅斯里布 → 麦地那</text>
+<text x="330" y="282.7" font-size="15" text-anchor="middle" fill="#2a2723">信仰共同体的根基</text>
+<rect x="470" y="232" width="140" height="72" fill="#d9c39a" stroke="#2a2723" stroke-width="2.2"/>
+<text x="540" y="264.22" font-size="14" text-anchor="middle" fill="#2a2723">伊斯兰纪元起点</text>
+<text x="540" y="281.72" font-size="14" text-anchor="middle" fill="#2a2723">622年</text>
+<path d="M410 268 L470 268" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<text x="240" y="340" font-size="13" text-anchor="middle" fill="#2a2723" font-weight="normal">昼伏夜行，分批迁往；直线约450公里，骆驼商队走二十余天</text>
+<text x="320" y="414" font-size="12.5" text-anchor="middle" fill="#7a7264" font-weight="normal">迁徙改变了传教形态：在麦加是在氏族内另立信仰，到麦地那则要另立整套共同体</text>
+</svg>

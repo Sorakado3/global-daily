@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">俱卢人刹特拉与恒河平原</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">约前1000—前500年 · 五河、萨拉斯瓦蒂河与恒河冲积扇</text>
+<rect x="28" y="98" width="218" height="300" fill="#e9e2cf" stroke="#d9cfb8" stroke-width="1.6"/>
+<text x="42" y="120" font-size="13" fill="#2a2723">旁遮普五河区</text>
+<path d="M42 152 C80 146 120 157 168 150" fill="none" stroke="#5b7f9e" stroke-width="2.6"/>
+<text x="176" y="156" font-size="11" fill="#7a7264">印度河</text>
+<path d="M42 180 C80 174 120 185 168 178" fill="none" stroke="#5b7f9e" stroke-width="2.6"/>
+<text x="176" y="184" font-size="11" fill="#7a7264">杰赫勒姆河</text>
+<path d="M42 208 C80 202 120 213 168 206" fill="none" stroke="#5b7f9e" stroke-width="2.6"/>
+<text x="176" y="212" font-size="11" fill="#7a7264">杰纳布河</text>
+<path d="M42 236 C80 230 120 241 168 234" fill="none" stroke="#5b7f9e" stroke-width="2.6"/>
+<text x="176" y="240" font-size="11" fill="#7a7264">拉维河</text>
+<path d="M42 264 C80 258 120 269 168 262" fill="none" stroke="#5b7f9e" stroke-width="2.6"/>
+<text x="176" y="268" font-size="11" fill="#7a7264">萨特莱杰河</text>
+<text x="42" y="300" font-size="11" fill="#7a7264">年降雨量五百至七百毫米</text>
+<text x="42" y="320" font-size="11" fill="#7a7264">河道年年改道</text>
+<text x="42" y="340" font-size="11" fill="#7a7264">牛群随水草移动</text>
+<rect x="256" y="98" width="192" height="300" fill="#f0e7d4" stroke="#d9cfb8" stroke-width="1.6"/>
+<path d="M282 134 C276 190 280 246 290 306" fill="none" stroke="#ac843a" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="294" y="126" font-size="11" fill="#ac843a">萨拉斯瓦蒂河</text>
+<path d="M424 134 C430 190 428 246 418 306" fill="none" stroke="#7a7264" stroke-width="2.4" stroke-dasharray="3 4"/>
+<text x="414" y="126" font-size="11" fill="#7a7264" text-anchor="end">德里沙德瓦蒂河</text>
+<ellipse cx="352" cy="232" rx="60" ry="74" fill="none" stroke="#b5322b" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="352" y="224" font-size="15" fill="#b5322b" text-anchor="middle">俱卢人刹特拉</text>
+<text x="352" y="246" font-size="11" fill="#7a7264" text-anchor="middle">娑罗树林与草地</text>
+<text x="352" y="266" font-size="11" fill="#7a7264" text-anchor="middle">牛群与骑兵的天下</text>
+<text x="352" y="292" font-size="11" fill="#7a7264" text-anchor="middle">两河今多已干涸</text>
+<rect x="458" y="98" width="152" height="300" fill="#e4ecef" stroke="#d9cfb8" stroke-width="1.6"/>
+<path d="M472 128 C482 190 490 250 508 308" fill="none" stroke="#3f5f7a" stroke-width="4.5"/>
+<text x="466" y="120" font-size="12" fill="#3f5f7a">恒河</text>
+<text x="545" y="176" font-size="13" fill="#2a2723" text-anchor="middle">恒河中游</text>
+<text x="545" y="200" font-size="10" fill="#7a7264" text-anchor="middle">年降雨量一千毫米以上</text>
+<text x="545" y="220" font-size="10" fill="#7a7264" text-anchor="middle">河网密布、冲积土肥</text>
+<text x="545" y="240" font-size="10" fill="#7a7264" text-anchor="middle">砍林排沼才能种稻</text>
+<text x="545" y="266" font-size="10" fill="#7a7264" text-anchor="middle">铁斧是林子的钥匙</text>
+<text x="40" y="420" font-size="13" fill="#2a2723">铁器与水稻把林地变成连片农田：恒河中游的冲积扇是人口最密、战争最多的地方</text>
+</svg>

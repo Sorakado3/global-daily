@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">紫染料：从骨螺到提尔紫</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">帝国专卖的高利润来源，也是丝绸作坊仿制的目标色</text>
+<rect x="40" y="110" width="250" height="300" fill="#e6ecea" stroke="#2a2723" stroke-width="2"/>
+<text x="66" y="140" font-size="15" font-weight="700" fill="#3d5a5e">地中海岩礁</text>
+<path d="M80 250 q40 -70 80 -30 q26 26 62 6 q22 -12 34 14 q-26 40 -66 44 q-56 6 -78 -34z" fill="#cdb98f" stroke="#2a2723" stroke-width="2"/>
+<path d="M92 238 q34 -22 60 -8" stroke="#8e2620" stroke-width="2" fill="none"/>
+<circle cx="122" cy="232" r="6" fill="#2a2723"/>
+<path d="M96 268 q-14 30 8 46 q30 -6 36 -32z" fill="#e3d3b4" stroke="#2a2723" stroke-width="1.8"/>
+<text x="66" y="330" font-size="15" font-weight="700" fill="#2a2723">骨螺</text>
+<text x="66" y="352" font-size="13" fill="#5c5548">从腺体分泌出</text>
+<text x="66" y="372" font-size="13" fill="#5c5548">极少量紫色汁液</text>
+<path d="M300 260 L344 260" stroke="#b5322b" stroke-width="3"/>
+<path d="M334 252 L348 260 L334 268" stroke="#b5322b" stroke-width="3" fill="none"/>
+<rect x="360" y="110" width="240" height="140" rx="8" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="378" y="142" font-size="15" font-weight="700" fill="#2a2723">煮染与沉淀</text>
+<text x="378" y="168" font-size="13" fill="#5c5548">反复浸煮、过滤</text>
+<text x="378" y="190" font-size="13" fill="#5c5548">得到极贵的紫颜料</text>
+<text x="378" y="212" font-size="13" fill="#5c5548">与明矾、媒染剂同用</text>
+<text x="378" y="234" font-size="13" fill="#5c5548">才能染出深紫</text>
+<path d="M480 254 L480 300" stroke="#b5322b" stroke-width="3"/>
+<path d="M472 290 L480 304 L488 290" stroke="#b5322b" stroke-width="3" fill="none"/>
+<rect x="360" y="312" width="240" height="98" rx="8" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="378" y="342" font-size="15" font-weight="700" fill="#2a2723">国家专卖</text>
+<text x="378" y="366" font-size="13" fill="#5c5548">查士丁尼晚期，紫染料与</text>
+<text x="378" y="388" font-size="13" fill="#5c5548">丝绸的专卖收益大跌</text>
+</svg>

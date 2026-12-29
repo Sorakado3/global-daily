@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 z" fill="#a8543a"/></marker></defs>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">吉兹亚</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">税制是多层的：土地税、天课与五分之一、什一之税，最上还有人头税</text>
+<rect x="30" y="102" width="180" height="50" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="120" y="132.25" font-size="15" text-anchor="middle" fill="#2a2723">土地税</text>
+<rect x="230" y="102" width="180" height="50" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="320" y="132.25" font-size="15" text-anchor="middle" fill="#2a2723">天课与五分之一</text>
+<rect x="430" y="102" width="180" height="50" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="520" y="132.25" font-size="15" text-anchor="middle" fill="#2a2723">什一之税</text>
+<text x="120" y="172" font-size="12" text-anchor="middle" fill="#7a7264" font-weight="normal">按灌溉面积与作物折算</text>
+<text x="320" y="172" font-size="12" text-anchor="middle" fill="#7a7264" font-weight="normal">来自战利品与年度盈余</text>
+<text x="520" y="172" font-size="12" text-anchor="middle" fill="#7a7264" font-weight="normal">向受保护的非穆斯林征收</text>
+<rect x="190" y="222" width="260" height="66" fill="#d9c39a" stroke="#2a2723" stroke-width="2.2"/>
+<text x="320" y="260.95" font-size="17" text-anchor="middle" fill="#2a2723">吉兹亚（人头税）</text>
+<text x="320" y="312" font-size="12.5" text-anchor="middle" fill="#2a2723" font-weight="normal">受保护民：保留信仰，代价是免于兵役</text>
+<path d="M120 152 L270 216" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<path d="M320 152 L320 216" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<path d="M520 152 L370 216" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<rect x="55" y="336" width="530" height="52" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="320" y="366.55" font-size="13" text-anchor="middle" fill="#2a2723">《古兰经》第九章：直到他们依照自己的能力，规规矩矩地交纳丁税</text>
+<path d="M320 288 L320 332" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<text x="320" y="414" font-size="12.5" text-anchor="middle" fill="#7a7264" font-weight="normal">这句经文把征服与受保护、纳贡与免兵役绑在一起，是整套制度的经文根据</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="50" font-size="23" font-weight="700" fill="#2a2723">神庙即权力机关</text>
+<text x="36" y="74" font-size="13" fill="#7a7264">没有文字档案，只留下空间的等级：进入权就是统治权</text>
+<rect x="70" y="104" width="500" height="284" fill="#f0e9d8" stroke="#2a2723" stroke-width="2"/>
+<rect x="94" y="128" width="452" height="60" fill="#e6dfc6" stroke="#2a2723" stroke-width="1.8"/>
+<text x="110" y="154" font-size="14" font-weight="700" fill="#2a2723">公共广场</text>
+<text x="110" y="176" font-size="12" fill="#5f5849">人人可到：贡品汇集、队伍编成、仪式向所有来者开放</text>
+<rect x="118" y="198" width="404" height="60" fill="#ded5bd" stroke="#2a2723" stroke-width="1.8"/>
+<text x="134" y="224" font-size="14" font-weight="700" fill="#2a2723">祭司起居区</text>
+<text x="134" y="246" font-size="12" fill="#5f5849">守门、分配、判定仪式资格：由少数人长期把持</text>
+<rect x="142" y="268" width="356" height="48" fill="#e3dcc8" stroke="#2a2723" stroke-width="1.8"/>
+<text x="158" y="298" font-size="14" font-weight="700" fill="#2a2723">储藏室</text>
+<rect x="166" y="326" width="308" height="48" fill="#c9c2ac" stroke="#2a2723" stroke-width="1.8"/>
+<text x="182" y="356" font-size="14" font-weight="700" fill="#2a2723">地下画廊与祭室</text>
+<path d="M54 104V388" stroke="#b5322b" stroke-width="2"/>
+<path d="M48 104h12l-6 -10z" fill="#b5322b"/>
+<text x="30" y="128" font-size="12" fill="#b5322b">外</text>
+<text x="30" y="380" font-size="12" fill="#b5322b">内</text>
+<text x="466" y="298" font-size="12" fill="#5f5849">保管圣物</text>
+<text x="466" y="356" font-size="12" fill="#5f5849">主持献祭</text>
+<text x="36" y="424" font-size="12" fill="#7a7264">权力不靠文书传播，靠的是谁掌握进入的权利</text>
+</svg>

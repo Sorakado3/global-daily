@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 z" fill="#a8543a"/></marker></defs>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">卡迪西亚</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">压垮骆驼的一根稻草：两个帝国同时被战争掏空，于是把视线移向南方</text>
+<rect x="40" y="112" width="370" height="48" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="225" y="140.9" font-size="14" text-anchor="middle" fill="#2a2723">628年 霍斯劳二世被宫廷政变杀掉</text>
+<rect x="40" y="182" width="370" height="48" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="225" y="210.9" font-size="14" text-anchor="middle" fill="#2a2723">萨珊数易君主，兄弟与侄子相继起兵</text>
+<rect x="40" y="252" width="370" height="48" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="225" y="280.9" font-size="14" text-anchor="middle" fill="#2a2723">628年停战：拜占庭每年要付给波斯金币</text>
+<rect x="40" y="322" width="370" height="48" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="225" y="350.9" font-size="14" text-anchor="middle" fill="#2a2723">两河渡口与希拉、济加落入阿拉伯人之手</text>
+<path d="M225 160 L225 182" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none" stroke-dasharray="5 4"/>
+<path d="M225 230 L225 252" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none" stroke-dasharray="5 4"/>
+<path d="M225 300 L225 322" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none" stroke-dasharray="5 4"/>
+<rect x="450" y="160" width="160" height="96" fill="#d9c39a" stroke="#2a2723" stroke-width="2.2"/>
+<text x="530" y="204.49" font-size="13" text-anchor="middle" fill="#2a2723">卡迪西亚之战</text>
+<text x="530" y="220.74" font-size="13" text-anchor="middle" fill="#2a2723">一说636年，另说642年</text>
+<path d="M410 235 L450 205" marker-end="url(#ar)" stroke="#a8543a" stroke-width="2" fill="none"/>
+<text x="532" y="298" font-size="13" text-anchor="middle" fill="#a8543a" font-weight="normal">波斯统帅阵亡</text>
+<text x="532" y="318" font-size="12" text-anchor="middle" fill="#7a7264" font-weight="normal">重装骑兵机动优势被抵消</text>
+<text x="320" y="412" font-size="12.5" text-anchor="middle" fill="#7a7264" font-weight="normal">此后642年纳哈万德之战门户洞开；651年末王在逃亡中被杀，萨珊终结</text>
+</svg>
