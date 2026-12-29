@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">「达摩」：阿育王的新政策</text>
+<text x="36" y="76" font-size="13.5" fill="#7a7264">摩崖敕令所记的行为准则与配套工程 · 约公元前257年起</text>
+<rect x="28" y="98" width="286" height="272" rx="6" fill="#e9e2cf" stroke="#d9cfb8" stroke-width="1.6"/>
+<text x="48" y="128" font-size="15" font-weight="700" fill="#2a2723">敕令中的六项准则</text>
+<circle cx="54" cy="153" r="3" fill="#b5322b"/><text x="66" y="158" font-size="13.5" fill="#2a2723">不杀生</text>
+<circle cx="54" cy="185" r="3" fill="#b5322b"/><text x="66" y="190" font-size="13.5" fill="#2a2723">供养父母与师长</text>
+<circle cx="54" cy="217" r="3" fill="#b5322b"/><text x="66" y="222" font-size="13.5" fill="#2a2723">对朋友和亲族守礼</text>
+<circle cx="54" cy="249" r="3" fill="#b5322b"/><text x="66" y="254" font-size="13.5" fill="#2a2723">善待奴仆与从仆</text>
+<circle cx="54" cy="281" r="3" fill="#b5322b"/><text x="66" y="286" font-size="13.5" fill="#2a2723">说话克制</text>
+<circle cx="54" cy="313" r="3" fill="#b5322b"/><text x="66" y="318" font-size="13.5" fill="#2a2723">尊重各派宗教</text>
+<path d="M318 234H334" stroke="#2a2723" stroke-width="2"/><path d="M332 228l9 6-9 6z" fill="#2a2723"/>
+<rect x="344" y="98" width="268" height="272" rx="6" fill="#e2ecdf" stroke="#c3d2c0" stroke-width="1.6"/>
+<text x="364" y="128" font-size="15" font-weight="700" fill="#2a2723">配套的制度与工程</text>
+<rect x="364" y="142" width="228" height="40" rx="4" fill="#f6f1e3" stroke="#c3d2c0"/>
+<text x="376" y="167" font-size="13" fill="#2a2723">疗院：一类治人，一类治兽</text>
+<rect x="364" y="190" width="228" height="40" rx="4" fill="#f6f1e3" stroke="#c3d2c0"/>
+<text x="376" y="215" font-size="13" fill="#2a2723">官员每五年出巡查账问民</text>
+<rect x="364" y="238" width="228" height="40" rx="4" fill="#f6f1e3" stroke="#c3d2c0"/>
+<text x="376" y="263" font-size="13" fill="#2a2723">设「法大官」在诸宗派间推行</text>
+<rect x="364" y="286" width="228" height="40" rx="4" fill="#f6f1e3" stroke="#c3d2c0"/>
+<text x="376" y="311" font-size="13" fill="#2a2723">路旁种树、挖井、设驿路</text>
+<text x="320" y="410" font-size="16" fill="#b5322b" text-anchor="middle">「此后最上的胜利，是依法之胜利」</text>
+</svg>

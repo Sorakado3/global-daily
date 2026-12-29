@@ -4400,3 +4400,15 @@ html[data-theme="dark"] .voice-voice.is-active { background: #e9dfcb; border-col
 .voice-voice.voice-online.is-active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 html[data-theme="dark"] .rb-voice.rb-online.is-active,
 html[data-theme="dark"] .voice-voice.voice-online.is-active { background: #f1e9d8; color: #1c1812; border-color: #f1e9d8; }
+
+/* v26: 地图集升级 + 性能优化 */
+.map-svg .land { fill: #ece4d1; stroke: #9f8f6c; stroke-width: 0.85; filter: url(#landShadow); }
+.map-svg .borders { fill: none; stroke: rgba(74, 62, 44, 0.42); stroke-width: 0.55; stroke-linejoin: round; vector-effect: non-scaling-stroke; pointer-events: none; }
+.map-svg .graticule-lines { fill: none; stroke: rgba(255, 255, 255, 0.28); stroke-width: 0.55; vector-effect: non-scaling-stroke; pointer-events: none; }
+.map-svg.is-dense .node-label { opacity: 0; transition: opacity 0.18s ease; }
+.map-svg.is-dense.is-zoomed .node-label,
+.map-svg.is-dense .atlas-node.is-active .node-label,
+.map-svg.is-dense .atlas-node.is-related .node-label,
+.map-svg.is-dense .atlas-node:hover .node-label { opacity: 1; }
+.dock { -webkit-backdrop-filter: blur(10px) saturate(1.2); backdrop-filter: blur(10px) saturate(1.2); }
+.tl-row { content-visibility: auto; contain-intrinsic-size: auto 250px; }

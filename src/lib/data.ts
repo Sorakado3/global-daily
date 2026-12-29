@@ -99,7 +99,7 @@ export interface Place {
 
 export interface AtlasData {
   periods: Period[];
-  map: { width: number; height: number; coast: string };
+  map: { width: number; height: number; coast: string; borders?: string };
   linkTypes: Record<string, RelTypeStyle>;
   civs: CivNode[];
   links: RelEdge[];

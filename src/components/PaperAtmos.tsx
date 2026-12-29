@@ -49,11 +49,11 @@ interface Spark {
 
 /* ── 参数常量 ─────────────────────────────────────────────────── */
 
-const DUST_MAX = 34;
+const DUST_MAX = 22;
 const DUST_MIN = 10;
 const AREA_PER_DUST = 38000;   // 每 ~38000px² 一粒尘，小屏自然更少
 
-const FIBER_MAX = 12;
+const FIBER_MAX = 8;
 const FIBER_MIN = 5;
 const AREA_PER_FIBER = 130000;
 
@@ -158,7 +158,7 @@ export default function PaperAtmos(): React.JSX.Element {
     function resize(): void {
       w = Math.max(1, window.innerWidth);
       h = Math.max(1, window.innerHeight);
-      dpr = Math.min(2, window.devicePixelRatio || 1);
+      dpr = Math.min(1.5, window.devicePixelRatio || 1);
       el.width = Math.round(w * dpr);
       el.height = Math.round(h * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -277,8 +277,14 @@ export default function PaperAtmos(): React.JSX.Element {
       ctx.fill();
     }
 
+    let tick = 0;
     function frame(now: number): void {
       if (!running) return;
+      tick++;
+      if (tick % 2) {
+        raf = requestAnimationFrame(frame);
+        return;
+      }
       const dt = Math.min(0.05, Math.max(0.001, (now - last) / 1000));
       last = now;
 

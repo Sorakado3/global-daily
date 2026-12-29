@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">信息上行：奏报、密探与五年一巡</text>
+<text x="36" y="76" font-size="13.5" fill="#7a7264">敕令第六章与第三章所写的官僚信息流</text>
+<rect x="40" y="104" width="250" height="52" rx="5" fill="#e8d9b2" stroke="#2a2723" stroke-width="1.8"/>
+<text x="165" y="128" font-size="14" font-weight="700" fill="#2a2723" text-anchor="middle">君主</text>
+<text x="165" y="146" font-size="11.5" fill="#5d5648" text-anchor="middle">食事中、后宫、禁苑随时听取奏报</text>
+<rect x="40" y="182" width="250" height="52" rx="5" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.8"/>
+<text x="165" y="206" font-size="14" font-weight="700" fill="#2a2723" text-anchor="middle">官员出巡</text>
+<text x="165" y="224" font-size="11.5" fill="#5d5648" text-anchor="middle">每五年查账目、听百姓陈述</text>
+<rect x="40" y="260" width="250" height="52" rx="5" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.8"/>
+<text x="165" y="284" font-size="14" font-weight="700" fill="#2a2723" text-anchor="middle">拉尤卡 · 收税官 · 密探</text>
+<text x="165" y="302" font-size="11.5" fill="#5d5648" text-anchor="middle">地方审案、征收与打探动向</text>
+<rect x="40" y="338" width="250" height="52" rx="5" fill="#dfe0d2" stroke="#2a2723" stroke-width="1.8"/>
+<text x="165" y="362" font-size="14" font-weight="700" fill="#2a2723" text-anchor="middle">百姓</text>
+<text x="165" y="380" font-size="11.5" fill="#5d5648" text-anchor="middle">农夫、工匠、商人与被征服者</text>
+<path d="M165 338V320" stroke="#2a2723" stroke-width="2"/><path d="M159 326l6-9 6 9z" fill="#2a2723"/>
+<path d="M165 260V242" stroke="#2a2723" stroke-width="2"/><path d="M159 248l6-9 6 9z" fill="#2a2723"/>
+<path d="M165 182V164" stroke="#2a2723" stroke-width="2"/><path d="M159 170l6-9 6 9z" fill="#2a2723"/>
+<text x="180" y="332" font-size="12" fill="#5d5648">陈情与告发</text>
+<text x="180" y="254" font-size="12" fill="#5d5648">奏报</text>
+<text x="180" y="176" font-size="12" fill="#5d5648">五年一巡</text>
+<path d="M330 130V364" stroke="#b5322b" stroke-width="2" stroke-dasharray="8 6" fill="none"/>
+<path d="M324 358l6 9 6-9z" fill="#b5322b"/>
+<text x="346" y="176" font-size="12.5" fill="#b5322b">百姓没有渠道</text>
+<text x="346" y="194" font-size="12.5" fill="#b5322b">反过来约束官员</text>
+<text x="346" y="216" font-size="12.5" fill="#7a7264">所有官只向华氏城负责</text>
+</svg>

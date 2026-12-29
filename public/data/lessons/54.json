@@ -217,7 +217,7 @@
       "term": "巴米扬山口",
       "note": "巴克特里亚南侧通往喀布尔河谷与犍陀罗的山口，贵霜商路上最繁忙的关隘之一。",
       "img": "/data/terms/L54-bamiyan.jpg",
-      "caption": "巴米扬河谷的大佛立像（1885年摄影）",
+      "caption": "巴米扬山谷的大佛石窟（1885年摄影）",
       "credit": "图源：Wikimedia Commons",
       "real": true
     },
@@ -237,7 +237,7 @@
       "term": "马图拉",
       "note": "贵霜南方深入恒河流域的造像中心，以红砂岩薄纱贴身的佛与菩萨造像著称。",
       "img": "/data/terms/L54-mathura.jpg",
-      "caption": "马图拉红砂岩造像浮雕（护法神，公元2世纪）",
+      "caption": "马图拉红砂岩造像浮雕（吉祥天女，公元2世纪）",
       "credit": "图源：Wikimedia Commons",
       "real": true
     },
@@ -255,7 +255,11 @@
     },
     {
       "term": "哈达佛塔遗址",
-      "note": "阿富汗喀布尔东郊的佛塔遗址群，1920年代末发掘出大量灰片岩构件与犍陀罗式造像。"
+      "note": "阿富汗喀布尔东郊的佛塔遗址群，1920年代末发掘出大量灰片岩构件与犍陀罗式造像。",
+      "caption": "哈达佛塔遗址写生画（辛普森测绘，1881年）",
+      "credit": "图源：Wikimedia Commons",
+      "img": "/data/terms/L54-hadda.jpg",
+      "real": true
     },
     {
       "term": "窣堵波",
@@ -291,7 +295,11 @@
     },
     {
       "term": "巴克特里亚语",
-      "note": "汉史称大夏语，罗巴塔克碑铭与苏尔赫—柯塔勒出土的早期铭文都用它书写。"
+      "note": "汉史称大夏语，罗巴塔克碑铭与苏尔赫—柯塔勒出土的早期铭文都用它书写。",
+      "img": "/data/terms/L54-surkh-kotal.jpg",
+      "caption": "苏尔赫—柯塔勒出土的巴克特里亚语铭文（阿富汗国家博物馆藏）",
+      "credit": "图源：Wikimedia Commons",
+      "real": true
     },
     {
       "term": "约翰·马歇尔",

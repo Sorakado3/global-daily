@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">钱从土地来：份额、村社与行会</text>
+<text x="36" y="76" font-size="13.5" fill="#7a7264">《利论》所记的财政结构：实物、劳役与银币</text>
+<rect x="28" y="104" width="182" height="164" rx="6" fill="#e8d9b2" stroke="#2a2723" stroke-width="1.8"/>
+<text x="119" y="136" font-size="14.5" font-weight="700" fill="#2a2723" text-anchor="middle">收成六分之一</text>
+<text x="44" y="168" font-size="12.5" fill="#2a2723">国王的份额，</text>
+<text x="44" y="190" font-size="12.5" fill="#2a2723">实收因地而异；</text>
+<text x="44" y="212" font-size="12.5" fill="#2a2723">另有附加的实物</text>
+<text x="44" y="234" font-size="12.5" fill="#2a2723">与劳役</text>
+<path d="M214 186H224" stroke="#2a2723" stroke-width="2"/><path d="M222 180l9 6-9 6z" fill="#2a2723"/>
+<rect x="230" y="104" width="182" height="164" rx="6" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.8"/>
+<text x="321" y="136" font-size="14.5" font-weight="700" fill="#2a2723" text-anchor="middle">村社</text>
+<text x="246" y="168" font-size="12.5" fill="#2a2723">村头人收税、报账、</text>
+<text x="246" y="190" font-size="12.5" fill="#2a2723">摊派劳役；</text>
+<text x="246" y="212" font-size="12.5" fill="#2a2723">土地多归各家耕种，</text>
+<text x="246" y="234" font-size="12.5" fill="#2a2723">荒地与林地公用</text>
+<path d="M416 186H426" stroke="#2a2723" stroke-width="2"/><path d="M424 180l9 6-9 6z" fill="#2a2723"/>
+<rect x="432" y="104" width="180" height="164" rx="6" fill="#dfe0d2" stroke="#2a2723" stroke-width="1.8"/>
+<text x="522" y="136" font-size="14.5" font-weight="700" fill="#2a2723" text-anchor="middle">行会</text>
+<text x="448" y="168" font-size="12.5" fill="#2a2723">工匠按行业结成行会，</text>
+<text x="448" y="190" font-size="12.5" fill="#2a2723">自管入门、定价与纠纷；</text>
+<text x="448" y="212" font-size="12.5" fill="#2a2723">作坊里师傅带徒弟，</text>
+<text x="448" y="234" font-size="12.5" fill="#2a2723">教育多靠口传</text>
+<rect x="28" y="292" width="584" height="88" rx="6" fill="#f6f1e3" stroke="#d9cfb8" stroke-width="1.6"/>
+<text x="48" y="322" font-size="14.5" font-weight="700" fill="#2a2723">商路与货币</text>
+<text x="48" y="348" font-size="12.5" fill="#2a2723">商队走呾叉始罗—华氏城—乌贾因—卡林加的大路，沿途有客栈与关卡，日常交易多靠打戳的银币。</text>
+<text x="48" y="370" font-size="12.5" fill="#7a7264">被征发的民夫与被移送的新归附百姓，是公共工程真正的成本。</text>
+</svg>

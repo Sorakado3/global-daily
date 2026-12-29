@@ -99,8 +99,17 @@ interface Focus {
   y: number;
 }
 
+const GRATICULE_PATH = (() => {
+  let d = '';
+  for (let lon = -150; lon <= 150; lon += 30) d += `M${((lon + 180) / 360) * 1000} 0V500`;
+  for (let lat = -60; lat <= 60; lat += 30) d += `M0 ${((90 - lat) / 180) * 500}H1000`;
+  return d;
+})();
+
 interface MapCanvasProps {
   coast: string;
+  borders?: string;
+  dense?: boolean;
   focus: Focus | null;
   onSpotClick?: (id: string) => void;
   onBackgroundClick?: () => void;
@@ -109,7 +118,7 @@ interface MapCanvasProps {
   children: ReactNode;
 }
 
-function MapCanvas({ coast, focus, onSpotClick, onBackgroundClick, onResetView, overlay, children }: MapCanvasProps) {
+function MapCanvas({ coast, borders, dense, focus, onSpotClick, onBackgroundClick, onResetView, overlay, children }: MapCanvasProps) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [view, setView] = useState<View>(IDENTITY);
   const [dragging, setDragging] = useState(false);
@@ -294,7 +303,7 @@ function MapCanvas({ coast, focus, onSpotClick, onBackgroundClick, onResetView, 
     <div className="map-frame">
       <svg
         ref={svgRef}
-        className={`map-svg${dragging ? ' is-dragging' : ''}`}
+        className={`map-svg${dragging ? ' is-dragging' : ''}${dense ? ' is-dense' : ''}${view.s >= 1.5 ? ' is-zoomed' : ''}`}
         viewBox={`0 0 ${W} ${H}`}
         role="img"
         aria-label="世界地图"
@@ -319,14 +328,22 @@ function MapCanvas({ coast, focus, onSpotClick, onBackgroundClick, onResetView, 
           <pattern id="mapGrid" width="50" height="50" patternUnits="userSpaceOnUse">
             <path d="M 50 0 L 0 0 0 50" fill="none" stroke="#ffffff" strokeOpacity="0.32" strokeWidth="0.5" />
           </pattern>
+          <radialGradient id="seaVignette" cx="50%" cy="46%" r="72%">
+            <stop offset="0%" stopColor="#ffffff" stopOpacity="0" />
+            <stop offset="72%" stopColor="#1d3a46" stopOpacity="0" />
+            <stop offset="100%" stopColor="#1d3a46" stopOpacity="0.24" />
+          </radialGradient>
         </defs>
         <rect width={W} height={H} fill="url(#seaGrad)" />
         <rect width={W} height={H} fill="url(#mapGrid)" />
         <circle cx="500" cy="250" r="300" className="sea-glow" />
         <g transform={`translate(${view.tx} ${view.ty}) scale(${view.s})`}>
           <path d={coast} className="land" data-land="true" />
+          <path d={GRATICULE_PATH} className="graticule-lines" aria-hidden="true" />
+          {borders && <path d={borders} className="borders" data-borders="true" aria-hidden="true" />}
           {children}
         </g>
+        <rect width={W} height={H} fill="url(#seaVignette)" pointerEvents="none" />
       </svg>
       {overlay}
       <div className="map-toolbar">
@@ -452,6 +469,8 @@ function GraphView({
 
       <MapCanvas
         coast={atlas.map.coast}
+        borders={atlas.map.borders}
+        dense={nodes.length > 30}
         focus={focus}
         onSpotClick={(id) => setActiveId((cur) => (cur === id ? null : id))}
         onBackgroundClick={() => setActiveId(null)}
@@ -521,7 +540,7 @@ function GraphView({
           return (
             <g
               key={n.id}
-              className={`atlas-node${isActive ? ' is-active' : ''}`}
+              className={`atlas-node${isActive ? ' is-active' : ''}${!isActive && active && relatedIds.has(n.id) ? ' is-related' : ''}`}
               data-spot-id={n.id}
               data-fx={fx.key}
               style={
@@ -853,6 +872,7 @@ function CompareView({ atlas }: { atlas: AtlasData }) {
 
       <MapCanvas
         coast={atlas.map.coast}
+        borders={atlas.map.borders}
         focus={focus}
         onSpotClick={pickSpot}
         onBackgroundClick={() => {
@@ -1060,6 +1080,7 @@ function TodayView({
         <>
           <MapCanvas
             coast={atlas.map.coast}
+            borders={atlas.map.borders}
             focus={focus}
             onSpotClick={(id) => {
               const i = Number(id);

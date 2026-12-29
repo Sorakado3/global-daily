@@ -249,7 +249,7 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
   const searching = termList.length > 0;
   const learnedCount = sorted.filter((l) => learned.has(l.id)).length;
   const pct = sorted.length ? Math.round((learnedCount / sorted.length) * 100) : 0;
-  const nextLesson = sorted.find((l) => !learned.has(l.id)) ?? sorted[0];
+  const nextLesson = [...sorted].reverse().find((l) => !learned.has(l.id)) ?? sorted[0];
   const nextLane = nextLesson ? laneMap.get(nextLesson.lane) : undefined;
   const hasFilter = laneFilter !== 'all' || eraFilter !== 'all' || !!dynasty || onlyLearned || onlyFav;
 
