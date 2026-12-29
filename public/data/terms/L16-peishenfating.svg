@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="52" font-size="24" font-weight="700" fill="#2a2723">雅典陪审法庭：抽签、轮值与合审</text>
+<text x="34" y="78" font-size="14" fill="#7a7264">公民陪审团不是民选代表，而是从登记公民中随机抽取的临时候审人</text>
+<rect x="34" y="104" width="150" height="52" fill="#e3dcc8" stroke="#2a2723" stroke-width="2"/>
+<text x="109" y="128" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">登记与资格</text>
+<text x="109" y="147" font-size="12.5" fill="#5c554a" text-anchor="middle">按财产资格列名</text>
+<path d="M190 130H236" stroke="#2a2723" stroke-width="2.2" marker-end="url(#ah)"/>
+<defs><marker id="ah" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0L9 3.5L0 7z" fill="#2a2723"/></marker></defs>
+<rect x="242" y="104" width="150" height="52" fill="#e3dcc8" stroke="#2a2723" stroke-width="2"/>
+<text x="317" y="128" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">按部落抽签</text>
+<text x="317" y="147" font-size="12.5" fill="#5c554a" text-anchor="middle">十个部落各抽若干</text>
+<path d="M398 130H444" stroke="#2a2723" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="450" y="104" width="160" height="52" fill="#e3dcc8" stroke="#2a2723" stroke-width="2"/>
+<text x="530" y="128" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">年度名册</text>
+<text x="530" y="147" font-size="12.5" fill="#5c554a" text-anchor="middle">约六千人候补入册</text>
+<rect x="34" y="188" width="280" height="150" fill="#efe7d4" stroke="#2a2723" stroke-width="2"/>
+<text x="52" y="214" font-size="15" font-weight="700" fill="#2a2723">分组合审</text>
+<rect x="52" y="228" width="112" height="46" fill="#fdfaf3" stroke="#8a8175" stroke-width="1.6"/>
+<text x="108" y="248" font-size="13" fill="#2a2723" text-anchor="middle">大案：五百人</text>
+<text x="108" y="265" font-size="12" fill="#5c554a" text-anchor="middle">合议投票</text>
+<rect x="180" y="228" width="112" height="46" fill="#fdfaf3" stroke="#8a8175" stroke-width="1.6"/>
+<text x="236" y="248" font-size="13" fill="#2a2723" text-anchor="middle">普通案：二至五百</text>
+<text x="236" y="265" font-size="12" fill="#5c554a" text-anchor="middle">视案而定</text>
+<rect x="52" y="288" width="240" height="34" fill="#e9e2cf" stroke="#8a8175" stroke-width="1.4"/>
+<text x="172" y="310" font-size="12.5" fill="#5c554a" text-anchor="middle">出席不足半数即重抽，缺席即另补</text>
+<rect x="326" y="188" width="284" height="150" fill="#efe7d4" stroke="#2a2723" stroke-width="2"/>
+<text x="344" y="214" font-size="15" font-weight="700" fill="#2a2723">适用与代价</text>
+<circle cx="356" cy="240" r="6" fill="#b5322b"/>
+<text x="372" y="245" font-size="13" fill="#2a2723">判案依据成文法与演说证据</text>
+<circle cx="356" cy="268" r="6" fill="#b5322b"/>
+<text x="372" y="273" font-size="13" fill="#2a2723">陪审员领取津贴</text>
+<circle cx="356" cy="296" r="6" fill="#b5322b"/>
+<text x="372" y="301" font-size="13" fill="#2a2723">前399年苏格拉底在此受审</text>
+<circle cx="356" cy="322" r="6" fill="#b5322b"/>
+<text x="372" y="327" font-size="13" fill="#2a2723">妇女、奴隶、外邦人无资格</text>
+<text x="34" y="374" font-size="13" fill="#5c554a">轮番而治的直接民主：多数公民用抽签参与判断，而非选人代议</text>
+<text x="34" y="404" font-size="12.5" fill="#7a7264">示意图 · 据普鲁塔克《雅典政制》与柏拉图《申辩篇》相关记载绘制，数字取通行估计</text>
+</svg>

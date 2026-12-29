@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs>
+<marker id="arr" markerWidth="11" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L10,4.5 L0,9 z" fill="#b5322b"/></marker>
+<marker id="upm" markerWidth="11" markerHeight="9" refX="5.5" refY="9" orient="auto"><path d="M0,9 L5.5,0 L11,9 z" fill="#b5322b"/></marker>
+<marker id="dnm" markerWidth="11" markerHeight="9" refX="5.5" refY="0" orient="auto"><path d="M0,0 L5.5,9 L11,0 z" fill="#3b6a8f"/></marker>
+</defs>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">分封制：委托与义务</text>
+<text x="40" y="94" font-size="20" fill="#5c554a">西周初期 · 权力结构与因果流向</text>
+<rect x="40" y="116" width="640" height="520" fill="#fffdf8" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M96 552 L 96 152" fill="none" stroke="#b5322b" stroke-width="3" marker-end="url(#upm)"/>
+<path d="M624 152 L 624 552" fill="none" stroke="#3b6a8f" stroke-width="3" marker-end="url(#dnm)"/>
+<rect x="270" y="140" width="180" height="60" fill="#f7e3dc" stroke="#b5322b" stroke-width="2.5"/>
+<text x="360" y="167" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">周王</text>
+<text x="360" y="190" font-size="17" fill="#5c554a" text-anchor="middle">洛邑与丰镐</text>
+<path d="M360 200 L 360 244" stroke="#3b6a8f" stroke-width="2.5" marker-end="url(#dnm)"/>
+<rect x="200" y="248" width="320" height="58" fill="#efe6d2" stroke="#a8874a" stroke-width="2.2"/>
+<text x="360" y="273" font-size="23" font-weight="700" fill="#2a2723" text-anchor="middle">诸侯</text>
+<text x="360" y="295" font-size="16" fill="#5c554a" text-anchor="middle">齐鲁燕等要地 · 鲁卫宋等旧地</text>
+<path d="M360 306 L 360 336" stroke="#3b6a8f" stroke-width="2.2" marker-end="url(#dnm)"/>
+<rect x="250" y="340" width="220" height="50" fill="#f4f0e2" stroke="#8a8175" stroke-width="1.8"/>
+<text x="360" y="371" font-size="21" fill="#2a2723" text-anchor="middle">卿大夫</text>
+<path d="M360 390 L 360 418" stroke="#3b6a8f" stroke-width="2.2" marker-end="url(#dnm)"/>
+<rect x="280" y="422" width="160" height="44" fill="#f4f0e2" stroke="#8a8175" stroke-width="1.8"/>
+<text x="360" y="450" font-size="20" fill="#2a2723" text-anchor="middle">士</text>
+<path d="M360 466 L 360 494" stroke="#3b6a8f" stroke-width="2.2" marker-end="url(#dnm)"/>
+<rect x="280" y="498" width="160" height="44" fill="#efe8d6" stroke="#8a8175" stroke-width="1.8"/>
+<text x="360" y="526" font-size="20" fill="#2a2723" text-anchor="middle">庶人</text>
+<path d="M120 246 L 120 552" stroke="#3b6a8f" stroke-width="2" marker-end="url(#dnm)"/>
+<text x="132" y="252" font-size="17" fill="#5c554a">采邑再分封</text>
+<text x="132" y="274" font-size="17" fill="#5c554a">层层委托</text>
+<text x="60" y="590" font-size="18" fill="#b5322b">红箭头：诸侯上行，朝觐纳贡、征战盟誓</text>
+<text x="60" y="614" font-size="18" fill="#3b6a8f">蓝箭头：周王下行，授土授民、赐予礼器</text>
+<rect x="40" y="656" width="640" height="258" fill="#fffdf8" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="62" y="694" font-size="24" font-weight="700" fill="#2a2723">牧野之战到分封建国：因果流向</text>
+<rect x="62" y="718" width="132" height="88" fill="#efe8d6" stroke="#8a8175" stroke-width="1.8"/>
+<text x="128" y="750" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">商末空隙</text>
+<text x="128" y="776" font-size="16" fill="#5c554a" text-anchor="middle">东线久战</text>
+<text x="128" y="796" font-size="16" fill="#5c554a" text-anchor="middle">诸侯叛离</text>
+<path d="M198 762 L 232 762" stroke="#b5322b" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="236" y="718" width="132" height="88" fill="#f7e3dc" stroke="#b5322b" stroke-width="1.8"/>
+<text x="302" y="750" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">甲子誓师</text>
+<text x="302" y="776" font-size="16" fill="#5c554a" text-anchor="middle">牧野倒戈</text>
+<text x="302" y="796" font-size="16" fill="#5c554a" text-anchor="middle">商亡鹿台</text>
+<path d="M372 762 L 406 762" stroke="#b5322b" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="410" y="718" width="132" height="88" fill="#f7e3dc" stroke="#b5322b" stroke-width="1.8"/>
+<text x="476" y="750" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">天命之说</text>
+<text x="476" y="776" font-size="16" fill="#5c554a" text-anchor="middle">失德故亡</text>
+<text x="476" y="796" font-size="16" fill="#5c554a" text-anchor="middle">以德配天</text>
+<path d="M546 762 L 580 762" stroke="#b5322b" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="584" y="718" width="76" height="88" fill="#efe6d2" stroke="#a8874a" stroke-width="1.8"/>
+<text x="622" y="750" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">分封</text>
+<text x="622" y="776" font-size="16" fill="#5c554a" text-anchor="middle">守东方</text>
+<text x="622" y="796" font-size="16" fill="#5c554a" text-anchor="middle">授土民</text>
+<text x="62" y="844" font-size="18" fill="#5c554a">分封解决了谁来管千里之外的问题，代价是权力与风险一并被分散出去。</text>
+<text x="62" y="874" font-size="18" fill="#5c554a">诸侯的义务写进册命与盟誓，礼乐与宗法则为这份委托提供稳定秩序。</text>
+<text x="62" y="902" font-size="18" fill="#5c554a">血缘一旦稀薄，这套装置便开始空转，最终由王室自己承受后果。</text>
+<text x="40" y="962" font-size="17" fill="#7a7264">示意图 · 据《尚书·牧誓》《荀子·儒效》及西周册命铭文内容绘制</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5a5142"/></marker>
+</defs>
+<text x="36" y="56" font-size="25" font-weight="700" fill="#2a2723">宗法：大宗、小宗与继承</text>
+<text x="36" y="86" font-size="17" fill="#8a8175">嫡长子承大宗，余子分立小宗，层层相承</text>
+<rect x="36" y="108" width="180" height="56" rx="4" fill="#f1e9d8" stroke="#9c3a3a" stroke-width="1.6"/>
+<text x="126" y="132" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">天子（姬姓大宗）</text>
+<text x="126" y="153" font-size="15" fill="#7a7160" text-anchor="middle">嫡长子继位，承继全部</text>
+<path d="M126 164 L126 196" stroke="#5a5142" stroke-width="1.8" marker-end="url(#a1)"/>
+<rect x="36" y="200" width="180" height="56" rx="4" fill="#fbf8ef" stroke="#5a5142" stroke-width="1.6"/>
+<text x="126" y="224" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">诸侯（姬姓小宗）</text>
+<text x="126" y="245" font-size="15" fill="#7a7160" text-anchor="middle">受封于王畿之外</text>
+<path d="M216 228 L296 228" stroke="#5a5142" stroke-width="1.8" marker-end="url(#a1)"/>
+<rect x="300" y="200" width="150" height="56" rx="4" fill="#fbf8ef" stroke="#5a5142" stroke-width="1.6"/>
+<text x="375" y="224" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">卿大夫</text>
+<text x="375" y="245" font-size="15" fill="#7a7160" text-anchor="middle">采邑与家臣</text>
+<path d="M450 228 L520 228" stroke="#5a5142" stroke-width="1.8" marker-end="url(#a1)"/>
+<rect x="524" y="200" width="92" height="56" rx="4" fill="#fbf8ef" stroke="#5a5142" stroke-width="1.6"/>
+<text x="570" y="224" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">士</text>
+<text x="570" y="245" font-size="15" fill="#7a7160" text-anchor="middle">食田与役</text>
+<path d="M126 256 L126 300" stroke="#9c3a3a" stroke-width="1.8" marker-end="url(#a1)"/>
+<rect x="36" y="304" width="180" height="56" rx="4" fill="#f7e3dc" stroke="#9c3a3a" stroke-width="1.6"/>
+<text x="126" y="328" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">余子另立为小宗</text>
+<text x="126" y="349" font-size="15" fill="#7a7160" text-anchor="middle">不得继承大宗</text>
+<path d="M216 332 L296 332" stroke="#9c3a3a" stroke-width="1.8" marker-end="url(#a1)"/>
+<rect x="300" y="304" width="150" height="56" rx="4" fill="#f7e3dc" stroke="#9c3a3a" stroke-width="1.6"/>
+<text x="375" y="328" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">庶子分封远支</text>
+<text x="375" y="349" font-size="15" fill="#7a7160" text-anchor="middle">逐层稀释王室</text>
+<path d="M450 332 L520 332" stroke="#9c3a3a" stroke-width="1.8" marker-end="url(#a1)"/>
+<rect x="524" y="304" width="92" height="56" rx="4" fill="#f7e3dc" stroke="#9c3a3a" stroke-width="1.6"/>
+<text x="570" y="328" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">庶人</text>
+<text x="570" y="349" font-size="15" fill="#7a7160" text-anchor="middle">耕田服役</text>
+<text x="36" y="400" font-size="16" fill="#8a8175">示意图 · 据《礼记》《周礼》所载宗法与分封关系绘制。</text>
+</svg>

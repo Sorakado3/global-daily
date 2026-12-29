@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">成周城址与铸铜作坊线描</text>
+<text x="40" y="94" font-size="20" fill="#5c554a">西周初期 · 城址平面与作坊场景</text>
+<rect x="40" y="116" width="640" height="452" fill="#fffdf8" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="62" y="154" font-size="24" font-weight="700" fill="#2a2723">成周城址平面（示意）</text>
+<rect x="70" y="176" width="580" height="360" fill="#efe8d6" stroke="#2a2723" stroke-width="4"/>
+<text x="88" y="200" font-size="17" fill="#5c554a">夯土城墙</text>
+<path d="M330 176 L 330 536" stroke="#3b6a8f" stroke-width="5"/>
+<path d="M330 380 C 360 380, 380 390, 400 400" fill="none" stroke="#3b6a8f" stroke-width="4"/>
+<text x="342" y="200" font-size="17" fill="#3b6a8f">河道</text>
+<rect x="92" y="216" width="210" height="150" fill="#f4f0e2" stroke="#8a8175" stroke-width="1.8"/>
+<text x="197" y="244" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">王城</text>
+<rect x="120" y="258" width="66" height="46" fill="#efe6d2" stroke="#a8874a" stroke-width="1.6"/>
+<text x="153" y="286" font-size="16" fill="#2a2723" text-anchor="middle">王宫</text>
+<rect x="206" y="258" width="66" height="46" fill="#efe6d2" stroke="#a8874a" stroke-width="1.6"/>
+<text x="239" y="286" font-size="16" fill="#2a2723" text-anchor="middle">宗庙</text>
+<rect x="120" y="318" width="152" height="32" fill="#efe6d2" stroke="#a8874a" stroke-width="1.6"/>
+<text x="196" y="340" font-size="16" fill="#2a2723" text-anchor="middle">居民区</text>
+<rect x="360" y="216" width="258" height="150" fill="#f4f0e2" stroke="#8a8175" stroke-width="1.8"/>
+<text x="489" y="244" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">成周</text>
+<rect x="378" y="258" width="90" height="46" fill="#f7e3dc" stroke="#b5322b" stroke-width="1.6"/>
+<text x="423" y="286" font-size="16" fill="#2a2723" text-anchor="middle">殷民安置区</text>
+<rect x="482" y="258" width="118" height="46" fill="#f7e3dc" stroke="#b5322b" stroke-width="1.6"/>
+<text x="541" y="286" font-size="16" fill="#2a2723" text-anchor="middle">驻兵与作坊</text>
+<rect x="378" y="318" width="222" height="32" fill="#f7e3dc" stroke="#b5322b" stroke-width="1.6"/>
+<text x="489" y="340" font-size="16" fill="#2a2723" text-anchor="middle">迁来的商代遗民与手工业者</text>
+<rect x="92" y="386" width="210" height="126" fill="#efe8d6" stroke="#8a8175" stroke-width="1.6"/>
+<text x="197" y="412" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">作坊区</text>
+<rect x="110" y="426" width="76" height="40" fill="#efe6d2" stroke="#a8874a" stroke-width="1.6"/>
+<text x="148" y="452" font-size="16" fill="#2a2723" text-anchor="middle">铸铜</text>
+<rect x="204" y="426" width="76" height="40" fill="#efe6d2" stroke="#a8874a" stroke-width="1.6"/>
+<text x="242" y="452" font-size="16" fill="#2a2723" text-anchor="middle">制骨</text>
+<text x="116" y="494" font-size="16" fill="#5c554a">窖藏坑与灰坑散布于城外</text>
+<rect x="40" y="592" width="640" height="326" fill="#fffdf8" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="62" y="628" font-size="24" font-weight="700" fill="#2a2723">铸铜作坊场景与礼器</text>
+<path d="M120 830 L 120 760 Q 120 742, 138 742 L 186 742 Q 204 742, 204 760 L 204 830 Z" fill="none" stroke="#2a2723" stroke-width="3"/>
+<path d="M100 838 L 224 838" stroke="#2a2723" stroke-width="3"/>
+<path d="M138 742 L 138 700 L 186 700 L 186 742" fill="none" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M162 700 L 162 662" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M120 700 C 104 700, 104 676, 120 676" fill="none" stroke="#8a8175" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="226" y="696" font-size="17" fill="#5c554a">坩埚与炉</text>
+<text x="226" y="722" font-size="17" fill="#5c554a">熔铜浇注</text>
+<rect x="96" y="848" width="56" height="30" fill="#efe8d6" stroke="#8a8175" stroke-width="1.6"/>
+<rect x="168" y="848" width="56" height="30" fill="#efe8d6" stroke="#8a8175" stroke-width="1.6"/>
+<text x="236" y="870" font-size="16" fill="#5c554a">泥范与翻砂</text>
+<path d="M362 862 L 362 800 Q 362 786, 378 786 L 404 786 Q 420 786, 420 800 L 420 862 Z" fill="none" stroke="#2a2723" stroke-width="3"/>
+<path d="M342 870 L 440 870" stroke="#2a2723" stroke-width="3"/>
+<path d="M362 790 L 362 742 M 420 790 L 420 742" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M362 742 L 420 742" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M368 806 C 376 792, 384 792, 390 806 C 396 820, 404 820, 410 806" fill="none" stroke="#b5322b" stroke-width="2.5"/>
+<path d="M368 836 C 376 822, 384 822, 390 836 C 396 850, 404 850, 410 836" fill="none" stroke="#b5322b" stroke-width="2.5"/>
+<text x="448" y="756" font-size="17" fill="#5c554a">鼎（兽面纹）</text>
+<text x="448" y="784" font-size="17" fill="#5c554a">范铸成器</text>
+<text x="448" y="812" font-size="17" fill="#5c554a">铭文铸于内壁</text>
+<text x="448" y="840" font-size="17" fill="#5c554a">礼器即身份</text>
+<text x="62" y="898" font-size="17" fill="#7a7264">示意 · 据周原庄李铸铜作坊与凤雏建筑基址资料绘制</text>
+<text x="40" y="962" font-size="17" fill="#7a7264">示意图 · 据洛阳王城遗址与周原铸铜作坊考古报告所述结构绘制</text>
+</svg>

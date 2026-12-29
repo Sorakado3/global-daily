@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1180" width="720" height="1180"><rect width="720" height="1180" fill="#f6f1e3"/>
+<rect x="22" y="22" width="676" height="1136" fill="none" stroke="#2a2723" stroke-width="1.5"/>
+<text x="360" y="66" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="34" fill="#2a2723">田、器与城：春秋的三件实物</text>
+<text x="360" y="98" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="20" fill="#8a8175">铁犁牛耕 · 青铜礼器 · 夯土城郭</text>
+<text x="60" y="152" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="26" fill="#b5322b">一　铁犁牛耕：地力被重新打开</text>
+<g stroke="#2a2723" stroke-width="2.4" fill="none">
+<path d="M96 300 C120 272 152 262 186 266 C214 270 236 288 240 312"/>
+<path d="M240 312 L300 352"/>
+<path d="M186 266 L196 316"/>
+<path d="M300 352 L318 300"/>
+<path d="M96 300 L74 286 M78 292 L74 286 L80 282"/>
+<path d="M300 352 L330 366"/>
+</g>
+<g stroke="#8a8175" stroke-width="2">
+<path d="M340 366 L620 366"/><path d="M340 392 L620 392"/><path d="M340 418 L620 418"/><path d="M340 444 L620 444"/>
+</g>
+<g font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="19" fill="#2a2723">
+<text x="150" y="238">耕牛</text><text x="330" y="340">铁犁铧</text><text x="640" y="380" text-anchor="end">垄沟</text>
+<text x="60" y="490">一牛一犁开始替代多人协作，板结的黏土被犁开，深耕与施肥才成为可能。</text>
+</g>
+<text x="60" y="556" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="26" fill="#b5322b">二　青铜礼器：等级与铭文</text>
+<g stroke="#2a2723" stroke-width="2.4" fill="none">
+<path d="M130 700 L130 646 L150 620 L230 620 L250 646 L250 700 Z"/>
+<path d="M126 646 L254 646"/>
+<path d="M140 664 L216 664 M140 680 L216 680"/>
+<path d="M300 700 L300 664 Q340 690 380 664 L380 700 Z"/>
+<path d="M296 664 L384 664"/>
+<path d="M430 700 L430 672 L462 656 L494 672 L494 700 Z"/>
+<path d="M426 672 L498 672"/>
+</g>
+<g font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="19" fill="#2a2723">
+<text x="190" y="614" text-anchor="middle">列鼎（列鼎制度）</text>
+<text x="340" y="650" text-anchor="middle">簋</text>
+<text x="462" y="646" text-anchor="middle">豆</text>
+<text x="190" y="726" text-anchor="middle">器腹铭文区：刻册命、赏赐与征伐</text>
+<text x="60" y="768">礼器成组出现，鼎的多少按爵位与身份配给；铭文让青铜器成为政治文书。</text>
+</g>
+<text x="60" y="824" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="26" fill="#b5322b">三　城郭：夯土城墙与市</text>
+<g stroke="#2a2723" stroke-width="2.4" fill="none">
+<path d="M70 980 L70 900 L120 860 L170 900 L170 980"/>
+<path d="M70 900 L170 900"/>
+<path d="M104 980 L104 934 L136 934 L136 980"/>
+<path d="M60 1000 L190 1000"/>
+<path d="M40 1004 L200 1004" stroke="#3b6a8f" stroke-width="4"/>
+<path d="M240 980 L240 918 L520 918 L520 980"/>
+<path d="M240 918 L520 918 M300 980 L300 948 L360 948 L360 980 M420 980 L420 948 L480 948 L480 980"/>
+</g>
+<g font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="19" fill="#2a2723">
+<text x="120" y="852" text-anchor="middle">夯土城墙与城门</text>
+<text x="80" y="1030">护城河</text>
+<text x="380" y="906" text-anchor="middle">城中市与作坊</text>
+<text x="60" y="1078">城墙把人口、粮食与工匠关进一处，郊野的私田则必须靠交换与赋税接入城内。</text>
+</g>
+<text x="360" y="1128" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#8a8175">示意图 · 据河南博物院、湖北省博物馆藏春秋器物与侯马铸铜遗址报告绘制</text></svg>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="50" font-size="24" font-weight="700" fill="#2a2723">四种身份与四种义务</text>
+<text x="34" y="76" font-size="14" fill="#7a7264">古印度种姓不是职业分工表，而是把出身固化为法律与社会位置的等级</text>
+<defs><marker id="ar" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0L9 3.5L0 7z" fill="#2a2723"/></marker></defs>
+<rect x="60" y="100" width="220" height="60" fill="#e3dcc8" stroke="#2a2723" stroke-width="2"/>
+<text x="170" y="126" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">婆罗门</text>
+<text x="170" y="147" font-size="13" fill="#5c554a" text-anchor="middle">掌经、掌祭、掌授业</text>
+<rect x="60" y="186" width="220" height="60" fill="#e3dcc8" stroke="#2a2723" stroke-width="2"/>
+<text x="170" y="212" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">刹帝利</text>
+<text x="170" y="233" font-size="13" fill="#5c554a" text-anchor="middle">掌兵、掌地、掌赋役</text>
+<rect x="60" y="272" width="220" height="60" fill="#e3dcc8" stroke="#2a2723" stroke-width="2"/>
+<text x="170" y="298" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">吠舍</text>
+<text x="170" y="319" font-size="13" fill="#5c554a" text-anchor="middle">经商、放牧、纳税</text>
+<rect x="60" y="358" width="220" height="46" fill="#d9d2bd" stroke="#2a2723" stroke-width="2"/>
+<text x="170" y="378" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">首陀罗</text>
+<text x="170" y="396" font-size="12.5" fill="#5c554a" text-anchor="middle">服役与苦役</text>
+<path d="M286 130H330M286 216H330M286 302H330M286 381H330" stroke="#2a2723" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="336" y="100" width="264" height="304" fill="#efe7d4" stroke="#2a2723" stroke-width="2"/>
+<text x="356" y="126" font-size="15" font-weight="700" fill="#2a2723">继承下来的约束</text>
+<text x="356" y="152" font-size="13" fill="#2a2723">· 婚配限于同种姓</text>
+<text x="356" y="176" font-size="13" fill="#2a2723">· 职业与居所按出身固定</text>
+<text x="356" y="200" font-size="13" fill="#2a2723">· 宗教主持权在少数人手中</text>
+<text x="356" y="224" font-size="13" fill="#2a2723">· 多数人无权解释经书</text>
+<text x="356" y="256" font-size="15" font-weight="700" fill="#b5322b">由此生出的反制</text>
+<text x="356" y="282" font-size="13" fill="#2a2723">· 沙门与游方者拒绝祭司垄断</text>
+<text x="356" y="306" font-size="13" fill="#2a2723">· 佛陀以刹帝利之身倡平等</text>
+<text x="356" y="330" font-size="13" fill="#2a2723">· 耆那教以苦行挑战婆罗门</text>
+<text x="356" y="354" font-size="13" fill="#2a2723">· 商人以捐资换取尊贵</text>
+<text x="356" y="382" font-size="13" fill="#5c554a">等级未解，思想先从等级的缝里长出</text>
+<text x="34" y="428" font-size="12.5" fill="#7a7264">示意图 · 据《摩诃法典》与佛典中的种姓论述绘制，四姓称谓取通行译法</text>
+</svg>

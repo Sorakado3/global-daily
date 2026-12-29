@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1150" viewBox="0 0 720 1150" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1150" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1130" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">关中与东迁路线</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">约前771年 · 方位相对示意，非等比地图</text>
+<rect x="40" y="126" width="640" height="782" fill="#efe8d8" stroke="#c8bda2" stroke-width="1.5"/>
+<path d="M40 782 C 160 744 260 800 380 770 C 500 740 580 794 680 764" fill="none" stroke="#a8874a" stroke-width="7" opacity="0.75"/>
+<text x="556" y="818" font-size="22" fill="#8a6f2e" font-weight="700">秦岭</text>
+<path d="M438 404 C 448 470 440 540 452 612" fill="none" stroke="#8a8175" stroke-width="9" opacity="0.7"/>
+<text x="466" y="396" font-size="22" fill="#5c554a" font-weight="700">崤山</text>
+<path d="M72 336 C 70 404 78 470 72 542" fill="none" stroke="#8a8175" stroke-width="9" opacity="0.7"/>
+<text x="88" y="322" font-size="22" fill="#5c554a" font-weight="700">陇山</text>
+<path d="M60 562 C 170 542 260 580 360 558 C 470 534 560 568 668 546" fill="none" stroke="#3b6a8f" stroke-width="6" opacity="0.8"/>
+<text x="598" y="528" font-size="21" fill="#2f5a78" font-weight="700">渭水</text>
+<path d="M292 430 L292 502" stroke="#3b6a8f" stroke-width="4"/>
+<circle cx="118" cy="200" r="10" fill="#b5322b"/>
+<text x="138" y="196" font-size="25" font-weight="700" fill="#2a2723">犬戎</text>
+<text x="138" y="224" font-size="18" fill="#8a8175">泾、洮上游</text>
+<circle cx="92" cy="286" r="8" fill="#b5322b" opacity="0.8"/>
+<text x="110" y="282" font-size="22" font-weight="700" fill="#5c554a">姜戎·猃狁</text>
+<circle cx="100" cy="386" r="9" fill="#3d6b5e"/>
+<text x="120" y="382" font-size="23" font-weight="700" fill="#2a2723">秦</text>
+<text x="120" y="408" font-size="18" fill="#8a8175">西犬丘·陇东</text>
+<circle cx="178" cy="452" r="9" fill="#3d6b5e"/>
+<text x="198" y="447" font-size="23" font-weight="700" fill="#2a2723">周原</text>
+<text x="198" y="473" font-size="18" fill="#8a8175">岐山·扶风</text>
+<circle cx="292" cy="464" r="13" fill="#b5322b"/>
+<text x="316" y="452" font-size="26" font-weight="700" fill="#2a2723">镐京·丰京</text>
+<text x="316" y="480" font-size="18" fill="#8a8175">沣河两岸·王都</text>
+<circle cx="352" cy="558" r="9" fill="#2a2723"/>
+<text x="372" y="564" font-size="23" font-weight="700" fill="#2a2723">骊山</text>
+<text x="372" y="590" font-size="18" fill="#8a8175">幽王死地</text>
+<circle cx="596" cy="470" r="12" fill="#3d6b5e"/>
+<text x="524" y="418" font-size="26" font-weight="700" fill="#2a2723">洛邑·成周</text>
+<text x="500" y="444" font-size="17" fill="#8a8175">周公营建·前770年迁都</text>
+<circle cx="452" cy="642" r="9" fill="#a8874a"/>
+<text x="472" y="648" font-size="22" font-weight="700" fill="#2a2723">申国</text>
+<text x="472" y="674" font-size="18" fill="#8a8175">今河南南阳一带</text>
+<circle cx="636" cy="352" r="9" fill="#a8874a"/>
+<text x="556" y="318" font-size="22" font-weight="700" fill="#2a2723">缯国</text>
+<text x="530" y="344" font-size="18" fill="#8a8175">今山东莘县一带</text>
+<circle cx="648" cy="236" r="9" fill="#a8874a"/>
+<text x="576" y="204" font-size="22" font-weight="700" fill="#2a2723">晋</text>
+<text x="576" y="230" font-size="18" fill="#8a8175">曲阜</text>
+<path d="M118 214 C 150 292 202 372 272 434" fill="none" stroke="#b5322b" stroke-width="4" stroke-dasharray="9 7"/>
+<path d="M272 434 L256 424 M272 434 L262 448" stroke="#b5322b" stroke-width="4" fill="none"/>
+<rect x="132" y="320" width="226" height="30" fill="#efe8d8"/>
+<text x="140" y="342" font-size="21" font-weight="700" fill="#b5322b">犬戎、缯、申攻镐京</text>
+<path d="M314 502 C 400 540 500 514 576 486" fill="none" stroke="#a8874a" stroke-width="5"/>
+<path d="M576 486 L560 478 M576 486 L564 498" stroke="#a8874a" stroke-width="5" fill="none"/>
+<text x="90" y="592" font-size="23" font-weight="700" fill="#8a6f2e">前770年 平王东迁</text>
+<text x="90" y="620" font-size="18" fill="#8a8175">直线约四百公里 · 官道五百余公里</text>
+<rect x="40" y="928" width="640" height="122" fill="#fbf8ef" stroke="#d9cfb8" stroke-width="1.5"/>
+<circle cx="68" cy="962" r="9" fill="#b5322b"/>
+<text x="88" y="969" font-size="20" fill="#2a2723">王室与都城</text>
+<circle cx="252" cy="962" r="8" fill="#3d6b5e"/>
+<text x="270" y="969" font-size="20" fill="#2a2723">秦与周原</text>
+<circle cx="452" cy="962" r="8" fill="#a8874a"/>
+<text x="470" y="969" font-size="20" fill="#2a2723">东方诸侯</text>
+<line x1="68" y1="1006" x2="112" y2="1006" stroke="#b5322b" stroke-width="4" stroke-dasharray="9 7"/>
+<text x="124" y="1013" font-size="20" fill="#2a2723">进军路线</text>
+<line x1="316" y1="1006" x2="360" y2="1006" stroke="#a8874a" stroke-width="5"/>
+<text x="372" y="1013" font-size="20" fill="#2a2723">东迁路线</text>
+<text x="40" y="1096" font-size="17" fill="#8a8175">示意图 · 据《史记·周本纪》《国语》及今地理关系绘制，位置不按比例。</text>
+</svg>

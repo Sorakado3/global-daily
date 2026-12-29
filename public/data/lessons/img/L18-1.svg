@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="12" y="12" width="696" height="976" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="62" font-size="36" font-weight="700" fill="#2a2723">地中海上的两个实验场</text>
+<text x="36" y="96" font-size="20" fill="#7a7264">约前509年：雅典的来路在海上，罗马的来路在盐道</text>
+<path d="M36 116H684" stroke="#c9bfa4" stroke-width="1.5"/>
+
+<path d="M70 320Q150 250 300 268Q430 230 560 262Q640 250 690 300L690 640Q600 672 470 660Q360 690 250 664Q140 682 70 620Z" fill="#dfe7e4" stroke="#b9c4c0" stroke-width="1.5"/>
+<path d="M470 244Q560 226 660 244L672 320Q570 344 470 336Z" fill="#e8dfc8" stroke="#2a2723" stroke-width="1.6"/>
+<path d="M470 336Q570 344 664 320L656 402Q566 418 472 404Z" fill="#e8dfc8" stroke="#2a2723" stroke-width="1.4"/>
+<path d="M60 616Q210 588 380 602L470 640Q340 686 190 674Q100 672 60 644Z" fill="#e8dfc8" stroke="#2a2723" stroke-width="1.6"/>
+<path d="M96 268Q110 250 138 258L150 320L96 322Z" fill="#e8dfc8" stroke="#2a2723" stroke-width="1.6"/>
+<path d="M330 470Q360 452 386 466L392 500Q358 512 332 500Z" fill="#e8dfc8" stroke="#2a2723" stroke-width="1.6"/>
+
+<text x="596" y="192" font-size="19" fill="#6b6455">小亚细亚</text>
+<text x="600" y="216" font-size="19" fill="#6b6455">波斯行省</text>
+<circle cx="524" cy="288" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="1.6"/>
+<text x="538" y="280" font-size="24" font-weight="700" fill="#2a2723">雅典</text>
+<text x="538" y="302" font-size="17" fill="#6b6455">卫城与大会</text>
+<circle cx="508" cy="312" r="5" fill="#3b6a8f" stroke="#2a2723" stroke-width="1.4"/>
+<text x="516" y="326" font-size="17" fill="#2a2723">比雷埃夫斯港</text>
+
+<circle cx="462" cy="376" r="5" fill="#2a2723"/>
+<text x="450" y="382" font-size="17" fill="#2a2723" text-anchor="end">斯巴达</text>
+<circle cx="540" cy="378" r="6" fill="#a8874a" stroke="#2a2723" stroke-width="1.6"/>
+<text x="552" y="394" font-size="17" fill="#2a2723">劳里昂银矿</text>
+
+<circle cx="196" cy="292" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="1.6"/>
+<text x="210" y="284" font-size="24" font-weight="700" fill="#2a2723">罗马</text>
+<text x="210" y="306" font-size="17" fill="#6b6455">卡比托利欧山</text>
+<circle cx="236" cy="330" r="5" fill="#2a2723"/>
+<text x="248" y="336" font-size="17" fill="#2a2723">拉丁同盟诸城</text>
+<circle cx="122" cy="300" r="5" fill="#8a8175"/>
+<text x="52" y="238" font-size="17" fill="#2a2723">埃特鲁里亚城邦</text>
+<circle cx="204" cy="630" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="1.6"/>
+<text x="218" y="624" font-size="24" font-weight="700" fill="#2a2723">迦太基</text>
+<text x="218" y="648" font-size="17" fill="#6b6455">腓尼基人的殖民地</text>
+<circle cx="360" cy="482" r="5" fill="#3d6b5e"/>
+<text x="374" y="490" font-size="17" fill="#2a2723">西西里</text>
+
+<path d="M556 252Q604 234 640 210" stroke="#3b6a8f" stroke-width="3" fill="none"/>
+<path d="M640 210l-11 2l6 8z" fill="#3b6a8f"/>
+
+<path d="M502 322Q480 344 470 368" stroke="#3b6a8f" stroke-width="3" fill="none"/>
+<path d="M470 368l-9-6l2 11z" fill="#3b6a8f"/>
+<path d="M228 268Q282 240 348 240" stroke="#b5322b" stroke-width="3" fill="none"/>
+<path d="M348 234l-12-2l4 10z" fill="#b5322b"/>
+<path d="M202 302Q240 350 300 400" stroke="#b5322b" stroke-width="3" fill="none"/>
+<path d="M300 400l-11-4l3 10z" fill="#b5322b"/>
+<path d="M194 300Q166 300 134 300" stroke="#b5322b" stroke-width="3" fill="none"/>
+<path d="M136 294l-10 6l10 5z" fill="#b5322b"/>
+
+<rect x="36" y="716" width="648" height="132" fill="#efe8d6" stroke="#d9cfb8" stroke-width="1.5"/>
+<line x1="60" y1="744" x2="112" y2="744" stroke="#3b6a8f" stroke-width="4"/>
+<text x="124" y="750" font-size="19" fill="#2a2723">雅典的路线：海路与盟邦贡金</text>
+<line x1="60" y1="780" x2="112" y2="780" stroke="#b5322b" stroke-width="4"/>
+<text x="124" y="786" font-size="19" fill="#2a2723">罗马的路线：盐道、拉丁同盟与西西里的对抗</text>
+<circle cx="70" cy="816" r="7" fill="#a8874a" stroke="#2a2723" stroke-width="1.6"/>
+<text x="124" y="822" font-size="19" fill="#2a2723">银矿：银币与舰队背后的现金</text>
+<text x="36" y="964" font-size="17" fill="#8a8175">示意图 · 据希腊罗马史料与地理关系绘制</text>
+</svg>

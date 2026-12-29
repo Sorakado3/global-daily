@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="12" y="12" width="696" height="976" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="60" font-size="34" font-weight="700" fill="#2a2723">手上的四件东西</text>
+<text x="36" y="94" font-size="20" fill="#7a7264">投票的碎片、铸出的银、戴上的铁、写下的法</text>
+<path d="M36 112H684" stroke="#c9bfa4" stroke-width="1.5"/>
+
+<g>
+<path d="M62 246Q142 200 220 244Q242 268 222 292Q144 336 68 296Q48 272 62 246Z" fill="#e0cdb8" stroke="#2a2723" stroke-width="2"/>
+<path d="M100 240l34 26M146 232l-8 42M182 248l-32 30" stroke="#8a8175" stroke-width="2" fill="none"/>
+<path d="M124 262l14 10l-4 12l-16-8z" fill="none" stroke="#2a2723" stroke-width="1.6"/>
+<path d="M256 196h96l-14 116h-68z" fill="#e8dfc8" stroke="#2a2723" stroke-width="2"/>
+<path d="M244 196h120" stroke="#2a2723" stroke-width="4" stroke-linecap="round"/>
+<path d="M272 232h64M272 258h58M272 284h50" stroke="#8a8175" stroke-width="2"/>
+<text x="36" y="364" font-size="23" font-weight="700" fill="#2a2723">陶片与票箱</text>
+<text x="36" y="392" font-size="17" fill="#6b6455">刻上名字的碎陶片投入封口的箱中，</text>
+<text x="36" y="416" font-size="17" fill="#6b6455">数够六千票，被点名者十年不得回城。</text>
+</g>
+
+<g>
+<circle cx="240" cy="560" r="86" fill="#cfc6b4" stroke="#2a2723" stroke-width="2.4"/>
+<circle cx="240" cy="560" r="72" fill="none" stroke="#8a8175" stroke-width="1.4"/>
+<ellipse cx="240" cy="586" rx="31" ry="35" fill="#2a2723"/>
+<path d="M216 578q24 -8 48 2M218 590q22 -7 44 2" stroke="#cfc6b4" stroke-width="2" fill="none"/>
+<circle cx="240" cy="540" r="25" fill="#2a2723"/>
+<circle cx="227" cy="538" r="12" fill="#e8dfc8"/>
+<circle cx="253" cy="538" r="12" fill="#e8dfc8"/>
+<circle cx="227" cy="538" r="5.5" fill="#2a2723"/>
+<circle cx="253" cy="538" r="5.5" fill="#2a2723"/>
+<path d="M240 546l-6 12h12z" fill="#e8dfc8"/>
+<path d="M232 618v8M248 618v8" stroke="#2a2723" stroke-width="3"/>
+<path d="M262 622q26 -6 40 -22" stroke="#3d6b5e" stroke-width="3" fill="none"/>
+<ellipse cx="288" cy="600" rx="9" ry="5" fill="#3d6b5e" transform="rotate(-28 288 600)"/>
+<ellipse cx="304" cy="588" rx="9" ry="5" fill="#3d6b5e" transform="rotate(-40 304 588)"/>
+<circle cx="272" cy="614" r="4" fill="#3d6b5e"/>
+<circle cx="296" cy="598" r="4" fill="#3d6b5e"/>
+</g>
+
+<text x="36" y="674" font-size="23" font-weight="700" fill="#2a2723">四德拉克马银币</text>
+<text x="36" y="702" font-size="17" fill="#6b6455">猫头鹰与橄榄枝压在银上：舰队、</text>
+<text x="36" y="726" font-size="17" fill="#6b6455">关税与军饷，都从这块金属里出来。</text>
+
+<g>
+<path d="M442 694Q434 596 505 586Q576 596 568 694Z" fill="#c9b9a2" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M442 694L434 716L576 716L568 694Z" fill="#b8a68c" stroke="#2a2723" stroke-width="2"/>
+<path d="M466 640Q505 618 544 640L548 694L462 694Z" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M474 652Q486 644 497 652Q486 662 474 652Z" fill="#2a2723"/>
+<path d="M513 652Q524 644 536 652Q524 662 513 652Z" fill="#2a2723"/>
+<rect x="497" y="614" width="16" height="80" fill="#c9b9a2" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M442 660Q505 636 568 660" stroke="#8a8175" stroke-width="1.6" fill="none"/>
+<path d="M470 592Q505 578 540 592" stroke="#8a8175" stroke-width="1.6" fill="none"/>
+</g>
+
+<text x="36" y="762" font-size="23" font-weight="700" fill="#2a2723">科林斯式头盔</text>
+<text x="36" y="790" font-size="17" fill="#6b6455">公民身份的成年礼：自备甲胄上战场，</text>
+<text x="36" y="814" font-size="17" fill="#6b6455">既是义务，也是投票权的门槛。</text>
+
+<g>
+<rect x="452" y="200" width="196" height="150" fill="#e8dfc8" stroke="#2a2723" stroke-width="2"/>
+<path d="M468 224h164M468 250h164M468 276h140M468 302h164M468 328h120" stroke="#8a8175" stroke-width="2"/>
+<rect x="440" y="188" width="220" height="14" fill="#c9b9a2" stroke="#2a2723" stroke-width="1.8"/>
+<rect x="440" y="348" width="220" height="14" fill="#c9b9a2" stroke="#2a2723" stroke-width="1.8"/>
+<text x="440" y="392" font-size="23" font-weight="700" fill="#2a2723">十二铜表法</text>
+<text x="440" y="420" font-size="17" fill="#6b6455">铜片竖在广场上，条款对所有人</text>
+<text x="440" y="444" font-size="17" fill="#6b6455">公开：贵族再不能把法藏在嘴里。</text>
+</g>
+
+<path d="M36 856H684" stroke="#c9bfa4" stroke-width="1.5"/>
+<text x="36" y="888" font-size="19" fill="#2a2723">四件器物合起来是一句话：把权力写成能被所有人看见、</text>
+<text x="36" y="916" font-size="19" fill="#2a2723">摸到、并且在多数情况下被拒绝的东西。</text>
+<text x="36" y="966" font-size="17" fill="#8a8175">示意图 · 器物形制依据博物馆藏品与考古报告绘制</text>
+</svg>

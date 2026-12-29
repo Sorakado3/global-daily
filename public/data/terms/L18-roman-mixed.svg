@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="48" font-size="24" font-weight="700" fill="#2a2723">罗马的混合政体：谁能否决谁</text>
+<text x="32" y="72" font-size="15" fill="#7a7264">越权者会被同僚、护民官或公民大会拦下</text>
+<path d="M32 88H608" stroke="#c9bfa4" stroke-width="1.5"/>
+<rect x="40" y="118" width="150" height="52" fill="#e2ece6" stroke="#3d6b5e" stroke-width="2"/>
+<text x="115" y="150" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">执政官甲</text>
+<rect x="230" y="118" width="150" height="52" fill="#e2ece6" stroke="#3d6b5e" stroke-width="2"/>
+<text x="305" y="150" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">执政官乙</text>
+<path d="M190 144H230" stroke="#b5322b" stroke-width="2.4"/>
+<path d="M230 138l10 6l-10 6z" fill="#b5322b"/>
+<path d="M290 144H230" stroke="#b5322b" stroke-width="2.4"/>
+<path d="M232 138l-10 6l10 6z" fill="#b5322b"/>
+<text x="305" y="188" font-size="15" fill="#b5322b" text-anchor="middle">互相否决</text>
+<rect x="420" y="118" width="180" height="52" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="2"/>
+<text x="510" y="150" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">元老院</text>
+<path d="M380 144H420" stroke="#3d6b5e" stroke-width="2.4"/>
+<path d="M418 138l10 6l-10 6z" fill="#3d6b5e"/>
+<rect x="40" y="238" width="240" height="52" fill="#f2e2d5" stroke="#b5322b" stroke-width="2"/>
+<text x="160" y="270" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">保民官</text>
+<rect x="360" y="238" width="240" height="52" fill="#f6f1e3" stroke="#b5322b" stroke-width="2"/>
+<text x="480" y="270" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">平民大会</text>
+<path d="M110 238V214H200" stroke="#b5322b" stroke-width="2.4" fill="none"/>
+<path d="M200 208l10 6l-10 6z" fill="#b5322b"/>
+<text x="212" y="222" font-size="15" fill="#b5322b">可叫停执政官</text>
+<path d="M530 238V214H420" stroke="#b5322b" stroke-width="2.4" fill="none"/>
+<path d="M420 208l-10 6l10 6z" fill="#b5322b"/>
+<text x="286" y="222" font-size="15" fill="#b5322b">决议约束全体</text>
+<rect x="32" y="316" width="576" height="90" fill="#efe8d6" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="48" y="342" font-size="16" fill="#2a2723">执政官：两人，一年一换，军权与命令权彼此对等</text>
+<text x="48" y="368" font-size="16" fill="#2a2723">保民官：出自平民，神圣不可侵犯，可否决任何法令</text>
+<text x="48" y="394" font-size="16" fill="#2a2723">元老院：掌钱袋与外交，席位终身，不由抽签决定</text>
+<text x="32" y="436" font-size="14" fill="#8a8175">示意图 · 依据波利比乌斯《历史》第六卷与罗马制度史研究绘制</text>
+</svg>

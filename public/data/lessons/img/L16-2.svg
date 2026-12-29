@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1200" viewBox="0 0 720 1200" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1200" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1180" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="60" font-size="34" font-weight="700" fill="#2a2723">三根因果链</text>
+<text x="40" y="94" font-size="20" fill="#5c554a">从兼并、帝国与城邦危机，到可以携带的思想</text>
+<defs>
+<marker id="a1" markerWidth="11" markerHeight="9" refX="10" refY="4.5" orient="auto"><path d="M0 0L11 4.5L0 9z" fill="#b5322b"/></marker>
+<marker id="a2" markerWidth="11" markerHeight="9" refX="10" refY="4.5" orient="auto"><path d="M0 0L11 4.5L0 9z" fill="#3d6b5e"/></marker>
+<marker id="a3" markerWidth="11" markerHeight="9" refX="10" refY="4.5" orient="auto"><path d="M0 0L11 4.5L0 9z" fill="#3b6a8f"/></marker>
+</defs>
+<rect x="40" y="122" width="640" height="308" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="156" font-size="24" font-weight="700" fill="#b5322b">链条一 · 中国：兼并造出可以流动的士</text>
+<rect x="62" y="180" width="118" height="58" fill="#efe7d4" stroke="#2a2723" stroke-width="2"/>
+<text x="121" y="203" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">周王失权</text>
+<text x="121" y="223" font-size="12.5" fill="#5c554a" text-anchor="middle">礼制约束失效</text>
+<path d="M186 209H216" stroke="#b5322b" stroke-width="2.6" marker-end="url(#a1)"/>
+<rect x="222" y="180" width="118" height="58" fill="#efe7d4" stroke="#2a2723" stroke-width="2"/>
+<text x="281" y="203" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">诸侯兼并</text>
+<text x="281" y="223" font-size="12.5" fill="#5c554a" text-anchor="middle">小国亡，贵族散</text>
+<path d="M346 209H376" stroke="#b5322b" stroke-width="2.6" marker-end="url(#a1)"/>
+<rect x="382" y="180" width="118" height="58" fill="#efe7d4" stroke="#2a2723" stroke-width="2"/>
+<text x="441" y="203" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">士人流动</text>
+<text x="441" y="223" font-size="12.5" fill="#5c554a" text-anchor="middle">授徒、游说、入仕</text>
+<path d="M506 209H536" stroke="#b5322b" stroke-width="2.6" marker-end="url(#a1)"/>
+<rect x="542" y="180" width="118" height="58" fill="#e9d9c4" stroke="#2a2723" stroke-width="2"/>
+<text x="601" y="203" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">百家争鸣</text>
+<text x="601" y="223" font-size="12.5" fill="#5c554a" text-anchor="middle">稷下学宫成规模</text>
+<path d="M601 244V272" stroke="#b5322b" stroke-width="2.6" marker-end="url(#a1)"/>
+<rect x="430" y="278" width="230" height="54" fill="#e9d9c4" stroke="#b5322b" stroke-width="2"/>
+<text x="545" y="300" font-size="15" font-weight="700" fill="#b5322b" text-anchor="middle">秦的兼并：思想被收进官僚体制</text>
+<text x="545" y="320" font-size="12.5" fill="#5c554a" text-anchor="middle">争鸣终结，刑名之术成为国策</text>
+<path d="M430 305H384" stroke="#b5322b" stroke-width="2.6" marker-end="url(#a1)"/>
+<rect x="222" y="278" width="156" height="54" fill="#efe7d4" stroke="#2a2723" stroke-width="2"/>
+<text x="300" y="300" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">意外后果</text>
+<text x="300" y="320" font-size="12.5" fill="#5c554a" text-anchor="middle">知识第一次脱离血缘与祭祀</text>
+<path d="M222 305H186" stroke="#b5322b" stroke-width="2.6" marker-end="url(#a1)"/>
+<rect x="62" y="278" width="118" height="54" fill="#efe7d4" stroke="#2a2723" stroke-width="2"/>
+<text x="121" y="300" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">长期遗产</text>
+<text x="121" y="320" font-size="12.5" fill="#5c554a" text-anchor="middle">士人官僚传统</text>
+<rect x="62" y="352" width="598" height="58" fill="#f2ece0" stroke="#8a8175" stroke-width="1.4"/>
+<text x="78" y="376" font-size="13.5" fill="#5c554a">关键人物：孔子（曲阜讲学、周游列国）、荀子（稷下学宫集大成）</text>
+<text x="78" y="398" font-size="13.5" fill="#5c554a">关键机构：稷下学宫、诸侯客卿之位 · 关键文本：《论语》《墨子》《荀子》</text>
+<rect x="40" y="446" width="640" height="308" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="480" font-size="24" font-weight="700" fill="#3d6b5e">链条二 · 印度：帝国竞争把教法推向王权</text>
+<rect x="62" y="504" width="118" height="58" fill="#e2e9e4" stroke="#2a2723" stroke-width="2"/>
+<text x="121" y="527" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">摩揭陀崛起</text>
+<text x="121" y="547" font-size="12.5" fill="#5c554a" text-anchor="middle">铁与象兵胜出</text>
+<path d="M186 533H216" stroke="#3d6b5e" stroke-width="2.6" marker-end="url(#a2)"/>
+<rect x="222" y="504" width="118" height="58" fill="#e2e9e4" stroke="#2a2723" stroke-width="2"/>
+<text x="281" y="527" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">刹帝利争雄</text>
+<text x="281" y="547" font-size="12.5" fill="#5c554a" text-anchor="middle">种姓垄断受质疑</text>
+<path d="M346 533H376" stroke="#3d6b5e" stroke-width="2.6" marker-end="url(#a2)"/>
+<rect x="382" y="504" width="118" height="58" fill="#e2e9e4" stroke="#2a2723" stroke-width="2"/>
+<text x="441" y="527" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">佛陀游方</text>
+<text x="441" y="547" font-size="12.5" fill="#5c554a" text-anchor="middle">弃王位，立僧团</text>
+<path d="M506 533H536" stroke="#3d6b5e" stroke-width="2.6" marker-end="url(#a2)"/>
+<rect x="542" y="504" width="118" height="58" fill="#d6e3da" stroke="#2a2723" stroke-width="2"/>
+<text x="601" y="527" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">结集与传法</text>
+<text x="601" y="547" font-size="12.5" fill="#5c554a" text-anchor="middle">经律固定，僧团扩散</text>
+<path d="M601 568V596" stroke="#3d6b5e" stroke-width="2.6" marker-end="url(#a2)"/>
+<rect x="430" y="602" width="230" height="54" fill="#d6e3da" stroke="#3d6b5e" stroke-width="2"/>
+<text x="545" y="624" font-size="15" font-weight="700" fill="#3d6b5e" text-anchor="middle">阿育王以达摩治国</text>
+<text x="545" y="644" font-size="12.5" fill="#5c554a" text-anchor="middle">摩崖敕令与石柱铭文</text>
+<path d="M430 629H384" stroke="#3d6b5e" stroke-width="2.6" marker-end="url(#a2)"/>
+<rect x="222" y="602" width="156" height="54" fill="#e2e9e4" stroke="#2a2723" stroke-width="2"/>
+<text x="300" y="624" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">意外后果</text>
+<text x="300" y="644" font-size="12.5" fill="#5c554a" text-anchor="middle">教法变成帝国治理语言</text>
+<path d="M222 629H186" stroke="#3d6b5e" stroke-width="2.6" marker-end="url(#a2)"/>
+<rect x="62" y="602" width="118" height="54" fill="#e2e9e4" stroke="#2a2723" stroke-width="2"/>
+<text x="121" y="624" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">长期遗产</text>
+<text x="121" y="644" font-size="12.5" fill="#5c554a" text-anchor="middle">跨亚洲的僧团制度</text>
+<rect x="62" y="676" width="598" height="58" fill="#f2ece0" stroke="#8a8175" stroke-width="1.4"/>
+<text x="78" y="700" font-size="13.5" fill="#5c554a">关键人物：释迦牟尼、筏驮摩陀、阿育王 · 关键地点：华氏城、鹿野苑、拘尸那罗</text>
+<text x="78" y="722" font-size="13.5" fill="#5c554a">关键文本：《法句经》、第一次结集的三藏 · 关键转折：羯陵伽之战后放弃武力征服</text>
+<rect x="40" y="770" width="640" height="308" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="804" font-size="24" font-weight="700" fill="#3b6a8f">链条三 · 希腊：城邦危机把追问逼到广场上</text>
+<rect x="62" y="828" width="118" height="58" fill="#dde7ef" stroke="#2a2723" stroke-width="2"/>
+<text x="121" y="851" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">波斯西征</text>
+<text x="121" y="871" font-size="12.5" fill="#5c554a" text-anchor="middle">城邦被索贡</text>
+<path d="M186 857H216" stroke="#3b6a8f" stroke-width="2.6" marker-end="url(#a3)"/>
+<rect x="222" y="828" width="118" height="58" fill="#dde7ef" stroke="#2a2723" stroke-width="2"/>
+<text x="281" y="851" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">希波战争</text>
+<text x="281" y="871" font-size="12.5" fill="#5c554a" text-anchor="middle">马拉松与萨拉米斯</text>
+<path d="M346 857H376" stroke="#3b6a8f" stroke-width="2.6" marker-end="url(#a3)"/>
+<rect x="382" y="828" width="118" height="58" fill="#dde7ef" stroke="#2a2723" stroke-width="2"/>
+<text x="441" y="851" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">雅典称霸</text>
+<text x="441" y="871" font-size="12.5" fill="#5c554a" text-anchor="middle">同盟贡赋养出帝国</text>
+<path d="M506 857H536" stroke="#3b6a8f" stroke-width="2.6" marker-end="url(#a3)"/>
+<rect x="542" y="828" width="118" height="58" fill="#cfe0ee" stroke="#2a2723" stroke-width="2"/>
+<text x="601" y="851" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">城邦分裂</text>
+<text x="601" y="871" font-size="12.5" fill="#5c554a" text-anchor="middle">疫、战败、三十人</text>
+<path d="M601 892V920" stroke="#3b6a8f" stroke-width="2.6" marker-end="url(#a3)"/>
+<rect x="430" y="926" width="230" height="54" fill="#cfe0ee" stroke="#3b6a8f" stroke-width="2"/>
+<text x="545" y="948" font-size="15" font-weight="700" fill="#3b6a8f" text-anchor="middle">前399年苏格拉底之死</text>
+<text x="545" y="968" font-size="12.5" fill="#5c554a" text-anchor="middle">城邦以法庭终结追问</text>
+<path d="M430 953H384" stroke="#3b6a8f" stroke-width="2.6" marker-end="url(#a3)"/>
+<rect x="222" y="926" width="156" height="54" fill="#dde7ef" stroke="#2a2723" stroke-width="2"/>
+<text x="300" y="948" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">意外后果</text>
+<text x="300" y="968" font-size="12.5" fill="#5c554a" text-anchor="middle">追问有了独立体制</text>
+<path d="M222 953H186" stroke="#3b6a8f" stroke-width="2.6" marker-end="url(#a3)"/>
+<rect x="62" y="926" width="118" height="54" fill="#dde7ef" stroke="#2a2723" stroke-width="2"/>
+<text x="121" y="948" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">长期遗产</text>
+<text x="121" y="968" font-size="12.5" fill="#5c554a" text-anchor="middle">学园与方法论</text>
+<rect x="62" y="1000" width="598" height="58" fill="#f2ece0" stroke="#8a8175" stroke-width="1.4"/>
+<text x="78" y="1024" font-size="13.5" fill="#5c554a">关键人物：苏格拉底、柏拉图、亚里士多德 · 关键地点：雅典、吕克昂学园</text>
+<text x="78" y="1046" font-size="13.5" fill="#5c554a">关键文本：《申辩篇》《理想国》 · 关键转折：前404年战败后城邦政治极化</text>
+<text x="40" y="1170" font-size="17" fill="#8a8175">示意图 · 据《世界历史长卷》课程资料绘制，年代取通行估计</text>
+</svg>

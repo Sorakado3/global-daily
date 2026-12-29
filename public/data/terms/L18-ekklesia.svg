@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="48" font-size="24" font-weight="700" fill="#2a2723">公民大会与五百人议事会</text>
+<text x="32" y="72" font-size="15" fill="#7a7264">雅典：决定权摊开，事务交给抽签产生的办事人</text>
+<path d="M32 88H608" stroke="#c9bfa4" stroke-width="1.5"/>
+<path d="M48 300Q80 210 300 196Q520 210 552 300Z" fill="#e8dfc8" stroke="#2a2723" stroke-width="2"/>
+<path d="M48 300H552" stroke="#2a2723" stroke-width="2"/>
+<g fill="#b5322b">
+<circle cx="96" cy="284" r="7"/><circle cx="132" cy="266" r="7"/><circle cx="168" cy="250" r="7"/>
+<circle cx="204" cy="236" r="7"/><circle cx="240" cy="226" r="7"/><circle cx="276" cy="220" r="7"/>
+<circle cx="312" cy="220" r="7"/><circle cx="348" cy="226" r="7"/><circle cx="384" cy="236" r="7"/>
+<circle cx="420" cy="250" r="7"/><circle cx="456" cy="266" r="7"/><circle cx="492" cy="284" r="7"/>
+</g>
+<rect x="238" y="160" width="164" height="40" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<text x="320" y="186" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">普尼克斯丘讲台</text>
+<path d="M300 160L240 214M340 160L400 214" stroke="#8a8175" stroke-width="1.6" fill="none"/>
+<path d="M96 262v-16M132 244v-16M456 244v-16M492 262v-16" stroke="#b5322b" stroke-width="2.4"/>
+<text x="32" y="336" font-size="17" fill="#2a2723">公民大会：全体成年男性公民，一年至少四次，举手表决</text>
+<rect x="32" y="352" width="576" height="70" fill="#efe8d6" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="48" y="378" font-size="16" fill="#2a2723">五百人议事会：十个部落各抽签五十人，任期一年</text>
+<text x="48" y="404" font-size="16" fill="#2a2723">它准备议程、掌管财政，多数官职也由抽签产生</text>
+<text x="32" y="440" font-size="14" fill="#8a8175">示意图 · 依据《雅典政制》所载制度绘制</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1000" width="720" height="1000">
+<defs>
+<pattern id="cunei" width="19" height="22" patternUnits="userSpaceOnUse">
+<path d="M2,3 L6,10 L2,10 Z" fill="#2a2723"/>
+<path d="M10,12 L14,19 L10,19 Z" fill="#2a2723"/>
+</pattern>
+</defs>
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="14" y="14" width="692" height="972" fill="none" stroke="#2a2723" stroke-width="1.5"/>
+<text x="360" y="62" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="34" fill="#2a2723">帝国的实物：圆柱、浮雕与石柱</text>
+<text x="360" y="96" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="20" fill="#8a8175">文字、图像与石工：从物证看帝国</text>
+<text x="32" y="176" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="24" fill="#b5322b">甲</text>
+<rect x="110" y="180" width="330" height="95" rx="47" fill="#a8874a" fill-opacity="0.16" stroke="#2a2723" stroke-width="2.2"/>
+<ellipse cx="110" cy="227.5" rx="20" ry="47" fill="#a8874a" fill-opacity="0.26" stroke="#2a2723" stroke-width="2.2"/>
+<ellipse cx="110" cy="227.5" rx="12" ry="33" fill="none" stroke="#2a2723" stroke-width="1.2"/>
+<rect x="140" y="188" width="286" height="79" fill="url(#cunei)"/>
+<line x1="132" y1="196" x2="132" y2="259" stroke="#2a2723" stroke-width="1"/>
+<text x="100" y="308" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="24" fill="#2a2723">居鲁士圆柱（阿卡德语铭文）</text>
+<text x="100" y="332" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#8a8175">泥制，剖面可见楔形刻痕</text>
+<text x="32" y="446" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="24" fill="#b5322b">乙</text>
+<rect x="60" y="400" width="420" height="150" fill="#8a8175" fill-opacity="0.18" stroke="#2a2723" stroke-width="2"/>
+<line x1="60" y1="414" x2="480" y2="414" stroke="#2a2723" stroke-width="1"/>
+<circle cx="120" cy="452" r="11" fill="#a8874a" fill-opacity="0.4" stroke="#2a2723" stroke-width="1.6"/>
+<path d="M108,440 Q120,430 132,440 L132,446 L108,446 Z" fill="#8a8175" stroke="#2a2723" stroke-width="1.4"/>
+<path d="M106,466 L134,466 L142,540 L98,540 Z" fill="#a8874a" fill-opacity="0.22" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M134,480 L154,486" fill="none" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M138,486 Q190,492 232,474" fill="none" stroke="#2a2723" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M146,496 Q146,482 164,480 L198,480 Q214,480 214,492 Q214,500 204,502 L156,502 Q146,502 146,496 Z" fill="#a8874a" fill-opacity="0.32" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M204,492 L220,474 L210,468 L194,486 Z" fill="#a8874a" fill-opacity="0.32" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M220,474 L238,466 L244,475 L227,483 Z" fill="#a8874a" fill-opacity="0.32" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M154,502 L150,518 L148,532 M166,502 L169,518 L167,532 M196,502 L193,518 L196,532 M205,502 L210,518 L213,532" fill="none" stroke="#2a2723" stroke-width="1.6"/>
+<path d="M146,486 Q135,494 133,510" fill="none" stroke="#2a2723" stroke-width="1.6"/>
+<circle cx="270" cy="450" r="11" fill="#a8874a" fill-opacity="0.4" stroke="#2a2723" stroke-width="1.6"/>
+<rect x="255" y="430" width="6" height="13" fill="#8a8175" stroke="#2a2723" stroke-width="1.2"/>
+<rect x="267" y="424" width="6" height="19" fill="#8a8175" stroke="#2a2723" stroke-width="1.2"/>
+<rect x="279" y="430" width="6" height="13" fill="#8a8175" stroke="#2a2723" stroke-width="1.2"/>
+<path d="M256,464 L284,464 L292,540 L248,540 Z" fill="#a8874a" fill-opacity="0.22" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M284,478 L300,490" fill="none" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M284,492 Q300,492 310,492 Q308,508 297,508 Q286,508 284,492 Z" fill="#a8874a" fill-opacity="0.45" stroke="#2a2723" stroke-width="1.8"/>
+<circle cx="400" cy="450" r="11" fill="#a8874a" fill-opacity="0.4" stroke="#2a2723" stroke-width="1.6"/>
+<path d="M390,442 Q400,418 410,442 Z" fill="#8a8175" stroke="#2a2723" stroke-width="1.4"/>
+<path d="M386,464 L414,464 L422,540 L378,540 Z" fill="#a8874a" fill-opacity="0.22" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M414,478 L428,486" fill="none" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M434,466 L434,474 Q444,478 444,490 Q444,502 434,506 L434,512 L426,512 L426,506 Q416,502 416,490 Q416,478 426,474 L426,466 Z" fill="#a8874a" fill-opacity="0.4" stroke="#2a2723" stroke-width="1.8"/>
+<text x="100" y="586" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="24" fill="#2a2723">阿帕达纳台阶：各国使节朝贡浮雕</text>
+<text x="100" y="610" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#8a8175">三种不同的头饰与贡品</text>
+<text x="32" y="686" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="24" fill="#b5322b">丙</text>
+<path d="M60,868 L110,868 L110,843 L160,843 L160,818 L215,818 L215,793" fill="none" stroke="#2a2723" stroke-width="2"/>
+<line x1="60" y1="874" x2="250" y2="874" stroke="#2a2723" stroke-width="1.4"/>
+<rect x="302" y="724" width="40" height="160" fill="#a8874a" fill-opacity="0.14" stroke="#2a2723" stroke-width="2"/>
+<line x1="312" y1="724" x2="312" y2="884" stroke="#2a2723" stroke-width="1"/>
+<line x1="322" y1="724" x2="322" y2="884" stroke="#2a2723" stroke-width="1"/>
+<line x1="332" y1="724" x2="332" y2="884" stroke="#2a2723" stroke-width="1"/>
+<rect x="284" y="706" width="76" height="18" fill="#a8874a" fill-opacity="0.30" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M318,706 C318,692 308,682 294,678 L284,676 L274,684 L286,690 C282,697 290,702 300,704 L300,706 Z" fill="#a8874a" fill-opacity="0.34" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M326,706 C326,692 336,682 350,678 L360,676 L370,684 L358,690 C362,697 354,702 344,704 L344,706 Z" fill="#a8874a" fill-opacity="0.34" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M278,680 L266,670 L284,674" fill="none" stroke="#2a2723" stroke-width="1.6"/>
+<path d="M366,680 L378,670 L360,674" fill="none" stroke="#2a2723" stroke-width="1.6"/>
+<circle cx="288" cy="687" r="1.8" fill="#2a2723"/>
+<circle cx="356" cy="687" r="1.8" fill="#2a2723"/>
+<rect x="290" y="884" width="64" height="14" fill="#a8874a" fill-opacity="0.28" stroke="#2a2723" stroke-width="1.8"/>
+<text x="374" y="712" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#8a8175">柱头</text>
+<text x="60" y="898" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#8a8175">石阶</text>
+<text x="60" y="940" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="24" fill="#2a2723">万兽宫柱头与宫殿石阶</text>
+<line x1="510" y1="130" x2="510" y2="930" stroke="#8a8175" stroke-width="1.2"/>
+<text x="530" y="172" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#2a2723">帝国之物：</text>
+<text x="530" y="198" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#2a2723">文字、浮雕、石工</text>
+<text x="530" y="254" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#2a2723">工匠来自</text>
+<text x="530" y="280" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#2a2723">巴比伦、埃及、希腊</text>
+<text x="530" y="336" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#2a2723">浮雕记录</text>
+<text x="530" y="362" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#2a2723">而非赞美帝国</text>
+<text x="360" y="976" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#8a8175">示意图 · 据《世界历史长卷》课程资料绘制</text>
+</svg>

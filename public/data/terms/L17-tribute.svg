@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440">
+<defs>
+<marker id="arr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="8.5" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 Z" fill="#2a2723"/></marker>
+</defs>
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="12" y="12" width="616" height="416" fill="none" stroke="#2a2723" stroke-width="1.5"/>
+<text x="30" y="54" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="30" fill="#2a2723">贡赋</text>
+<text x="30" y="76" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#8a8175">行省按定额上缴的赋税与物资</text>
+<rect x="30" y="110" width="140" height="80" fill="#8a8175" fill-opacity="0.12" stroke="#2a2723" stroke-width="1.8"/>
+<text x="100" y="140" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="22" fill="#2a2723">各地出产</text>
+<text x="100" y="162" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#8a8175">谷物、银、</text>
+<text x="100" y="182" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#8a8175">牲畜、织物</text>
+<path d="M170,150 L192,150" fill="none" stroke="#2a2723" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="195" y="110" width="105" height="80" fill="none" stroke="#2a2723" stroke-width="1.8"/>
+<text x="247" y="156" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="22" fill="#2a2723">征敛</text>
+<path d="M300,150 L322,150" fill="none" stroke="#2a2723" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="325" y="110" width="105" height="80" fill="none" stroke="#2a2723" stroke-width="1.8"/>
+<text x="377" y="156" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="22" fill="#2a2723">汇集</text>
+<path d="M430,150 L452,150" fill="none" stroke="#2a2723" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="455" y="110" width="155" height="80" fill="#a8874a" fill-opacity="0.14" stroke="#a8874a" stroke-width="1.8"/>
+<text x="532" y="146" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="22" fill="#2a2723">运往苏萨</text>
+<text x="532" y="172" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="19" fill="#2a2723">与波斯波利斯</text>
+<path d="M100,190 V222" fill="none" stroke="#2a2723" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="30" y="226" width="580" height="84" fill="#8a8175" fill-opacity="0.1" stroke="#8a8175" stroke-width="1.2"/>
+<text x="52" y="258" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="22" fill="#2a2723">承担者</text>
+<text x="52" y="288" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="20" fill="#2a2723">农户、工匠、行省商人</text>
+<text x="330" y="258" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#8a8175">折算定额，按年上缴</text>
+<text x="330" y="288" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#8a8175">银、金、谷物、马匹与劳役</text>
+<text x="320" y="352" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#8a8175">贡赋按年定额征收，成为帝国最主要的收入</text>
+<text x="320" y="414" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#8a8175">示意图 · 据史料与课程资料绘制</text>
+</svg>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1200" viewBox="0 0 720 1200" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1200" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1180" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="60" font-size="34" font-weight="700" fill="#2a2723">轴心时代的欧亚舞台</text>
+<text x="40" y="94" font-size="20" fill="#5c554a">约公元前800—前200年 · 四组思想家的城市、距离与通道</text>
+<rect x="40" y="116" width="640" height="646" fill="#dfe7e6"/>
+<path d="M62 300 L96 232 L164 194 L238 176 L312 168 L386 176 L446 182 L500 196 L560 210 L616 226 L662 252 L678 300 L672 350 L650 392 L614 424 L580 448 L556 486 L540 530 L520 566 L486 574 L458 548 L452 508 L444 476 L420 466 L378 470 L336 462 L290 468 L244 456 L206 470 L172 452 L138 430 L112 400 L86 356 Z" fill="#ece5d2" stroke="#2a2723" stroke-width="2"/>
+<path d="M62 404 L118 420 L162 436 L212 442 L258 438 L300 444 L286 462 L244 456 L206 470 L172 452 L138 430 L112 400 Z" fill="#bcd6e4" stroke="#2f5876" stroke-width="1.6"/>
+<path d="M148 296 L186 282 L216 298 L204 328 L168 336 L144 320 Z" fill="#bcd6e4" stroke="#2f5876" stroke-width="1.4"/>
+<path d="M282 182 L328 172 L368 188 L360 218 L318 226 L286 210 Z" fill="#bcd6e4" stroke="#2f5876" stroke-width="1.4"/>
+<path d="M414 192 L444 184 L468 202 L460 236 L430 242 L412 222 Z" fill="#bcd6e4" stroke="#2f5876" stroke-width="1.4"/>
+<path d="M330 480 L392 486 L448 500 L494 528 L482 566 L414 560 L362 546 L336 522 Z" fill="#bcd6e4" stroke="#2f5876" stroke-width="1.4"/>
+<path d="M486 566 L548 562 L606 574 L648 596 L628 634 L548 646 L488 630 Z" fill="#bcd6e4" stroke="#2f5876" stroke-width="1.4"/>
+<path d="M598 232 L620 288 L614 336 L588 372 L560 392" fill="none" stroke="#2f5876" stroke-width="4" stroke-linecap="round"/>
+<text x="536" y="222" font-size="17" fill="#2f5876">黄河</text>
+<path d="M520 320 L508 386 L490 452" fill="none" stroke="#2f5876" stroke-width="4" stroke-linecap="round"/>
+<text x="596" y="470" font-size="17" fill="#2f5876">恒河</text>
+<text x="96" y="452" font-size="17" fill="#2f5876">地中海</text>
+<text x="150" y="252" font-size="17" fill="#2f5876">爱琴海</text>
+<text x="286" y="162" font-size="17" fill="#2f5876">黑海</text>
+<text x="418" y="174" font-size="17" fill="#2f5876">里海</text>
+<text x="356" y="600" font-size="17" fill="#2f5876">阿拉伯海</text>
+<text x="508" y="668" font-size="17" fill="#2f5876">印度洋</text>
+<circle cx="126" cy="300" r="13" fill="#b5322b"/><text x="126" y="308" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">5</text>
+<text x="120" y="276" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">雅典</text>
+<circle cx="256" cy="322" r="13" fill="#b5322b"/><text x="256" y="330" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">6</text>
+<text x="256" y="356" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">耶路撒冷</text>
+<circle cx="352" cy="268" r="13" fill="#b5322b"/><text x="352" y="276" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">7</text>
+<text x="352" y="240" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">巴比伦</text>
+<circle cx="436" cy="330" r="13" fill="#b5322b"/><text x="436" y="338" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">8</text>
+<text x="436" y="364" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">苏萨</text>
+<circle cx="516" cy="392" r="13" fill="#b5322b"/><text x="516" y="400" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">3</text>
+<text x="516" y="426" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">华氏城</text>
+<circle cx="486" cy="466" r="13" fill="#b5322b"/><text x="486" y="474" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">4</text>
+<text x="486" y="500" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">拘尸那罗</text>
+<circle cx="644" cy="272" r="13" fill="#b5322b"/><text x="644" y="280" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">1</text>
+<text x="644" y="242" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">曲阜</text>
+<circle cx="600" cy="200" r="13" fill="#b5322b"/><text x="600" y="208" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">2</text>
+<text x="576" y="174" font-size="20" font-weight="700" fill="#2a2723" text-anchor="end">临淄·稷下</text>
+<defs>
+<marker id="m1" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8z" fill="#a8874a"/></marker>
+<marker id="m2" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8z" fill="#3b6a8f"/></marker>
+<marker id="m3" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0L9 3.5L0 7z" fill="#3d6b5e"/></marker>
+</defs>
+<path d="M636 262 L560 250 L486 258 L420 268 L366 272 L322 286 L300 290" fill="none" stroke="#a8874a" stroke-width="4" marker-end="url(#m1)"/>
+<text x="330" y="212" font-size="19" font-weight="700" fill="#a8874a">丝绸之路东段</text>
+<path d="M508 404 L470 424 L444 442 L424 462 L410 486" fill="none" stroke="#3b6a8f" stroke-width="4" marker-end="url(#m2)"/>
+<text x="272" y="530" font-size="19" font-weight="700" fill="#3b6a8f">季风海路</text>
+<path d="M232 340 L206 328 L182 316 L158 308" fill="none" stroke="#3d6b5e" stroke-width="4" marker-end="url(#m3)"/>
+<text x="82" y="378" font-size="19" font-weight="700" fill="#3d6b5e">字母东传</text>
+<path d="M492 456 L498 432 L504 412" fill="none" stroke="#3d6b5e" stroke-width="3" marker-end="url(#m3)"/>
+<text x="580" y="426" font-size="19" font-weight="700" fill="#3d6b5e">传法路线</text>
+<rect x="40" y="790" width="640" height="338" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="830" font-size="24" font-weight="700" fill="#2a2723">图例：节点、距离与通道</text>
+<text x="62" y="866" font-size="19" font-weight="700" fill="#b5322b">1</text><text x="92" y="866" font-size="19" fill="#2a2723">曲阜：孔子讲学与周游的起点，鲁国宗庙礼制的中心</text>
+<text x="62" y="896" font-size="19" font-weight="700" fill="#b5322b">2</text><text x="92" y="896" font-size="19" fill="#2a2723">临淄·稷下：齐国稷下学宫，战国最大的学术讲堂</text>
+<text x="62" y="926" font-size="19" font-weight="700" fill="#b5322b">3</text><text x="92" y="926" font-size="19" fill="#2a2723">华氏城：摩揭陀的都城，孔雀王朝与佛教王权的中心</text>
+<text x="62" y="956" font-size="19" font-weight="700" fill="#b5322b">4</text><text x="92" y="956" font-size="19" fill="#2a2723">拘尸那罗：佛陀入灭之地，舍利分塔的起点</text>
+<text x="62" y="986" font-size="19" font-weight="700" fill="#b5322b">5</text><text x="92" y="986" font-size="19" fill="#2a2723">雅典：城邦民主与苏格拉底受审、柏拉图立学园之地</text>
+<text x="62" y="1016" font-size="19" font-weight="700" fill="#b5322b">6</text><text x="92" y="1016" font-size="19" fill="#2a2723">耶路撒冷：希伯来先知宣讲公义之城，后为波斯行省</text>
+<text x="62" y="1046" font-size="19" font-weight="700" fill="#b5322b">7</text><text x="92" y="1046" font-size="19" fill="#2a2723">巴比伦：前539年入于波斯，《居鲁士圆柱》在此铸成</text>
+<text x="62" y="1076" font-size="19" font-weight="700" fill="#b5322b">8</text><text x="92" y="1076" font-size="19" fill="#2a2723">苏萨：波斯都城，行省、御道与阿契美尼德宫廷所在</text>
+<rect x="62" y="1094" width="20" height="16" fill="#a8874a"/><text x="90" y="1107" font-size="15" fill="#2a2723">商路</text>
+<rect x="150" y="1094" width="20" height="16" fill="#3b6a8f"/><text x="178" y="1107" font-size="15" fill="#2a2723">海路</text>
+<rect x="238" y="1094" width="20" height="16" fill="#3d6b5e"/><text x="266" y="1107" font-size="15" fill="#2a2723">知识与教法传播</text>
+<text x="40" y="1168" font-size="17" fill="#8a8175">示意图 · 据《世界历史长卷》课程资料绘制，位置与距离非等比</text>
+</svg>

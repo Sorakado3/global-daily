@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1000" width="720" height="1000">
+<defs>
+<marker id="arr" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" refX="10" refY="6.5" orient="auto"><path d="M0,0 L13,6.5 L0,13 Z" fill="#b5322b"/></marker>
+<path id="st" d="M0,-11 L2.65,-3.64 L10.46,-3.4 L4.28,1.39 L6.47,8.9 L0,4.5 L-6.47,8.9 L-4.28,1.39 L-10.46,-3.4 L-2.65,-3.64 Z"/>
+</defs>
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="14" y="14" width="692" height="972" fill="none" stroke="#2a2723" stroke-width="1.5"/>
+<text x="360" y="66" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="34" fill="#2a2723">波斯帝国疆域示意（约公元前500年）</text>
+<text x="360" y="98" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="20" fill="#8a8175">从小亚细亚到印度河的三洲帝国</text>
+<rect x="28" y="126" width="664" height="572" fill="none" stroke="#8a8175" stroke-width="1" opacity="0.55"/>
+<path d="M140,250 L210,190 L320,162 L460,180 L560,200 L660,240 L690,300 L690,600 L620,650 L500,676 L380,684 L250,676 L150,640 L120,540 L120,380 Z" fill="#8a8175" fill-opacity="0.24" stroke="#2a2723" stroke-width="1.5"/>
+<polygon points="30,300 100,290 105,430 60,470 30,460" fill="#8a8175" fill-opacity="0.24" stroke="#2a2723" stroke-width="1.5"/>
+<polygon points="100,290 140,285 146,420 108,438" fill="#3d6b5e" fill-opacity="0.32" stroke="#2a2723" stroke-width="1"/>
+<polygon points="252,166 370,156 400,200 256,214" fill="#3d6b5e" fill-opacity="0.32" stroke="#2a2723" stroke-width="1"/>
+<polygon points="385,600 465,596 496,660 400,672" fill="#3d6b5e" fill-opacity="0.32" stroke="#2a2723" stroke-width="1"/>
+<path d="M112,392 L180,325 L280,300 L400,300 L520,320 L620,380 L648,450 L618,540 L520,590 L430,600 L360,585 L300,612 L200,652 L132,650 L100,560 L98,440 Z" fill="#b5322b" fill-opacity="0.13" stroke="#b5322b" stroke-width="1.5" stroke-opacity="0.7"/>
+<path d="M372,318 C366,400 372,470 384,540" fill="none" stroke="#3b6a8f" stroke-width="2.5"/>
+<path d="M330,318 C322,400 326,470 340,540 C352,585 378,608 396,624" fill="none" stroke="#3b6a8f" stroke-width="2.5"/>
+<path d="M596,370 C588,430 596,500 584,580" fill="none" stroke="#3b6a8f" stroke-width="2.5"/>
+<path d="M124,600 C122,590 120,576 118,562" fill="none" stroke="#3b6a8f" stroke-width="2.5"/>
+<path d="M118,562 L102,548 M118,562 L130,546" fill="none" stroke="#3b6a8f" stroke-width="2"/>
+<path d="M462,440 L176,392" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="11 7" marker-end="url(#arr)"/>
+<path d="M152,412 C190,500 250,580 300,596 C350,612 406,582 424,548" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="11 7" marker-end="url(#arr)"/>
+<text x="196" y="452" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="20" fill="#b5322b">御道：萨迪斯—苏萨</text>
+<g transform="translate(640,186)">
+<circle cx="0" cy="0" r="24" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.5"/>
+<path d="M0,18 L0,-16" stroke="#2a2723" stroke-width="2"/>
+<path d="M0,-22 L6,-8 L-6,-8 Z" fill="#b5322b"/>
+<path d="M-13,0 L13,0" stroke="#2a2723" stroke-width="1.2"/>
+</g>
+<text x="300" y="192" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#3d6b5e">黑海</text>
+<text x="412" y="644" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#3d6b5e">波斯湾</text>
+<text x="640" y="142" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="19" fill="#2a2723">北</text>
+<circle cx="155" cy="398" r="5" fill="#2a2723"/>
+<text x="165" y="372" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="24" fill="#2a2723">萨迪斯</text>
+<text x="118" y="336" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#2a2723">小亚细亚</text>
+<circle cx="66" cy="492" r="5" fill="#2a2723"/>
+<text x="40" y="446" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="24" fill="#2a2723">希腊城邦</text>
+<text x="40" y="474" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#2a2723">（爱琴海西岸）</text>
+<circle cx="370" cy="378" r="5" fill="#2a2723"/>
+<text x="382" y="362" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="24" fill="#2a2723">米底·埃克巴塔纳</text>
+<text x="420" y="300" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="24" fill="#2a2723">安善·波斯高原</text>
+<g transform="translate(452,412)"><use href="#st" fill="#b5322b"/></g>
+<text x="470" y="406" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="24" fill="#2a2723">帕萨尔加德</text>
+<g transform="translate(470,478)"><use href="#st" fill="#b5322b"/></g>
+<text x="452" y="490" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="24" fill="#2a2723">波斯波利斯</text>
+<g transform="translate(452,558)"><use href="#st" fill="#b5322b"/></g>
+<text x="470" y="562" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="24" fill="#2a2723">苏萨</text>
+<g transform="translate(340,545)"><use href="#st" fill="#b5322b"/></g>
+<text x="320" y="551" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="24" fill="#2a2723">巴比伦</text>
+<circle cx="592" cy="452" r="5" fill="#2a2723"/>
+<text x="580" y="456" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="24" fill="#2a2723">印度河</text>
+<text x="580" y="512" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="19" fill="#2a2723">以东（东界）</text>
+<circle cx="132" cy="592" r="5" fill="#2a2723"/>
+<text x="42" y="676" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="24" fill="#2a2723">埃及·孟菲斯</text>
+<rect x="30" y="716" width="660" height="136" fill="none" stroke="#2a2723" stroke-width="1.2"/>
+<rect x="50" y="734" width="28" height="16" fill="#b5322b" fill-opacity="0.13" stroke="#b5322b" stroke-width="1.2"/>
+<text x="86" y="748" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#2a2723">行省</text>
+<line x1="150" y1="742" x2="200" y2="742" stroke="#b5322b" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="210" y="748" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#2a2723">御道路线</text>
+<line x1="320" y1="742" x2="370" y2="742" stroke="#3b6a8f" stroke-width="3"/>
+<text x="380" y="748" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#2a2723">主要河流</text>
+<g transform="translate(494,742)"><use href="#st" fill="#b5322b"/></g>
+<text x="510" y="748" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#2a2723">帝国都城</text>
+<text x="50" y="786" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#2a2723">帝国都城：帕萨尔加德、波斯波利斯、苏萨、巴比伦</text>
+<text x="50" y="822" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#8a8175">示意，非等比</text>
+<text x="360" y="884" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="18" fill="#2a2723">御道自萨迪斯至苏萨，行程约二千七百公里，沿途设一百一十一座驿站</text>
+<text x="360" y="976" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#8a8175">示意图 · 据《世界历史长卷》课程资料绘制</text>
+</svg>

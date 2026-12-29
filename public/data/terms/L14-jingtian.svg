@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="56" font-size="25" font-weight="700" fill="#2a2723">井田制：八家共耕一井</text>
+<text x="36" y="88" font-size="17" fill="#8a8175">中间公田由八家助耕，四周八块私田</text>
+<rect x="185" y="130" width="90" height="90" fill="#fbf8ef" stroke="#5a5142" stroke-width="1.4"/>
+<rect x="275" y="130" width="90" height="90" fill="#fbf8ef" stroke="#5a5142" stroke-width="1.4"/>
+<rect x="365" y="130" width="90" height="90" fill="#fbf8ef" stroke="#5a5142" stroke-width="1.4"/>
+<rect x="185" y="220" width="90" height="90" fill="#fbf8ef" stroke="#5a5142" stroke-width="1.4"/>
+<rect x="275" y="220" width="90" height="90" fill="#f1e9d8" stroke="#9c3a3a" stroke-width="2"/>
+<rect x="365" y="220" width="90" height="90" fill="#fbf8ef" stroke="#5a5142" stroke-width="1.4"/>
+<rect x="185" y="310" width="90" height="90" fill="#fbf8ef" stroke="#5a5142" stroke-width="1.4"/>
+<rect x="275" y="310" width="90" height="90" fill="#fbf8ef" stroke="#5a5142" stroke-width="1.4"/>
+<rect x="365" y="310" width="90" height="90" fill="#fbf8ef" stroke="#5a5142" stroke-width="1.4"/>
+<text x="230" y="180" font-size="17" fill="#5a5142" text-anchor="middle">私田</text>
+<text x="320" y="180" font-size="17" fill="#5a5142" text-anchor="middle">私田</text>
+<text x="410" y="180" font-size="17" fill="#5a5142" text-anchor="middle">私田</text>
+<text x="230" y="270" font-size="17" fill="#5a5142" text-anchor="middle">私田</text>
+<text x="320" y="262" font-size="19" font-weight="700" fill="#9c3a3a" text-anchor="middle">公田</text>
+<text x="320" y="290" font-size="17" fill="#7a7160" text-anchor="middle">八家助耕</text>
+<text x="410" y="270" font-size="17" fill="#5a5142" text-anchor="middle">私田</text>
+<text x="230" y="360" font-size="17" fill="#5a5142" text-anchor="middle">私田</text>
+<text x="320" y="360" font-size="17" fill="#5a5142" text-anchor="middle">私田</text>
+<text x="410" y="360" font-size="17" fill="#5a5142" text-anchor="middle">私田</text>
+<text x="36" y="424" font-size="17" fill="#8a8175">示意图 · 据《孟子》所述井田格局绘制，八家共耕一井。</text>
+</svg>

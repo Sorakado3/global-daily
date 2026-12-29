@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1000" width="720" height="1000"><rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="22" y="22" width="676" height="956" fill="none" stroke="#2a2723" stroke-width="1.5"/>
+<text x="360" y="66" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="34" fill="#2a2723">春秋三百年关键节点</text>
+<text x="360" y="98" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="20" fill="#8a8175">约公元前770年—前476年 · 从东迁到三家分晋</text>
+<line x1="196" y1="140" x2="196" y2="900" stroke="#2a2723" stroke-width="2.5"/>
+<g font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="24" fill="#2a2723">
+<circle cx="196" cy="160" r="9" fill="#b5322b"/><text x="176" y="168" text-anchor="end">前771</text><text x="224" y="168">犬戎破镐京，幽王被杀</text>
+<circle cx="196" cy="216" r="9" fill="#b5322b"/><text x="176" y="224" text-anchor="end">前770</text><text x="224" y="224">平王东迁洛邑，东周开始</text>
+<circle cx="196" cy="272" r="9" fill="#a8874a"/><text x="176" y="280" text-anchor="end">前685</text><text x="224" y="280">齐桓公任管仲为相</text>
+<circle cx="196" cy="328" r="9" fill="#a8874a"/><text x="176" y="336" text-anchor="end">前656</text><text x="224" y="336">葵丘会盟，齐国霸权至盛</text>
+<circle cx="196" cy="384" r="9" fill="#a8874a"/><text x="176" y="392" text-anchor="end">前632</text><text x="224" y="392">城濮之战，晋文公败楚师</text>
+<circle cx="196" cy="440" r="9" fill="#8a8175"/><text x="176" y="448" text-anchor="end">前627</text><text x="224" y="448">崤之战，秦军全军覆没</text>
+<circle cx="196" cy="496" r="9" fill="#a8874a"/><text x="176" y="504" text-anchor="end">前606</text><text x="224" y="504">楚庄王问鼎，王权虚实入人耳</text>
+<circle cx="196" cy="552" r="9" fill="#8a8175"/><text x="176" y="560" text-anchor="end">前594</text><text x="224" y="560">郑子产作丘赋，赋役按丘</text>
+<circle cx="196" cy="608" r="9" fill="#8a8175"/><text x="176" y="616" text-anchor="end">前506</text><text x="224" y="616">吴师破楚，陷郢都</text>
+<circle cx="196" cy="664" r="9" fill="#8a8175"/><text x="176" y="672" text-anchor="end">前494</text><text x="224" y="672">夫椒之战，吴越易势</text>
+<circle cx="196" cy="720" r="9" fill="#8a8175"/><text x="176" y="728" text-anchor="end">前473</text><text x="224" y="728">越灭吴，东南霸权易手</text>
+<circle cx="196" cy="776" r="9" fill="#b5322b"/><text x="176" y="784" text-anchor="end">前403</text><text x="224" y="784">周册封韩赵魏为诸侯</text>
+<circle cx="196" cy="832" r="9" fill="#b5322b"/><text x="176" y="840" text-anchor="end">前476</text><text x="224" y="840">周敬王崩，春秋终</text>
+</g>
+<rect x="60" y="880" width="600" height="58" fill="#a8874a" opacity="0.12" stroke="#a8874a" stroke-width="1.5"/>
+<text x="360" y="906" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="21" fill="#2a2723">朱红＝周室变动　暗金＝霸权更替　灰＝兼并与改制</text>
+<text x="360" y="934" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="17" fill="#8a8175">示意图 · 据《左传》《史记·周本纪》所载系年绘制</text></svg>

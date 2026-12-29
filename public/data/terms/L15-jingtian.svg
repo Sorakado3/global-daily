@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440"><rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="16" y="16" width="608" height="408" fill="none" stroke="#2a2723" stroke-width="1.4"/>
+<text x="320" y="58" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="28" fill="#2a2723">井田制：理想中的土地格子</text>
+<g stroke="#2a2723" stroke-width="2" fill="none">
+<rect x="170" y="96" width="300" height="240"/>
+<path d="M270 96 L270 336 M370 96 L370 336 M470 96 L470 336"/>
+<path d="M170 176 L470 176 M170 256 L470 256"/>
+<rect x="270" y="176" width="100" height="80" fill="#b5322b" opacity="0.2" stroke="#b5322b" stroke-width="2.4"/>
+</g>
+<circle cx="320" cy="216" r="26" fill="none" stroke="#2a2723" stroke-width="2"/>
+<g font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="18" fill="#2a2723">
+<text x="320" y="224" text-anchor="middle">公田</text>
+<text x="220" y="140" text-anchor="middle">私田</text>
+<text x="420" y="140" text-anchor="middle">私田</text>
+<text x="220" y="308" text-anchor="middle">私田</text>
+<text x="420" y="308" text-anchor="middle">私田</text>
+<text x="320" y="368" text-anchor="middle">八家共耕一井，中有公田；公田之收归公</text>
+<text x="320" y="398" text-anchor="middle" fill="#8a8175">示意图 · 依据《孟子·滕文公上》所述井田理想绘制</text>
+</g></svg>

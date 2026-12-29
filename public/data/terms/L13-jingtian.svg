@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="30" y="46" font-size="22" font-weight="700" fill="#2a2723">井田制：八家共一井</text>
+<text x="30" y="70" font-size="15" fill="#7a7264">中为公田，周围私田各百亩</text>
+<g>
+<rect x="130" y="92" width="72" height="72" fill="#f4f0e2" stroke="#8a8175" stroke-width="1.6"/>
+<rect x="202" y="92" width="72" height="72" fill="#f4f0e2" stroke="#8a8175" stroke-width="1.6"/>
+<rect x="274" y="92" width="72" height="72" fill="#f4f0e2" stroke="#8a8175" stroke-width="1.6"/>
+<rect x="130" y="164" width="72" height="72" fill="#f4f0e2" stroke="#8a8175" stroke-width="1.6"/>
+<rect x="274" y="164" width="72" height="72" fill="#f4f0e2" stroke="#8a8175" stroke-width="1.6"/>
+<rect x="130" y="236" width="72" height="72" fill="#f4f0e2" stroke="#8a8175" stroke-width="1.6"/>
+<rect x="202" y="236" width="72" height="72" fill="#f4f0e2" stroke="#8a8175" stroke-width="1.6"/>
+<rect x="274" y="236" width="72" height="72" fill="#f4f0e2" stroke="#8a8175" stroke-width="1.6"/>
+<rect x="202" y="164" width="72" height="72" fill="#efe6d2" stroke="#a8874a" stroke-width="2"/>
+<text x="238" y="207" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">公田</text>
+</g>
+<text x="368" y="116" font-size="16" fill="#5c554a">一井九百亩</text>
+<text x="368" y="144" font-size="15" fill="#5c554a">八家私田各百亩</text>
+<text x="368" y="170" font-size="15" fill="#5c554a">助耕公田</text>
+<text x="368" y="196" font-size="15" fill="#5c554a">收成归公</text>
+<text x="368" y="222" font-size="15" fill="#5c554a">赋役由此计算</text>
+<rect x="26" y="330" width="588" height="84" fill="#e9e2cf" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="42" y="354" font-size="15" fill="#5c554a">整齐方格是否为西周实态，学界仍有争论；较稳妥的看法是，</text>
+<text x="42" y="376" font-size="15" fill="#5c554a">公田协作与助耕的结构确实存在。</text>
+<text x="42" y="400" font-size="14" fill="#7a7264">示意图 · 据《孟子·滕文公上》所记井田之制绘制</text>
+</svg>

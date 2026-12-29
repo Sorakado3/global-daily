@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1080" fill="#f6f1e3"/>
+<rect x="12" y="12" width="696" height="1056" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="60" font-size="34" font-weight="700" fill="#2a2723">同一道题，两种解法</text>
+<text x="36" y="94" font-size="20" fill="#7a7264">权力被拆成多少块，又由谁来按下去</text>
+<path d="M36 112H684" stroke="#c9bfa4" stroke-width="1.5"/>
+
+<text x="52" y="152" font-size="25" font-weight="700" fill="#b5322b">雅典：把决定权摊开</text>
+<line x1="52" y1="166" x2="336" y2="166" stroke="#b5322b" stroke-width="2"/>
+<rect x="52" y="180" width="284" height="62" fill="#f2e2d5" stroke="#b5322b" stroke-width="1.8"/>
+<text x="68" y="206" font-size="23" font-weight="700" fill="#2a2723">公民大会</text>
+<text x="68" y="230" font-size="17" fill="#6b6455">全体成年男性公民，一年至少四次</text>
+<path d="M194 242v18M186 252l8 9l8-9" stroke="#b5322b" stroke-width="2.4" fill="none"/>
+<rect x="52" y="268" width="284" height="62" fill="#f6f1e3" stroke="#b5322b" stroke-width="1.8"/>
+<text x="68" y="294" font-size="23" font-weight="700" fill="#2a2723">五百人议事会</text>
+<text x="68" y="318" font-size="17" fill="#6b6455">十部落各抽签五十人，任期一年</text>
+<path d="M194 330v18M186 340l8 9l8-9" stroke="#b5322b" stroke-width="2.4" fill="none"/>
+<rect x="52" y="356" width="284" height="62" fill="#f6f1e3" stroke="#b5322b" stroke-width="1.8"/>
+<text x="68" y="382" font-size="23" font-weight="700" fill="#2a2723">抽签产生的官职</text>
+<text x="68" y="406" font-size="17" fill="#6b6455">多数职位抽签，十将军须选出</text>
+<path d="M194 418v18M186 428l8 9l8-9" stroke="#b5322b" stroke-width="2.4" fill="none"/>
+<rect x="52" y="444" width="284" height="62" fill="#f6f1e3" stroke="#b5322b" stroke-width="1.8"/>
+<text x="68" y="470" font-size="23" font-weight="700" fill="#2a2723">陪审法庭</text>
+<text x="68" y="494" font-size="17" fill="#6b6455">六千名陪审员按部落分组轮值</text>
+<path d="M194 506v18M186 516l8 9l8-9" stroke="#b5322b" stroke-width="2.4" fill="none"/>
+<rect x="52" y="532" width="284" height="62" fill="#f6f1e3" stroke="#b5322b" stroke-width="1.8"/>
+<text x="68" y="558" font-size="23" font-weight="700" fill="#2a2723">陶片放逐</text>
+<text x="68" y="582" font-size="17" fill="#6b6455">满六千票即可放逐一人十年</text>
+
+<text x="400" y="152" font-size="25" font-weight="700" fill="#3d6b5e">罗马：让权力互相锁住</text>
+<line x1="400" y1="166" x2="668" y2="166" stroke="#3d6b5e" stroke-width="2"/>
+<rect x="400" y="180" width="268" height="62" fill="#e2ece6" stroke="#3d6b5e" stroke-width="1.8"/>
+<text x="416" y="206" font-size="23" font-weight="700" fill="#2a2723">执政官</text>
+<text x="416" y="230" font-size="17" fill="#6b6455">两人，一年一换，彼此制衡</text>
+<path d="M534 242v18M526 252l8 9l8-9" stroke="#3d6b5e" stroke-width="2.4" fill="none"/>
+<rect x="400" y="268" width="268" height="62" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="1.8"/>
+<text x="416" y="294" font-size="23" font-weight="700" fill="#2a2723">元老院</text>
+<text x="416" y="318" font-size="17" fill="#6b6455">三百席位，掌财政与外交</text>
+<path d="M534 330v18M526 340l8 9l8-9" stroke="#3d6b5e" stroke-width="2.4" fill="none"/>
+<rect x="400" y="356" width="268" height="62" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="1.8"/>
+<text x="416" y="382" font-size="23" font-weight="700" fill="#2a2723">保民官</text>
+<text x="416" y="406" font-size="17" fill="#6b6455">出自平民，可否决执政官</text>
+<path d="M534 418v18M526 428l8 9l8-9" stroke="#3d6b5e" stroke-width="2.4" fill="none"/>
+<rect x="400" y="444" width="268" height="62" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="1.8"/>
+<text x="416" y="470" font-size="23" font-weight="700" fill="#2a2723">平民大会</text>
+<text x="416" y="494" font-size="17" fill="#6b6455">只由平民出席，决议约束全体</text>
+<path d="M534 506v18M526 516l8 9l8-9" stroke="#3d6b5e" stroke-width="2.4" fill="none"/>
+<rect x="400" y="532" width="268" height="62" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="1.8"/>
+<text x="416" y="558" font-size="23" font-weight="700" fill="#2a2723">十二铜表法</text>
+<text x="416" y="582" font-size="17" fill="#6b6455">前451至前450年公布于广场</text>
+
+<rect x="36" y="622" width="648" height="238" fill="#efe8d6" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="56" y="656" font-size="23" font-weight="700" fill="#2a2723">差别不在庄重与否，而在轴心</text>
+<text x="56" y="692" font-size="19" fill="#2a2723">雅典以「人」为轴：谁在场、谁发言、谁计票。</text>
+<text x="56" y="722" font-size="19" fill="#2a2723">罗马以「职」为轴：职务分立、任期更替、互相否决。</text>
+<text x="56" y="752" font-size="19" fill="#2a2723">两套办法都靠一条看不见的线：土地与兵役换来的</text>
+<text x="56" y="782" font-size="19" fill="#2a2723">公民资格。线外的人被算进账里，却不参与算账。</text>
+<text x="56" y="820" font-size="17" fill="#6b6455">左栏的抽签写「多数职位不靠争夺」，右栏的否决写</text>
+<text x="56" y="844" font-size="17" fill="#6b6455">「任何一人可叫停」。约束的方向不同，代价也不同。</text>
+<text x="36" y="912" font-size="17" fill="#8a8175">示意图 · 据《雅典政制》、波利比乌斯《历史》第六卷与罗马制度史研究绘制</text>
+<text x="36" y="1000" font-size="17" fill="#8a8175">人数与任期取自通行研究结论，学界对若干细节仍有两说</text>
+</svg>

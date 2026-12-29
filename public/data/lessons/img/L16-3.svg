@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1200" viewBox="0 0 720 1200" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1200" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1180" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="60" font-size="34" font-weight="700" fill="#2a2723">三种思想的现场</text>
+<text x="40" y="94" font-size="20" fill="#5c554a">携带、乞食与对话：思想如何离开书斋进入人群</text>
+<rect x="40" y="118" width="640" height="312" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="152" font-size="24" font-weight="700" fill="#b5322b">其一是携带</text>
+<text x="62" y="180" font-size="17" fill="#5c554a">简牍成册，弟子抄录，文字跟着人走</text>
+<rect x="96" y="200" width="278" height="140" fill="#efe7d4" stroke="#2a2723" stroke-width="2"/>
+<path d="M108 212H362V330H108Z" fill="#f6f1e3" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M134 212V330M160 212V330M186 212V330M212 212V330M238 212V330M264 212V330M290 212V330M316 212V330M342 212V330" stroke="#a8874a" stroke-width="2.4"/>
+<path d="M108 200H362" stroke="#2a2723" stroke-width="3"/>
+<path d="M108 200V210M362 200V210" stroke="#2a2723" stroke-width="3"/>
+<path d="M122 230L146 252L130 274M150 290L122 312M166 236L192 244L172 266M184 284L208 266M142 298L168 310M202 228L228 220M210 250L236 260" stroke="#2a2723" stroke-width="1.6" fill="none"/>
+<path d="M424 296L556 178" stroke="#2a2723" stroke-width="4" stroke-linecap="round"/>
+<path d="M556 178L552 198L574 192Z" fill="#2a2723"/>
+<path d="M436 318C436 298 452 286 470 286" fill="none" stroke="#2a2723" stroke-width="3"/>
+<path d="M436 296L414 312" stroke="#2a2723" stroke-width="3"/>
+<text x="398" y="232" font-size="17" fill="#2a2723">毛笔</text>
+<path d="M396 240L438 240L434 256L400 256Z" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.6"/>
+<text x="462" y="290" font-size="17" fill="#2a2723">砚</text>
+<path d="M456 276L496 276L490 306L462 306Z" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.6"/>
+<text x="410" y="360" font-size="15" fill="#5c554a">一束竹简可装数十篇问答</text>
+<text x="62" y="386" font-size="15" fill="#5c554a">《论语》即由此类抄本累世传下：孔子本人未留下著作，文本来自门徒的记录与整理。</text>
+<text x="62" y="410" font-size="15" fill="#5c554a">郭店楚简证明，到约前300年，这类文字已在楚地贵族墓中被抄写、保存与传阅。</text>
+<rect x="40" y="446" width="640" height="312" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="480" font-size="24" font-weight="700" fill="#3d6b5e">其二是乞食</text>
+<text x="62" y="508" font-size="17" fill="#5c554a">托钵而行，边走边说，僧团跟着路线生长</text>
+<path d="M96 672H600" stroke="#8a8175" stroke-width="2.4"/>
+<path d="M118 672V644M130 672V654M148 672V640M160 672V652" stroke="#8a8175" stroke-width="1.6"/>
+<path d="M156 604L196 604L210 624L164 624Z" fill="#efe7d4" stroke="#2a2723" stroke-width="2"/>
+<path d="M156 604L183 586L210 604" fill="none" stroke="#2a2723" stroke-width="2"/>
+<text x="140" y="574" font-size="16" fill="#2a2723">村舍</text>
+<circle cx="304" cy="556" r="17" fill="none" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M304 574V640M280 592L304 596L328 592M304 596L278 632M304 596L332 634" stroke="#2a2723" stroke-width="2.4" fill="none"/>
+<path d="M288 588C288 568 320 568 320 588C320 602 304 608 304 608C304 608 288 602 288 588Z" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<path d="M304 572V564" stroke="#2a2723" stroke-width="2"/>
+<text x="330" y="556" font-size="16" fill="#2a2723">钵</text>
+<path d="M420 672V582M420 582C420 548 402 530 420 502C438 474 458 494 454 524C452 544 468 548 468 566L468 578" fill="none" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M402 534C398 516 410 504 424 508M454 510C468 508 476 522 470 534M420 548C432 542 444 548 446 562" fill="none" stroke="#2a2723" stroke-width="1.8"/>
+<text x="480" y="528" font-size="16" fill="#2a2723">菩提树</text>
+<text x="62" y="700" font-size="15" fill="#5c554a">僧人不事生产，靠沿途托钵与信众供养；路线即是教法传播的通道。</text>
+<text x="62" y="724" font-size="15" fill="#5c554a">从拘尸那罗到华氏城，再到斯里兰卡与犍陀罗，同一套戒律跟着商路与王使延伸。</text>
+<rect x="40" y="774" width="640" height="312" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="808" font-size="24" font-weight="700" fill="#3b6a8f">其三是对话</text>
+<text x="62" y="836" font-size="17" fill="#5c554a">柱廊之下，追问本身就是一种制度</text>
+<path d="M104 966H566" stroke="#2a2723" stroke-width="2.6"/>
+<path d="M112 966V866M112 866H138V966M192 966V866M192 866H218M272 966V866M272 866H298M352 966V866M352 866H378M432 966V866M432 866H458M512 966V866M512 866H538" fill="none" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M98 858H552L552 868L98 868Z" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<circle cx="224" cy="906" r="16" fill="none" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M224 922V966M200 936L224 940L248 936M224 940L202 966M224 940L246 966" stroke="#2a2723" stroke-width="2.2" fill="none"/>
+<circle cx="324" cy="918" r="15" fill="none" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M324 933V966M304 946L324 950L344 946M324 950L308 966M324 950L340 966" stroke="#2a2723" stroke-width="2.2" fill="none"/>
+<path d="M252 914C268 906 288 906 302 914" fill="none" stroke="#8a8175" stroke-width="1.8" stroke-dasharray="4 4"/>
+<text x="176" y="886" font-size="15" fill="#2a2723">发问者</text>
+<text x="288" y="900" font-size="15" fill="#2a2723">答者</text>
+<path d="M478 880C486 858 506 856 514 876C522 898 538 902 538 924L538 962" fill="none" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M512 886C528 882 538 892 536 906" fill="none" stroke="#2a2723" stroke-width="1.8"/>
+<text x="470" y="848" font-size="15" fill="#2a2723">陶瓶与坛</text>
+<text x="62" y="1004" font-size="15" fill="#5c554a">学园把追问固定为课程：柏拉图前387年立学园，亚里士多德前335年创吕克昂。</text>
+<text x="62" y="1028" font-size="15" fill="#5c554a">柏拉图把苏格拉底在广场的追问写成对话体，遂成西方哲学的基本文体。</text>
+<text x="62" y="1052" font-size="15" fill="#5c554a">柏拉图在《申辩篇》里记下苏格拉底饮鸩而死，也把城邦与哲学的紧张留了下来。</text>
+<text x="40" y="1170" font-size="17" fill="#8a8175">示意图 · 原创线描，依据《世界历史长卷》课程资料绘制，器物形制为概括示意</text>
+</svg>
