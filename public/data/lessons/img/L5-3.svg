@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1120" width="720" height="1120" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="720" height="1120" fill="#f6f1e3"/>
+  <rect x="14" y="14" width="692" height="1092" fill="none" stroke="#a8874a" stroke-width="1.5"/>
+  <text x="360" y="58" text-anchor="middle" font-size="34" fill="#2a2723">王权退场之后：人、棺与器物</text>
+  <text x="360" y="90" text-anchor="middle" font-size="20" fill="#8a8175">第一中间期常见的四件遗物线描</text>
+
+  <g stroke="#2a2723" stroke-width="2" fill="none">
+    <path d="M170,150 L470,150 L470,420 C470,470 320,500 320,500 C320,500 170,470 170,420 Z"/>
+    <path d="M196,150 L196,400 C196,436 250,452 320,462 C390,452 444,436 444,400 L444,150"/>
+    <path d="M170,220 L470,220"/>
+  </g>
+  <g fill="#2a2723" font-size="20">
+    <text x="492" y="182">棺木</text>
+    <text x="492" y="212" fill="#8a8175" font-size="17">内壁写满</text>
+    <text x="492" y="238" fill="#8a8175" font-size="17">棺木铭文</text>
+  </g>
+  <g fill="#2a2723" font-size="17" fill-opacity="1">
+    <text x="56" y="196" fill="#8a8175">王室才有</text>
+    <text x="56" y="222" fill="#8a8175">金字塔文</text>
+  </g>
+  <g fill="#a8874a" opacity="0.85">
+    <rect x="206" y="252" width="26" height="26"/><rect x="240" y="252" width="26" height="26"/><rect x="274" y="252" width="26" height="26"/>
+    <rect x="206" y="288" width="26" height="26"/><rect x="240" y="288" width="26" height="26"/><rect x="274" y="288" width="26" height="26"/>
+    <rect x="340" y="252" width="26" height="26"/><rect x="374" y="252" width="26" height="26"/><rect x="408" y="252" width="26" height="26"/>
+    <rect x="340" y="288" width="26" height="26"/><rect x="374" y="288" width="26" height="26"/><rect x="408" y="288" width="26" height="26"/>
+  </g>
+
+  <text x="56" y="546" font-size="24" fill="#2a2723">假门：给灵魂开门</text>
+  <text x="56" y="576" font-size="17" fill="#8a8175">王室封印官尼费里乌的假门（约前2150—前2010）</text>
+  <g stroke="#2a2723" stroke-width="2" fill="none">
+    <path d="M150,606 L370,606 L370,876 L150,876 Z"/>
+    <path d="M150,656 L370,656 M150,706 L370,706 M150,756 L370,756 M150,806 L370,806"/>
+    <path d="M260,606 L260,876"/>
+  </g>
+  <g fill="#8a8175" font-size="17">
+    <text x="392" y="636">门面刻着祭师</text>
+    <text x="392" y="660">的名字与职衔，</text>
+    <text x="392" y="684">不写王名</text>
+    <text x="392" y="722">祭桌摆面包、</text>
+    <text x="392" y="746">啤酒与牛腿</text>
+    <text x="392" y="784">墓主自述：</text>
+    <text x="392" y="808">狩猎、耕作、</text>
+    <text x="392" y="832">职务与家世</text>
+  </g>
+
+  <g stroke="#2a2723" stroke-width="2" fill="none">
+    <path d="M100,930 L290,930 L290,982 L100,982 Z"/>
+    <path d="M100,956 L290,956"/>
+    <path d="M160,982 L160,1012 M230,982 L230,1012"/>
+  </g>
+  <text x="100" y="1042" font-size="17" fill="#8a8175">供桌：给死者的年账单</text>
+  <g stroke="#2a2723" stroke-width="2" fill="none">
+    <path d="M370,930 L610,930 L596,962 L384,962 Z"/>
+    <path d="M400,930 L400,962"/>
+    <path d="M486,962 L486,1012"/>
+    <path d="M404,1000 L404,1012 M412,1000 L412,1012 M556,1000 L556,1012 M564,1000 L564,1012"/>
+  </g>
+  <text x="370" y="1042" font-size="17" fill="#8a8175">模型船：船工与货一同下墓</text>
+  <text x="360" y="1084" text-anchor="middle" font-size="17" fill="#8a8175">示意图 · 据大都会艺术博物馆、克利夫兰艺术博物馆藏件线描重绘</text>
+</svg>

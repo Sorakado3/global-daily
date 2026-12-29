@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">美卢哈</text>
+<text x="36" y="78" font-size="15" fill="#8a8175">两河文献中的印度河流域商人</text>
+<rect x="40" y="100" width="560" height="290" fill="#e9e2cf" stroke="#d9cfb8"/>
+<text x="60" y="132" font-size="17" fill="#8a8175">珍珠、铜、木料与锡沿海湾与高原交换</text>
+<path d="M62 300 C140 264 190 250 250 226 C320 198 400 190 470 186 C530 182 570 174 600 164" fill="none" stroke="#3b6a8f" stroke-width="4"/>
+<path d="M62 200 C140 226 190 246 250 262 C320 280 400 276 470 258 C530 242 570 226 600 214" fill="none" stroke="#3b6a8f" stroke-width="4"/>
+<g fill="#2a2723"><circle cx="152" cy="272" r="7"/><circle cx="300" cy="212" r="8" fill="#b5322b"/><circle cx="470" cy="188" r="7" fill="#a8874a"/><circle cx="578" cy="170" r="7" fill="#a8874a"/><circle cx="500" cy="252" r="7" fill="#a8874a"/></g>
+<g font-size="18" fill="#2a2723">
+<text x="152" y="300" text-anchor="middle">乌尔</text>
+<text x="300" y="192" text-anchor="middle">阿卡德港</text>
+<text x="470" y="164" text-anchor="middle">迪尔蒙</text>
+<text x="578" y="148" text-anchor="middle">美卢哈</text>
+<text x="500" y="286" text-anchor="middle">玛干</text></g>
+<path d="M306 208 L406 176" stroke="#b5322b" stroke-width="2.2" fill="none" marker-end="url(#a3)"/>
+<text x="330" y="150" font-size="16" fill="#b5322b">海路与陆路并行</text>
+<defs><marker id="a3" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#b5322b"/></marker></defs>
+<text x="60" y="372" font-size="17" fill="#8a8175">阿卡德铭文称迪尔蒙、玛干与美卢哈的船队可直泊阿卡德港</text>
+<text x="36" y="416" font-size="13" fill="#8a8175">示意图 · 世界历史长卷原创绘制</text>
+</svg>

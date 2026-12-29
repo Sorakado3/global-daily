@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">恩赫杜安娜</text>
+<text x="36" y="78" font-size="15" fill="#8a8175">约前2300年 · 乌尔城南纳的最高女祭司</text>
+<rect x="40" y="100" width="560" height="290" fill="#e9e2cf" stroke="#d9cfb8"/>
+<path d="M112 368 C112 276 122 228 156 204 C176 191 196 191 216 204 C250 228 260 276 260 368Z" fill="#e0d3b4" stroke="#2a2723" stroke-width="2.4"/>
+<circle cx="186" cy="180" r="34" fill="#e8d9b2" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M152 170 C168 150 204 150 220 170 L220 158 C204 138 168 138 152 158Z" fill="#2a2723" opacity="0.75"/>
+<path d="M186 146 L186 130" stroke="#b5322b" stroke-width="3"/>
+<path d="M172 126 L200 126" stroke="#b5322b" stroke-width="3"/>
+<text x="222" y="132" font-size="17" fill="#b5322b">月神南纳的祭司冠</text>
+<text x="320" y="172" font-size="20" fill="#2a2723">《伊南娜的颂扬》</text>
+<text x="320" y="204" font-size="16" fill="#8a8175">以女神第一人称自述被逐出与反击</text>
+<text x="320" y="242" font-size="20" fill="#2a2723">神庙赞歌</text>
+<text x="320" y="274" font-size="16" fill="#8a8175">把王室与城市神祇缝合起来</text>
+<text x="320" y="312" font-size="20" fill="#2a2723">乌尔·吉帕鲁雪花石圆盘</text>
+<text x="320" y="344" font-size="16" fill="#8a8175">1927年出土，背面刻有她的名字与职衔</text>
+<text x="320" y="376" font-size="16" fill="#b5322b">最早留下姓名的作者，写本出于身后六百年</text>
+</svg>

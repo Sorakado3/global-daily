@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="58" font-size="34" font-weight="700" fill="#2a2723">阿卡德王朝关键年份</text>
+<text x="36" y="86" font-size="20" fill="#8a8175">前2334 至 前2150 · 中年表估算</text>
+<line x1="212" y1="130" x2="212" y2="722" stroke="#2a2723" stroke-width="3"/>
+<g font-size="24" fill="#2a2723" font-weight="700" text-anchor="end">
+<text x="196" y="164">前2334</text><text x="196" y="242">前2279</text><text x="196" y="300">前2270</text><text x="196" y="358">前2254</text><text x="196" y="416">前2250</text><text x="196" y="474">前2240</text><text x="196" y="532">前2218</text><text x="196" y="610">前2150</text><text x="196" y="668">前2112</text></g>
+<g font-size="19" fill="#2a2723">
+<text x="240" y="152">萨尔贡在阿卡德即位，击败卢伽尔扎格西</text>
+<text x="240" y="178" font-size="17" fill="#8a8175">苏美尔王表记其在位五十六年</text>
+<text x="240" y="230">萨尔贡去世，曼尼什图什继位</text>
+<text x="240" y="288">沙尔卡利沙里继位</text>
+<text x="240" y="346">纳拉姆辛登基，自称四方之王</text>
+<text x="240" y="372" font-size="17" fill="#8a8175">铭文中出现自称神的表述</text>
+<text x="240" y="404">纳拉姆辛击败扎格罗斯的卢卢比人</text>
+<text x="240" y="430" font-size="17" fill="#8a8175">胜利碑约两米高，后入藏卢浮宫</text>
+<text x="240" y="462">苏美尔城邦大反乱被平定</text>
+<text x="240" y="520">纳拉姆辛死，继承混乱开始</text>
+<text x="240" y="546" font-size="17" fill="#8a8175">此后勤于近东与地中海方向</text>
+<text x="240" y="598">阿卡德城被毁，古提人占据两河</text>
+<text x="240" y="624" font-size="17" fill="#8a8175">统治约半个世纪</text>
+<text x="240" y="656">乌尔纳姆推翻古提人</text>
+<text x="240" y="682" font-size="17" fill="#8a8175">乌尔第三王朝开始</text></g>
+<g fill="#b5322b"><circle cx="212" cy="152" r="7"/><circle cx="212" cy="230" r="7"/><circle cx="212" cy="288" r="7"/><circle cx="212" cy="346" r="9"/><circle cx="212" cy="404" r="7"/><circle cx="212" cy="462" r="7"/><circle cx="212" cy="520" r="7"/><circle cx="212" cy="598" r="9"/><circle cx="212" cy="656" r="7"/></g>
+<rect x="36" y="726" width="648" height="150" fill="#e9e2cf" stroke="#d9cfb8"/>
+<text x="58" y="762" font-size="24" font-weight="700" fill="#2a2723">崩溃的两种说法</text>
+<text x="58" y="800" font-size="18" fill="#2a2723">神话《阿卡德的诅咒》：纳拉姆辛洗劫埃库尔神庙，</text>
+<text x="58" y="828" font-size="18" fill="#2a2723">众神降下古提人作为惩罚</text>
+<text x="58" y="858" font-size="18" fill="#8a8175">史料分析：继承失序、埃兰入侵与行省反叛叠加</text>
+<text x="36" y="952" font-size="17" fill="#8a8175">示意图 · 据苏美尔王表与阿卡德王室铭文年代绘制</text>
+</svg>

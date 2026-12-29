@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1120" width="720" height="1120" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="720" height="1120" fill="#f6f1e3"/>
+  <rect x="14" y="14" width="692" height="1092" fill="none" stroke="#a8874a" stroke-width="1.5"/>
+  <text x="360" y="58" text-anchor="middle" font-size="34" fill="#2a2723">一百二十六年：一条时间线</text>
+  <text x="360" y="90" text-anchor="middle" font-size="20" fill="#8a8175">古王国瓦解到中王国复国 · 约前2181—前2055年</text>
+
+  <line x1="112" y1="140" x2="112" y2="652" stroke="#8a8175" stroke-width="2"/>
+  <g font-size="23" fill="#2a2723">
+    <circle cx="112" cy="160" r="7" fill="#b5322b"/><text x="132" y="168">前2181年　佩皮二世去世，古王国中央停摆</text>
+    <circle cx="112" cy="210" r="7" fill="#a8874a"/><text x="132" y="218">前2160年前后　赫拉克利奥坡里斯政权坐大</text>
+    <circle cx="112" cy="260" r="7" fill="#a8874a"/><text x="132" y="268">前2150年前后　孟菲斯七、八王朝名存实亡</text>
+    <circle cx="112" cy="310" r="7" fill="#3d6b5e"/><text x="132" y="318">前2134年前后　因特夫一世在底比斯崛起</text>
+    <circle cx="112" cy="360" r="7" fill="#3d6b5e"/><text x="132" y="368">前2130年前后　阿西尤特—赫拉克利奥坡里斯战事</text>
+    <circle cx="112" cy="410" r="7" fill="#3d6b5e"/><text x="132" y="418">前2120年前后　因特夫二世北伐，号令前十个诺姆</text>
+    <circle cx="112" cy="460" r="7" fill="#8a8175"/><text x="132" y="468">前2100年前后　流民南迁，沙漠边缘出现定居点</text>
+    <circle cx="112" cy="510" r="7" fill="#3d6b5e"/><text x="132" y="518">前2080年前后　因特夫三世、凯提之战</text>
+    <circle cx="112" cy="560" r="7" fill="#8a8175"/><text x="132" y="568">前2061年前后　曼图霍特普二世即位</text>
+    <circle cx="112" cy="610" r="7" fill="#3d6b5e"/><text x="132" y="618">前2055年前后　赫拉克利奥坡里斯陷落，埃及一统</text>
+  </g>
+
+  <rect x="52" y="664" width="616" height="1.5" fill="#a8874a"/>
+  <text x="360" y="700" text-anchor="middle" font-size="24" fill="#2a2723">三个政权的时间跨度</text>
+
+  <text x="60" y="730" font-size="17" fill="#2a2723">孟菲斯（七、八王朝）</text>
+  <rect x="138" y="738" width="86" height="20" fill="#b5322b" opacity="0.45" stroke="#b5322b"/>
+
+  <text x="60" y="790" font-size="17" fill="#2a2723">赫拉克利奥坡里斯（九、十王朝）</text>
+  <rect x="224" y="798" width="448" height="20" fill="#a8874a" opacity="0.5" stroke="#a8874a"/>
+
+  <text x="60" y="850" font-size="17" fill="#2a2723">底比斯（十一王朝）</text>
+  <rect x="331" y="858" width="341" height="20" fill="#3d6b5e" opacity="0.45" stroke="#3d6b5e"/>
+
+  <line x1="60" y1="900" x2="672" y2="900" stroke="#8a8175" stroke-width="1.5"/>
+  <g font-size="17" fill="#8a8175">
+    <text x="60" y="924">前2200</text>
+    <text x="471" y="924">前2100</text>
+    <text x="672" y="924" text-anchor="end">前2055</text>
+  </g>
+  <line x1="672" y1="712" x2="672" y2="906" stroke="#b5322b" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="60" y="952" font-size="17" fill="#b5322b">约前2055：底比斯统一，三政权格局结束</text>
+
+  <rect x="52" y="978" width="616" height="1.5" fill="#a8874a"/>
+  <text x="60" y="988" font-size="20" fill="#2a2723">三个节奏</text>
+  <g font-size="17" fill="#8a8175">
+    <text x="60" y="1014" font-size="15">一、约前2181—前2134：中央塌陷，地方接管</text>
+    <text x="60" y="1038" font-size="15">二、约前2134—前2060：三方角力，文献记忆最集中</text>
+    <text x="60" y="1062" font-size="15">三、约前2060—前2055：底比斯胜出，新王朝接手</text>
+  </g>
+  <text x="360" y="1096" font-size="14" fill="#8a8175" text-anchor="middle">示意图 · 据都灵王表残段、曼涅托世系与底比斯纪念铭文整理（年份为通行估计）</text>
+</svg>

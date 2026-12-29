@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1100" viewBox="0 0 720 1100" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1100" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1080" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="58" font-size="34" font-weight="700" fill="#2a2723">阿卡德帝国的地理舞台</text>
+<text x="36" y="86" font-size="20" fill="#8a8175">约前2334年 · 两河平原、海湾与西东四条商路</text>
+<path d="M20 200 C60 170 130 165 170 200 C200 230 190 290 150 320 C110 350 40 340 20 310Z" fill="#cfe0e2" stroke="#3b6a8f" stroke-width="1.6"/>
+<text x="34" y="252" font-size="18" fill="#3b6a8f">地中海</text>
+<path d="M600 130 C660 200 690 320 690 430 C690 540 660 640 600 700 L520 660 C580 590 610 500 610 410 C610 300 570 210 520 160Z" fill="#e6dcc4" stroke="#a8874a" stroke-width="1.8"/>
+<text x="588" y="286" font-size="19" fill="#7d6531">扎格罗斯</text>
+<text x="588" y="312" font-size="19" fill="#7d6531">山脉</text>
+<path d="M250 150 C245 300 275 420 320 560 C350 650 360 760 355 880" fill="none" stroke="#3b6a8f" stroke-width="5" opacity="0.85"/>
+<path d="M520 150 C505 290 470 400 430 530 C395 640 380 750 372 880" fill="none" stroke="#3b6a8f" stroke-width="5" opacity="0.85"/>
+<text x="200" y="470" font-size="19" fill="#3b6a8f" transform="rotate(-80 200 470)">幼发拉底河</text>
+<text x="492" y="600" font-size="19" fill="#3b6a8f" transform="rotate(84 492 600)">底格里斯河</text>
+<path d="M180 930 C260 905 320 930 360 960 C400 990 470 985 520 950 C570 915 620 930 700 905 L700 1050 L180 1050Z" fill="#cfe0e2" stroke="#3b6a8f" stroke-width="1.8"/>
+<text x="286" y="1000" font-size="19" fill="#3b6a8f">波斯湾</text>
+<circle cx="330" cy="520" r="8" fill="#b5322b"/><text x="344" y="527" font-size="20" fill="#2a2723">乌鲁克</text>
+<circle cx="378" cy="418" r="7" fill="#2a2723"/><text x="392" y="425" font-size="20" fill="#2a2723">尼普尔</text>
+<circle cx="352" cy="778" r="8" fill="#2a2723"/><text x="366" y="785" font-size="20" fill="#2a2723">乌尔</text>
+<circle cx="300" cy="648" r="7" fill="#2a2723"/><text x="312" y="638" font-size="20" fill="#2a2723">吉尔苏</text>
+<circle cx="248" cy="648" r="7" fill="#2a2723"/><text x="240" y="684" font-size="20" fill="#2a2723" text-anchor="middle">拉加什</text>
+<circle cx="402" cy="322" r="9" fill="none" stroke="#b5322b" stroke-width="3"/>
+<text x="384" y="318" font-size="20" fill="#b5322b" text-anchor="end">阿卡德城</text>
+<text x="384" y="342" font-size="17" fill="#b5322b" text-anchor="end">位置待考</text>
+<circle cx="196" cy="176" r="7" fill="#3d6b5e"/><text x="196" y="152" font-size="20" fill="#3d6b5e" text-anchor="middle">埃卜拉</text>
+<circle cx="300" cy="132" r="7" fill="#3d6b5e"/><text x="314" y="139" font-size="20" fill="#3d6b5e">安纳托利亚</text>
+<circle cx="598" cy="466" r="9" fill="#a8874a"/><text x="586" y="472" font-size="20" fill="#7d6531" text-anchor="end">埃兰·苏萨</text>
+<circle cx="614" cy="872" r="8" fill="#a8874a"/><text x="602" y="866" font-size="20" fill="#7d6531" text-anchor="end">玛干</text>
+<circle cx="470" cy="908" r="8" fill="#a8874a"/><text x="482" y="942" font-size="20" fill="#7d6531">迪尔蒙</text>
+<circle cx="634" cy="992" r="8" fill="#a8874a"/><text x="622" y="998" font-size="20" fill="#7d6531" text-anchor="end">美卢哈</text>
+<path d="M408 310 C480 282 540 366 590 456" fill="none" stroke="#b5322b" stroke-width="3" marker-end="url(#ar)"/>
+<path d="M396 314 C300 290 236 236 204 186" fill="none" stroke="#b5322b" stroke-width="3" marker-end="url(#ar)"/>
+<path d="M404 336 C438 556 456 752 466 896" fill="none" stroke="#b5322b" stroke-width="3" marker-end="url(#ar)"/>
+<path d="M430 300 C376 244 342 190 312 146" fill="none" stroke="#b5322b" stroke-width="3" marker-end="url(#ar)"/>
+<defs><marker id="ar" markerWidth="11" markerHeight="11" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#b5322b"/></marker></defs>
+<rect x="30" y="866" width="196" height="60" fill="#e9e2cf" stroke="#d9cfb8"/>
+<text x="42" y="892" font-size="16" fill="#8a8175">朱红箭头：萨尔贡与</text>
+<text x="42" y="914" font-size="16" fill="#8a8175">纳拉姆辛的四个方向</text>
+<text x="36" y="1074" font-size="17" fill="#8a8175">示意图 · 据两河流域地理与阿卡德时期贸易路线绘制，非等比</text>
+</svg>

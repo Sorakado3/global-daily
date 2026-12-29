@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="50" font-size="24" font-weight="700" fill="#2a2723">埃兰来袭</text>
+<text x="34" y="76" font-size="14" fill="#7a7264">前2004年前后的那条路线，以及乌尔与埃兰的双重关系</text>
+
+<path d="M560 120 Q 400 150 300 250 Q 240 310 200 340" fill="none" stroke="#b5322b" stroke-width="5"/>
+<path d="M212 328 L198 346 L216 350" fill="#b5322b"/>
+<rect x="470" y="90" width="136" height="66" fill="#e3d5b8" stroke="#a8874a" stroke-width="2"/>
+<text x="484" y="118" font-size="17" font-weight="700" fill="#2a2723">埃兰高原</text>
+<text x="484" y="142" font-size="13" fill="#7a7264">苏萨 · 王城</text>
+<rect x="40" y="316" width="150" height="66" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="56" y="344" font-size="17" font-weight="700" fill="#2a2723">乌尔</text>
+<text x="56" y="368" font-size="13" fill="#7a7264">王朝的都城</text>
+<rect x="34" y="120" width="230" height="150" fill="#efe7d2" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="48" y="148" font-size="16" font-weight="700" fill="#2a2723">双重身份</text>
+<text x="48" y="174" font-size="13" fill="#2a2723">贸易伙伴：铜、银、木材自东方来</text>
+<text x="48" y="198" font-size="13" fill="#2a2723">婚姻纽带：埃兰王女嫁入王室</text>
+<text x="48" y="222" font-size="13" fill="#2a2723">最终敌人：前2024年前后兵败被俘</text>
+<text x="48" y="250" font-size="13" fill="#7a7264">同一片高原，既是货源也是敌军</text>
+<text x="34" y="404" font-size="13" fill="#7a7264">约前2004年：埃兰军队攻破乌尔，王朝终结</text>
+<text x="34" y="424" font-size="13" fill="#8a8175">示意图 · 世界历史长卷</text>
+</svg>

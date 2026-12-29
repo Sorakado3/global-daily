@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="50" font-size="24" font-weight="700" fill="#2a2723">神庙领地</text>
+<text x="34" y="76" font-size="14" fill="#7a7264">土地并不全属王室：一份三方共有的地图</text>
+
+<rect x="34" y="100" width="180" height="86" fill="#efe7d2" stroke="#a8874a" stroke-width="2"/>
+<text x="48" y="130" font-size="18" font-weight="700" fill="#2a2723">神庙领地</text>
+<text x="48" y="156" font-size="13" fill="#7a7264">神庙自营，向王室缴赋</text>
+<rect x="230" y="100" width="180" height="86" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="244" y="130" font-size="18" font-weight="700" fill="#2a2723">王室领地</text>
+<text x="244" y="156" font-size="13" fill="#7a7264">直辖，任免地方长官</text>
+<rect x="426" y="100" width="180" height="86" fill="#e2e9e4" stroke="#3d6b5e" stroke-width="2"/>
+<text x="440" y="130" font-size="18" font-weight="700" fill="#2a2723">私人小块地</text>
+<text x="440" y="156" font-size="13" fill="#7a7264">自耕自缴，须登记备案</text>
+<text x="34" y="220" font-size="15" fill="#2a2723">三类地都必须登记、纳税、服役，账册分列三栏</text>
+<rect x="34" y="240" width="572" height="130" fill="#efe7d2" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="48" y="268" font-size="15" fill="#2a2723">三种收成，一本总账</text>
+<text x="48" y="294" font-size="14" fill="#7a7264">大麦、小麦：按古尔计，一古尔约六十升</text>
+<text x="48" y="320" font-size="14" fill="#7a7264">羊、驴、牛：按头数与产奶量计</text>
+<text x="48" y="346" font-size="14" fill="#7a7264">银：按米那与舍客勒计，一舍客勒约八点四克</text>
+<text x="34" y="386" font-size="13" fill="#7a7264">考古发现：吉尔苏与尼普尔出土的行政泥板</text>
+<text x="34" y="418" font-size="13" fill="#8a8175">示意图 · 世界历史长卷</text>
+</svg>

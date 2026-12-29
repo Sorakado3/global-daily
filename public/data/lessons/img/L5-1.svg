@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1120" width="720" height="1120" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="720" height="1120" fill="#f6f1e3"/>
+  <rect x="14" y="14" width="692" height="1092" fill="none" stroke="#a8874a" stroke-width="1.5"/>
+  <text x="360" y="58" text-anchor="middle" font-size="34" fill="#2a2723">第一中间期的埃及：三个政权、一条河</text>
+  <text x="360" y="90" text-anchor="middle" font-size="20" fill="#8a8175">约公元前2181年—前2055年 · 尼罗河谷权力版图示意</text>
+
+  <path d="M120,168 C220,150 300,182 360,162 C430,140 500,170 600,158 L620,150 L620,196 C520,206 430,180 360,200 C290,220 210,190 120,208 Z" fill="#3b6a8f" opacity="0.30"/>
+  <text x="150" y="188" font-size="17" fill="#3b6a8f">地中海</text>
+
+  <path d="M300,196 L150,262 L470,262 Z" fill="#d8cfb4" stroke="#8a8175" stroke-width="1"/>
+  <path d="M282,262 L262,470 L286,700 L268,900 L282,980 L300,980 L314,900 L300,700 L314,470 L298,262 Z" fill="#efe6cd" stroke="#8a8175" stroke-width="1.2"/>
+  <path d="M300,200 C292,300 298,400 288,500 C280,600 292,700 282,800 C276,870 282,930 288,980" fill="none" stroke="#3b6a8f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M300,200 C292,300 298,400 288,500 C280,600 292,700 282,800 C276,870 282,930 288,980" fill="none" stroke="#9dc0d8" stroke-width="1.6"/>
+
+  <path d="M470,300 C510,340 520,420 500,500 C486,570 470,640 462,700 C452,770 440,840 430,900 L392,890 C404,820 414,760 424,700 C434,630 448,560 456,500 C468,420 458,350 434,300 Z" fill="#3b6a8f" opacity="0.22" stroke="#3b6a8f" stroke-width="1"/>
+  <text x="492" y="348" font-size="17" fill="#3b6a8f">红海</text>
+
+  <path d="M292,262 L286,440 L292,640 L284,840 L284,980 L298,980 L306,840 L300,640 L302,440 L300,262 Z" fill="#c9d9cf" opacity="0.55"/>
+  <path d="M200,300 L236,290 L244,318 L208,330 Z" fill="#8fb3a5" opacity="0.65" stroke="#3d6b5e" stroke-width="1"/>
+  <text x="150" y="356" font-size="17" fill="#3d6b5e">法尤姆</text>
+  <path d="M118,470 L146,462 L152,486 L124,494 Z" fill="#8fb3a5" opacity="0.55" stroke="#3d6b5e" stroke-width="1"/>
+  <text x="44" y="488" font-size="17" fill="#3d6b5e">达赫拉绿洲</text>
+
+  <rect x="252" y="236" width="66" height="56" fill="#b5322b" opacity="0.20" stroke="#b5322b" stroke-width="1.2"/>
+  <circle cx="292" cy="252" r="6" fill="#b5322b"/>
+  <text x="330" y="248" font-size="24" fill="#2a2723">孟菲斯</text>
+  <text x="330" y="274" font-size="17" fill="#8a8175">七、八王朝 · 旧都</text>
+
+  <rect x="246" y="404" width="70" height="58" fill="#a8874a" opacity="0.26" stroke="#a8874a" stroke-width="1.2"/>
+  <circle cx="286" cy="424" r="6" fill="#a8874a"/>
+  <text x="330" y="424" font-size="24" fill="#2a2723">赫拉克利奥坡里斯</text>
+  <text x="330" y="450" font-size="17" fill="#8a8175">九、十王朝 · 北埃及中心</text>
+
+  <circle cx="288" cy="600" r="6" fill="#3d6b5e"/>
+  <text x="330" y="594" font-size="24" fill="#2a2723">阿西尤特</text>
+  <text x="330" y="620" font-size="17" fill="#8a8175">岩窟墓 · 双方前线</text>
+  <circle cx="336" cy="600" r="5" fill="#3d6b5e"/>
+  <text x="350" y="646" font-size="17" fill="#3d6b5e">贝尼哈桑</text>
+
+  <circle cx="374" cy="702" r="5" fill="#8a8175"/>
+  <text x="390" y="698" font-size="17" fill="#8a8175">瓦迪哈马马特</text>
+  <text x="390" y="722" font-size="17" fill="#8a8175">通往红海的路</text>
+
+  <circle cx="284" cy="782" r="6" fill="#b5322b"/>
+  <text x="330" y="778" font-size="24" fill="#2a2723">底比斯</text>
+  <text x="330" y="804" font-size="17" fill="#8a8175">十一王朝 · 南埃及中心</text>
+  <circle cx="238" cy="826" r="5" fill="#b5322b"/>
+  <line x1="230" y1="826" x2="206" y2="834" stroke="#b5322b" stroke-width="1.2"/>
+  <text x="140" y="842" font-size="17" fill="#b5322b">阿拜多斯</text>
+
+  <circle cx="280" cy="944" r="6" fill="#3b6a8f"/>
+  <text x="330" y="934" font-size="24" fill="#2a2723">努比亚边界</text>
+  <text x="330" y="960" font-size="17" fill="#8a8175">大象岛 · 金矿与象牙</text>
+
+  <path d="M322,258 C252,320 234,400 250,470" fill="none" stroke="#b5322b" stroke-width="2" stroke-dasharray="7 5"/>
+  <path d="M252,470 C230,560 246,656 268,752" fill="none" stroke="#a8874a" stroke-width="2" stroke-dasharray="7 5"/>
+  <path d="M284,752 C296,700 296,640 290,606" fill="none" stroke="#3d6b5e" stroke-width="2" stroke-dasharray="7 5"/>
+
+  <rect x="52" y="1000" width="616" height="1.5" fill="#a8874a"/>
+  <rect x="60" y="1018" width="16" height="16" fill="#b5322b" opacity="0.35" stroke="#b5322b"/>
+  <text x="84" y="1032" font-size="17" fill="#2a2723">孟菲斯政权</text>
+  <rect x="196" y="1018" width="16" height="16" fill="#a8874a" opacity="0.45" stroke="#a8874a"/>
+  <text x="220" y="1032" font-size="17" fill="#2a2723">赫拉克利奥坡里斯政权</text>
+  <rect x="424" y="1018" width="16" height="16" fill="#b5322b"/>
+  <text x="448" y="1032" font-size="17" fill="#2a2723">底比斯政权</text>
+  <text x="60" y="1072" font-size="17" fill="#8a8175">示意图 · 据阿西尤特与贝尼哈桑墓葬材料、曼涅托世系绘制（非等比）</text>
+</svg>

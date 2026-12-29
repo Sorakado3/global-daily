@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1180" viewBox="0 0 720 1180" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1180" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1160" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="60" font-size="32" font-weight="700" fill="#2a2723">乌尔第三王朝的百年</text>
+<text x="40" y="94" font-size="19" fill="#5c554a">关键年表 · 从奠基到城破</text>
+
+<line x1="120" y1="150" x2="120" y2="1010" stroke="#2a2723" stroke-width="3"/>
+
+
+<g font-size="18" fill="#5c554a">
+<text x="120" y="176" text-anchor="middle">前2112</text>
+<text x="120" y="316" text-anchor="middle">前2100</text>
+<text x="120" y="456" text-anchor="middle">前2094</text>
+<text x="120" y="596" text-anchor="middle">前2046</text>
+<text x="120" y="736" text-anchor="middle">前2037</text>
+<text x="120" y="876" text-anchor="middle">前2028</text>
+<text x="120" y="1006" text-anchor="middle">前2004</text>
+</g>
+
+<g>
+<circle cx="120" cy="150" r="11" fill="#b5322b"/>
+<text x="150" y="145" font-size="21" font-weight="700" fill="#b5322b">乌尔纳姆建王朝</text>
+<text x="150" y="172" font-size="17" fill="#2a2723">建塔庙、凿运河、颁《乌尔纳姆法典》</text>
+<text x="150" y="196" font-size="17" fill="#5c554a">击败拉格什的纳姆哈尼，号王四方</text>
+</g>
+
+<g>
+<circle cx="120" cy="290" r="11" fill="#b5322b"/>
+<text x="150" y="285" font-size="21" font-weight="700" fill="#2a2723">运河与城墙工程</text>
+<text x="150" y="312" font-size="17" fill="#2a2723">阿卡德、乌尔之外的运河接连开凿</text>
+<text x="150" y="336" font-size="17" fill="#5c554a">书吏把工程量折成大麦与劳力清单</text>
+</g>
+
+<g>
+<circle cx="120" cy="430" r="11" fill="#a8874a"/>
+<text x="150" y="425" font-size="21" font-weight="700" fill="#2a2723">舒尔吉继位</text>
+<text x="150" y="452" font-size="17" fill="#2a2723">自夸「九年在位」，推行九年纪年法</text>
+<text x="150" y="476" font-size="17" fill="#5c554a">远征至安纳托利亚与埃兰边地，疆域最广</text>
+</g>
+
+<g>
+<circle cx="120" cy="570" r="11" fill="#a8874a"/>
+<text x="150" y="565" font-size="21" font-weight="700" fill="#2a2723">阿马尔辛继位</text>
+<text x="150" y="592" font-size="17" fill="#2a2723">称号由「某人之子」改称「某人之父」</text>
+<text x="150" y="616" font-size="17" fill="#5c554a">王位从推举转向父子相传的明确宣称</text>
+</g>
+
+<g>
+<circle cx="120" cy="710" r="11" fill="#3d6b5e"/>
+<text x="150" y="705" font-size="21" font-weight="700" fill="#3d6b5e">舒辛修阿摩利之墙</text>
+<text x="150" y="732" font-size="17" fill="#2a2723">第四年筑「拒斥阿摩利」长墙，动员七千余工</text>
+<text x="150" y="756" font-size="17" fill="#5c554a">墙体长约150—280公里，仅存于文书</text>
+</g>
+
+<g>
+<circle cx="120" cy="850" r="11" fill="#3d6b5e"/>
+<text x="150" y="845" font-size="21" font-weight="700" fill="#3d6b5e">伊比辛继位</text>
+<text x="150" y="872" font-size="17" fill="#2a2723">地方城邦离心：伊辛的伊什比埃拉拥兵自重</text>
+<text x="150" y="896" font-size="17" fill="#5c554a">王室与埃兰通婚，企图以婚姻稳住边疆</text>
+</g>
+
+<g>
+<circle cx="120" cy="980" r="11" fill="#b5322b"/>
+<text x="150" y="975" font-size="21" font-weight="700" fill="#b5322b">埃兰破乌尔</text>
+<text x="150" y="1002" font-size="17" fill="#2a2723">埃兰王泰乌曼战败，其子塔玛尔塔希再攻</text>
+<text x="150" y="1026" font-size="17" fill="#5c554a">伊比辛被俘，王朝终结，档案散落各地</text>
+</g>
+
+<rect x="40" y="1046" width="640" height="80" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="60" y="1078" font-size="17" fill="#5c554a">纪年存在分歧：中年代学与短年代学相差约五十年；</text>
+<text x="60" y="1108" font-size="17" fill="#5c554a">本图采用中年代学。伊比辛在位年数亦有二十余年之说。</text>
+<text x="40" y="1168" font-size="16" fill="#8a8175">示意图 · 据苏美尔王表与年名学重建</text>
+</svg>

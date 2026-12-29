@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">行省制</text>
+<text x="36" y="78" font-size="15" fill="#8a8175">被征服城邦之上的一层官员</text>
+<rect x="40" y="110" width="560" height="270" fill="#e9e2cf" stroke="#d9cfb8"/>
+<rect x="230" y="126" width="180" height="46" fill="#b5322b"/>
+<text x="320" y="156" font-size="19" fill="#f6f1e3" text-anchor="middle" font-weight="700">王室与阿卡德城</text>
+<path d="M320 172 L320 200" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M320 200 L130 200 L130 226" fill="none" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M320 200 L320 226" fill="none" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M320 200 L510 200 L510 226" fill="none" stroke="#2a2723" stroke-width="2.5"/>
+<rect x="60" y="226" width="140" height="46" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<text x="130" y="255" font-size="17" fill="#2a2723" text-anchor="middle">土地登记</text>
+<rect x="250" y="226" width="140" height="46" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<text x="320" y="255" font-size="17" fill="#2a2723" text-anchor="middle">贡赋征收</text>
+<rect x="440" y="226" width="140" height="46" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<text x="510" y="255" font-size="17" fill="#2a2723" text-anchor="middle">案件审理</text>
+<path d="M130 272 L130 300 M320 272 L320 300 M510 272 L510 300" stroke="#2a2723" stroke-width="2"/>
+<rect x="60" y="300" width="520" height="56" fill="#f6f1e3" stroke="#a8874a" stroke-width="2"/>
+<text x="320" y="326" font-size="18" fill="#2a2723" text-anchor="middle">城邦神庙与祭司：保留祭祀，换取承认新王</text>
+<text x="320" y="348" font-size="16" fill="#8a8175" text-anchor="middle">军队与司法被抽走，贡物集中到都城</text>
+</svg>

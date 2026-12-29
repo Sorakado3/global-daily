@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="50" font-size="24" font-weight="700" fill="#2a2723">泥板档案</text>
+<text x="34" y="76" font-size="14" fill="#7a7264">一块泥板就是一个可审计的行政记录</text>
+
+<rect x="150" y="110" width="200" height="150" rx="18" fill="#d9cdb0" stroke="#2a2723" stroke-width="2.5"/>
+<g stroke="#a8874a" stroke-width="2" fill="none">
+<path d="M172 140 L196 140"/><path d="M172 140 L196 158"/><path d="M212 158 L236 158"/><path d="M236 158 L260 176"/>
+<path d="M172 176 L196 176"/><path d="M212 194 L236 194"/><path d="M212 212 L236 212"/><path d="M172 212 L196 230"/>
+</g>
+<path d="M340 160 L470 160" stroke="#b5322b" stroke-width="2.5"/>
+<path d="M462 154 L472 160 L462 166" fill="#b5322b"/>
+<text x="380" y="148" font-size="15" fill="#b5322b">芦苇笔压出楔形</text>
+<text x="380" y="184" font-size="14" fill="#2a2723">晒干成硬质档案</text>
+<text x="380" y="208" font-size="14" fill="#2a2723">封泥留下不可篡改的痕</text>
+<text x="380" y="232" font-size="14" fill="#7a7264">吉尔苏一地即出土数万块</text>
+<rect x="34" y="288" width="572" height="90" fill="#efe7d2" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="48" y="314" font-size="15" fill="#2a2723">档案里的典型项目</text>
+<text x="48" y="340" font-size="14" fill="#7a7264">配给单 · 借贷单 · 工役单 · 土地登记 · 军籍 · 婚书</text>
+<text x="48" y="364" font-size="14" fill="#7a7264">谁领了多少、谁欠了几天工，都写得清楚</text>
+<text x="34" y="424" font-size="13" fill="#8a8175">示意图 · 世界历史长卷</text>
+</svg>

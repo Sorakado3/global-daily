@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="640" height="440" fill="#f6f1e3"/>
+  <rect x="10" y="10" width="620" height="420" fill="none" stroke="#a8874a" stroke-width="1.4"/>
+  <text x="320" y="48" text-anchor="middle" font-size="30" fill="#2a2723">棺木铭文：王室的咒语流向下层</text>
+  <text x="320" y="76" text-anchor="middle" font-size="18" fill="#8a8175">从金字塔墙到平民棺木，约前2100年前后</text>
+
+  <rect x="52" y="102" width="230" height="128" fill="#b5322b" opacity="0.16" stroke="#b5322b" stroke-width="1.6"/>
+  <text x="167" y="132" text-anchor="middle" font-size="21" fill="#2a2723">金字塔文</text>
+  <text x="167" y="162" text-anchor="middle" font-size="17" fill="#8a8175">刻在王陵内壁</text>
+  <text x="167" y="190" text-anchor="middle" font-size="17" fill="#8a8175">国王与王族专用</text>
+  <text x="167" y="212" text-anchor="middle" font-size="17" fill="#8a8175">出现在古王国</text>
+
+  <rect x="358" y="102" width="230" height="128" fill="#3d6b5e" opacity="0.18" stroke="#3d6b5e" stroke-width="1.6"/>
+  <text x="473" y="132" text-anchor="middle" font-size="21" fill="#2a2723">棺木铭文</text>
+  <text x="473" y="162" text-anchor="middle" font-size="17" fill="#8a8175">写在木棺内壁</text>
+  <text x="473" y="190" text-anchor="middle" font-size="17" fill="#8a8175">识字者与富人可用</text>
+  <text x="473" y="212" text-anchor="middle" font-size="17" fill="#8a8175">约前2100年起流行</text>
+
+  <path d="M282,166 L358,166" stroke="#8a8175" stroke-width="1.6" stroke-dasharray="6 5"/>
+  <path d="M352,160 L358,166 L352,172" fill="#8a8175"/>
+  <text x="320" y="152" text-anchor="middle" font-size="17" fill="#8a8175">下放</text>
+
+  <rect x="52" y="256" width="536" height="102" fill="#efe6cd" stroke="#a8874a" stroke-width="1.4"/>
+  <text x="72" y="286" font-size="19" fill="#2a2723">内容的变化</text>
+  <text x="72" y="314" font-size="17" fill="#8a8175">从陪葬国王登天，转向死者在地下的旅程</text>
+  <text x="72" y="340" font-size="17" fill="#8a8175">出现以己名为题的「我是某某」，死后仍要劳作、口粮与亲属记忆</text>
+
+  <text x="320" y="392" text-anchor="middle" font-size="17" fill="#8a8175">示意图 · 据中王国棺木铭文通行研究绘制</text>
+</svg>

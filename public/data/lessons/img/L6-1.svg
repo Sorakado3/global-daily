@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1120" viewBox="0 0 720 1120" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1120" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1100" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="60" font-size="32" font-weight="700" fill="#2a2723">乌尔第三王朝的地理舞台</text>
+<text x="40" y="94" font-size="19" fill="#5c554a">约前2112—前2004年 · 从两河下游到埃兰高地</text>
+
+<rect x="40" y="116" width="640" height="640" fill="#ece5d2" stroke="#d9cfb8" stroke-width="1.5"/>
+
+<path d="M 40 300 Q 180 250 330 285 Q 480 318 680 268 L 680 340 Q 470 380 320 350 Q 170 320 40 368 Z" fill="#bcd6e4" opacity="0.85"/>
+<path d="M 40 300 Q 180 250 330 285 Q 480 318 680 268" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<path d="M 40 368 Q 170 320 320 350 Q 470 380 680 340" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<text x="52" y="292" font-size="18" fill="#2f5876">幼发拉底河</text>
+<text x="52" y="396" font-size="18" fill="#2f5876">底格里斯河</text>
+
+<path d="M 470 120 Q 560 150 660 200 L 680 268 Q 560 210 455 190 Z" fill="#e3d5b8" stroke="#a8874a" stroke-width="2"/>
+<text x="500" y="152" font-size="19" font-weight="700" fill="#6b5628">扎格罗斯山脉</text>
+<text x="500" y="180" font-size="17" fill="#6b5628">埃兰高地</text>
+
+<path d="M 545 210 L 610 250 L 585 300 L 520 265 Z" fill="#d8c79e" stroke="#8a8175" stroke-width="1.5"/>
+<text x="512" y="238" font-size="17" fill="#4a4438">苏萨</text>
+
+<rect x="72" y="440" width="150" height="86" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="88" y="474" font-size="22" font-weight="700" fill="#2a2723">乌尔</text>
+<text x="88" y="502" font-size="17" fill="#5c554a">王都 · 南纳之城</text>
+
+<rect x="250" y="404" width="150" height="86" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="266" y="438" font-size="22" font-weight="700" fill="#2a2723">乌鲁克</text>
+<text x="266" y="466" font-size="17" fill="#5c554a">伊安纳圣域</text>
+
+<rect x="248" y="520" width="152" height="86" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="264" y="554" font-size="22" font-weight="700" fill="#2a2723">吉尔苏</text>
+<text x="264" y="582" font-size="17" fill="#5c554a">拉格什重镇</text>
+
+<rect x="424" y="470" width="140" height="86" fill="#e7e0cd" stroke="#3d6b5e" stroke-width="2"/>
+<text x="440" y="504" font-size="22" font-weight="700" fill="#2a2723">尼普尔</text>
+<text x="440" y="532" font-size="17" fill="#5c554a">恩利尔神庙</text>
+
+<rect x="196" y="622" width="150" height="86" fill="#e7e0cd" stroke="#3d6b5e" stroke-width="2"/>
+<text x="212" y="656" font-size="22" font-weight="700" fill="#2a2723">埃里都</text>
+<text x="212" y="684" font-size="17" fill="#5c554a">南方圣城</text>
+
+<path d="M 222 462 L 250 430" fill="none" stroke="#a8874a" stroke-width="2.5" stroke-dasharray="6 5"/>
+<path d="M 224 520 L 248 548" fill="none" stroke="#a8874a" stroke-width="2.5" stroke-dasharray="6 5"/>
+<path d="M 494 512 L 420 560" fill="none" stroke="#3d6b5e" stroke-width="2.5" stroke-dasharray="6 5"/>
+
+<path d="M 420 500 Q 470 400 520 300" fill="none" stroke="#b5322b" stroke-width="4" stroke-dasharray="10 7"/>
+<path d="M 520 300 L 505 318 L 528 320 Z" fill="#b5322b"/>
+<text x="392" y="386" font-size="17" fill="#b5322b">埃兰进攻路线</text>
+
+<rect x="40" y="782" width="640" height="238" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="822" font-size="22" font-weight="700" fill="#2a2723">图例与关键距离</text>
+<rect x="62" y="842" width="26" height="26" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="104" y="862" font-size="17" fill="#2a2723">王都与核心城邦</text>
+<rect x="62" y="880" width="26" height="26" fill="#e7e0cd" stroke="#3d6b5e" stroke-width="2"/>
+<text x="104" y="900" font-size="17" fill="#2a2723">宗教与行政中心</text>
+<rect x="62" y="918" width="26" height="26" fill="#e3d5b8" stroke="#a8874a" stroke-width="2"/>
+<text x="104" y="938" font-size="17" fill="#2a2723">东部山地与埃兰</text>
+<rect x="62" y="956" width="26" height="26" fill="none" stroke="#b5322b" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="104" y="976" font-size="17" fill="#2a2723">埃兰军自东向西攻入</text>
+<text x="400" y="862" font-size="17" fill="#5c554a">乌尔距幼发拉底河约20公里</text>
+<text x="400" y="900" font-size="17" fill="#5c554a">乌尔至苏萨约400公里</text>
+<text x="400" y="938" font-size="17" fill="#5c554a">乌鲁克在幼发拉底河东岸</text>
+<text x="400" y="976" font-size="17" fill="#5c554a">北线经底格里斯至迪阿拉</text>
+<text x="40" y="1072" font-size="16" fill="#8a8175">示意图 · 据两河地理与乌尔第三王朝势力范围绘制</text>
+</svg>

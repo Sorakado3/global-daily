@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="50" font-size="24" font-weight="700" fill="#2a2723">九年在位</text>
+<text x="34" y="76" font-size="14" fill="#7a7264">舒尔吉确立的纪年法：让王权变成一项长期事业</text>
+
+<rect x="34" y="104" width="572" height="60" fill="#efe7d2" stroke="#a8874a" stroke-width="2"/>
+<text x="50" y="130" font-size="15" fill="#2a2723">第一组九年</text>
+<text x="50" y="152" font-size="13" fill="#7a7264">王登基之年记为元年，余八年顺推</text>
+<path d="M320 164 L320 196" stroke="#b5322b" stroke-width="3"/>
+<path d="M312 188 L320 200 L328 188" fill="#b5322b"/>
+<rect x="34" y="206" width="572" height="60" fill="#efe7d2" stroke="#a8874a" stroke-width="2"/>
+<text x="50" y="232" font-size="15" fill="#2a2723">第二组九年</text>
+<text x="50" y="254" font-size="13" fill="#7a7264">年名重编，王权被描述为需要持续劳作</text>
+<path d="M320 266 L320 298" stroke="#b5322b" stroke-width="3"/>
+<path d="M312 290 L320 302 L328 290" fill="#b5322b"/>
+<rect x="34" y="308" width="572" height="60" fill="#efe7d2" stroke="#a8874a" stroke-width="2"/>
+<text x="50" y="334" font-size="15" fill="#2a2723">如此循环</text>
+<text x="50" y="356" font-size="13" fill="#7a7264">与阿卡德人自记功绩的年名不同，它强调秩序与继承</text>
+<text x="34" y="392" font-size="13" fill="#7a7264">乌尔纳姆首开纪年之制，舒尔吉定型为九年一组</text>
+<text x="34" y="424" font-size="13" fill="#8a8175">示意图 · 世界历史长卷</text>
+</svg>

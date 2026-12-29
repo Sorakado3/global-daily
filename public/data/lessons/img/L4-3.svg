@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="58" font-size="34" font-weight="700" fill="#2a2723">从泥板到城墙</text>
+<text x="36" y="86" font-size="20" fill="#8a8175">阿卡德统治的三件实物 · 线描示意</text>
+
+<rect x="40" y="120" width="300" height="330" fill="#efe8d6" stroke="#d9cfb8"/>
+<text x="60" y="152" font-size="24" font-weight="700" fill="#2a2723">一 · 泥板与账目</text>
+<ellipse cx="190" cy="260" rx="96" ry="76" fill="#cdb894" stroke="#2a2723" stroke-width="2.5"/>
+<g stroke="#2a2723" stroke-width="2" opacity="0.85">
+<path d="M120 215 L146 232 M120 235 L146 252 M120 255 L146 272 M120 275 L146 292 M120 295 L146 312"/>
+<path d="M175 205 L201 222 M175 225 L201 242 M175 245 L201 262 M175 265 L201 282 M175 285 L201 302"/>
+<path d="M230 215 L256 232 M230 235 L256 252 M230 255 L256 272 M230 275 L256 292"/></g>
+<path d="M300 340 L336 300 L352 312 L316 352Z" fill="#d9c49a" stroke="#2a2723" stroke-width="2"/>
+<text x="60" y="420" font-size="17" fill="#8a8175">大麦·羊·银·椰枣·劳役的进出</text>
+
+<rect x="380" y="120" width="300" height="330" fill="#efe8d6" stroke="#d9cfb8"/>
+<text x="400" y="152" font-size="24" font-weight="700" fill="#2a2723">二 · 滚筒印章</text>
+<rect x="470" y="200" width="96" height="66" rx="33" fill="#8f9c9b" stroke="#2a2723" stroke-width="2.5"/>
+<g stroke="#2a2723" stroke-width="1.8" opacity="0.8">
+<path d="M482 214 L482 252 M494 210 L494 256 M506 208 L506 258 M518 208 L518 258 M530 210 L530 256 M542 214 L542 252"/></g>
+<rect x="430" y="300" width="196" height="46" rx="10" fill="#e3d8bd" stroke="#2a2723" stroke-width="2"/>
+<path d="M446 312 L452 322 L446 332 M462 312 L468 322 L462 332 M478 312 L484 322 L478 332 M494 312 L500 322 L494 332" fill="none" stroke="#2a2723" stroke-width="2"/>
+<text x="400" y="380" font-size="17" fill="#8a8175">滚压软泥，留下签名式纹样</text>
+
+<rect x="40" y="480" width="640" height="380" fill="#efe8d6" stroke="#d9cfb8"/>
+<text x="60" y="512" font-size="24" font-weight="700" fill="#2a2723">三 · 城墙与王宫</text>
+<g stroke="#2a2723" stroke-width="2.2" fill="#e0d3b4">
+<path d="M80 780 L80 610 L140 610 L140 580 L200 580 L200 610 L260 610 L260 580 L320 580 L320 610 L380 610 L380 780Z"/>
+</g>
+<g stroke="#2a2723" stroke-width="1.5" opacity="0.6">
+<path d="M92 630 L92 780 M112 630 L112 780 M132 630 L132 780 M152 600 L152 780 M172 600 L172 780 M192 600 L192 780 M212 630 L212 780 M232 630 L232 780 M252 630 L252 780 M272 600 L272 780 M292 600 L292 780 M312 630 L312 780 M332 630 L332 780 M352 630 L352 780 M372 630 L372 780"/>
+<path d="M80 655 L380 655 M80 700 L380 700 M80 745 L380 745"/></g>
+<path d="M200 780 L200 700 L240 700 L240 780Z" fill="#c8b58e" stroke="#2a2723" stroke-width="2.2"/>
+<rect x="440" y="580" width="200" height="200" fill="#e0d3b4" stroke="#2a2723" stroke-width="2.2"/>
+<g stroke="#2a2723" stroke-width="1.6" opacity="0.65">
+<path d="M440 620 L640 620 M440 660 L640 660 M440 700 L640 700 M440 740 L640 740 M480 580 L480 780 M520 580 L520 780 M560 580 L560 780 M600 580 L600 780"/></g>
+<path d="M470 780 L470 690 L500 690 L500 780Z" fill="#c8b58e" stroke="#2a2723" stroke-width="2.2"/>
+<text x="60" y="812" font-size="18" fill="#2a2723">泥砖城墙与王宫基址：行省官员在此核账</text>
+<text x="60" y="840" font-size="17" fill="#8a8175">王宫掌握土地登记、贡赋与诉讼，城墙圈住的是可征发的劳力</text>
+<text x="36" y="952" font-size="17" fill="#8a8175">示意图 · 据阿卡德时期器物与建筑遗迹绘制，非等比</text>
+</svg>
