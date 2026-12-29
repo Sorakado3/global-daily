@@ -10,7 +10,7 @@ import { civFx, fxMeta } from '../lib/civFx';
 const GlobeView = lazy(() => import('../components/GlobeView'));
 
 const W = 1000;
-const H = 500;
+const H = 640;
 
 function ll2xy(lon: number, lat: number): { x: number; y: number } {
   return { x: ((lon + 180) / 360) * W, y: ((90 - lat) / 180) * H };
@@ -101,8 +101,8 @@ interface Focus {
 
 const GRATICULE_PATH = (() => {
   let d = '';
-  for (let lon = -150; lon <= 150; lon += 30) d += `M${((lon + 180) / 360) * 1000} 0V500`;
-  for (let lat = -60; lat <= 60; lat += 30) d += `M0 ${((90 - lat) / 180) * 500}H1000`;
+  for (let lon = -150; lon <= 150; lon += 30) d += `M${((lon + 180) / 360) * 1000} 0V${H}`;
+  for (let lat = -60; lat <= 60; lat += 30) d += `M0 ${((90 - lat) / 180) * H}H1000`;
   return d;
 })();
 
@@ -114,11 +114,12 @@ interface MapCanvasProps {
   onSpotClick?: (id: string) => void;
   onBackgroundClick?: () => void;
   onResetView?: () => void;
+  autoFit?: { minX: number; minY: number; maxX: number; maxY: number; key: string } | null;
   overlay?: ReactNode;
   children: ReactNode;
 }
 
-function MapCanvas({ coast, borders, dense, focus, onSpotClick, onBackgroundClick, onResetView, overlay, children }: MapCanvasProps) {
+function MapCanvas({ coast, borders, dense, focus, onSpotClick, onBackgroundClick, onResetView, autoFit, overlay, children }: MapCanvasProps) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [view, setView] = useState<View>(IDENTITY);
   const [dragging, setDragging] = useState(false);
@@ -177,6 +178,55 @@ function MapCanvas({ coast, borders, dense, focus, onSpotClick, onBackgroundClic
     return () => stopFocusAnim();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [focus?.x, focus?.y]);
+
+  // 筛选断代后自动把视野框到该时代节点范围（不改变真实坐标，只是初始镜头）
+  useEffect(() => {
+    if (autoFit === undefined) return undefined;
+    stopFocusAnim();
+    if (!autoFit) {
+      viewRef.current = IDENTITY;
+      setView(IDENTITY);
+      return undefined;
+    }
+    const pad = 62;
+    const minX = Math.max(0, autoFit.minX - pad);
+    const maxX = Math.min(W, autoFit.maxX + pad);
+    const minY = Math.max(0, autoFit.minY - pad * 0.7);
+    const maxY = Math.min(H, autoFit.maxY + pad * 0.7);
+    const s = Math.min(3.4, Math.max(1, Math.min(W / (maxX - minX), H / (maxY - minY))));
+    const cx = (minX + maxX) / 2;
+    const cy = (minY + maxY) / 2;
+    const target = clampView({ s, tx: W / 2 - cx * s, ty: H / 2 - cy * s });
+    const from = viewRef.current;
+    if (motionOffNow()) {
+      viewRef.current = target;
+      setView(target);
+      return undefined;
+    }
+    const start = performance.now();
+    const dur = 360;
+    const step = (now: number) => {
+      const p = Math.min(1, (now - start) / dur);
+      const k = easeOutCubic(p);
+      const next = clampView({
+        s: from.s + (target.s - from.s) * k,
+        tx: from.tx + (target.tx - from.tx) * k,
+        ty: from.ty + (target.ty - from.ty) * k,
+      });
+      viewRef.current = next;
+      setView(next);
+      if (p < 1) {
+        focusRaf.current = requestAnimationFrame(step);
+      } else {
+        focusRaf.current = null;
+        viewRef.current = target;
+        setView(target);
+      }
+    };
+    focusRaf.current = requestAnimationFrame(step);
+    return () => stopFocusAnim();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [autoFit?.key]);
 
   useEffect(() => {
     const svg = svgRef.current;
@@ -336,7 +386,7 @@ function MapCanvas({ coast, borders, dense, focus, onSpotClick, onBackgroundClic
         </defs>
         <rect width={W} height={H} fill="url(#seaGrad)" />
         <rect width={W} height={H} fill="url(#mapGrid)" />
-        <circle cx="500" cy="250" r="300" className="sea-glow" />
+        <circle cx={W / 2} cy={H / 2} r={H * 0.62} className="sea-glow" />
         <g transform={`translate(${view.tx} ${view.ty}) scale(${view.s})`}>
           <path d={coast} className="land" data-land="true" />
           <path d={GRATICULE_PATH} className="graticule-lines" aria-hidden="true" />
@@ -347,10 +397,10 @@ function MapCanvas({ coast, borders, dense, focus, onSpotClick, onBackgroundClic
       </svg>
       {overlay}
       <div className="map-toolbar">
-        <button type="button" className="map-btn" aria-label="放大" onClick={() => zoomBy(1.35)}>
+        <button type="button" className="map-btn" aria-label="放大" onClick={() => zoomBy(1.5)}>
           <Plus size={15} />
         </button>
-        <button type="button" className="map-btn" aria-label="缩小" onClick={() => zoomBy(1 / 1.35)}>
+        <button type="button" className="map-btn" aria-label="缩小" onClick={() => zoomBy(1 / 1.5)}>
           <Minus size={15} />
         </button>
         <button type="button" className="map-btn" aria-label="重置视图" onClick={resetView}>
@@ -360,6 +410,102 @@ function MapCanvas({ coast, borders, dense, focus, onSpotClick, onBackgroundClic
       <div className="map-hint">拖动平移 · 滚轮 / 双指缩放 · 点标注查看</div>
     </div>
   );
+}
+
+
+/* ------------------------------ 文明图谱 ------------------------------ */
+
+type LabelPlace = { x: number; y: number; anchor: 'start' | 'middle' | 'end' };
+
+/** 把地理位置过于接近的节点做最小幅度排斥，避免城市/文明点叠成一团（幅度有上限，保持大致方位） */
+function relaxNodes(nodes: CivNode[], minDist = 26, maxPush = 20): Map<string, { x: number; y: number }> {
+  const pts = nodes.map((n) => ({ id: n.id, x: n.x, y: n.y, ox: n.x, oy: n.y }));
+  for (let it = 0; it < 60; it++) {
+    let moved = false;
+    for (let i = 0; i < pts.length; i++) {
+      for (let j = i + 1; j < pts.length; j++) {
+        const a = pts[i];
+        const b = pts[j];
+        let dx = b.x - a.x;
+        let dy = b.y - a.y;
+        let d = Math.hypot(dx, dy);
+        if (d >= minDist) continue;
+        if (d < 0.01) {
+          const ang = (i * 37 + j * 53) * 0.7;
+          dx = Math.cos(ang);
+          dy = Math.sin(ang);
+          d = 1;
+        }
+        const push = (minDist - d) * 0.5;
+        const ux = dx / d;
+        const uy = dy / d;
+        a.x -= ux * push;
+        a.y -= uy * push;
+        b.x += ux * push;
+        b.y += uy * push;
+        moved = true;
+      }
+    }
+    pts.forEach((pt) => {
+      const ddx = pt.x - pt.ox;
+      const ddy = pt.y - pt.oy;
+      const dd = Math.hypot(ddx, ddy);
+      if (dd > maxPush) {
+        pt.x = pt.ox + (ddx / dd) * maxPush;
+        pt.y = pt.oy + (ddy / dd) * maxPush;
+      }
+      pt.x = Math.max(34, Math.min(966, pt.x));
+      pt.y = Math.max(26, Math.min(614, pt.y));
+    });
+    if (!moved) break;
+  }
+  return new Map(pts.map((pt) => [pt.id, { x: Math.round(pt.x * 10) / 10, y: Math.round(pt.y * 10) / 10 }]));
+}
+
+/** 贪心标签避让：优先放激活/相关节点，其余按左上到右下的顺序尝试上/右/左/下四个方向，放不下就只留圆点 */
+function placeNodeLabels(
+  nodes: Array<{ id: string; name: string; x: number; y: number }>,
+  activeId: string | null,
+  relatedIds: Set<string>,
+): Map<string, LabelPlace> {
+  const out = new Map<string, LabelPlace>();
+  const boxes: Array<{ l: number; t: number; r: number; b: number }> = [];
+  const nodeBoxes = nodes.map((n) => ({ l: n.x - 9, t: n.y - 9, r: n.x + 9, b: n.y + 9 }));
+  const overlap = (a: { l: number; t: number; r: number; b: number }, b: { l: number; t: number; r: number; b: number }) =>
+    a.l < b.r && a.r > b.l && a.t < b.b && a.b > b.t;
+  const order = [...nodes].sort((a, b) => {
+    const pa = a.id === activeId ? 0 : relatedIds.has(a.id) && a.id !== activeId ? 1 : 2;
+    const pb = b.id === activeId ? 0 : relatedIds.has(b.id) && b.id !== activeId ? 1 : 2;
+    if (pa !== pb) return pa - pb;
+    if (a.y !== b.y) return a.y - b.y;
+    return a.x - b.x;
+  });
+  order.forEach((n) => {
+    const w = n.name.length * 15 + 10;
+    const h = 20;
+    const force = n.id === activeId || relatedIds.has(n.id);
+    const cands: Array<{ place: LabelPlace; box: { l: number; t: number; r: number; b: number } }> = [
+      { place: { x: n.x, y: n.y - 20, anchor: 'middle' }, box: { l: n.x - w / 2, t: n.y - 34, r: n.x + w / 2, b: n.y - 14 } },
+      { place: { x: n.x + 16, y: n.y + 5, anchor: 'start' }, box: { l: n.x + 14, t: n.y - 9, r: n.x + 14 + w, b: n.y + 11 } },
+      { place: { x: n.x - 16, y: n.y + 5, anchor: 'end' }, box: { l: n.x - 14 - w, t: n.y - 9, r: n.x - 14, b: n.y + 11 } },
+      { place: { x: n.x, y: n.y + 30, anchor: 'middle' }, box: { l: n.x - w / 2, t: n.y + 16, r: n.x + w / 2, b: n.y + 36 } },
+    ];
+    let chosen = force ? cands[0] : null;
+    if (!force) {
+      for (const c of cands) {
+        if (c.box.l < 8 || c.box.r > 992 || c.box.t < 8 || c.box.b > 632) continue;
+        if (boxes.some((b) => overlap(b, c.box))) continue;
+        if (nodeBoxes.some((b) => b !== nodeBoxes[nodes.indexOf(n)] && overlap(b, c.box))) continue;
+        chosen = c;
+        break;
+      }
+    }
+    if (chosen) {
+      out.set(n.id, chosen.place);
+      boxes.push(chosen.box);
+    }
+  });
+  return out;
 }
 
 /* ------------------------------ 文明图谱 ------------------------------ */
@@ -400,6 +546,12 @@ function GraphView({
     () => atlas.links.filter((e) => ids.has(e.from) && ids.has(e.to)),
     [atlas.links, ids],
   );
+  const relaxed = useMemo(() => relaxNodes(nodes), [nodes]);
+  const dispNodes = useMemo(
+    () => nodes.map((n) => ({ ...n, x: relaxed.get(n.id)?.x ?? n.x, y: relaxed.get(n.id)?.y ?? n.y })),
+    [nodes, relaxed],
+  );
+  const dispMap = useMemo(() => new Map(dispNodes.map((c) => [c.id, c])), [dispNodes]);
   const active = activeId ? nodeMap.get(activeId) ?? null : null;
   const relatedIds = useMemo(() => {
     if (!active) return new Set<string>();
@@ -410,12 +562,29 @@ function GraphView({
     });
     return s;
   }, [active, atlas.links]);
-  const focus = active ? { x: active.x, y: active.y } : null;
+  const activeDisp = active ? dispMap.get(active.id) : null;
+  const focus = activeDisp ? { x: activeDisp.x, y: activeDisp.y } : null;
 
   const activeLinks = useMemo(
     () => (active ? atlas.links.filter((e) => e.from === active.id || e.to === active.id) : []),
     [active, atlas.links],
   );
+
+  const labels = useMemo(() => placeNodeLabels(dispNodes, activeId, relatedIds), [dispNodes, activeId, relatedIds]);
+  const autoFit = useMemo(() => {
+    if (period === 'all' || dispNodes.length === 0) return null;
+    let minX = Infinity;
+    let minY = Infinity;
+    let maxX = -Infinity;
+    let maxY = -Infinity;
+    dispNodes.forEach((n) => {
+      minX = Math.min(minX, n.x);
+      maxX = Math.max(maxX, n.x);
+      minY = Math.min(minY, n.y);
+      maxY = Math.max(maxY, n.y);
+    });
+    return { minX, minY, maxX, maxY, key: period };
+  }, [dispNodes, period]);
 
   const changePeriod = (id: string) => {
     setPeriod(id);
@@ -472,6 +641,7 @@ function GraphView({
         borders={atlas.map.borders}
         dense={nodes.length > 30}
         focus={focus}
+        autoFit={autoFit}
         onSpotClick={(id) => setActiveId((cur) => (cur === id ? null : id))}
         onBackgroundClick={() => setActiveId(null)}
         onResetView={() => setActiveId(null)}
@@ -494,14 +664,14 @@ function GraphView({
         </defs>
 
         {edges.map((e) => {
-          const a = nodeMap.get(e.from);
-          const b = nodeMap.get(e.to);
+          const a = dispMap.get(e.from);
+          const b = dispMap.get(e.to);
           if (!a || !b) return null;
           const st = atlas.linkTypes[e.type];
           const { d, mx, my } = edgePath(a, b);
           const isRelated = !!active && (e.from === active.id || e.to === active.id);
           const dim = !!active && !isRelated;
-          const showLabel = isRelated || period !== 'all';
+          const showLabel = isRelated || edges.length <= 8;
           return (
             <g key={`${e.from}-${e.to}-${e.type}`} opacity={dim ? 0.08 : isRelated ? 1 : 0.62}>
               <path
@@ -533,10 +703,11 @@ function GraphView({
           );
         })}
 
-        {nodes.map((n, ni) => {
+        {dispNodes.map((n, ni) => {
           const isActive = activeId === n.id;
           const dim = !!active && !relatedIds.has(n.id);
           const fx = fxMeta(civFx(n));
+          const lp = labels.get(n.id);
           return (
             <g
               key={n.id}
@@ -551,32 +722,35 @@ function GraphView({
                 } as CSSProperties
               }
             >
+              <title>{n.name}</title>
               <circle className="node-glow" cx={n.x} cy={n.y} r="34" fill={fx.accent} />
-              <circle className="node-halo" cx={n.x} cy={n.y} r={isActive ? 22 : 18} fill={fx.accent} opacity={0.24} />
+              <circle className="node-halo" cx={n.x} cy={n.y} r={isActive ? 21 : nodes.length > 30 ? 15 : 17} fill={fx.accent} opacity={0.24} />
               <circle
                 className="node-pulse-ring"
                 cx={n.x}
                 cy={n.y}
-                r="16"
+                r="14"
                 fill="none"
                 stroke={fx.accent}
                 strokeWidth="1.4"
               />
-              <circle className="node-core" cx={n.x} cy={n.y} r={isActive ? 14 : 12} fill={fx.accent} />
-              <text
-                className="node-label"
-                x={n.x}
-                y={n.y - 20}
-                textAnchor="middle"
-                fontSize={isActive ? 16 : 14.5}
-                fontWeight={800}
-                fill="#1c1a17"
-                stroke="#f8f3e7"
-                strokeWidth={3.4}
-                paintOrder="stroke"
-              >
-                {n.name}
-              </text>
+              <circle className="node-core" cx={n.x} cy={n.y} r={isActive ? 13 : nodes.length > 30 ? 9.5 : 11} fill={fx.accent} />
+              {lp && (
+                <text
+                  className="node-label"
+                  x={lp.x}
+                  y={lp.y}
+                  textAnchor={lp.anchor}
+                  fontSize={isActive ? 16 : 14.5}
+                  fontWeight={800}
+                  fill="#1c1a17"
+                  stroke="#f8f3e7"
+                  strokeWidth={3.4}
+                  paintOrder="stroke"
+                >
+                  {n.name}
+                </text>
+              )}
             </g>
           );
         })}
