@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="48" font-size="26" font-weight="700" fill="#2a2723">米勒特：同一座城的三个社群</text>
+<text x="32" y="76" font-size="15" fill="#7a7264">各教社群内部自治，国家以教长与瓦克夫作接口</text>
+<rect x="170" y="96" width="300" height="56" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="320" y="120" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">苏丹 · 迪万 · 卡迪</text>
+<text x="320" y="142" font-size="14" fill="#7a7264" text-anchor="middle">掌司法、税收与对外接口</text>
+<g stroke="#8a8175" stroke-width="2" fill="none">
+<path d="M320 152 L320 176"/>
+<path d="M320 176 L120 176 L120 200"/>
+<path d="M320 176 L320 200"/>
+<path d="M320 176 L520 176 L520 200"/>
+</g>
+<rect x="40" y="200" width="170" height="120" fill="#e9e2cf" stroke="#b5322b" stroke-width="2"/>
+<text x="125" y="226" font-size="16" font-weight="700" fill="#b5322b" text-anchor="middle">穆斯林社群</text>
+<text x="125" y="252" font-size="13" fill="#7a7264" text-anchor="middle">清真寺 · 经学院</text>
+<text x="125" y="274" font-size="13" fill="#7a7264" text-anchor="middle">瓦克夫与慈善网络</text>
+<text x="125" y="296" font-size="13" fill="#7a7264" text-anchor="middle">卡迪主持日常诉讼</text>
+<rect x="235" y="200" width="170" height="120" fill="#e9e2cf" stroke="#3d6b5e" stroke-width="2"/>
+<text x="320" y="226" font-size="16" font-weight="700" fill="#3d6b5e" text-anchor="middle">基督徒社群</text>
+<text x="320" y="252" font-size="13" fill="#7a7264" text-anchor="middle">东正教区与教区法院</text>
+<text x="320" y="274" font-size="13" fill="#7a7264" text-anchor="middle">堂区学校与节庆</text>
+<text x="320" y="296" font-size="13" fill="#7a7264" text-anchor="middle">1524年起由牧区管理</text>
+<rect x="430" y="200" width="170" height="120" fill="#e9e2cf" stroke="#3b6a8f" stroke-width="2"/>
+<text x="515" y="226" font-size="16" font-weight="700" fill="#3b6a8f" text-anchor="middle">犹太社群</text>
+<text x="515" y="252" font-size="13" fill="#7a7264" text-anchor="middle">会堂与社区长老</text>
+<text x="515" y="274" font-size="13" fill="#7a7264" text-anchor="middle">内部婚丧与财产</text>
+<text x="515" y="296" font-size="13" fill="#7a7264" text-anchor="middle">常握借贷与商业</text>
+<rect x="40" y="338" width="560" height="52" fill="#e9e2cf" stroke="#8a8175" stroke-width="1.6"/>
+<text x="320" y="360" font-size="14" fill="#5f584c" text-anchor="middle">边界随时代与地区变化：有的时期松，有的时期紧。</text>
+<text x="320" y="380" font-size="14" fill="#5f584c" text-anchor="middle">「米勒特」是后世的分析用语，不是当时的法定名目。</text>
+<text x="32" y="416" font-size="14" fill="#7a7264">示意图 · 依据宗教社群制度研究的通行结论绘制</text>
+</svg>

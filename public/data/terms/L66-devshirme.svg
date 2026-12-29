@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="48" font-size="26" font-weight="700" fill="#2a2723">德夫希尔梅：兵源的来路</text>
+<text x="32" y="76" font-size="15" fill="#7a7264">从基督徒家庭强征男童，与家庭断绝联系的流水线</text>
+<rect x="36" y="104" width="140" height="66" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="106" y="130" font-size="16" font-weight="700" fill="#2a2723" text-anchor="middle">基督徒农户</text>
+<text x="106" y="152" font-size="13" fill="#7a7264" text-anchor="middle">多子之家被抽走</text>
+<path d="M176 137 L224 137" stroke="#b5322b" stroke-width="2.5"/>
+<path d="M218 131 L228 137 L218 143 Z" fill="#b5322b"/>
+<rect x="230" y="104" width="150" height="66" fill="#e9e2cf" stroke="#b5322b" stroke-width="2"/>
+<text x="305" y="130" font-size="16" font-weight="700" fill="#b5322b" text-anchor="middle">收童与改宗</text>
+<text x="305" y="152" font-size="13" fill="#7a7264" text-anchor="middle">年幼离乡受训练</text>
+<path d="M380 137 L428 137" stroke="#b5322b" stroke-width="2.5"/>
+<path d="M422 131 L432 137 L422 143 Z" fill="#b5322b"/>
+<rect x="434" y="104" width="170" height="66" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="519" y="130" font-size="16" font-weight="700" fill="#2a2723" text-anchor="middle">宫廷学校</text>
+<text x="519" y="152" font-size="13" fill="#7a7264" text-anchor="middle">土耳其语、读写与操练</text>
+<path d="M519 174 L519 216" stroke="#b5322b" stroke-width="2.5"/>
+<path d="M513 210 L519 220 L525 210 Z" fill="#b5322b"/>
+<rect x="410" y="224" width="194" height="70" fill="#e9e2cf" stroke="#b5322b" stroke-width="2"/>
+<text x="507" y="250" font-size="17" font-weight="700" fill="#b5322b" text-anchor="middle">加尼沙里亲兵</text>
+<text x="507" y="272" font-size="13" fill="#7a7264" text-anchor="middle">晋升、薪饷、婚姻皆在宫廷</text>
+<rect x="36" y="224" width="330" height="70" fill="#e9e2cf" stroke="#8a8175" stroke-width="2"/>
+<text x="201" y="250" font-size="16" font-weight="700" fill="#5f584c" text-anchor="middle">名义上的忠诚只对苏丹</text>
+<text x="201" y="272" font-size="13" fill="#7a7264" text-anchor="middle">没有中间人，也不受地方豪强支配</text>
+<text x="32" y="330" font-size="15" fill="#5f584c">兵源虽以强征为主，名额有限、战俘占早期多数，</text>
+<text x="32" y="356" font-size="15" fill="#5f584c">但国家由此获得一支与部落亲族无关的常备步兵。</text>
+<text x="32" y="406" font-size="14" fill="#7a7264">示意图 · 依据德夫希尔梅制度的通行研究绘制</text>
+</svg>

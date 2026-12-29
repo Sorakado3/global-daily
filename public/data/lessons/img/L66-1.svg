@@ -4,45 +4,47 @@
 <text x="40" y="58" font-size="34" font-weight="700" fill="#2a2723">安纳托利亚与两条海峡</text>
 <text x="40" y="92" font-size="20" fill="#5c554a">早期征服路线与1453年围城方位（示意，非等比地图）</text>
 <rect x="40" y="120" width="640" height="580" fill="#cfe0e4" stroke="#d9cfb8" stroke-width="1.5"/>
-<ellipse cx="520" cy="195" rx="140" ry="50" fill="#cfe0e4" stroke="#b3a68a" stroke-width="2"/>
-<path d="M376 220 L400 212 L404 300 L380 304 Z" fill="#cfe0e4" stroke="#b3a68a" stroke-width="1.6"/>
-<ellipse cx="392" cy="325" rx="52" ry="21" fill="#cfe0e4" stroke="#b3a68a" stroke-width="1.8"/>
-<path d="M60 140 L250 135 L330 175 L376 220 L376 290 L340 325 L300 342 L250 348 L200 330 L165 300 L140 255 L95 215 L62 175 Z" fill="#efe9d6" stroke="#b3a68a" stroke-width="2" stroke-linejoin="round"/>
-<path d="M300 360 L350 350 L440 350 L540 340 L640 372 L665 470 L620 580 L500 660 L360 670 L240 620 L185 520 L215 430 L262 385 Z" fill="#efe9d6" stroke="#b3a68a" stroke-width="2" stroke-linejoin="round"/>
-<path d="M345 306 L302 298 L297 316 L338 328 Z" fill="#cfe0e4" stroke="#b3a68a" stroke-width="1.5"/>
-<path d="M330 300 L352 302 L354 328 L332 328 Z" fill="#b5322b" opacity="0.9"/>
-<text x="266" y="272" font-size="24" font-weight="700" fill="#b5322b" text-anchor="end">君士坦丁堡</text>
-<text x="266" y="296" font-size="18" font-weight="700" fill="#b5322b" text-anchor="end">1453</text>
-<path d="M272 278 L326 306" stroke="#b5322b" stroke-width="1.4" fill="none"/>
-<text x="392" y="331" font-size="17" fill="#3b6a8f" text-anchor="middle">马尔马拉海</text>
-<text transform="translate(414,300) rotate(-90)" font-size="17" fill="#3b6a8f">博斯普鲁斯海峡</text>
-<text x="560" y="200" font-size="20" fill="#3b6a8f" text-anchor="middle">黑海</text>
-<text x="140" y="440" font-size="20" fill="#3b6a8f" text-anchor="middle">爱琴海</text>
-<text x="140" y="658" font-size="20" fill="#3b6a8f" text-anchor="middle">地中海</text>
-<circle cx="372" cy="185" r="5.5" fill="#2a2723"/>
-<text x="390" y="192" font-size="24" font-weight="600" fill="#2a2723">瓦尔纳</text>
-<text x="390" y="216" font-size="18" fill="#8a8175">1444</text>
-<circle cx="168" cy="200" r="5.5" fill="#2a2723"/>
-<text x="186" y="207" font-size="24" font-weight="600" fill="#2a2723">科索沃</text>
-<text x="186" y="231" font-size="18" fill="#8a8175">1389</text>
-<circle cx="166" cy="300" r="5.5" fill="#2a2723"/>
-<path d="M162 302 L154 304" stroke="#2a2723" stroke-width="1.2"/>
-<text x="150" y="307" font-size="24" font-weight="600" fill="#2a2723" text-anchor="end">萨洛尼基</text>
-<circle cx="338" cy="352" r="6.5" fill="#b5322b"/>
-<text x="352" y="382" font-size="24" font-weight="600" fill="#2a2723">阿德里安堡</text>
-<text x="352" y="406" font-size="18" fill="#8a8175">1361</text>
-<circle cx="302" cy="420" r="6.5" fill="#b5322b"/>
-<text x="318" y="414" font-size="24" font-weight="600" fill="#2a2723">布尔萨</text>
-<circle cx="266" cy="382" r="5" fill="#2a2723"/>
-<path d="M268 390 L272 398" stroke="#2a2723" stroke-width="1.2"/>
-<text x="272" y="408" font-size="24" font-weight="600" fill="#2a2723" text-anchor="end">索古特</text>
-<circle cx="482" cy="520" r="6.5" fill="#b5322b"/>
-<text x="498" y="527" font-size="24" font-weight="600" fill="#2a2723">科尼亚</text>
-<text x="498" y="551" font-size="18" fill="#8a8175">卡拉曼侯国</text>
-<path d="M470 470 C462 428 430 380 358 338" fill="none" stroke="#b5322b" stroke-width="4" stroke-linecap="round"/>
-<path d="M347 350 L356 330 L366 344 Z" fill="#b5322b"/>
-<text x="452" y="438" font-size="18" fill="#b5322b">1453 进军方向</text>
-<path d="M272 388 C282 398 292 408 300 416" fill="none" stroke="#a8874a" stroke-width="3" stroke-dasharray="8 6" stroke-linecap="round"/>
+<path d="M370 128 L670 128 L670 214 L372 218 Z" fill="#cfe0e4" stroke="#b3a68a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M48 130 L300 128 L348 168 L350 230 L346 296 L312 320 L216 338 L130 320 L62 270 Z" fill="#efe9d6" stroke="#b3a68a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M348 166 L374 166 L378 296 L344 298 Z" fill="#cfe0e4" stroke="#b3a68a" stroke-width="1.6"/>
+<ellipse cx="396" cy="322" rx="58" ry="24" fill="#cfe0e4" stroke="#b3a68a" stroke-width="1.8"/>
+<path d="M322 300 L286 296 L282 310 L320 314 Z" fill="#cfe0e4" stroke="#b3a68a" stroke-width="1.5"/>
+<path d="M150 410 L230 368 L330 352 L440 350 L540 342 L640 380 L660 470 L610 580 L490 660 L340 668 L220 620 L160 520 Z" fill="#efe9d6" stroke="#b3a68a" stroke-width="2" stroke-linejoin="round"/>
+<rect x="322" y="288" width="30" height="24" fill="#b5322b" opacity="0.92"/>
+<text x="300" y="272" font-size="24" font-weight="700" fill="#b5322b" text-anchor="end">君士坦丁堡</text>
+<text x="300" y="294" font-size="18" font-weight="700" fill="#b5322b" text-anchor="end">1453</text>
+<path d="M305 266 L332 288" stroke="#b5322b" stroke-width="1.4" fill="none"/>
+<text x="396" y="328" font-size="17" fill="#3b6a8f" text-anchor="middle">马尔马拉海</text>
+<text transform="translate(360,290) rotate(-90)" font-size="17" fill="#3b6a8f">博斯普鲁斯海峡</text>
+<text x="290" y="338" font-size="17" fill="#3b6a8f" text-anchor="end">金角湾</text>
+<text x="556" y="178" font-size="20" fill="#3b6a8f" text-anchor="middle">黑海</text>
+<text x="110" y="430" font-size="20" fill="#3b6a8f" text-anchor="middle">爱琴海</text>
+<text x="110" y="642" font-size="20" fill="#3b6a8f" text-anchor="middle">地中海</text>
+<circle cx="335" cy="175" r="5.5" fill="#2a2723"/>
+<text x="322" y="182" font-size="24" font-weight="600" fill="#2a2723" text-anchor="end">瓦尔纳</text>
+<text x="322" y="206" font-size="18" fill="#8a8175" text-anchor="end">1444</text>
+<circle cx="250" cy="215" r="5.5" fill="#2a2723"/>
+<text x="232" y="222" font-size="24" font-weight="600" fill="#2a2723" text-anchor="end">科索沃</text>
+<text x="232" y="246" font-size="18" fill="#8a8175" text-anchor="end">1389</text>
+<circle cx="215" cy="305" r="5.5" fill="#2a2723"/>
+<text x="198" y="312" font-size="24" font-weight="600" fill="#2a2723" text-anchor="end">萨洛尼基</text>
+<text x="198" y="336" font-size="18" fill="#8a8175" text-anchor="end">1454</text>
+<circle cx="420" cy="362" r="6.5" fill="#b5322b"/>
+<text x="436" y="369" font-size="24" font-weight="600" fill="#2a2723">阿德里安堡</text>
+<text x="436" y="393" font-size="18" fill="#8a8175">1361</text>
+<circle cx="320" cy="405" r="6.5" fill="#b5322b"/>
+<text x="290" y="412" font-size="24" font-weight="600" fill="#2a2723" text-anchor="end">布尔萨</text>
+<text x="290" y="436" font-size="18" fill="#8a8175" text-anchor="end">1326</text>
+<circle cx="392" cy="392" r="5" fill="#2a2723"/>
+<text x="378" y="399" font-size="24" font-weight="600" fill="#2a2723" text-anchor="end">索古特</text>
+<text x="378" y="423" font-size="18" fill="#8a8175" text-anchor="end">1299</text>
+<circle cx="470" cy="520" r="6.5" fill="#b5322b"/>
+<text x="486" y="527" font-size="24" font-weight="600" fill="#2a2723">科尼亚</text>
+<text x="486" y="551" font-size="18" fill="#8a8175">卡拉曼侯国</text>
+<path d="M455 505 C450 440 418 368 348 316" fill="none" stroke="#b5322b" stroke-width="4" stroke-linecap="round"/>
+<path d="M338 326 L348 310 L358 322 Z" fill="#b5322b"/>
+<text x="470" y="496" font-size="18" fill="#b5322b">1453 进军方向</text>
+<path d="M388 396 C375 400 355 404 328 406" fill="none" stroke="#a8874a" stroke-width="3" stroke-dasharray="8 6" stroke-linecap="round"/>
 <rect x="40" y="716" width="640" height="182" fill="#f3ecdb" stroke="#d9cfb8" stroke-width="1.5"/>
 <text x="62" y="752" font-size="24" font-weight="700" fill="#2a2723">图例与读法</text>
 <circle cx="76" cy="782" r="6.5" fill="#b5322b"/>

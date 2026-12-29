@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="48" font-size="26" font-weight="700" fill="#2a2723">提马尔：土地如何变成兵</text>
+<text x="32" y="76" font-size="15" fill="#7a7264">采邑制度：国家不发饷，用土地收益换服役</text>
+<rect x="40" y="102" width="170" height="58" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="125" y="126" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">苏丹与中央</text>
+<text x="125" y="148" font-size="14" fill="#7a7264" text-anchor="middle">掌握采邑分配权</text>
+<path d="M212 131 L232 131" stroke="#b5322b" stroke-width="2.5"/>
+<path d="M226 125 L236 131 L226 137 Z" fill="#b5322b"/>
+<rect x="238" y="102" width="170" height="58" fill="#e9e2cf" stroke="#b5322b" stroke-width="2"/>
+<text x="323" y="126" font-size="17" font-weight="700" fill="#b5322b" text-anchor="middle">提马尔采邑</text>
+<text x="323" y="148" font-size="14" fill="#7a7264" text-anchor="middle">一块可收租的土地</text>
+<path d="M410 131 L430 131" stroke="#a8874a" stroke-width="2.5"/>
+<path d="M424 125 L434 131 L424 137 Z" fill="#a8874a"/>
+<rect x="436" y="102" width="164" height="58" fill="#e9e2cf" stroke="#a8874a" stroke-width="2"/>
+<text x="518" y="126" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">提马尔骑兵</text>
+<text x="518" y="148" font-size="14" fill="#7a7264" text-anchor="middle">自备马匹与装备</text>
+<path d="M323 162 L323 200" stroke="#3d6b5e" stroke-width="2.5"/>
+<path d="M317 194 L323 204 L329 194 Z" fill="#3d6b5e"/>
+<text x="336" y="186" font-size="14" fill="#3d6b5e">分给耕作者耕种</text>
+<rect x="238" y="206" width="170" height="58" fill="#e9e2cf" stroke="#3d6b5e" stroke-width="2"/>
+<text x="323" y="230" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">耕作者</text>
+<text x="323" y="252" font-size="14" fill="#7a7264" text-anchor="middle">缴什一税，不领薪饷</text>
+<path d="M518 162 L518 200" stroke="#a8874a" stroke-width="2.5"/>
+<path d="M512 194 L518 204 L524 194 Z" fill="#a8874a"/>
+<rect x="436" y="206" width="164" height="58" fill="#e9e2cf" stroke="#a8874a" stroke-width="2"/>
+<text x="518" y="230" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">随军服役</text>
+<text x="518" y="252" font-size="14" fill="#7a7264" text-anchor="middle">战时自带部分装备</text>
+<rect x="40" y="288" width="560" height="60" fill="#e9e2cf" stroke="#8a8175" stroke-width="1.6"/>
+<text x="320" y="312" font-size="15" fill="#5f584c" text-anchor="middle">土地收益 → 骑士供养 → 随军服役 → 征服新地</text>
+<text x="320" y="336" font-size="15" fill="#5f584c" text-anchor="middle">土地不是私产，回落时中央可以重新分配</text>
+<text x="32" y="380" font-size="15" fill="#5f584c">代价：耕作者被固定在土地上，骑士的忠诚决定土地归属。</text>
+<text x="32" y="408" font-size="14" fill="#7a7264">示意图 · 依据奥斯曼采邑制度的通行研究绘制</text>
+</svg>
