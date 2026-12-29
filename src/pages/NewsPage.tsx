@@ -580,6 +580,15 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
                   {p.short}
                 </button>
               ))}
+              <button
+                type="button"
+                className={`voice-voice voice-online${speech.onlineEnabled ? ' is-active' : ''}`}
+                aria-pressed={speech.onlineEnabled}
+                title="在线神经男声（需先配置 TTS Worker 地址）"
+                onClick={speech.toggleOnline}
+              >
+                在线
+              </button>
               <span className="voice-voice-note">{speech.voiceNote ?? '系统声线'}</span>
             </div>
             <span className="voice-line" aria-hidden="true">
@@ -736,7 +745,7 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
           onPrev={speech.prev}
           onNext={speech.next}
           onStop={speech.stop}
-          voice={{ value: speech.voiceId, onChange: speech.changeVoice, note: speech.voiceNote }}
+          voice={{ value: speech.voiceId, onChange: speech.changeVoice, note: speech.voiceNote, online: { enabled: speech.onlineEnabled, onClick: speech.toggleOnline } }}
         />
       )}
 

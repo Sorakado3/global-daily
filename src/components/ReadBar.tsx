@@ -16,7 +16,7 @@ interface Props {
   onNext: () => void;
   onStop: () => void;
   rates?: { value: number; onChange: (r: number) => void };
-  voice?: { value: VoicePresetId; onChange: (id: VoicePresetId) => void; note?: string };
+  voice?: { value: VoicePresetId; onChange: (id: VoicePresetId) => void; note?: string; online?: { enabled: boolean; onClick: () => void } };
 }
 
 export default function ReadBar({
@@ -100,6 +100,17 @@ export default function ReadBar({
                   {p.short}
                 </button>
               ))}
+              {voice.online && (
+                <button
+                  type="button"
+                  className={`rb-voice rb-online${voice.online.enabled ? ' is-active' : ''}`}
+                  aria-pressed={voice.online.enabled}
+                  title="在线神经男声（需先配置 TTS Worker 地址）"
+                  onClick={voice.online.onClick}
+                >
+                  在线
+                </button>
+              )}
             </div>
           )}
           {rates && (

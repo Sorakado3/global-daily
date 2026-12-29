@@ -58,6 +58,30 @@ export const VOICE_PRESETS: VoicePresetDef[] = [
 ];
 
 const VOICE_PREF_KEY = 'hqd:voice';
+const ENGINE_KEY = 'hqd:voiceEngine';
+const ONLINE_URL_KEY = 'hqd:ttsUrl';
+export type VoiceEngine = 'system' | 'online';
+/** 在线神经语音（Edge TTS / Cloudflare Worker）声线映射 */
+export const ONLINE_VOICE: Record<VoicePresetId, string> = {
+  gentle: 'zh-CN-XiaoxiaoNeural',
+  clear: 'zh-CN-XiaoyiNeural',
+  calm: 'zh-CN-YunjianNeural',
+  lullaby: 'zh-CN-YunxiNeural',
+};
+function readEngine(): VoiceEngine {
+  try {
+    return localStorage.getItem(ENGINE_KEY) === 'online' ? 'online' : 'system';
+  } catch {
+    return 'system';
+  }
+}
+function readOnlineUrl(): string {
+  try {
+    return (localStorage.getItem(ONLINE_URL_KEY) || '').trim().replace(/\/+$/, '');
+  } catch {
+    return '';
+  }
+}
 
 export function readVoicePreset(): VoicePresetId {
   try {
@@ -170,6 +194,14 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
   const [idx, setIdx] = useState(() => readPos(storageKey));
   const [voiceId, setVoiceId] = useState<VoicePresetId>(() => readVoicePreset());
   const zhVoices = useVoices();
+  const [engine, setEngine] = useState<VoiceEngine>(() => readEngine());
+  const [onlineUrl, setOnlineUrl] = useState(() => readOnlineUrl());
+  const engineRef = useRef(engine);
+  engineRef.current = engine;
+  const onlineUrlRef = useRef(onlineUrl);
+  onlineUrlRef.current = onlineUrl;
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const audioUrlRef = useRef<string | null>(null);
   const preset = VOICE_PRESETS.find((p) => p.id === voiceId) ?? VOICE_PRESETS[0];
   const picked = useMemo(() => pickVoice(zhVoices, preset), [zhVoices, preset]);
   const cancelled = useRef(true);
@@ -207,12 +239,36 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
     }
   };
 
+  const stopAudio = () => {
+    const a = audioRef.current;
+    audioRef.current = null;
+    if (a) {
+      try {
+        a.onended = null;
+        a.onerror = null;
+        a.pause();
+        a.removeAttribute('src');
+      } catch {
+        /* ignore */
+      }
+    }
+    if (audioUrlRef.current) {
+      try {
+        URL.revokeObjectURL(audioUrlRef.current);
+      } catch {
+        /* ignore */
+      }
+      audioUrlRef.current = null;
+    }
+  };
+
   const cancelSynth = () => {
+    stopAudio();
     currentUtt.current = null;
     if ('speechSynthesis' in window) window.speechSynthesis.cancel();
   };
 
-  const speakFrom = (i: number) => {
+  const speakFrom = (i: number, forceSystem = false) => {
     const list = linesRef.current;
     if (i >= list.length) {
       // 读到结尾：结束会话并清空进度
@@ -230,6 +286,47 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
     const line = list[i];
     const voice = voiceRef.current;
     const effectiveRate = rateRef.current * factorRef.current;
+    // 在线神经语音：请求 Worker 合成当前段，用 <audio> 播放；失败自动退回系统语音
+    if (!forceSystem && engineRef.current === 'online' && onlineUrlRef.current) {
+      const url = `${onlineUrlRef.current}/v1/audio/speech`;
+      const body = JSON.stringify({
+        input: line.text,
+        voice: ONLINE_VOICE[preset.id],
+        speed: Math.max(0.5, Math.min(2, effectiveRate)),
+        pitch: '0%',
+        style: 'general',
+      });
+      const alive = () => !cancelled.current && myGen === gen.current && idxRef.current === i;
+      fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body })
+        .then((r) => {
+          if (!r.ok) throw new Error(`tts ${r.status}`);
+          return r.blob();
+        })
+        .then((blob) => {
+          if (!alive()) return;
+          const objUrl = URL.createObjectURL(blob);
+          audioUrlRef.current = objUrl;
+          const a = new Audio(objUrl);
+          audioRef.current = a;
+          a.onended = () => {
+            if (!alive()) return;
+            audioRef.current = null;
+            speakFrom(i + 1);
+          };
+          a.onerror = () => {
+            if (!alive()) return;
+            speakFrom(i, true);
+          };
+          void a.play().catch(() => {
+            if (!alive()) return;
+            speakFrom(i, true);
+          });
+        })
+        .catch(() => {
+          if (alive()) speakFrom(i, true);
+        });
+      return;
+    }
     const fallbackNext = () => {
       // 浏览器语音引擎不可用 / 立即报错时，至少让高亮按字数节奏走下去
       const dur = Math.max(1800, (line.text.length * 165) / effectiveRate);
@@ -376,7 +473,48 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
     [],
   );
 
-  const voiceNote = !picked.voice
+  const toggleOnline = () => {
+    if (engineRef.current === 'online') {
+      engineRef.current = 'system';
+      setEngine('system');
+      try {
+        localStorage.setItem(ENGINE_KEY, 'system');
+      } catch {
+        /* ignore */
+      }
+      if (playingRef.current) restartCurrent();
+      return;
+    }
+    let url = onlineUrlRef.current;
+    if (!url) {
+      const input = typeof window !== 'undefined' ? window.prompt('粘贴你的 TTS Worker 地址（形如 https://world-tts.xxx.workers.dev）') : null;
+      if (!input) return;
+      url = input.trim().replace(/\/+$/, '');
+      if (!/^https?:\/\//i.test(url)) {
+        window.alert('地址需以 https:// 开头');
+        return;
+      }
+      onlineUrlRef.current = url;
+      setOnlineUrl(url);
+      try {
+        localStorage.setItem(ONLINE_URL_KEY, url);
+      } catch {
+        /* ignore */
+      }
+    }
+    engineRef.current = 'online';
+    setEngine('online');
+    try {
+      localStorage.setItem(ENGINE_KEY, 'online');
+    } catch {
+      /* ignore */
+    }
+    if (playingRef.current) restartCurrent();
+  };
+
+  const voiceNote = engine === 'online'
+    ? (onlineUrl ? `在线神经语音：${ONLINE_VOICE[preset.id]}` : '未配置在线语音地址')
+    : !picked.voice
     ? '本机没有可用中文语音，将按计时逐段高亮'
     : picked.simulated
       ? `本机未找到${preset.gender === 'male' ? '男声' : '女声'}语音，已用${preset.gender === 'male' ? '降调' : '升调'}模拟（音调约 ${Math.round(preset.pitch * (preset.gender === 'male' ? 0.62 : 1.28) * 100)}%）`
@@ -391,6 +529,8 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
     voiceId,
     changeVoice,
     voiceNote,
+    onlineEnabled: engine === 'online',
+    toggleOnline,
     toggle,
     stop,
     start,

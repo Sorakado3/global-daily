@@ -4392,3 +4392,11 @@ html[data-theme="dark"] .voice-voice.is-active { background: #e9dfcb; border-col
 @media (max-width: 360px) {
   .rb-voice, .voice-voice { padding: 2px 7px; font-size: 9.5px; }
 }
+
+/* v24 在线神经语音（Cloudflare Worker / Edge TTS） */
+.rb-voice.rb-online { border-style: dashed; }
+.rb-voice.rb-online.is-active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.voice-voice.voice-online { border-style: dashed; }
+.voice-voice.voice-online.is-active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+html[data-theme="dark"] .rb-voice.rb-online.is-active,
+html[data-theme="dark"] .voice-voice.voice-online.is-active { background: #f1e9d8; color: #1c1812; border-color: #f1e9d8; }
