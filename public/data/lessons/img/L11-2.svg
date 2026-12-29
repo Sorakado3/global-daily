@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="12" y="12" width="696" height="976" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">一片甲骨是怎样变成决定的</text>
+<text x="40" y="98" font-size="21" fill="#5c554a">从整治龟甲到存档归档的占卜工作流程</text>
+
+<rect x="40" y="128" width="640" height="520" fill="#e9e2cf"/>
+<text x="62" y="162" font-size="19" font-weight="700" fill="#2a2723">商王的决策流水线（示意）</text>
+
+<rect x="62" y="192" width="186" height="60" rx="4" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<text x="155" y="218" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">整治龟甲兽骨</text>
+<text x="155" y="240" font-size="15" fill="#7a7264" text-anchor="middle">刮背、挖槽、钻凿成窝</text>
+
+<rect x="268" y="192" width="186" height="60" rx="4" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<text x="361" y="218" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">灼烧出兆</text>
+<text x="361" y="240" font-size="15" fill="#7a7264" text-anchor="middle">背面灼烧，甲面裂纹</text>
+
+<rect x="474" y="192" width="186" height="60" rx="4" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<text x="567" y="218" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">贞人卜问</text>
+<text x="567" y="240" font-size="15" fill="#7a7264" text-anchor="middle">刻前辞与命辞</text>
+
+<rect x="474" y="310" width="186" height="60" rx="4" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<text x="567" y="336" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">王占</text>
+<text x="567" y="358" font-size="15" fill="#7a7264" text-anchor="middle">视兆判断，刻占辞</text>
+
+<rect x="268" y="310" width="186" height="60" rx="4" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<text x="361" y="336" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">执行</text>
+<text x="361" y="358" font-size="15" fill="#7a7264" text-anchor="middle">出兵、献祭、婚姻、收成</text>
+
+<rect x="62" y="310" width="186" height="60" rx="4" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<text x="155" y="336" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">应验</text>
+<text x="155" y="358" font-size="15" fill="#7a7264" text-anchor="middle">刻验辞，核对吉凶</text>
+
+<rect x="62" y="428" width="186" height="60" rx="4" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<text x="155" y="454" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">归档</text>
+<text x="155" y="476" font-size="15" fill="#7a7264" text-anchor="middle">收入甲骨窖穴</text>
+
+<rect x="268" y="428" width="186" height="60" rx="4" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<text x="361" y="454" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">同一事再问</text>
+<text x="361" y="476" font-size="15" fill="#7a7264" text-anchor="middle">反复灼烧，留下成组钻凿</text>
+
+<path d="M248 222 L268 222" stroke="#b5322b" stroke-width="3" fill="none"/>
+<path d="M268 222 l-8 -5 M268 222 l-8 5" stroke="#b5322b" stroke-width="3" fill="none"/>
+<path d="M567 252 L567 310" stroke="#b5322b" stroke-width="3" fill="none"/>
+<path d="M567 310 l-5 -9 M567 310 l5 -9" stroke="#b5322b" stroke-width="3" fill="none"/>
+<path d="M474 340 L454 340" stroke="#b5322b" stroke-width="3" fill="none"/>
+<path d="M454 340 l9 -5 M454 340 l9 5" stroke="#b5322b" stroke-width="3" fill="none"/>
+<path d="M268 340 L248 340" stroke="#b5322b" stroke-width="3" fill="none"/>
+<path d="M248 340 l9 -5 M248 340 l9 5" stroke="#b5322b" stroke-width="3" fill="none"/>
+<path d="M155 370 L155 428" stroke="#b5322b" stroke-width="3" fill="none"/>
+<path d="M155 428 l-5 -9 M155 428 l5 -9" stroke="#b5322b" stroke-width="3" fill="none"/>
+<path d="M248 458 L268 458" stroke="#b5322b" stroke-width="3" fill="none"/>
+<path d="M268 458 l-8 -5 M268 458 l-8 5" stroke="#b5322b" stroke-width="3" fill="none"/>
+<path d="M361 428 L361 370" stroke="#b5322b" stroke-width="3" fill="none"/>
+<path d="M361 370 l-5 9 M361 370 l5 9" stroke="#b5322b" stroke-width="3" fill="none"/>
+
+<text x="62" y="528" font-size="16" fill="#7a7264">一件卜辞通常含四段：前辞（时间与贞人）、命辞（所问之事）、</text>
+<text x="62" y="554" font-size="16" fill="#7a7264">占辞（王的判断）、验辞（结果）。几乎每事待卜，同事再卜。</text>
+<text x="62" y="580" font-size="16" fill="#7a7264">同一卜问反复灼烧，龟甲背面便留下成组的钻凿痕迹。</text>
+<text x="62" y="616" font-size="16" fill="#7a7264">卜辞里的疑问句以「亡祸」「有祟」「其有来艰」表达焦虑：</text>
+<text x="62" y="642" font-size="16" fill="#7a7264">王的问题，永远先交给鬼神。</text>
+
+<rect x="40" y="676" width="640" height="1" fill="#d9cfb8"/>
+<text x="40" y="714" font-size="21" font-weight="700" fill="#2a2723">几条真实的卜辞</text>
+
+<rect x="40" y="736" width="640" height="70" fill="#f6f1e3" stroke="#d9cfb8" stroke-width="1.6"/>
+<text x="58" y="764" font-size="17" fill="#2a2723">癸巳卜，贞：旬亡祸？王占曰：有祟，其有来艰。</text>
+<text x="58" y="790" font-size="15" fill="#7a7264">商王武丁时期牛肩胛骨卜辞，记占问十日内有无灾祸（中国国家博物馆藏）</text>
+
+<rect x="40" y="820" width="640" height="70" fill="#f6f1e3" stroke="#d9cfb8" stroke-width="1.6"/>
+<text x="58" y="848" font-size="17" fill="#2a2723">辛巳卜，争贞：今者王登妇好三千旅万，呼伐羌。</text>
+<text x="58" y="874" font-size="15" fill="#7a7264">在三千人之外另加一万人给妇好，出击西方的羌方（《英国所藏甲骨集》）</text>
+
+<rect x="40" y="904" width="640" height="1" fill="#d9cfb8"/>
+<text x="40" y="938" font-size="16" fill="#8a8175">示意图 · 据甲骨卜辞格式与殷墟甲骨窖藏资料绘制</text>
+</svg>

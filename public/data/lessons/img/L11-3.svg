@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1020" viewBox="0 0 720 1020" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1020" fill="#f6f1e3"/>
+<rect x="12" y="12" width="696" height="996" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">商代战车与步兵</text>
+<text x="40" y="98" font-size="21" fill="#5c554a">殷墟车马坑所见两轮马车的部件与随行装备</text>
+<text x="40" y="126" font-size="17" fill="#8a8175">线描示意 · 结构据殷墟出土实物复原，非精确比例</text>
+
+<g stroke="#2a2723" stroke-width="2.6" fill="none" stroke-linecap="round">
+<circle cx="140" cy="320" r="58"/>
+<circle cx="140" cy="320" r="12"/>
+<path d="M140 262 L140 378 M82 320 L198 320 M99 279 L181 361 M181 279 L99 361" stroke-width="1.6"/>
+
+<path d="M184 346 L384 306 L470 288" stroke-width="3"/>
+<path d="M384 306 L382 344" stroke-width="2"/>
+<path d="M384 306 L422 316" stroke-width="2"/>
+<path d="M184 346 L184 300" stroke-width="2"/>
+<path d="M184 300 L220 300" stroke-width="2"/>
+<path d="M198 320 L232 320" stroke-width="2"/>
+<path d="M220 300 L220 320 M232 300 L232 320" stroke-width="2"/>
+<path d="M184 346 L166 366 M226 342 L212 362" stroke-width="2"/>
+</g>
+
+<rect x="184" y="276" width="74" height="36" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.4"/>
+<text x="221" y="301" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">舆</text>
+<text x="290" y="262" font-size="18" font-weight="700" fill="#2a2723">车厢（舆）</text>
+<text x="330" y="378" font-size="18" font-weight="700" fill="#2a2723">独辕 · 单衡 · 双轭</text>
+
+<g stroke="#2a2723" stroke-width="2.4" fill="none">
+<path d="M384 306 C 416 272, 448 248, 476 236"/>
+<path d="M476 236 C 512 220, 546 220, 572 234"/>
+<path d="M572 234 L604 220"/>
+<path d="M476 236 L464 194"/>
+<path d="M520 222 L516 184"/>
+<path d="M562 228 L566 190"/>
+<path d="M438 254 L430 214"/>
+</g>
+<circle cx="604" cy="214" r="6" fill="#2a2723"/>
+<path d="M586 248 C 592 230, 594 220, 592 212" stroke="#2a2723" stroke-width="2.2" fill="none"/>
+<path d="M550 252 C 556 234, 558 226, 558 216" stroke="#2a2723" stroke-width="2.2" fill="none"/>
+<text x="530" y="170" font-size="19" font-weight="700" fill="#2a2723">马（两匹）</text>
+
+<text x="140" y="404" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">车轮</text>
+<text x="140" y="428" font-size="16" fill="#7a7264" text-anchor="middle">两轮，轮辐十根</text>
+
+<rect x="40" y="464" width="640" height="1" fill="#d9cfb8"/>
+<text x="40" y="498" font-size="19" font-weight="700" fill="#2a2723">随行装备：仪仗与实战并存</text>
+
+<g stroke="#2a2723" stroke-width="2.4" fill="none">
+<path d="M92 552 L92 672"/>
+<path d="M92 558 L70 602"/>
+<path d="M92 558 L116 602"/>
+<path d="M92 612 C 74 624, 74 648, 92 656 C 110 648, 110 624, 92 612"/>
+<path d="M70 676 L62 712 M114 676 L122 712" stroke-width="2"/>
+</g>
+<path d="M80 538 L104 538 L92 514 Z" fill="#2a2723"/>
+<text x="92" y="744" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">戈</text>
+<text x="92" y="770" font-size="16" fill="#7a7264" text-anchor="middle">铜戈九十一件</text>
+
+<g stroke="#2a2723" stroke-width="2.4" fill="none">
+<path d="M300 572 L300 702"/>
+<path d="M300 564 L290 548 L310 548 Z" fill="#2a2723"/>
+<path d="M300 612 C 278 628, 278 656, 300 664 C 322 656, 322 628, 300 612"/>
+</g>
+<text x="300" y="744" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">大铜钺</text>
+<text x="300" y="770" font-size="16" fill="#7a7264" text-anchor="middle">铭「妇好」，重约9公斤</text>
+
+<g stroke="#2a2723" stroke-width="2.4" fill="none">
+<path d="M474 578 L474 708"/>
+<path d="M456 578 L492 578"/>
+<path d="M460 590 L488 590"/>
+<path d="M474 552 C 504 564, 510 600, 488 614"/>
+</g>
+<text x="474" y="744" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">玉戈与弓形器</text>
+<text x="474" y="770" font-size="16" fill="#7a7264" text-anchor="middle">玉戈五十四件</text>
+
+<rect x="40" y="800" width="640" height="1" fill="#d9cfb8"/>
+<text x="40" y="836" font-size="19" fill="#2a2723">一辆车需要五个以上的部门同时动手</text>
+<text x="40" y="866" font-size="17" fill="#5c554a">青铜铸件、漆木车厢、皮革挽具、马匹饲养、驾车与御者，缺一不可；</text>
+<text x="40" y="892" font-size="17" fill="#5c554a">2005至2006年安阳钢铁厂西南发现十座车马坑，五辆车横列排放，规格罕见。</text>
+<text x="40" y="928" font-size="17" fill="#5c554a">大铜钺与玉戈是权力的标记，刃部无痕的铜戈才真正上过战场。</text>
+
+<text x="40" y="978" font-size="16" fill="#8a8175">示意图 · 据殷墟车马坑出土实物与妇好墓兵器线描绘制</text>
+</svg>

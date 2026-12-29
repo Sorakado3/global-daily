@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="46" font-size="25" font-weight="700" fill="#2a2723">内服与外服：王畿与方国</text>
+<text x="32" y="72" font-size="15" fill="#7a7264">商代晚期（约前1450年前后）· 甲骨文所见的政治空间</text>
+<text x="32" y="94" font-size="15" fill="#7a7264">王畿（内服）：侯、甸、男、卫之属</text>
+
+<rect x="176" y="106" width="288" height="206" rx="4" fill="#e9e2cf" stroke="#8a8175" stroke-width="1.6" stroke-dasharray="7 5"/>
+
+<rect x="248" y="172" width="144" height="70" fill="#b5322b"/>
+<text x="320" y="204" font-size="23" font-weight="700" fill="#f6f1e3" text-anchor="middle">大邑商</text>
+<text x="320" y="230" font-size="16" fill="#f6f1e3" text-anchor="middle">殷（安阳小屯）</text>
+
+<circle cx="222" cy="146" r="28" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="2"/>
+<text x="222" y="152" font-size="17" fill="#3d6b5e" text-anchor="middle">土方</text>
+<circle cx="118" cy="212" r="28" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="2"/>
+<text x="118" y="218" font-size="17" fill="#3d6b5e" text-anchor="middle">羌方</text>
+<circle cx="126" cy="288" r="28" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="2"/>
+<text x="126" y="294" font-size="17" fill="#3d6b5e" text-anchor="middle">邛方</text>
+<circle cx="446" cy="150" r="28" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="2"/>
+<text x="446" y="156" font-size="17" fill="#3d6b5e" text-anchor="middle">鬼方</text>
+<circle cx="504" cy="238" r="28" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="2"/>
+<text x="504" y="244" font-size="17" fill="#3d6b5e" text-anchor="middle">巴方</text>
+<circle cx="432" cy="288" r="28" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="2"/>
+<text x="432" y="294" font-size="17" fill="#3d6b5e" text-anchor="middle">荆楚</text>
+
+<path d="M192 154 L252 186" stroke="#b5322b" stroke-width="2" fill="none"/>
+<path d="M144 220 L250 206" stroke="#b5322b" stroke-width="2" fill="none"/>
+<path d="M154 274 L256 226" stroke="#b5322b" stroke-width="2" fill="none"/>
+<path d="M420 164 L386 192" stroke="#b5322b" stroke-width="2" fill="none"/>
+<path d="M478 238 L390 212" stroke="#b5322b" stroke-width="2" fill="none"/>
+<path d="M408 268 L382 226" stroke="#b5322b" stroke-width="2" fill="none"/>
+
+<path d="M42 344 L68 344" stroke="#b5322b" stroke-width="2.4"/>
+<text x="76" y="350" font-size="15" fill="#5c554a">征伐路线</text>
+<circle cx="200" cy="344" r="10" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="2"/>
+<text x="218" y="350" font-size="15" fill="#5c554a">方国（外服）</text>
+<rect x="372" y="334" width="20" height="20" fill="#b5322b"/>
+<text x="400" y="350" font-size="15" fill="#5c554a">商王都</text>
+
+<rect x="30" y="368" width="580" height="1" fill="#d9cfb8"/>
+<text x="32" y="398" font-size="15" fill="#8a8175">示意图 · 据甲骨文所载方国名称与殷墟位置绘制，方位为相对示意</text>
+</svg>

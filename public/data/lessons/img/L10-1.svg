@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="66" font-size="34" font-weight="700" fill="#2a2723">商代早期的中原与长江中游</text>
+<text x="40" y="102" font-size="20" fill="#5c554a">早商都邑、方国与原料通道 · 方位相对正确，非等比地图</text>
+<rect x="40" y="130" width="640" height="700" fill="#efe6d2" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M 40 385 C 150 362, 260 344, 379 352 C 480 358, 580 330, 680 288" fill="none" stroke="#3b6a8f" stroke-width="9" opacity="0.85"/>
+<text x="596" y="300" font-size="19" fill="#3b6a8f" font-weight="700">黄河</text>
+<path d="M 40 800 C 150 780, 300 786, 430 762 C 540 742, 620 720, 680 700" fill="none" stroke="#3b6a8f" stroke-width="9" opacity="0.85"/>
+<text x="300" y="812" font-size="19" fill="#3b6a8f" font-weight="700">长江</text>
+<path d="M 172 578 C 300 552, 460 520, 680 486" fill="none" stroke="#3b6a8f" stroke-width="6" opacity="0.7"/>
+<text x="516" y="566" font-size="18" fill="#3b6a8f" font-weight="700">淮水一带</text>
+<path d="M 205 372 C 200 392, 196 408, 190 424" fill="none" stroke="#3b6a8f" stroke-width="4" opacity="0.7"/>
+<text x="196" y="444" font-size="17" fill="#3b6a8f">洛河</text>
+<path d="M 642 810 C 560 730, 480 620, 400 420" fill="none" stroke="#a8874a" stroke-width="4" stroke-dasharray="12 9"/>
+<polygon points="400,420 392,436 408,434" fill="#a8874a"/>
+<text x="560" y="700" font-size="19" fill="#a8874a" font-weight="700" transform="rotate(-62 560 700)">铜料北运</text>
+<path d="M 680 432 C 560 418, 470 392, 396 366" fill="none" stroke="#a8874a" stroke-width="4" stroke-dasharray="12 9"/>
+<polygon points="396,366 412,358 410,374" fill="#a8874a"/>
+<text x="486" y="428" font-size="19" fill="#a8874a" font-weight="700">海盐与河东盐</text>
+<path d="M 396 372 C 450 470, 490 600, 512 722" fill="none" stroke="#3d6b5e" stroke-width="4" stroke-dasharray="12 9"/>
+<polygon points="512,722 502,706 520,706" fill="#3d6b5e"/>
+<text x="380" y="530" font-size="19" fill="#3d6b5e" font-weight="700" transform="rotate(74 380 530)">工艺与器物流向</text>
+<circle cx="511" cy="220" r="9" fill="#f6f1e3" stroke="#8a8175" stroke-width="3"/>
+<text x="528" y="216" font-size="21" font-weight="700" fill="#2a2723">安阳</text>
+<text x="528" y="240" font-size="17" fill="#5c554a">后世殷都所在</text>
+<circle cx="379" cy="355" r="12" fill="#b5322b" stroke="#b5322b" stroke-width="2"/>
+<text x="330" y="308" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">郑州商城</text>
+<text x="330" y="332" font-size="17" fill="#5c554a" text-anchor="end">外城逾10平方公里</text>
+<circle cx="209" cy="358" r="11" fill="#b5322b" stroke="#b5322b" stroke-width="2"/>
+<text x="188" y="300" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">偃师商城</text>
+<text x="188" y="324" font-size="17" fill="#5c554a" text-anchor="end">三重城垣的早商都邑</text>
+<circle cx="209" cy="386" r="6" fill="#2a2723"/>
+<path d="M 206 386 L 176 396" stroke="#8a8175" stroke-width="1.5" fill="none"/>
+<text x="172" y="404" font-size="19" fill="#2a2723" text-anchor="end">二里头</text>
+<text x="172" y="424" font-size="16" fill="#5c554a" text-anchor="end">偃师西南约六公里</text>
+<circle cx="510" cy="740" r="11" fill="#3d6b5e" stroke="#3d6b5e" stroke-width="2"/>
+<text x="490" y="694" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">盘龙城</text>
+<text x="490" y="718" font-size="17" fill="#5c554a" text-anchor="end">长江中游的方国城邑</text>
+<circle cx="642" cy="810" r="8" fill="#a8874a" stroke="#a8874a" stroke-width="2"/>
+<text x="634" y="790" font-size="20" font-weight="700" fill="#2a2723" text-anchor="end">大冶</text>
+<text x="634" y="836" font-size="16" fill="#5c554a" text-anchor="end">铜矿所在</text>
+<rect x="40" y="858" width="640" height="92" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<circle cx="66" cy="884" r="9" fill="#b5322b"/>
+<text x="84" y="891" font-size="19" fill="#2a2723">商王都城</text>
+<circle cx="230" cy="884" r="9" fill="#3d6b5e"/>
+<text x="248" y="891" font-size="19" fill="#2a2723">方国与铸铜聚落</text>
+<circle cx="440" cy="884" r="8" fill="#a8874a"/>
+<text x="458" y="891" font-size="19" fill="#2a2723">原料产地与流向</text>
+<text x="40" y="976" font-size="18" fill="#8a8175">示意图 · 据河南省文物考古研究院、郑州市文物考古研究院公开资料绘制</text>
+</svg>

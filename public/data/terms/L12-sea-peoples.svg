@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="50" font-size="26" font-weight="700" fill="#2a2723">海上民族</text>
+<text x="32" y="76" font-size="16" fill="#5c554a">埃及铭文中被击败的沿海族群统称 · 前1208—前1176年</text>
+<rect x="32" y="100" width="576" height="72" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="48" y="124" font-size="19" font-weight="700" fill="#b5322b">麦伦普塔石碑　前1208年</text>
+<text x="48" y="156" font-size="18" fill="#2a2723">舍尔登、图尔舒、埃克维什、卢卡、泰雷什</text>
+<rect x="32" y="186" width="576" height="72" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="48" y="210" font-size="19" font-weight="700" fill="#b5322b">拉美西斯三世铭文　前1176年</text>
+<text x="48" y="242" font-size="18" fill="#2a2723">舍尔登、埃克维什、卢卡、泰雷什</text>
+<rect x="32" y="272" width="576" height="72" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="48" y="296" font-size="19" font-weight="700" fill="#b5322b">拉美西斯三世浮雕　前1176年</text>
+<text x="48" y="328" font-size="18" fill="#2a2723">佩莱塞特、舍克勒什、韦舍什</text>
+<text x="32" y="410" font-size="16" fill="#8a8175">示意图 · 族群名取自埃及铭文的常见译写，身份与来源至今未定</text>
+</svg>

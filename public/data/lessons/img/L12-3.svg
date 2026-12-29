@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1240" viewBox="0 0 720 1240" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1240" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1220" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">一条链如何同时绷断</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">宫廷分工：上游资源 → 四个中枢 → 四个结局</text>
+<rect x="40" y="120" width="290" height="480" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="60" y="156" font-size="22" font-weight="700" fill="#2a2723">上游：靠远途换来的东西</text>
+<rect x="60" y="174" width="250" height="62" fill="#efe7d2" stroke="#a8874a" stroke-width="2"/>
+<text x="74" y="200" font-size="19" font-weight="700" fill="#2a2723">锡：阿富汗—中亚</text>
+<text x="74" y="224" font-size="15" fill="#5c554a">约2500公里</text>
+<path d="M 310 205 L 400 205" fill="none" stroke="#8a8175" stroke-width="3" marker-end="url(#a3)"/>
+<rect x="60" y="254" width="250" height="62" fill="#efe7d2" stroke="#a8874a" stroke-width="2"/>
+<text x="74" y="280" font-size="19" font-weight="700" fill="#2a2723">铜：塞浦路斯与安纳托利亚</text>
+<text x="74" y="304" font-size="15" fill="#5c554a">海运数百公里</text>
+<path d="M 310 285 L 400 285" fill="none" stroke="#8a8175" stroke-width="3" marker-end="url(#a3)"/>
+<rect x="60" y="334" width="250" height="62" fill="#efe7d2" stroke="#a8874a" stroke-width="2"/>
+<text x="74" y="360" font-size="19" font-weight="700" fill="#2a2723">象牙与玻璃：撒丁岛等</text>
+<text x="74" y="384" font-size="15" fill="#5c554a">经乌加里特中转</text>
+<path d="M 310 365 L 400 365" fill="none" stroke="#8a8175" stroke-width="3" marker-end="url(#a3)"/>
+<rect x="60" y="414" width="250" height="62" fill="#efe7d2" stroke="#a8874a" stroke-width="2"/>
+<text x="74" y="440" font-size="19" font-weight="700" fill="#2a2723">羊毛与油：迈锡尼等地</text>
+<text x="74" y="464" font-size="15" fill="#5c554a">海运至近东</text>
+<path d="M 310 445 L 400 445" fill="none" stroke="#8a8175" stroke-width="3" marker-end="url(#a3)"/>
+<rect x="60" y="494" width="250" height="62" fill="#efe7d2" stroke="#a8874a" stroke-width="2"/>
+<text x="74" y="520" font-size="19" font-weight="700" fill="#2a2723">粮食：叙利亚与两河</text>
+<text x="74" y="544" font-size="15" fill="#5c554a">供给宫廷与工匠</text>
+<path d="M 310 525 L 400 525" fill="none" stroke="#8a8175" stroke-width="3" marker-end="url(#a3)"/>
+<defs><marker id="a3" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 z" fill="#8a8175"/></marker><marker id="a4" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 z" fill="#b5322b"/></marker></defs>
+<rect x="400" y="120" width="280" height="480" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="420" y="156" font-size="22" font-weight="700" fill="#2a2723">中枢：宫廷与账簿</text>
+<rect x="420" y="170" width="240" height="76" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="434" y="200" font-size="21" font-weight="700" fill="#2a2723">赫梯</text>
+<text x="434" y="224" font-size="15" fill="#5c554a">铜与木料的垄断者</text>
+<text x="434" y="244" font-size="15" fill="#b5322b">前1200年前后失都</text>
+<path d="M 540 246 L 540 280 L 600 280" fill="none" stroke="#b5322b" stroke-width="3" marker-end="url(#a4)"/>
+<rect x="420" y="265" width="240" height="76" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="434" y="295" font-size="21" font-weight="700" fill="#2a2723">迈锡尼</text>
+<text x="434" y="319" font-size="15" fill="#5c554a">宫殿统管羊毛与油</text>
+<text x="434" y="339" font-size="15" fill="#b5322b">前1180年前后停摆</text>
+<path d="M 540 341 L 540 375 L 600 375" fill="none" stroke="#b5322b" stroke-width="3" marker-end="url(#a4)"/>
+<rect x="420" y="360" width="240" height="76" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="434" y="390" font-size="21" font-weight="700" fill="#2a2723">乌加里特</text>
+<text x="434" y="414" font-size="15" fill="#5c554a">象牙、锡与铜的转口</text>
+<text x="434" y="434" font-size="15" fill="#b5322b">前1190年前后焚毁</text>
+<path d="M 540 436 L 540 470 L 600 470" fill="none" stroke="#b5322b" stroke-width="3" marker-end="url(#a4)"/>
+<rect x="420" y="455" width="240" height="76" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="434" y="485" font-size="21" font-weight="700" fill="#2a2723">埃及</text>
+<text x="434" y="509" font-size="15" fill="#5c554a">迦南与库苏贡赋的收取</text>
+<text x="434" y="529" font-size="15" fill="#b5322b">前1070年前后收缩</text>
+<path d="M 540 531 L 540 565 L 600 565" fill="none" stroke="#b5322b" stroke-width="3" marker-end="url(#a4)"/>
+<text x="40" y="640" font-size="24" font-weight="700" fill="#2a2723">断点：三处同时失守的环节</text>
+<rect x="40" y="660" width="200" height="120" fill="#efe7d2" stroke="#a8874a" stroke-width="2"/>
+<text x="56" y="700" font-size="21" font-weight="700" fill="#2a2723">海运通道</text>
+
+<text x="56" y="730" font-size="15" fill="#5c554a">海上袭扰与船只折损，长</text>
+<text x="56" y="756" font-size="15" fill="#5c554a">途贸易停摆</text>
+<rect x="255" y="660" width="200" height="120" fill="#efe7d2" stroke="#a8874a" stroke-width="2"/>
+<text x="271" y="700" font-size="21" font-weight="700" fill="#2a2723">宫廷分配</text>
+
+<text x="271" y="730" font-size="15" fill="#5c554a">粮食与金属无法再按名单</text>
+<text x="271" y="756" font-size="15" fill="#5c554a">下发</text>
+<rect x="470" y="660" width="200" height="120" fill="#efe7d2" stroke="#a8874a" stroke-width="2"/>
+<text x="486" y="700" font-size="21" font-weight="700" fill="#2a2723">书吏队伍</text>
+
+<text x="486" y="730" font-size="15" fill="#5c554a">档案中断，文字随之无人</text>
+<text x="486" y="756" font-size="15" fill="#5c554a">能读</text>
+<text x="40" y="830" font-size="24" font-weight="700" fill="#2a2723">结局：四种不同的下坠</text>
+<rect x="40" y="850" width="145" height="110" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="54" y="886" font-size="20" font-weight="700" fill="#2a2723">哈图沙</text>
+<text x="54" y="916" font-size="15" fill="#5c554a">都城焚毁，档案散</text>
+<text x="54" y="942" font-size="15" fill="#5c554a">在废墟中</text>
+<rect x="200" y="850" width="145" height="110" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="214" y="886" font-size="20" font-weight="700" fill="#2a2723">宫殿体系</text>
+<text x="214" y="916" font-size="15" fill="#5c554a">账簿停写，线形文</text>
+<text x="214" y="942" font-size="15" fill="#5c554a">字B断笔</text>
+<rect x="360" y="850" width="145" height="110" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="374" y="886" font-size="20" font-weight="700" fill="#2a2723">乌加里特</text>
+<text x="374" y="916" font-size="15" fill="#5c554a">王宫与档案库同葬</text>
+<text x="374" y="942" font-size="15" fill="#5c554a">于火</text>
+<rect x="520" y="850" width="145" height="110" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="534" y="886" font-size="20" font-weight="700" fill="#2a2723">埃及</text>
+<text x="534" y="916" font-size="15" fill="#5c554a">守住尼罗河谷，失</text>
+<text x="534" y="942" font-size="15" fill="#5c554a">去亚洲行省</text>
+<rect x="40" y="990" width="640" height="200" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="1030" font-size="22" font-weight="700" fill="#2a2723">为什么同时断</text>
+<text x="62" y="1064" font-size="18" fill="#2a2723">专业化分工没有冗余：一处停摆，上游无处可卖，下游无处可买。</text>
+<text x="62" y="1096" font-size="18" fill="#2a2723">宫廷靠征发维持再分配，灾年与战争让征发超过极限。</text>
+<text x="62" y="1128" font-size="18" fill="#2a2723">书吏是宫廷的雇员，宫殿倒塌，文字与档案一同消失。</text>
+<text x="62" y="1160" font-size="18" fill="#2a2723">普通家庭最先失去的是配给与秩序，随后才是土地与姓名。</text>
+<text x="40" y="1222" font-size="15" fill="#8a8175">示意图 · 据《世界历史长卷》课程资料绘制</text>
+</svg>

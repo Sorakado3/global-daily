@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1240" viewBox="0 0 720 1240" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1240" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1220" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">崩溃前后六十年</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">约前1350—前1070年 · 关键节点与事件</text>
+<line x1="205" y1="140" x2="205" y2="1140" stroke="#8a8175" stroke-width="2"/>
+<circle cx="205" cy="167" r="8" fill="#a8874a"/>
+<text x="188" y="175" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约前1350年</text>
+<text x="225" y="175" font-size="19" fill="#2a2723">乌加里特全盛：象牙、铜锭与油酒每日进出港口</text>
+<circle cx="205" cy="249" r="8" fill="#a8874a"/>
+<text x="188" y="257" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约前1300年</text>
+<text x="225" y="257" font-size="19" fill="#2a2723">盘庚迁殷，商朝重心落到殷墟</text>
+<circle cx="205" cy="331" r="8" fill="#a8874a"/>
+<text x="188" y="339" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约前1290年</text>
+<text x="225" y="339" font-size="19" fill="#2a2723">赫梯与阿尔帕斯哈订盟约，威卢沙等名入条款</text>
+<circle cx="205" cy="413" r="8" fill="#a8874a"/>
+<text x="188" y="421" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约前1250年</text>
+<text x="225" y="421" font-size="19" fill="#2a2723">图德哈里耶四世即位，赫梯忙于西部战事与政变</text>
+<circle cx="205" cy="495" r="8" fill="#b5322b"/>
+<text x="188" y="503" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约前1210年</text>
+<text x="225" y="503" font-size="19" fill="#2a2723">苏皮卢利乌马一世战死沙场，继承者死于瘟疫</text>
+<circle cx="205" cy="577" r="8" fill="#b5322b"/>
+<text x="188" y="585" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约前1208年</text>
+<text x="225" y="585" font-size="19" fill="#2a2723">麦伦普塔碑刻下海民名单，碑后被用作垫脚石</text>
+<circle cx="205" cy="659" r="8" fill="#b5322b"/>
+<text x="188" y="667" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约前1190年</text>
+<text x="225" y="667" font-size="19" fill="#2a2723">乌加里特焚毁，泥板未及寄出即被烤干</text>
+<circle cx="205" cy="741" r="8" fill="#b5322b"/>
+<text x="188" y="749" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约前1180年</text>
+<text x="225" y="749" font-size="19" fill="#2a2723">皮洛斯宫殿烧穿，线性B账簿中断</text>
+<circle cx="205" cy="823" r="8" fill="#b5322b"/>
+<text x="188" y="831" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约前1176年</text>
+<text x="225" y="831" font-size="19" fill="#2a2723">拉美西斯三世在麦底奈特哈布挡住塔尔苏斯联军</text>
+<circle cx="205" cy="905" r="8" fill="#b5322b"/>
+<text x="188" y="913" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约前1150年</text>
+<text x="225" y="913" font-size="19" fill="#2a2723">底比斯与提林斯相继陷落，迈锡尼退入山村</text>
+<circle cx="205" cy="987" r="8" fill="#2a2723"/>
+<text x="188" y="995" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约前1200年</text>
+<text x="225" y="995" font-size="19" fill="#2a2723">苏皮卢利乌马二世在位，赫梯核心地带退守</text>
+<circle cx="205" cy="1069" r="8" fill="#2a2723"/>
+<text x="188" y="1077" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">约前1070年</text>
+<text x="225" y="1077" font-size="19" fill="#2a2723">拉美西斯十一世死于利比亚人之手，新王国终结</text>
+<rect x="40" y="1150" width="640" height="60" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="1188" font-size="19" fill="#2a2723">朱红为崩溃期节点；赭金为其后仍延续的王国；墨色为帝国终局</text>
+<text x="40" y="1232" font-size="17" fill="#8a8175">示意图 · 据《世界历史长卷》课程资料绘制</text>
+</svg>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="50" font-size="26" font-weight="700" fill="#2a2723">东地中海</text>
+<text x="32" y="76" font-size="16" fill="#5c554a">安纳托利亚、塞浦路斯、黎凡特与爱琴海之间的海域</text>
+<rect x="40" y="100" width="560" height="250" fill="#dfe7e6"/>
+<path d="M 40 170 L 140 110 L 330 96 L 420 130 L 400 190 L 220 210 L 60 210 Z" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<path d="M 400 190 L 470 200 L 520 250 L 470 300 L 400 280 Z" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<path d="M 470 300 L 600 300 L 600 350 L 470 350 Z" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<ellipse cx="330" cy="250" rx="38" ry="13" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<ellipse cx="170" cy="270" rx="46" ry="14" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="150" y="140" font-size="17" fill="#5c554a">安纳托利亚</text>
+<text x="490" y="240" font-size="16" fill="#5c554a">叙利亚</text>
+<text x="500" y="335" font-size="16" fill="#5c554a">埃及</text>
+<text x="296" y="240" font-size="15" fill="#2a2723">塞浦路斯</text>
+<text x="128" y="256" font-size="15" fill="#2a2723">克里特</text>
+<text x="60" y="135" font-size="16" fill="#5c554a">爱琴海</text>
+<circle cx="250" cy="120" r="6" fill="#b5322b"/><text x="262" y="126" font-size="16" fill="#2a2723">哈图沙</text>
+<circle cx="452" cy="225" r="6" fill="#b5322b"/><text x="464" y="231" font-size="16" fill="#2a2723">乌加里特</text>
+<circle cx="330" cy="215" r="6" fill="#b5322b"/><text x="342" y="221" font-size="16" fill="#2a2723">阿拉什亚</text>
+<circle cx="85" cy="190" r="6" fill="#b5322b"/><text x="97" y="196" font-size="16" fill="#2a2723">迈锡尼</text>
+<circle cx="540" cy="325" r="6" fill="#b5322b"/><text x="552" y="331" font-size="16" fill="#2a2723">底比斯</text>
+<circle cx="600" cy="190" r="6" fill="#b5322b"/><text x="600" y="168" font-size="16" fill="#2a2723" text-anchor="end">巴比伦</text>
+<path d="M 300 120 Q 420 140 450 215" fill="none" stroke="#a8874a" stroke-width="3" marker-end="url(#m4)"/>
+<path d="M 330 262 Q 400 280 440 240" fill="none" stroke="#a8874a" stroke-width="3" marker-end="url(#m4)"/>
+<defs><marker id="m4" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L9 3.5 L0 7 z" fill="#a8874a"/></marker></defs>
+<rect x="40" y="366" width="560" height="44" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="54" y="394" font-size="16" fill="#2a2723">赭金箭头为铜与锡的远途流向：海上接力超过两千公里</text>
+<text x="32" y="430" font-size="15" fill="#8a8175">示意图 · 据《世界历史长卷》课程资料绘制，位置非等比</text>
+</svg>

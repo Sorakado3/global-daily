@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="54" font-size="30" font-weight="700" fill="#2a2723">偃师商城的三重城垣</text>
+<text x="34" y="84" font-size="19" fill="#5c554a">河南洛阳偃师 · 1983年发现 · 遗址总面积约2平方公里</text>
+<rect x="46" y="106" width="330" height="266" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<text x="60" y="132" font-size="19" fill="#5c554a">大城</text>
+<rect x="86" y="146" width="250" height="206" fill="#f7f2e6" stroke="#b5322b" stroke-width="2.5"/>
+<text x="100" y="174" font-size="19" fill="#5c554a">小城</text>
+<rect x="146" y="192" width="130" height="94" fill="#efe6d2" stroke="#a8874a" stroke-width="2.5"/>
+<text x="160" y="220" font-size="19" fill="#2a2723">宫城</text>
+<text x="160" y="246" font-size="16" fill="#5c554a">十余座大型</text>
+<text x="160" y="268" font-size="16" fill="#5c554a">宫室基址</text>
+<rect x="272" y="300" width="54" height="36" fill="#dde8ee" stroke="#3b6a8f" stroke-width="2"/>
+<text x="284" y="324" font-size="16" fill="#3b6a8f">池苑</text>
+<text x="46" y="396" font-size="16" fill="#3b6a8f">池苑水面约2600平方米</text>
+<line x1="392" y1="200" x2="500" y2="200" stroke="#8a8175" stroke-width="1.5"/>
+<text x="508" y="206" font-size="18" fill="#2a2723">城门</text>
+<line x1="392" y1="240" x2="500" y2="240" stroke="#8a8175" stroke-width="1.5"/>
+<text x="508" y="246" font-size="18" fill="#2a2723">水道</text>
+<line x1="392" y1="280" x2="500" y2="280" stroke="#8a8175" stroke-width="1.5"/>
+<text x="508" y="286" font-size="18" fill="#2a2723">作坊</text>
+<text x="34" y="420" font-size="16" fill="#8a8175">示意图 · 据中国社会科学院考古研究所偃师商城考古队公开资料绘制</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="50" font-size="26" font-weight="700" fill="#2a2723">卜辞的四段程式</text>
+<text x="32" y="76" font-size="15" fill="#7a7264">以商王武丁时期一块牛胛骨卜辞为例 · 国博藏刻辞卜骨</text>
+
+<rect x="32" y="94" width="120" height="34" fill="#b5322b"/>
+<text x="92" y="117" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">前辞</text>
+<text x="168" y="117" font-size="17" fill="#2a2723">癸巳卜，贞：</text>
+<text x="300" y="117" font-size="15" fill="#7a7264">记占卜日期与贞人</text>
+
+<rect x="32" y="140" width="120" height="34" fill="#a8874a"/>
+<text x="92" y="163" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">命辞</text>
+<text x="168" y="163" font-size="17" fill="#2a2723">旬亡祸？</text>
+<text x="300" y="163" font-size="15" fill="#7a7264">所问之事</text>
+
+<rect x="32" y="186" width="120" height="34" fill="#3d6b5e"/>
+<text x="92" y="209" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">占辞</text>
+<text x="168" y="209" font-size="17" fill="#2a2723">王占曰：有祟，其有来艰。</text>
+<text x="452" y="209" font-size="15" fill="#7a7264">视兆判断</text>
+
+<rect x="32" y="232" width="120" height="34" fill="#3b6a8f"/>
+<text x="92" y="255" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">验辞</text>
+<text x="168" y="255" font-size="17" fill="#2a2723">迄至五日丁酉，允有来艰自西</text>
+
+<rect x="32" y="288" width="576" height="60" fill="#e9e2cf"/>
+<text x="50" y="312" font-size="17" fill="#2a2723">贞人：负责整治龟甲、钻凿灼烧、占问与刻辞的史官集团</text>
+<text x="50" y="338" font-size="16" fill="#5c554a">卜辞前辞常记其名；同一事由往往反复灼烧数问，龟甲背面留下成组钻凿痕</text>
+
+<rect x="30" y="368" width="580" height="1" fill="#d9cfb8"/>
+<text x="32" y="396" font-size="15" fill="#8a8175">示意图 · 据中国国家博物馆藏商代刻辞卜骨「卜骨」释文绘制</text>
+</svg>

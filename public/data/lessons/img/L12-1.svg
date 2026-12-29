@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1150" viewBox="0 0 720 1150" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1150" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1130" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">东地中海的崩溃舞台</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">约公元前1300—前1150年 · 遗址、港口与铜锡流向</text>
+<rect x="40" y="120" width="640" height="620" fill="#dfe7e6"/><path d="M 60 300 L 150 190 L 330 140 L 470 180 L 520 290 L 430 360 L 210 380 L 70 350 Z" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<path d="M 430 360 L 520 380 L 560 470 L 500 560 L 430 520 L 400 430 Z" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<path d="M 500 560 L 660 520 L 660 700 L 470 700 L 430 610 Z" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<path d="M 60 300 L 120 290 L 160 330 L 150 420 L 80 430 Z" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<ellipse cx="250" cy="470" rx="70" ry="22" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<ellipse cx="330" cy="420" rx="42" ry="15" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<path d="M 590 700 L 610 700 L 610 740 L 590 740 Z" fill="#3b6a8f" opacity="0.25"/>
+<path d="M 540 470 L 545 560 L 552 660 L 556 730" fill="none" stroke="#3b6a8f" stroke-width="7" stroke-linecap="round"/>
+<text x="566" y="660" font-size="17" fill="#3b6a8f">尼罗河</text>
+<circle cx="390" cy="215" r="13" fill="#b5322b"/><text x="390" y="223" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">1</text><text x="390" y="253" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">哈图沙</text>
+<circle cx="230" cy="255" r="13" fill="#b5322b"/><text x="230" y="263" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">2</text><text x="230" y="293" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">阿拉斯哈铜矿</text>
+<circle cx="505" cy="470" r="13" fill="#b5322b"/><text x="505" y="478" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">3</text><text x="505" y="508" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">乌加里特</text>
+<circle cx="330" cy="420" r="13" fill="#b5322b"/><text x="330" y="428" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">4</text><text x="330" y="458" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">阿拉什亚</text>
+<circle cx="140" cy="395" r="13" fill="#b5322b"/><text x="140" y="403" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">5</text><text x="140" y="433" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">迈锡尼</text>
+<circle cx="250" cy="470" r="13" fill="#b5322b"/><text x="250" y="478" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">6</text><text x="250" y="508" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">克里特</text>
+<circle cx="600" cy="625" r="13" fill="#b5322b"/><text x="600" y="633" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">7</text><text x="600" y="663" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">底比斯</text>
+<circle cx="470" cy="395" r="13" fill="#b5322b"/><text x="470" y="403" font-size="19" font-weight="700" fill="#f6f1e3" text-anchor="middle">8</text><text x="470" y="433" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">威卢沙</text>
+<text x="270" y="205" font-size="17" fill="#5c554a">安纳托利亚高原</text>
+<text x="150" y="150" font-size="17" fill="#5c554a">爱琴海</text>
+<text x="560" y="430" font-size="17" fill="#5c554a">叙利亚</text>
+<defs><marker id="ah" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 z" fill="#a8874a"/></marker>
+<marker id="ah2" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 z" fill="#3d6b5e"/></marker></defs>
+<path d="M 360 175 L 470 440" fill="none" stroke="#a8874a" stroke-width="4" marker-end="url(#ah)"/><text x="470" y="165" font-size="19" font-weight="700" fill="#a8874a">锡（阿富汗—中亚）</text>
+<path d="M 330 440 L 260 500" fill="none" stroke="#a8874a" stroke-width="4" marker-end="url(#ah)"/><text x="250" y="530" font-size="19" font-weight="700" fill="#a8874a">铜</text>
+<path d="M 300 430 L 430 455" fill="none" stroke="#3d6b5e" stroke-width="4" marker-end="url(#ah)"/><text x="255" y="395" font-size="19" font-weight="700" fill="#3d6b5e">羊毛与油</text>
+<path d="M 520 600 L 430 520" fill="none" stroke="#3d6b5e" stroke-width="4" marker-end="url(#ah)"/><text x="560" y="625" font-size="19" font-weight="700" fill="#3d6b5e">象牙与玻璃</text>
+<path d="M 560 500 L 430 330" fill="none" stroke="#3d6b5e" stroke-width="4" marker-end="url(#ah)"/><text x="560" y="470" font-size="19" font-weight="700" fill="#3d6b5e">雪松与木料</text>
+<rect x="40" y="770" width="640" height="330" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="812" font-size="24" font-weight="700" fill="#2a2723">图例与距离</text>
+<text x="62" y="850" font-size="19" font-weight="700" fill="#b5322b">1</text><text x="92" y="850" font-size="19" fill="#2a2723">哈图沙：赫梯都城，前1200年前后焚毁</text>
+<text x="62" y="880" font-size="19" font-weight="700" fill="#b5322b">2</text><text x="92" y="880" font-size="19" fill="#2a2723">阿拉斯哈：安纳托利亚东南铜矿区</text>
+<text x="62" y="910" font-size="19" font-weight="700" fill="#b5322b">3</text><text x="92" y="910" font-size="19" fill="#2a2723">乌加里特：象牙、玻璃与锡的转口港</text>
+<text x="62" y="940" font-size="19" font-weight="700" fill="#b5322b">4</text><text x="92" y="940" font-size="19" fill="#2a2723">阿拉什亚（塞浦路斯）：铜矿岛</text>
+<text x="62" y="970" font-size="19" font-weight="700" fill="#b5322b">5</text><text x="92" y="970" font-size="19" fill="#2a2723">迈锡尼：宫殿与线形文字B泥板出土处</text>
+<text x="62" y="1000" font-size="19" font-weight="700" fill="#b5322b">6</text><text x="92" y="1000" font-size="19" fill="#2a2723">克里特：米诺斯中心，后被火山重创</text>
+<text x="62" y="1030" font-size="19" font-weight="700" fill="#b5322b">7</text><text x="92" y="1030" font-size="19" fill="#2a2723">底比斯：埃及行省与贡赋的接收端</text>
+<text x="62" y="1060" font-size="19" font-weight="700" fill="#b5322b">8</text><text x="92" y="1060" font-size="19" fill="#2a2723">威卢沙：赫梯盟约中的西北小国</text>
+<rect x="62" y="1080" width="24" height="18" fill="#a8874a"/><text x="96" y="1095" font-size="17" fill="#2a2723">金属流向（锡、铜）</text><rect x="290" y="1080" width="24" height="18" fill="#3d6b5e"/><text x="324" y="1095" font-size="17" fill="#2a2723">大宗货物流向</text>
+<text x="40" y="1128" font-size="17" fill="#8a8175">示意图 · 据《世界历史长卷》课程资料绘制，位置非等比</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="52" font-size="30" font-weight="700" fill="#2a2723">陶范法铸造一件礼器</text>
+<text x="34" y="82" font-size="19" fill="#5c554a">商代主流的青铜成形工艺，又称块范法</text>
+<rect x="40" y="104" width="270" height="150" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="60" y="134" font-size="19" fill="#2a2723">一 · 泥模与范</text>
+<path d="M 70 168 L 150 168 L 140 220 L 80 220 Z" fill="#f7f2e6" stroke="#2a2723" stroke-width="2"/>
+<path d="M 96 168 L 96 148 L 118 148 L 118 168" fill="none" stroke="#2a2723" stroke-width="2"/>
+<text x="176" y="176" font-size="17" fill="#5c554a">模上阴线</text>
+<text x="176" y="200" font-size="17" fill="#5c554a">刻出纹样</text>
+<text x="176" y="224" font-size="17" fill="#5c554a">翻出外范</text>
+<rect x="330" y="104" width="270" height="150" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="350" y="134" font-size="19" fill="#2a2723">二 · 合范与浇注</text>
+<path d="M 356 176 L 396 176 L 396 224 L 356 224 Z" fill="#f7f2e6" stroke="#2a2723" stroke-width="2"/>
+<path d="M 410 176 L 450 176 L 450 224 L 410 224 Z" fill="#f7f2e6" stroke="#2a2723" stroke-width="2"/>
+<path d="M 404 200 L 404 172" stroke="#b5322b" stroke-width="3"/>
+<text x="466" y="180" font-size="17" fill="#5c554a">浇口</text>
+<text x="466" y="204" font-size="17" fill="#5c554a">铜液注入</text>
+<text x="466" y="228" font-size="17" fill="#5c554a">内范成芯</text>
+<rect x="40" y="274" width="560" height="112" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="304" font-size="19" fill="#2a2723">三 · 规模与代价</text>
+<text x="60" y="336" font-size="17" fill="#5c554a">后母戊鼎需二十余块外范，估算投入二百至三百名工匠。</text>
+<text x="60" y="362" font-size="17" fill="#5c554a">铜锡来自远方矿产，铸铜作坊成为王都最烧钱的设施之一。</text>
+<text x="34" y="416" font-size="16" fill="#8a8175">示意图 · 据中国国家博物馆藏品说明与商代铸造工艺常识绘制</text>
+</svg>

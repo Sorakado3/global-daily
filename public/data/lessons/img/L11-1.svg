@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1080" fill="#f6f1e3"/>
+<rect x="12" y="12" width="696" height="1056" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">商王朝的地理舞台</text>
+<text x="40" y="98" font-size="21" fill="#5c554a">殷（安阳小屯）与王畿、方国、资源产地的相对位置</text>
+<text x="40" y="126" font-size="17" fill="#8a8175">约前1450年前后 · 示意绘制，非等比地图</text>
+
+<path d="M40 268 C 150 246, 250 254, 350 236 C 410 226, 450 218, 486 212" stroke="#3b6a8f" stroke-width="7" fill="none" opacity="0.75"/>
+<text x="44" y="250" font-size="19" font-weight="700" fill="#3b6a8f">黄河</text>
+
+<path d="M486 214 C 480 244, 472 268, 466 300" stroke="#3b6a8f" stroke-width="4" fill="none" opacity="0.75"/>
+<text x="476" y="306" font-size="16" fill="#3b6a8f" text-anchor="end">洹河</text>
+
+<path d="M40 604 C 190 588, 330 600, 470 582 C 570 570, 640 574, 690 566" stroke="#3b6a8f" stroke-width="7" fill="none" opacity="0.75"/>
+<text x="620" y="592" font-size="19" font-weight="700" fill="#3b6a8f">长江</text>
+
+<path d="M150 372 C 250 346, 380 372, 500 348 C 590 330, 640 344, 690 334" stroke="#a8874a" stroke-width="2.4" fill="none" stroke-dasharray="8 6"/>
+
+<rect x="500" y="168" width="180" height="140" rx="6" fill="#e9e2cf" stroke="#b5322b" stroke-width="2.6"/>
+<text x="590" y="204" font-size="26" font-weight="700" fill="#b5322b" text-anchor="middle">殷</text>
+<text x="590" y="234" font-size="19" fill="#2a2723" text-anchor="middle">安阳小屯</text>
+<text x="590" y="262" font-size="15" fill="#5c554a" text-anchor="middle">大邑商 · 宫殿宗庙区</text>
+<text x="590" y="288" font-size="15" fill="#5c554a" text-anchor="middle">洹北商城</text>
+
+<circle cx="440" cy="188" r="9" fill="#2a2723"/>
+<text x="426" y="184" font-size="17" fill="#2a2723" text-anchor="end">侯家庄王陵区</text>
+<text x="426" y="206" font-size="15" fill="#7a7264" text-anchor="end">亚字形大墓与祭祀坑</text>
+
+<circle cx="336" cy="404" r="9" fill="#2a2723"/>
+<text x="354" y="400" font-size="18" fill="#2a2723">郑州商城</text>
+
+<circle cx="216" cy="440" r="9" fill="#2a2723"/>
+<text x="234" y="436" font-size="18" fill="#2a2723">偃师商城</text>
+
+<circle cx="126" cy="290" r="9" fill="#2a2723"/>
+<text x="140" y="284" font-size="18" fill="#2a2723">晋南陶唐</text>
+<text x="140" y="306" font-size="15" fill="#7a7264">周人经营之地</text>
+
+<circle cx="316" cy="524" r="9" fill="#2a2723"/>
+<text x="332" y="520" font-size="18" fill="#2a2723">铜绿山</text>
+<text x="332" y="542" font-size="15" fill="#7a7264">长江中游铜矿区</text>
+
+<circle cx="452" cy="470" r="9" fill="#2a2723"/>
+<text x="468" y="466" font-size="18" fill="#2a2723">淮河流域</text>
+<text x="468" y="488" font-size="15" fill="#7a7264">稻作与铜料的另一来源</text>
+
+<path d="M330 552 C 396 486, 466 388, 524 312" stroke="#3d6b5e" stroke-width="2.6" fill="none" stroke-dasharray="7 5"/>
+<path d="M524 312 l-18 8 M524 312 l-8 -17" stroke="#3d6b5e" stroke-width="2.6" fill="none"/>
+<text x="176" y="578" font-size="17" fill="#3d6b5e">铜料北运八九百公里</text>
+
+<path d="M300 274 C 380 252, 440 240, 486 232" stroke="#3d6b5e" stroke-width="2.6" fill="none" stroke-dasharray="7 5"/>
+<path d="M486 232 l-18 3 M486 232 l-13 -13" stroke="#3d6b5e" stroke-width="2.6" fill="none"/>
+<text x="252" y="302" font-size="17" fill="#3d6b5e">马匹与玉料自北而来</text>
+
+<circle cx="636" cy="368" r="31" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="2.2"/>
+<text x="636" y="374" font-size="17" fill="#3d6b5e" text-anchor="middle">鬼方</text>
+<circle cx="176" cy="470" r="31" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="2.2"/>
+<text x="176" y="476" font-size="17" fill="#3d6b5e" text-anchor="middle">羌方</text>
+<circle cx="116" cy="534" r="30" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="2.2"/>
+<text x="116" y="540" font-size="17" fill="#3d6b5e" text-anchor="middle">邛方</text>
+<circle cx="648" cy="480" r="31" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="2.2"/>
+<text x="648" y="486" font-size="17" fill="#3d6b5e" text-anchor="middle">巴方</text>
+
+<path d="M556 348 C 560 330, 562 316, 562 306" stroke="#b5322b" stroke-width="2.6" fill="none"/>
+<path d="M562 306 l-8 11 M562 306 l8 11" stroke="#b5322b" stroke-width="2.6" fill="none"/>
+<path d="M205 452 C 300 410, 430 352, 524 310" stroke="#b5322b" stroke-width="2.6" fill="none"/>
+<path d="M524 310 l-18 6 M524 310 l-12 -14" stroke="#b5322b" stroke-width="2.6" fill="none"/>
+<path d="M160 500 C 280 448, 430 356, 526 308" stroke="#b5322b" stroke-width="2.6" fill="none"/>
+<path d="M526 308 l-18 8 M526 308 l-14 -12" stroke="#b5322b" stroke-width="2.6" fill="none"/>
+
+<rect x="40" y="636" width="640" height="1" fill="#d9cfb8"/>
+<text x="40" y="674" font-size="21" font-weight="700" fill="#2a2723">图例</text>
+
+<rect x="40" y="696" width="28" height="20" fill="#b5322b"/>
+<text x="80" y="712" font-size="18" fill="#5c554a">商王都（殷）</text>
+<circle cx="286" cy="706" r="11" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="2.2"/>
+<text x="306" y="712" font-size="18" fill="#5c554a">方国（外服）</text>
+<circle cx="500" cy="706" r="9" fill="#2a2723"/>
+<text x="520" y="712" font-size="18" fill="#5c554a">其他都城与产地</text>
+
+<path d="M40 752 C 92 744, 140 746, 186 738" stroke="#b5322b" stroke-width="2.6" fill="none"/>
+<text x="200" y="750" font-size="18" fill="#5c554a">征伐路线</text>
+<path d="M40 792 C 92 784, 140 786, 186 778" stroke="#3d6b5e" stroke-width="2.6" fill="none" stroke-dasharray="7 5"/>
+<text x="200" y="790" font-size="18" fill="#5c554a">原料与马匹输入方向</text>
+<path d="M40 832 C 92 824, 140 826, 186 818" stroke="#a8874a" stroke-width="2.4" fill="none" stroke-dasharray="8 6"/>
+<text x="200" y="830" font-size="18" fill="#a8874a">王畿范围（内服）</text>
+
+<rect x="40" y="862" width="640" height="1" fill="#d9cfb8"/>
+<text x="40" y="900" font-size="19" fill="#2a2723">两地距离：一封卜辞的行程，也是一支军队的行程</text>
+<text x="40" y="932" font-size="17" fill="#5c554a">殷到铜绿山八九百公里，到晋南陶唐约三百公里；</text>
+<text x="40" y="958" font-size="17" fill="#5c554a">商王维持这个网络，靠的是战争、方国与运输，而非地理位置。</text>
+<text x="40" y="994" font-size="16" fill="#7a7264">卜辞所记方国征伐中，出兵三千、五千者常见，最多一次一万三千人；</text>
+<text x="40" y="1018" font-size="16" fill="#7a7264">商代战争的实际规模因此可以被复原。</text>
+
+<text x="40" y="1054" font-size="16" fill="#8a8175">示意图 · 据甲骨文所载方国、殷墟位置与商代交通研究绘制</text>
+</svg>

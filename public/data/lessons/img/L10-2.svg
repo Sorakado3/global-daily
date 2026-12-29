@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1080" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1060" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="66" font-size="34" font-weight="700" fill="#2a2723">商人怎样管住一片土地</text>
+<text x="40" y="102" font-size="20" fill="#5c554a">资源、工匠、粮食与方国：三条向上汇聚的链条</text>
+<rect x="150" y="130" width="420" height="96" fill="#b5322b" stroke="#2a2723" stroke-width="2"/>
+<text x="360" y="168" font-size="26" font-weight="700" fill="#f6f1e3" text-anchor="middle">王：占卜、祭祀与征伐</text>
+<text x="360" y="202" font-size="19" fill="#f6f1e3" text-anchor="middle">决策同时也是分配</text>
+<path d="M 250 226 L 250 268" stroke="#2a2723" stroke-width="3" fill="none"/>
+<polygon points="250,268 242,254 258,254" fill="#2a2723"/>
+<path d="M 360 226 L 360 268" stroke="#2a2723" stroke-width="3" fill="none"/>
+<polygon points="360,268 352,254 368,254" fill="#2a2723"/>
+<path d="M 470 226 L 470 268" stroke="#2a2723" stroke-width="3" fill="none"/>
+<polygon points="470,268 462,254 478,254" fill="#2a2723"/>
+<rect x="45" y="268" width="205" height="80" fill="#efe6d2" stroke="#a8874a" stroke-width="2"/>
+<text x="147" y="300" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">铜、锡与盐贝</text>
+<text x="147" y="328" font-size="17" fill="#5c554a" text-anchor="middle">矿产与海路输入</text>
+<rect x="257" y="268" width="205" height="80" fill="#efe6d2" stroke="#a8874a" stroke-width="2"/>
+<text x="359" y="300" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">粟作与畜牧的剩余</text>
+<text x="359" y="328" font-size="17" fill="#5c554a" text-anchor="middle">仓廪、府库与徭役</text>
+<rect x="469" y="268" width="205" height="80" fill="#efe6d2" stroke="#a8874a" stroke-width="2"/>
+<text x="571" y="300" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">方国与属族</text>
+<text x="571" y="328" font-size="17" fill="#5c554a" text-anchor="middle">朝贡、随征与守土</text>
+<rect x="45" y="380" width="205" height="86" fill="#f7f2e6" stroke="#8a8175" stroke-width="1.5"/>
+<text x="147" y="412" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">铸铜作坊</text>
+<text x="147" y="440" font-size="17" fill="#5c554a" text-anchor="middle">南关外约2.5万平方米</text>
+<rect x="257" y="380" width="205" height="86" fill="#f7f2e6" stroke="#8a8175" stroke-width="1.5"/>
+<text x="359" y="412" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">城墙与宫城</text>
+<text x="359" y="440" font-size="17" fill="#5c554a" text-anchor="middle">外城逾10平方公里</text>
+<rect x="469" y="380" width="205" height="86" fill="#f7f2e6" stroke="#8a8175" stroke-width="1.5"/>
+<text x="571" y="412" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">贡纳与征伐</text>
+<text x="571" y="440" font-size="17" fill="#5c554a" text-anchor="middle">铜贝、人牲与兵员</text>
+<path d="M 147 348 L 147 378" stroke="#2a2723" stroke-width="2.5" fill="none"/>
+<polygon points="147,378 140,366 154,366" fill="#2a2723"/>
+<path d="M 359 348 L 359 378" stroke="#2a2723" stroke-width="2.5" fill="none"/>
+<polygon points="359,378 352,366 366,366" fill="#2a2723"/>
+<path d="M 571 348 L 571 378" stroke="#2a2723" stroke-width="2.5" fill="none"/>
+<polygon points="571,378 564,366 578,366" fill="#2a2723"/>
+<path d="M 147 466 L 147 496" stroke="#2a2723" stroke-width="2.5" fill="none"/>
+<polygon points="147,496 140,484 154,484" fill="#2a2723"/>
+<path d="M 359 466 L 359 496" stroke="#2a2723" stroke-width="2.5" fill="none"/>
+<polygon points="359,496 352,484 366,484" fill="#2a2723"/>
+<path d="M 571 466 L 571 496" stroke="#2a2723" stroke-width="2.5" fill="none"/>
+<polygon points="571,496 564,484 578,484" fill="#2a2723"/>
+<rect x="45" y="496" width="205" height="86" fill="#efe6d2" stroke="#b5322b" stroke-width="2"/>
+<text x="147" y="528" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">礼器与兵器</text>
+<text x="147" y="556" font-size="17" fill="#5c554a" text-anchor="middle">鼎 斝 爵 觚</text>
+<rect x="257" y="496" width="205" height="86" fill="#efe6d2" stroke="#b5322b" stroke-width="2"/>
+<text x="359" y="528" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">宴飨与赏赐</text>
+<text x="359" y="556" font-size="17" fill="#5c554a" text-anchor="middle">酒与肉分配到人</text>
+<rect x="469" y="496" width="205" height="86" fill="#efe6d2" stroke="#b5322b" stroke-width="2"/>
+<text x="571" y="528" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">内服与外服</text>
+<text x="571" y="556" font-size="17" fill="#5c554a" text-anchor="middle">王畿与方国的分层</text>
+<rect x="45" y="628" width="629" height="96" fill="#f7f2e6" stroke="#2a2723" stroke-width="2"/>
+<text x="360" y="664" font-size="23" font-weight="700" fill="#2a2723" text-anchor="middle">被征用的人：农夫、工匠、战俘</text>
+<text x="360" y="698" font-size="18" fill="#5c554a" text-anchor="middle">筑城、烧陶、运土、铸铜、随征、献祭</text>
+<path d="M 120 628 L 120 588" stroke="#b5322b" stroke-width="2.5" fill="none"/>
+<polygon points="120,588 112,602 128,602" fill="#b5322b"/>
+<path d="M 360 628 L 360 588" stroke="#b5322b" stroke-width="2.5" fill="none"/>
+<polygon points="360,588 352,602 368,602" fill="#b5322b"/>
+<path d="M 600 628 L 600 588" stroke="#b5322b" stroke-width="2.5" fill="none"/>
+<polygon points="600,588 592,602 608,602" fill="#b5322b"/>
+<rect x="45" y="756" width="629" height="256" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="66" y="792" font-size="22" font-weight="700" fill="#2a2723">几个可以量化的刻度</text>
+<text x="66" y="830" font-size="19" fill="#2a2723">外城面积</text>
+<text x="200" y="830" font-size="19" font-weight="700" fill="#b5322b">逾10平方公里</text>
+<text x="380" y="830" font-size="19" fill="#2a2723">城墙周长</text>
+<text x="500" y="830" font-size="19" font-weight="700" fill="#b5322b">近7公里</text>
+<text x="66" y="868" font-size="19" fill="#2a2723">铸铜作坊</text>
+<text x="200" y="868" font-size="19" font-weight="700" fill="#b5322b">约2.5万平方米</text>
+<text x="380" y="868" font-size="19" fill="#2a2723">最大宫殿基址</text>
+<text x="500" y="868" font-size="19" font-weight="700" fill="#b5322b">约2000平方米</text>
+<text x="66" y="906" font-size="19" fill="#2a2723">后母戊鼎</text>
+<text x="200" y="906" font-size="19" font-weight="700" fill="#b5322b">832.84公斤</text>
+<text x="380" y="906" font-size="19" fill="#2a2723">所需外范</text>
+<text x="500" y="906" font-size="19" font-weight="700" fill="#b5322b">20余块</text>
+<text x="66" y="944" font-size="19" fill="#2a2723">铸鼎工匠</text>
+<text x="200" y="944" font-size="19" font-weight="700" fill="#b5322b">二三百人</text>
+<text x="380" y="944" font-size="19" fill="#2a2723">版筑夯土层</text>
+<text x="500" y="944" font-size="19" font-weight="700" fill="#b5322b">每层8至10厘米</text>
+<text x="66" y="982" font-size="17" fill="#5c554a">这些数字出自公开的考古简报与博物馆说明，</text>
+<text x="66" y="1004" font-size="17" fill="#5c554a">估算方法各异，宜作量级参考而非精确值。</text>
+<text x="40" y="1048" font-size="18" fill="#8a8175">示意图 · 据河南省文物考古研究院、中国国家博物馆公开资料绘制</text>
+</svg>

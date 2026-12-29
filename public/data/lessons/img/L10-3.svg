@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="66" font-size="34" font-weight="700" fill="#2a2723">一件青铜礼器怎样铸成</text>
+<text x="40" y="102" font-size="20" fill="#5c554a">陶范法的五道工序，与盛酒祭祖的几件常用器</text>
+<rect x="40" y="130" width="300" height="560" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="164" font-size="22" font-weight="700" fill="#2a2723">陶范法五步</text>
+<rect x="60" y="186" width="260" height="84" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="80" y="220" font-size="20" font-weight="700" fill="#2a2723">一 制模</text>
+<text x="80" y="248" font-size="17" fill="#5c554a">泥模塑出器形，阴线刻出纹样</text>
+<rect x="60" y="292" width="260" height="84" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="80" y="326" font-size="20" font-weight="700" fill="#2a2723">二 翻范</text>
+<text x="80" y="354" font-size="17" fill="#5c554a">模上翻出外范与内范，分块合对</text>
+<rect x="60" y="398" width="260" height="84" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="80" y="432" font-size="20" font-weight="700" fill="#2a2723">三 合范</text>
+<text x="80" y="460" font-size="17" fill="#5c554a">外范内范合拢，留出铭文槽</text>
+<rect x="60" y="504" width="260" height="84" fill="#efe6d2" stroke="#a8874a" stroke-width="2"/>
+<text x="80" y="538" font-size="20" font-weight="700" fill="#2a2723">四 熔铜浇注</text>
+<text x="80" y="566" font-size="17" fill="#5c554a">坩埚熔铜，一次或分次浇入</text>
+<rect x="60" y="604" width="260" height="58" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="80" y="640" font-size="20" font-weight="700" fill="#2a2723">五 开范修整</text>
+<path d="M 190 186 L 190 672" stroke="#a8874a" stroke-width="3" fill="none" opacity="0.7"/>
+<text x="60" y="684" font-size="16" fill="#5c554a">浇口与范线常留在器身上</text>
+<rect x="360" y="130" width="320" height="560" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="380" y="164" font-size="22" font-weight="700" fill="#2a2723">祭祀用器的几种形制</text>
+<path d="M 400 210 L 500 210 L 500 268 L 400 268 Z" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<path d="M 408 210 L 408 186 L 424 186 L 424 210" fill="none" stroke="#2a2723" stroke-width="2"/>
+<path d="M 492 210 L 492 186 L 476 186 L 476 210" fill="none" stroke="#2a2723" stroke-width="2"/>
+<path d="M 412 268 L 412 306" stroke="#2a2723" stroke-width="3"/>
+<path d="M 432 268 L 432 306" stroke="#2a2723" stroke-width="3"/>
+<path d="M 452 268 L 452 306" stroke="#2a2723" stroke-width="3"/>
+<path d="M 472 268 L 472 306" stroke="#2a2723" stroke-width="3"/>
+<path d="M 392 220 L 508 220 M 392 240 L 508 240 M 392 258 L 508 258" stroke="#8a8175" stroke-width="1.2"/>
+<text x="530" y="232" font-size="20" font-weight="700" fill="#2a2723">鼎</text>
+<text x="530" y="258" font-size="16" fill="#5c554a">煮牲盛肉</text>
+<text x="530" y="280" font-size="16" fill="#5c554a">后母戊鼎重</text>
+<text x="530" y="300" font-size="16" fill="#5c554a">832.84公斤</text>
+<path d="M 400 470 L 500 470" stroke="#2a2723" stroke-width="2"/>
+<path d="M 402 470 C 402 420, 412 392, 428 378 L 472 378 C 488 392, 498 420, 498 470 Z" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<path d="M 428 378 C 418 366, 414 350, 416 340" stroke="#2a2723" stroke-width="2" fill="none"/>
+<path d="M 472 378 C 482 366, 486 350, 484 340" stroke="#2a2723" stroke-width="2" fill="none"/>
+<text x="530" y="400" font-size="20" font-weight="700" fill="#2a2723">斝</text>
+<text x="530" y="426" font-size="16" fill="#5c554a">温酒与献酒</text>
+<text x="530" y="448" font-size="16" fill="#5c554a">三足两柱</text>
+<path d="M 400 600 L 500 600" stroke="#2a2723" stroke-width="2"/>
+<path d="M 406 600 C 406 520, 420 486, 434 470 L 466 470 C 480 486, 494 520, 494 600 Z" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<text x="530" y="530" font-size="20" font-weight="700" fill="#2a2723">觚</text>
+<text x="530" y="556" font-size="16" fill="#5c554a">饮酒器</text>
+<text x="530" y="578" font-size="16" fill="#5c554a">喇叭形长身</text>
+<path d="M 400 672 L 500 672" stroke="#2a2723" stroke-width="2"/>
+<path d="M 406 672 C 402 652, 414 640, 430 636 L 452 636 L 452 668 L 406 668 Z" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<path d="M 452 640 L 486 640 L 480 662 L 452 664 Z" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<text x="530" y="656" font-size="20" font-weight="700" fill="#2a2723">爵</text>
+<text x="530" y="680" font-size="16" fill="#5c554a">温酒与献酒</text>
+<text x="530" y="702" font-size="16" fill="#5c554a">长流尾与鋬</text>
+<rect x="40" y="716" width="640" height="212" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="62" y="752" font-size="22" font-weight="700" fill="#2a2723">礼器不是日用品</text>
+<text x="62" y="790" font-size="18" fill="#2a2723">一套鼎、爵、斝、觚按身份成组随葬，多寡有别。</text>
+<text x="62" y="822" font-size="18" fill="#2a2723">铸它们要用矿料、要炉火、要工匠、要木炭燃料。</text>
+<text x="62" y="854" font-size="18" fill="#2a2723">铭文把受祭者与受赠者的关系刻在器壁上，成为物证。</text>
+<text x="62" y="896" font-size="18" fill="#2a2723">后母戊鼎一次浇铸成形，四足却铸成空心，以免冷却不均而开裂。</text>
+<text x="40" y="960" font-size="18" fill="#8a8175">示意图 · 据中国国家博物馆藏品说明与商代铸造工艺常识绘制</text>
+</svg>

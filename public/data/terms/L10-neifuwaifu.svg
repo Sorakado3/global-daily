@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="54" font-size="30" font-weight="700" fill="#2a2723">内服与外服</text>
+<text x="34" y="84" font-size="19" fill="#5c554a">商人把统治对象分成两个圈层</text>
+<rect x="50" y="112" width="540" height="120" fill="#efe6d2" stroke="#b5322b" stroke-width="2.5"/>
+<text x="70" y="148" font-size="24" font-weight="700" fill="#2a2723">内服：王畿</text>
+<text x="70" y="182" font-size="18" fill="#5c554a">王族支系、功臣与族邑；宫城、作坊、仓廪所在</text>
+<text x="70" y="210" font-size="18" fill="#5c554a">直接听命于王，服役、纳贡、随征</text>
+<rect x="50" y="256" width="540" height="120" fill="#f7f2e6" stroke="#3d6b5e" stroke-width="2.5"/>
+<text x="70" y="292" font-size="24" font-weight="700" fill="#2a2723">外服：方国</text>
+<text x="70" y="326" font-size="18" fill="#5c554a">边远处的土著政权与聚落；保有首领与祭祀权</text>
+<text x="70" y="354" font-size="18" fill="#5c554a">定期朝贡，遇征伐出兵，转输铜贝与人牲</text>
+<path d="M 320 232 L 320 254" stroke="#a8874a" stroke-width="3" fill="none"/>
+<polygon points="320,254 312,240 328,240" fill="#a8874a"/>
+<text x="336" y="252" font-size="18" fill="#a8874a">朝贡与归附</text>
+<path d="M 320 376 L 320 398" stroke="#a8874a" stroke-width="3" fill="none"/>
+<polygon points="320,398 312,384 328,384" fill="#a8874a"/>
+<text x="336" y="396" font-size="18" fill="#a8874a">方国向王畿输血</text>
+<text x="34" y="414" font-size="17" fill="#8a8175">示意图 · 概念结构图，据《尚书》《史记》所记内外服之别绘制</text>
+</svg>

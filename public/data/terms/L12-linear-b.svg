@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="50" font-size="26" font-weight="700" fill="#2a2723">线形文字B</text>
+<text x="32" y="76" font-size="16" fill="#5c554a">迈锡尼宫殿账簿使用的音节文字 · 1952年被破译</text>
+<path d="M 110 120 L 470 120 L 470 320 L 110 320 Z" fill="#e4d7b4" stroke="#2a2723" stroke-width="2"/>
+<text x="150" y="165" font-size="30" fill="#2a2723">◤</text>
+<text x="245" y="165" font-size="30" fill="#2a2723">⊐</text>
+<text x="340" y="165" font-size="30" fill="#2a2723">⌐</text>
+<text x="435" y="165" font-size="30" fill="#2a2723">◥</text>
+<text x="150" y="213" font-size="30" fill="#2a2723">◢</text>
+<text x="245" y="213" font-size="30" fill="#2a2723">⊏</text>
+<text x="340" y="213" font-size="30" fill="#2a2723">∪</text>
+<text x="435" y="213" font-size="30" fill="#2a2723">⊻</text>
+<text x="150" y="261" font-size="30" fill="#2a2723">⏢</text>
+<text x="245" y="261" font-size="30" fill="#2a2723">⌇</text>
+<text x="340" y="261" font-size="30" fill="#2a2723">⋔</text>
+<text x="435" y="261" font-size="30" fill="#2a2723">⊼</text>
+<text x="150" y="309" font-size="30" fill="#2a2723">◺</text>
+<text x="245" y="309" font-size="30" fill="#2a2723">⊾</text>
+<text x="340" y="309" font-size="30" fill="#2a2723">⌸</text>
+<text x="435" y="309" font-size="30" fill="#2a2723">⊿</text>
+<path d="M 130 335 L 450 335" stroke="#a8874a" stroke-width="2"/>
+<text x="32" y="365" font-size="17" fill="#2a2723">同一块泥板上记着牛羊的头数、油罐数量、工匠欠账</text>
+<text x="32" y="390" font-size="17" fill="#2a2723">与地名，是研究青铜时代经济的原始账本</text>
+<text x="32" y="424" font-size="16" fill="#8a8175">示意图 · 符号为示意摹写，非逐字复制</text>
+</svg>
