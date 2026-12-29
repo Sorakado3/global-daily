@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="36" font-weight="700" fill="#2a2723">征服为什么能够发生</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">五条同时收紧的绳索，共同指向1532年的卡哈马卡</text>
+<g font-size="21" fill="#2a2723">
+<rect x="40" y="130" width="300" height="66" fill="#e9e2cf" stroke="#a8874a" stroke-width="2"/>
+<text x="60" y="160" font-size="22" font-weight="700">疫病</text>
+<text x="60" y="186" font-size="17" fill="#5c554a">1520年代起天花等旧大陆疾病</text>
+<rect x="380" y="130" width="300" height="66" fill="#e9e2cf" stroke="#a8874a" stroke-width="2"/>
+<text x="400" y="160" font-size="22" font-weight="700">内战</text>
+<text x="400" y="186" font-size="17" fill="#5c554a">瓦伊纳卡帕与阿塔瓦尔帕争位</text>
+<rect x="40" y="216" width="300" height="66" fill="#e9e2cf" stroke="#3b6a8f" stroke-width="2"/>
+<text x="60" y="246" font-size="22" font-weight="700">技术与战术</text>
+<text x="60" y="272" font-size="17" fill="#5c554a">马匹、钢、火器与骑射小队</text>
+<rect x="380" y="216" width="300" height="66" fill="#e9e2cf" stroke="#3b6a8f" stroke-width="2"/>
+<text x="400" y="246" font-size="22" font-weight="700">本地盟友</text>
+<text x="400" y="272" font-size="17" fill="#5c554a">被征服族群与卡尼亚里人倒戈</text>
+<rect x="40" y="302" width="640" height="66" fill="#e9e2cf" stroke="#3d6b5e" stroke-width="2"/>
+<text x="60" y="332" font-size="22" font-weight="700">结构脆弱</text>
+<text x="60" y="358" font-size="17" fill="#5c554a">以神话与互惠维系的统治，缺少可继承的书面法典</text>
+</g>
+<path d="M190 196 L190 214" stroke="#2a2723" stroke-width="2"/><path d="M530 196 L530 214" stroke="#2a2723" stroke-width="2"/>
+<path d="M190 282 L190 300" stroke="#2a2723" stroke-width="2"/><path d="M530 282 L530 300" stroke="#2a2723" stroke-width="2"/>
+<path d="M360 368 L360 404" stroke="#b5322b" stroke-width="3"/>
+<path d="M352 396 L360 408 L368 396 Z" fill="#b5322b"/>
+<rect x="170" y="410" width="380" height="70" fill="#b5322b"/>
+<text x="360" y="442" font-size="24" font-weight="700" fill="#f6f1e3" text-anchor="middle">1532年11月 卡哈马卡</text>
+<text x="360" y="468" font-size="18" fill="#f6f1e3" text-anchor="middle">印加皇帝被俘，帝国中枢失灵</text>
+<path d="M360 480 L360 516" stroke="#b5322b" stroke-width="3"/>
+<path d="M352 508 L360 520 L368 508 Z" fill="#b5322b"/>
+<rect x="170" y="522" width="380" height="70" fill="#8a8175"/>
+<text x="360" y="554" font-size="24" font-weight="700" fill="#f6f1e3" text-anchor="middle">1533—1534 占领库斯科</text>
+<text x="360" y="580" font-size="18" fill="#f6f1e3" text-anchor="middle">黄金白银引发内战，统治集团瓦解</text>
+<path d="M360 592 L360 628" stroke="#b5322b" stroke-width="3"/>
+<path d="M352 620 L360 632 L368 620 Z" fill="#b5322b"/>
+<rect x="150" y="634" width="420" height="120" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="360" y="666" font-size="24" font-weight="700" text-anchor="middle" fill="#2a2723">殖民期：委托监护制与米塔</text>
+<text x="360" y="696" font-size="18" text-anchor="middle" fill="#5c554a">劳动力被登记、抽调、强制迁徙</text>
+<text x="360" y="722" font-size="18" text-anchor="middle" fill="#5c554a">1545年后波托西白银流向全球</text>
+<text x="360" y="744" font-size="17" text-anchor="middle" fill="#7a7264">原住民承担了征服与殖民的双重成本</text>
+<text x="40" y="800" font-size="24" font-weight="700" fill="#2a2723">代价在哪里</text>
+<g font-size="18" fill="#5c554a">
+<text x="40" y="836">· 人口：疫情与劳役叠加，数十年内出现灾难性下降</text>
+<text x="40" y="866">· 土地：种植园与矿区扩张，耕地与水源被重新分配</text>
+<text x="40" y="896">· 文化：神庙被拆、圣物被熔，语言与信仰进入长期博弈</text>
+</g>
+<text x="40" y="960" font-size="17" fill="#7a7264">示意图 · 据皮萨罗相关记载、加西拉索《印加王室述评》与现代研究绘制</text>
+</svg>

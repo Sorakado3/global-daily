@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">普纳协定</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">1932年反不可接触者运动的产物</text>
+
+<rect x="40" y="100" width="270" height="120" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="175" y="130" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">甘地一方</text>
+<text x="60" y="160" font-size="16" fill="#3d3a33">开放圣池与公共设施</text>
+<text x="60" y="186" font-size="16" fill="#3d3a33">承认被排斥者的选举权</text>
+<text x="60" y="210" font-size="13" fill="#7a7264">以绝食施压，1932年9月入狱</text>
+<rect x="330" y="100" width="270" height="120" fill="#e3d3b4" stroke="#2a2723" stroke-width="2"/>
+<text x="465" y="130" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">安贝德卡一方</text>
+<text x="350" y="160" font-size="16" fill="#3d3a33">中央立法机构保留席位</text>
+<text x="350" y="186" font-size="16" fill="#3d3a33">按人口比例分给被排斥者</text>
+<text x="350" y="210" font-size="13" fill="#7a7264">各省另行分配本省席位</text>
+<path d="M320 140h-20M320 180h-20" stroke="#b5322b" stroke-width="2.5"/>
+<path d="M306 134l-8 6 8 6M306 174l-8 6 8 6" fill="none" stroke="#b5322b" stroke-width="2.5"/>
+<rect x="40" y="250" width="560" height="130" fill="#efe8d5" stroke="#a8874a" stroke-width="2"/>
+<text x="60" y="280" font-size="16" fill="#2a2723">之后：国大党内部出现两条路线</text>
+<text x="60" y="308" font-size="16" fill="#2a2723">安贝德卡1935年离开国大党，另组独立劳工党</text>
+<text x="60" y="336" font-size="16" fill="#2a2723">批评：非暴力使被压迫者安于被奴役</text>
+<text x="60" y="364" font-size="13" fill="#7a7264">示意图 · 据1932年普纳协定文本与相关史实整理绘制</text>
+<text x="60" y="416" font-size="13" fill="#7a7264">示意图 · 据《甘地自传》与安贝德卡《消灭种姓》整理</text>
+</svg>

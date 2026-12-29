@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="8" y="8" width="624" height="424" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="52" font-size="30" font-weight="700" fill="#2a2723">公共领域的结构</text>
+<text x="32" y="82" font-size="17" fill="#5c554a">哈贝马斯模型：国家 · 市场／家庭 · 公共领域</text>
+
+<rect x="60" y="108" width="520" height="80" rx="6" fill="#f0e2dc" stroke="#b5322b" stroke-width="2"/>
+<text x="320" y="140" font-size="22" font-weight="700" fill="#b5322b" text-anchor="middle">国家权力</text>
+<text x="320" y="166" font-size="16" fill="#5c554a" text-anchor="middle">行政 · 军队 · 税收 · 法令</text>
+
+<rect x="60" y="228" width="520" height="96" rx="6" fill="#e9e2cd" stroke="#a8874a" stroke-width="2"/>
+<text x="320" y="260" font-size="22" font-weight="700" fill="#7a6230" text-anchor="middle">公共领域</text>
+<text x="320" y="286" font-size="16" fill="#5c554a" text-anchor="middle">沙龙 · 咖啡馆 · 报刊 · 读书会</text>
+<text x="320" y="310" font-size="16" fill="#5c554a" text-anchor="middle">以更佳论证的力量讨论公共事务</text>
+
+<rect x="60" y="364" width="520" height="46" rx="6" fill="#e2ecf0" stroke="#3b6a8f" stroke-width="2"/>
+<text x="320" y="394" font-size="20" font-weight="700" fill="#3b6a8f" text-anchor="middle">私人领域：家庭与市场</text>
+
+<line x1="320" y1="188" x2="320" y2="228" stroke="#8a8175" stroke-width="2.4"/>
+<polygon points="312,216 328,228 312,240" fill="#8a8175"/>
+<text x="336" y="214" font-size="15" fill="#8a8175">命令与规训</text>
+<line x1="320" y1="324" x2="320" y2="364" stroke="#8a8175" stroke-width="2.4"/>
+<polygon points="312,352 328,364 312,376" fill="#8a8175"/>
+<text x="336" y="350" font-size="15" fill="#8a8175">意见与压力</text>
+</svg>

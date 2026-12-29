@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="8" y="8" width="624" height="424" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="30" y="48" font-size="30" font-weight="700" fill="#2a2723">高级管理局：一个超国家机构</text>
+<text x="30" y="76" font-size="19" fill="#5c554a">六国共管煤钢的三个机构与权力流向</text>
+<rect x="40" y="110" width="250" height="86" rx="6" fill="#e4dcc6" stroke="#a8874a" stroke-width="2"/>
+<text x="58" y="146" font-size="24" fill="#5c4620">高级管理局</text>
+<text x="58" y="176" font-size="17" fill="#5c554a">六国各派一名委员</text>
+<rect x="350" y="110" width="250" height="86" rx="6" fill="#e4dcc6" stroke="#a8874a" stroke-width="2"/>
+<text x="368" y="146" font-size="24" fill="#5c4620">共同议会</text>
+<text x="368" y="176" font-size="17" fill="#5c554a">各国议会指派议员</text>
+<rect x="195" y="240" width="250" height="86" rx="6" fill="#e4dcc6" stroke="#a8874a" stroke-width="2"/>
+<text x="213" y="276" font-size="24" fill="#5c4620">共同法院</text>
+<text x="213" y="306" font-size="17" fill="#5c554a">裁决成员国之间的争端</text>
+<path d="M165 196 L300 240" stroke="#b5322b" stroke-width="3" fill="none"/>
+<path d="M475 196 L340 240" stroke="#b5322b" stroke-width="3" fill="none"/>
+<path d="M320 210 L320 240" stroke="#b5322b" stroke-width="3" fill="none"/>
+<text x="40" y="360" font-size="18" fill="#5c554a">多数决定即可，不必六国一致</text>
+<text x="40" y="390" font-size="18" fill="#5c554a">决定对成员国的企业直接生效</text>
+<text x="40" y="418" font-size="16" fill="#8a8175">示意图 · 据《巴黎条约》机构设置绘制</text>
+</svg>

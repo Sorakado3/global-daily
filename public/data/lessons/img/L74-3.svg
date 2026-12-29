@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1180" viewBox="0 0 720 1180" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1180" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1160" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">决策结构与危机传导</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">共同体的机构层级，以及货币统一的脆弱处</text>
+
+<rect x="40" y="130" width="640" height="440" fill="#ece5d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="60" y="168" font-size="24" font-weight="700" fill="#2a2723">一、机构层级：谁决定</text>
+
+<rect x="60" y="196" width="180" height="62" rx="6" fill="#e4dcc6" stroke="#a8874a" stroke-width="2"/>
+<text x="76" y="226" font-size="21" fill="#2a2723">欧洲理事会</text>
+<text x="76" y="248" font-size="15" fill="#5c554a">成员国政府定方向</text>
+
+<rect x="270" y="196" width="180" height="62" rx="6" fill="#e4dcc6" stroke="#a8874a" stroke-width="2"/>
+<text x="286" y="226" font-size="21" fill="#2a2723">理事会</text>
+<text x="286" y="248" font-size="15" fill="#5c554a">一致或合格多数</text>
+
+<rect x="480" y="196" width="180" height="62" rx="6" fill="#e4dcc6" stroke="#a8874a" stroke-width="2"/>
+<text x="496" y="226" font-size="21" fill="#2a2723">欧洲议会</text>
+<text x="496" y="248" font-size="15" fill="#5c554a">1979 起直接选举</text>
+
+<rect x="270" y="298" width="180" height="62" rx="6" fill="#dcd6c4" stroke="#8a8175" stroke-width="1.5"/>
+<text x="286" y="328" font-size="21" fill="#2a2723">委员会</text>
+<text x="286" y="350" font-size="15" fill="#5c554a">提案与执行</text>
+
+<rect x="60" y="400" width="180" height="62" rx="6" fill="#dcd6c4" stroke="#8a8175" stroke-width="1.5"/>
+<text x="76" y="430" font-size="21" fill="#2a2723">欧洲法院</text>
+<text x="76" y="452" font-size="15" fill="#5c554a">规则约束各国</text>
+
+<rect x="270" y="400" width="180" height="62" rx="6" fill="#dcd6c4" stroke="#8a8175" stroke-width="1.5"/>
+<text x="286" y="430" font-size="21" fill="#2a2723">欧洲央行</text>
+<text x="286" y="452" font-size="15" fill="#5c554a">1999 起欧元区利率</text>
+
+<rect x="480" y="400" width="180" height="62" rx="6" fill="#dcd6c4" stroke="#8a8175" stroke-width="1.5"/>
+<text x="496" y="430" font-size="21" fill="#2a2723">成员国</text>
+<text x="496" y="452" font-size="15" fill="#5c554a">财政与债务</text>
+
+<path d="M150 258 L150 400" stroke="#b5322b" stroke-width="2.5" fill="none"/>
+<path d="M360 258 L360 298" stroke="#b5322b" stroke-width="2.5" fill="none"/>
+<path d="M450 227 L480 227" stroke="#b5322b" stroke-width="2.5" fill="none"/>
+<path d="M270 329 L240 329" stroke="#3b6a8f" stroke-width="2.5" fill="none"/>
+<path d="M450 329 L480 329" stroke="#3b6a8f" stroke-width="2.5" fill="none"/>
+<path d="M360 360 L360 400" stroke="#3d6b5e" stroke-width="2.5" fill="none"/>
+<path d="M450 431 L480 431" stroke="#3d6b5e" stroke-width="2.5" fill="none"/>
+<path d="M270 431 L240 431" stroke="#3d6b5e" stroke-width="2.5" fill="none"/>
+
+<text x="60" y="500" font-size="17" fill="#5c554a">超国家机构决定对成员国企业直接生效</text>
+<text x="60" y="530" font-size="17" fill="#5c554a">多数事项仍需成员国政府同意</text>
+<text x="60" y="560" font-size="17" fill="#5c554a">决策慢、难改，但也难被单方面推翻</text>
+
+<rect x="40" y="600" width="640" height="440" fill="#f0e7e2" stroke="#b5322b" stroke-width="2"/>
+<text x="60" y="640" font-size="24" font-weight="700" fill="#b5322b">二、危机传导：货币统一，财政未统一</text>
+
+<rect x="66" y="672" width="196" height="60" rx="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.5"/>
+<text x="82" y="700" font-size="19" fill="#2a2723">统一货币与利率</text>
+<text x="82" y="722" font-size="15" fill="#5c554a">1999 欧元记账</text>
+
+<rect x="66" y="762" width="196" height="60" rx="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.5"/>
+<text x="82" y="790" font-size="19" fill="#2a2723">债务与银行风险</text>
+<text x="82" y="812" font-size="15" fill="#5c554a">希腊 · 爱尔兰 · 葡萄牙</text>
+
+<rect x="66" y="852" width="196" height="60" rx="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.5"/>
+<text x="82" y="880" font-size="19" fill="#2a2723">紧缩与失业</text>
+<text x="82" y="902" font-size="15" fill="#5c554a">成本落到家庭</text>
+
+<rect x="66" y="942" width="196" height="60" rx="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.5"/>
+<text x="82" y="970" font-size="19" fill="#2a2723">民粹反弹</text>
+<text x="82" y="992" font-size="15" fill="#5c554a">2010 街头 · 2016 公投</text>
+
+<path d="M164 732 L164 762" stroke="#b5322b" stroke-width="3.5"/>
+<path d="M156 754 L164 764 L172 754" fill="none" stroke="#b5322b" stroke-width="3"/>
+<path d="M164 822 L164 852" stroke="#b5322b" stroke-width="3.5"/>
+<path d="M156 844 L164 854 L172 844" fill="none" stroke="#b5322b" stroke-width="3"/>
+<path d="M164 912 L164 942" stroke="#b5322b" stroke-width="3.5"/>
+<path d="M156 934 L164 944 L172 934" fill="none" stroke="#b5322b" stroke-width="3"/>
+
+<rect x="300" y="672" width="360" height="230" rx="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.5"/>
+<text x="322" y="712" font-size="21" fill="#2a2723">刹车在哪里</text>
+<text x="322" y="758" font-size="18" fill="#5c554a">统一了货币与利率</text>
+<text x="322" y="800" font-size="18" fill="#5c554a">没统一财政纪律</text>
+<text x="322" y="842" font-size="18" fill="#5c554a">没统一银行监管</text>
+<text x="322" y="884" font-size="18" fill="#5c554a">没统一政治认同</text>
+
+<text x="322" y="950" font-size="17" fill="#b5322b">危机从货币区传到家庭，</text>
+<text x="322" y="976" font-size="17" fill="#b5322b">再传到选票。</text>
+
+<text x="40" y="1090" font-size="17" fill="#8a8175">示意图 · 据欧盟机构沿革与 2010 年代危机过程绘制</text>
+</svg>

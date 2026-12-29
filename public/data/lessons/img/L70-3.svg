@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1180" viewBox="0 0 720 1180" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1180" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1160" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="60" font-size="34" font-weight="700" fill="#2a2723">1644—1796：一条年表，两条曲线</text>
+<text x="40" y="94" font-size="20" fill="#5c554a">左侧为关键节点，右侧为官方册载人口与白银流向</text>
+<rect x="40" y="118" width="380" height="900" fill="#efe9d8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="152" font-size="20" font-weight="700" fill="#b5322b">关键节点</text>
+<line x1="105" y1="180" x2="105" y2="980" stroke="#a8874a" stroke-width="3"/>
+<rect x="40" y="1020" width="640" height="120" fill="#efe9d8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="1054" font-size="20" font-weight="700" fill="#b5322b">白银：美洲输入与贸易顺差</text>
+<text x="62" y="1086" font-size="17" fill="#5c554a">波托西与墨西哥白银经马尼拉与欧洲流入，与茶叶、丝绸、瓷器出口对冲，</text>
+<text x="62" y="1112" font-size="17" fill="#5c554a">十八世纪后期银价抬升、鸦片渐入，贸易顺差逆转。</text>
+<text x="40" y="1160" font-size="17" fill="#7a7264">示意图 · 据《清实录》《清史稿》及何炳棣、彭慕兰等研究的数据与节点绘制</text>
+<circle cx="105" cy="190" r="7" fill="#b5322b"/>
+<text x="88" y="196" font-size="20" font-weight="700" fill="#2a2723" text-anchor="end">1644</text>
+<text x="126" y="196" font-size="18" fill="#3a352d">入关定鼎，清廷迁都北京</text>
+<circle cx="105" cy="268" r="7" fill="#b5322b"/>
+<text x="88" y="274" font-size="20" font-weight="700" fill="#2a2723" text-anchor="end">1673</text>
+<text x="126" y="274" font-size="18" fill="#3a352d">三藩之乱起，八年方平</text>
+<circle cx="105" cy="346" r="7" fill="#b5322b"/>
+<text x="88" y="352" font-size="20" font-weight="700" fill="#2a2723" text-anchor="end">1689</text>
+<text x="126" y="352" font-size="18" fill="#3a352d">《尼布楚条约》划定北界</text>
+<circle cx="105" cy="424" r="7" fill="#b5322b"/>
+<text x="88" y="430" font-size="20" font-weight="700" fill="#2a2723" text-anchor="end">1723</text>
+<text x="126" y="430" font-size="18" fill="#3a352d">推行摊丁入亩</text>
+<circle cx="105" cy="502" r="7" fill="#b5322b"/>
+<text x="88" y="508" font-size="20" font-weight="700" fill="#2a2723" text-anchor="end">1727</text>
+<text x="126" y="508" font-size="18" fill="#3a352d">设驻藏大臣·《恰克图条约》</text>
+<circle cx="105" cy="580" r="7" fill="#b5322b"/>
+<text x="88" y="586" font-size="20" font-weight="700" fill="#2a2723" text-anchor="end">1729</text>
+<text x="126" y="586" font-size="18" fill="#3a352d">设军机处，文书改道</text>
+<circle cx="105" cy="658" r="7" fill="#b5322b"/>
+<text x="88" y="664" font-size="20" font-weight="700" fill="#2a2723" text-anchor="end">1759</text>
+<text x="126" y="664" font-size="18" fill="#3a352d">平定大小和卓，天山归版图</text>
+<circle cx="105" cy="736" r="7" fill="#b5322b"/>
+<text x="88" y="742" font-size="20" font-weight="700" fill="#2a2723" text-anchor="end">1762</text>
+<text x="126" y="742" font-size="18" fill="#3a352d">设伊犁将军，驻惠远城</text>
+<circle cx="105" cy="814" r="7" fill="#b5322b"/>
+<text x="88" y="820" font-size="20" font-weight="700" fill="#2a2723" text-anchor="end">1793</text>
+<text x="126" y="820" font-size="18" fill="#3a352d">《钦定藏内善后章程》·金瓶掣签</text>
+<circle cx="105" cy="892" r="7" fill="#b5322b"/>
+<text x="88" y="898" font-size="20" font-weight="700" fill="#2a2723" text-anchor="end">1796</text>
+<text x="126" y="898" font-size="18" fill="#3a352d">川楚白莲教起义爆发</text>
+<rect x="440" y="118" width="240" height="900" fill="#efe9d8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="462" y="152" font-size="20" font-weight="700" fill="#b5322b">官方册载人口</text><text x="462" y="190" font-size="17" fill="#2a2723">1651</text>
+<rect x="512" y="170" width="150" height="20" fill="#e6dfc9" stroke="#d9cfb8" stroke-width="1"/>
+<rect x="512" y="170" width="9" height="20" fill="#a8874a" opacity="0.75"/>
+<text x="676" y="190" font-size="16" fill="#5c554a" text-anchor="end">0.14亿</text>
+<text x="462" y="268" font-size="17" fill="#2a2723">1712</text>
+<rect x="512" y="248" width="150" height="20" fill="#e6dfc9" stroke="#d9cfb8" stroke-width="1"/>
+<rect x="512" y="248" width="16" height="20" fill="#a8874a" opacity="0.75"/>
+<text x="676" y="268" font-size="16" fill="#5c554a" text-anchor="end">0.25亿</text>
+<text x="462" y="346" font-size="17" fill="#2a2723">1741</text>
+<rect x="512" y="326" width="150" height="20" fill="#e6dfc9" stroke="#d9cfb8" stroke-width="1"/>
+<rect x="512" y="326" width="86" height="20" fill="#a8874a" opacity="0.75"/>
+<text x="676" y="346" font-size="16" fill="#5c554a" text-anchor="end">1.43亿</text>
+<text x="462" y="424" font-size="17" fill="#2a2723">1743</text>
+<rect x="512" y="404" width="150" height="20" fill="#e6dfc9" stroke="#d9cfb8" stroke-width="1"/>
+<rect x="512" y="404" width="99" height="20" fill="#a8874a" opacity="0.75"/>
+<text x="676" y="424" font-size="16" fill="#5c554a" text-anchor="end">1.64亿</text>
+<text x="462" y="502" font-size="17" fill="#2a2723">1765</text>
+<rect x="512" y="482" width="150" height="20" fill="#e6dfc9" stroke="#d9cfb8" stroke-width="1"/>
+<rect x="512" y="482" width="121" height="20" fill="#a8874a" opacity="0.75"/>
+<text x="676" y="502" font-size="16" fill="#5c554a" text-anchor="end">2.0亿</text>
+<text x="462" y="580" font-size="17" fill="#2a2723">1795</text>
+<rect x="512" y="560" width="150" height="20" fill="#e6dfc9" stroke="#d9cfb8" stroke-width="1"/>
+<rect x="512" y="560" width="180" height="20" fill="#a8874a" opacity="0.75"/>
+<text x="676" y="580" font-size="16" fill="#5c554a" text-anchor="end">3.0亿</text>
+<text x="462" y="668" font-size="16" fill="#7a7264">顺治年间至乾隆末，</text>
+<text x="462" y="690" font-size="16" fill="#7a7264">人口增至三亿上下；</text>
+<text x="462" y="712" font-size="16" fill="#7a7264">官方数字以丁口与</text>
+<text x="462" y="734" font-size="16" fill="#7a7264">民数混计，口径不一。</text>
+<text x="462" y="782" font-size="16" fill="#7a7264">人均耕地降至</text>
+<text x="462" y="804" font-size="16" fill="#7a7264">四亩上下。</text></svg>

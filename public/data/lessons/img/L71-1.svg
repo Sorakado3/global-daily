@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1040" viewBox="0 0 720 1040" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1040" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1020" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="36" font-weight="700" fill="#2a2723">安第斯与秘鲁海岸的舞台</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">约前900—1540年 · 印加帝国的诞生与西班牙征服（方位示意，非等比地图）</text>
+<rect x="40" y="120" width="150" height="860" fill="#e7eef2" stroke="#3b6a8f" stroke-width="1.5"/>
+<text x="115" y="152" font-size="24" fill="#3b6a8f" text-anchor="middle">太平洋</text>
+<text x="115" y="182" font-size="17" fill="#5c554a" text-anchor="middle">海岸沙漠带</text>
+<path d="M200 130 Q230 300 215 470 Q205 620 225 760 Q245 890 235 970 L330 970 Q310 860 300 740 Q290 600 305 460 Q320 300 340 130 Z" fill="#e4dcc6" stroke="#a8874a" stroke-width="2"/>
+<text x="262" y="560" font-size="24" fill="#7a6230" text-anchor="middle" transform="rotate(-84 262 560)">安第斯山脉</text>
+<ellipse cx="480" cy="560" rx="185" ry="215" fill="#efe9d6" stroke="#8a8175" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="580" y="300" font-size="24" fill="#5c554a" text-anchor="middle">秘鲁高原</text>
+<text x="580" y="326" font-size="17" fill="#7a7264" text-anchor="middle">羊驼、马铃薯与玉米产区</text>
+<ellipse cx="430" cy="380" rx="52" ry="40" fill="#cfe0e6" stroke="#3b6a8f" stroke-width="2"/>
+<text x="430" y="388" font-size="19" fill="#3b6a8f" text-anchor="middle">的的喀喀湖</text>
+<path d="M205 250 Q150 330 120 420" fill="none" stroke="#b5322b" stroke-width="3" stroke-dasharray="9 7"/>
+<path d="M120 420 l10 -12 l-2 15 Z" fill="#b5322b"/>
+<text x="44" y="470" font-size="19" fill="#b5322b">大西洋航线</text>
+<text x="44" y="494" font-size="17" fill="#b5322b">1524/1532 巴拿马—秘鲁</text>
+<g font-size="20" fill="#2a2723">
+<circle cx="295" cy="300" r="8" fill="#2a2723"/><text x="313" y="307">昌昌（奇穆）</text>
+<circle cx="285" cy="440" r="8" fill="#2a2723"/><text x="303" y="447">莫切</text>
+<circle cx="270" cy="560" r="8" fill="#2a2723"/><text x="288" y="567">纳斯卡</text>
+<circle cx="378" cy="378" r="8" fill="#2a2723"/><text x="366" y="360" text-anchor="end" font-size="19">蒂瓦纳科</text>
+<circle cx="400" cy="250" r="9" fill="#b5322b"/><text x="418" y="257" fill="#b5322b">卡哈马卡</text>
+<circle cx="470" cy="460" r="9" fill="#b5322b"/><text x="488" y="467" fill="#b5322b">库斯科</text>
+<circle cx="520" cy="540" r="8" fill="#b5322b"/><text x="538" y="547" fill="#b5322b">马丘比丘</text>
+<circle cx="470" cy="660" r="8" fill="#b5322b"/><text x="488" y="667" fill="#b5322b">波托西</text>
+<circle cx="225" cy="670" r="8" fill="#3b6a8f"/><text x="243" y="677" fill="#3b6a8f">利马</text>
+</g>
+<text x="352" y="200" font-size="19" fill="#b5322b">1532 卡哈马卡</text>
+<path d="M405 262 Q432 350 462 450" fill="none" stroke="#b5322b" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M478 472 Q512 502 522 530" fill="none" stroke="#3d6b5e" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="690" y="600" font-size="17" fill="#3d6b5e" text-anchor="end">1536—1537 曼科·印加起义</text>
+<rect x="40" y="990" width="640" height="30" fill="#efe9d6" stroke="#8a8175" stroke-width="1"/>
+<circle cx="58" cy="1005" r="8" fill="#b5322b"/><text x="74" y="1012" font-size="17" fill="#2a2723">印加帝国核心（1438—1533）</text>
+<circle cx="380" cy="1005" r="8" fill="#2a2723"/><text x="396" y="1012" font-size="17" fill="#2a2723">前印加王国与城市</text>
+<circle cx="552" cy="1005" r="8" fill="#3b6a8f"/><text x="568" y="1012" font-size="17" fill="#2a2723">海岸与港口城市</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1240" viewBox="0 0 720 1240" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1240" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1220" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="64" font-size="36" font-weight="700" fill="#2a2723">时间轴：从密约到石油禁运</text>
+<text x="40" y="102" font-size="21" fill="#5c554a">1916—1991 · 关键事件与因果链</text>
+<text x="40" y="142" font-size="20" fill="#a8874a">密约划线，委任固化，石油改价，战争定型</text>
+<line x1="110" y1="170" x2="110" y2="1170" stroke="#2a2723" stroke-width="3"/>
+<g>
+<circle cx="110" cy="190" r="12" fill="#b5322b"/>
+<text x="142" y="184" font-size="24" font-weight="700" fill="#2a2723">1916年</text>
+<text x="142" y="214" font-size="20" fill="#3f3a33">赛克斯-皮科协定</text>
+</g>
+<g>
+<circle cx="110" cy="277" r="12" fill="#b5322b"/>
+<text x="142" y="271" font-size="24" font-weight="700" fill="#2a2723">1920年</text>
+<text x="142" y="301" font-size="20" fill="#3f3a33">赛昂会议与委任统治</text>
+</g>
+<g>
+<circle cx="110" cy="364" r="12" fill="#b5322b"/>
+<text x="142" y="358" font-size="24" font-weight="700" fill="#2a2723">1947年</text>
+<text x="142" y="388" font-size="20" fill="#3f3a33">联大分治决议</text>
+</g>
+<g>
+<circle cx="110" cy="451" r="12" fill="#b5322b"/>
+<text x="142" y="445" font-size="24" font-weight="700" fill="#2a2723">1948年</text>
+<text x="142" y="475" font-size="20" fill="#3f3a33">以色列建国与第一次中东战争</text>
+</g>
+<g>
+<circle cx="110" cy="539" r="12" fill="#b5322b"/>
+<text x="142" y="533" font-size="24" font-weight="700" fill="#2a2723">1952年</text>
+<text x="142" y="563" font-size="20" fill="#3f3a33">埃及七月革命</text>
+</g>
+<g>
+<circle cx="110" cy="626" r="12" fill="#b5322b"/>
+<text x="142" y="620" font-size="24" font-weight="700" fill="#2a2723">1953年</text>
+<text x="142" y="650" font-size="20" fill="#3f3a33">伊朗政变，摩萨台下台</text>
+</g>
+<g>
+<circle cx="110" cy="713" r="12" fill="#b5322b"/>
+<text x="142" y="707" font-size="24" font-weight="700" fill="#2a2723">1956年</text>
+<text x="142" y="737" font-size="20" fill="#3f3a33">苏伊士国有化与危机</text>
+</g>
+<g>
+<circle cx="110" cy="800" r="12" fill="#b5322b"/>
+<text x="142" y="794" font-size="24" font-weight="700" fill="#2a2723">1960年</text>
+<text x="142" y="824" font-size="20" fill="#3f3a33">石油输出国组织成立</text>
+</g>
+<g>
+<circle cx="110" cy="888" r="12" fill="#b5322b"/>
+<text x="142" y="882" font-size="24" font-weight="700" fill="#2a2723">1967年</text>
+<text x="142" y="912" font-size="20" fill="#3f3a33">六日战争与占领</text>
+</g>
+<g>
+<circle cx="110" cy="975" r="12" fill="#b5322b"/>
+<text x="142" y="969" font-size="24" font-weight="700" fill="#2a2723">1973年</text>
+<text x="142" y="999" font-size="20" fill="#3f3a33">十月战争与石油禁运</text>
+</g>
+<g>
+<circle cx="110" cy="1062" r="12" fill="#b5322b"/>
+<text x="142" y="1056" font-size="24" font-weight="700" fill="#2a2723">1979年</text>
+<text x="142" y="1086" font-size="20" fill="#3f3a33">伊朗伊斯兰革命</text>
+</g>
+<g>
+<circle cx="110" cy="1150" r="12" fill="#b5322b"/>
+<text x="142" y="1144" font-size="24" font-weight="700" fill="#2a2723">1990年</text>
+<text x="142" y="1174" font-size="20" fill="#3f3a33">伊拉克入侵科威特</text>
+</g>
+<text x="40" y="1210" font-size="17" fill="#8a8175">示意图 · 据公开史料与年表绘制</text>
+</svg>

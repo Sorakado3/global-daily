@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="50" font-size="26" font-weight="700" fill="#2a2723">梯田与灌溉</text>
+<text x="32" y="78" font-size="17" fill="#7a7264">安第斯山地的粮食基础：把陡坡改造成层层田台</text>
+<path d="M40 360 L250 130 L330 130 L200 360 Z" fill="#e4dcc6" stroke="#8a8175" stroke-width="2"/>
+<g stroke="#a8874a" stroke-width="2.5" fill="#efe9d6">
+<path d="M225 165 L305 165 L288 195 L208 195 Z"/>
+<path d="M205 200 L288 200 L270 230 L188 230 Z"/>
+<path d="M185 235 L270 235 L252 265 L168 265 Z"/>
+<path d="M165 270 L252 270 L234 300 L148 300 Z"/>
+<path d="M145 305 L234 305 L216 335 L128 335 Z"/>
+</g>
+<g font-size="15" fill="#5c554a">
+<text x="312" y="186">田台与挡土石墙</text>
+<text x="292" y="256">层层保水、保土</text>
+</g>
+<path d="M40 250 Q120 240 175 258" fill="none" stroke="#3b6a8f" stroke-width="5"/>
+<text x="44" y="238" font-size="17" fill="#3b6a8f">引水渠：把溪水引入田台</text>
+<path d="M360 150 L360 330" stroke="#3b6a8f" stroke-width="4" fill="none"/>
+<ellipse cx="360" cy="345" rx="46" ry="18" fill="#cfe0e6" stroke="#3b6a8f" stroke-width="2"/>
+<text x="360" y="352" font-size="16" fill="#3b6a8f" text-anchor="middle">蓄水池</text>
+<text x="440" y="200" font-size="18" fill="#2a2723">作物：马铃薯、玉米</text>
+<text x="440" y="228" font-size="18" fill="#2a2723">与藜麦、驼马</text>
+<text x="440" y="256" font-size="18" fill="#2a2723">高程差三千米以上，</text>
+<text x="440" y="284" font-size="18" fill="#2a2723">同一天可收多季作物</text>
+<text x="32" y="412" font-size="15" fill="#7a7264">示意图 · 据安第斯梯田与灌溉体系研究绘制</text>
+</svg>

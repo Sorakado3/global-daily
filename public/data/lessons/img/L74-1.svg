@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1080" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1060" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="64" font-size="34" font-weight="700" fill="#2a2723">煤与铁的算术</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">1950年代六国的矿产分布与联营方向（示意，非等比例地图）</text>
+
+<rect x="40" y="130" width="640" height="410" fill="#ece5d2" stroke="#8a8175" stroke-width="1.5"/>
+<path d="M70 195 Q170 165 280 185 Q390 165 500 190 Q580 172 660 195 L660 235 Q570 258 470 240 Q370 268 260 243 Q150 266 70 240 Z" fill="#dcd6c4" stroke="#8a8175" stroke-width="1.5"/>
+<text x="238" y="222" font-size="19" fill="#5c554a">欧洲中西部煤铁带</text>
+
+<rect x="60" y="268" width="180" height="96" rx="6" fill="#d8c3a0" stroke="#a8874a" stroke-width="2"/>
+<text x="76" y="302" font-size="23" font-weight="700" fill="#5c4620">铁：洛林</text>
+<text x="76" y="330" font-size="16" fill="#7a6230">法国东北 · 优质铁矿带</text>
+<text x="76" y="352" font-size="16" fill="#7a6230">缺焦煤</text>
+
+<rect x="270" y="268" width="180" height="96" rx="6" fill="#c9b98a" stroke="#a8874a" stroke-width="2"/>
+<text x="286" y="302" font-size="23" font-weight="700" fill="#5c4620">煤：鲁尔</text>
+<text x="286" y="330" font-size="16" fill="#7a6230">德国西部 · 欧洲最大煤田</text>
+<text x="286" y="352" font-size="16" fill="#7a6230">缺铁矿</text>
+
+<rect x="480" y="268" width="180" height="96" rx="6" fill="#d9d2c0" stroke="#8a8175" stroke-width="1.5"/>
+<text x="496" y="302" font-size="21" fill="#3d6b5e">比利时南部</text>
+<text x="496" y="330" font-size="16" fill="#5c554a">煤质偏肥 · 含硫高</text>
+
+<rect x="60" y="404" width="180" height="96" rx="6" fill="#d9d2c0" stroke="#8a8175" stroke-width="1.5"/>
+<text x="76" y="438" font-size="21" fill="#3d6b5e">荷兰林堡</text>
+<text x="76" y="466" font-size="16" fill="#5c554a">战后解放 · 重建外汇</text>
+
+<rect x="270" y="404" width="180" height="96" rx="6" fill="#d9d2c0" stroke="#8a8175" stroke-width="1.5"/>
+<text x="286" y="438" font-size="21" fill="#3d6b5e">意大利</text>
+<text x="286" y="466" font-size="16" fill="#5c554a">产量六国中最低</text>
+
+<rect x="480" y="404" width="180" height="96" rx="6" fill="#d9d2c0" stroke="#8a8175" stroke-width="1.5"/>
+<text x="496" y="438" font-size="21" fill="#3d6b5e">卢森堡</text>
+<text x="496" y="466" font-size="16" fill="#5c554a">钢铁业靠进口矿石</text>
+
+<path d="M150 384 L262 384" stroke="#b5322b" stroke-width="3.5"/>
+<path d="M258 376 L266 384 L258 392" fill="none" stroke="#b5322b" stroke-width="3.5"/>
+<text x="170" y="378" font-size="17" fill="#b5322b">煤换铁</text>
+<path d="M460 384 L350 384" stroke="#3b6a8f" stroke-width="3.5"/>
+<path d="M354 376 L346 384 L354 392" fill="none" stroke="#3b6a8f" stroke-width="3.5"/>
+<text x="382" y="378" font-size="17" fill="#3b6a8f">铁换煤</text>
+
+<rect x="40" y="570" width="640" height="330" fill="#e4dcc6" stroke="#a8874a" stroke-width="2"/>
+<text x="60" y="610" font-size="24" font-weight="700" fill="#7a6230">六国煤钢联营：把缺口捆在一起</text>
+
+<rect x="70" y="640" width="180" height="72" rx="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.5"/>
+<text x="86" y="672" font-size="20" fill="#2a2723">法国 · 西德</text>
+<text x="86" y="698" font-size="16" fill="#5c554a">一为矿，一为煤</text>
+
+<rect x="270" y="640" width="180" height="72" rx="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.5"/>
+<text x="286" y="672" font-size="20" fill="#2a2723">意 · 比 · 荷 · 卢</text>
+<text x="286" y="698" font-size="16" fill="#5c554a">产能与转口节点</text>
+
+<rect x="470" y="640" width="180" height="72" rx="6" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.5"/>
+<text x="486" y="672" font-size="20" fill="#2a2723">高级管理局</text>
+<text x="486" y="698" font-size="16" fill="#5c554a">卢森堡 · 六人多数决</text>
+
+<path d="M250 676 L270 676" stroke="#b5322b" stroke-width="3"/>
+<path d="M450 676 L470 676" stroke="#b5322b" stroke-width="3"/>
+
+<text x="70" y="770" font-size="19" fill="#5c554a">配额按申报产量与需求协商分配</text>
+<text x="70" y="802" font-size="19" fill="#5c554a">价格设上限，防止单一国家发起价格战</text>
+<text x="70" y="834" font-size="19" fill="#5c554a">对煤钢生产征摊派费，补贴迁出矿工</text>
+<text x="70" y="866" font-size="19" fill="#5c554a">争端交共同法院裁决</text>
+
+<text x="40" y="1030" font-size="17" fill="#8a8175">示意图 · 据煤钢共同体条约与矿产分布资料绘制</text>
+</svg>

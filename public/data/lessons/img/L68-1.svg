@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1020" viewBox="0 0 720 1020" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1020" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1000" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="60" font-size="34" font-weight="700" fill="#2a2723">印本之路与分裂之地</text>
+<text x="36" y="94" font-size="20" fill="#5c554a">欧洲南部与地中海北岸（1450—1550）· 方位示意，非等比地图</text>
+<rect x="36" y="120" width="648" height="580" fill="#eae2cd"/>
+<path d="M40 640 Q200 600 330 640 T660 660 L660 700 L40 700Z" fill="#bcd6e4" opacity=".7"/>
+<text x="46" y="678" font-size="18" fill="#3b6a8f">地 中 海</text>
+<path d="M560 250 Q600 340 640 430 Q660 480 660 520" fill="none" stroke="#bcd6e4" stroke-width="16" opacity=".8"/>
+<text x="576" y="560" font-size="17" fill="#3b6a8f" transform="rotate(72 576 560)">亚得里亚海</text>
+<path d="M300 380 Q360 340 430 350 Q470 360 486 410 Q500 460 486 520 Q470 590 452 650 Q440 690 412 668 Q396 640 400 600 Q404 520 386 470 Q366 430 300 380Z" fill="#e2d9c0" stroke="#8a8175" stroke-width="2"/>
+<path d="M430 350 Q470 336 520 330 Q560 326 566 344 Q560 366 512 372 Q470 376 430 350Z" fill="#e2d9c0" stroke="#8a8175" stroke-width="2"/>
+<path d="M300 380 Q270 360 250 350 Q236 366 258 380 Q280 396 300 380Z" fill="#e2d9c0" stroke="#8a8175" stroke-width="2"/>
+<text x="386" y="500" font-size="18" fill="#7a7264" transform="rotate(70 386 500)">意 大 利 半 岛</text>
+<path d="M300 300 Q400 268 500 276" fill="none" stroke="#8a8175" stroke-width="2.5"/>
+<text x="300" y="292" font-size="17" fill="#7a7264">阿尔卑斯山</text>
+<path d="M250 150 Q300 130 360 140" fill="none" stroke="#8a8175" stroke-width="2.5"/>
+<text x="252" y="136" font-size="17" fill="#7a7264">英吉利海峡</text>
+<path d="M330 400 Q300 430 290 470" fill="none" stroke="#8a8175" stroke-width="2.5"/>
+<text x="236" y="452" font-size="17" fill="#7a7264">比利牛斯山</text>
+<circle cx="470" cy="140" r="7" fill="#b5322b"/>
+<text x="484" y="134" font-size="20" fill="#2a2723">美因茨</text>
+<text x="456" y="150" font-size="15" fill="#5c554a" text-anchor="end">约1450 金属活字</text>
+<circle cx="386" cy="206" r="6" fill="#a8874a"/>
+<text x="400" y="202" font-size="19" fill="#2a2723">科隆</text>
+<circle cx="318" cy="212" r="6" fill="#a8874a"/>
+<text x="332" y="208" font-size="19" fill="#2a2723">巴黎</text>
+<circle cx="222" cy="176" r="6" fill="#a8874a"/>
+<text x="236" y="172" font-size="19" fill="#2a2723">伦敦</text>
+<circle cx="352" cy="286" r="6" fill="#a8874a"/>
+<text x="366" y="282" font-size="19" fill="#2a2723">巴塞尔</text>
+<circle cx="330" cy="330" r="6" fill="#b5322b"/>
+<text x="344" y="326" font-size="19" fill="#2a2723">日内瓦</text>
+<text x="344" y="348" font-size="15" fill="#b5322b">1536 加尔文《要义》</text>
+<circle cx="534" cy="182" r="6" fill="#b5322b"/>
+<text x="548" y="178" font-size="19" fill="#2a2723">维滕贝格</text>
+<text x="548" y="200" font-size="15" fill="#b5322b">1517 论纲</text>
+<circle cx="496" cy="352" r="7" fill="#3d6b5e"/>
+<text x="510" y="348" font-size="20" fill="#2a2723">威尼斯</text>
+<text x="510" y="371" font-size="15" fill="#5c554a">印本与商业网络</text>
+<circle cx="452" cy="378" r="6" fill="#3d6b5e"/>
+<text x="466" y="374" font-size="19" fill="#2a2723">米兰</text>
+<circle cx="438" cy="452" r="7" fill="#3d6b5e"/>
+<text x="452" y="448" font-size="20" fill="#2a2723">佛罗伦萨</text>
+<text x="452" y="471" font-size="15" fill="#5c554a">美第奇 · 艺术与学</text>
+<circle cx="452" cy="546" r="7" fill="#3d6b5e"/>
+<text x="466" y="542" font-size="20" fill="#2a2723">罗马</text>
+<text x="466" y="565" font-size="15" fill="#5c554a">教廷与圣彼得工程</text>
+<circle cx="462" cy="622" r="6" fill="#3d6b5e"/>
+<text x="476" y="618" font-size="19" fill="#2a2723">那不勒斯</text>
+<circle cx="642" cy="470" r="7" fill="#b5322b"/>
+<text x="630" y="466" font-size="19" fill="#2a2723" text-anchor="end">君士坦丁堡</text>
+<text x="630" y="489" font-size="15" fill="#b5322b" text-anchor="end">希腊学者与抄本</text>
+<path d="M636 456 Q580 380 512 352" fill="none" stroke="#b5322b" stroke-width="3" stroke-dasharray="9 6"/>
+<path d="M512 352l16 2l-8 12z" fill="#b5322b"/>
+<text x="546" y="432" font-size="16" fill="#b5322b">希腊学者与抄本西来</text>
+<path d="M462 148 Q424 172 398 198" fill="none" stroke="#a8874a" stroke-width="3.5"/>
+<path d="M398 198l14-6l-2 13z" fill="#a8874a"/>
+
+<path d="M396 212 Q362 244 338 284" fill="none" stroke="#a8874a" stroke-width="3.5"/>
+<path d="M336 280l4-15l10 11z" fill="#a8874a"/>
+<path d="M394 216 Q424 254 464 322" fill="none" stroke="#a8874a" stroke-width="3.5"/>
+<path d="M460 320l-14-4l7 12z" fill="#a8874a"/>
+<path d="M312 220 Q280 200 238 184" fill="none" stroke="#a8874a" stroke-width="3.5"/>
+<path d="M238 184l14-2l-6 12z" fill="#a8874a"/>
+<path d="M346 294 Q320 312 336 326" fill="none" stroke="#a8874a" stroke-width="3.5"/>
+<path d="M336 326l-14-4l7 12z" fill="#a8874a"/>
+<path d="M406 200 Q468 184 528 182" fill="none" stroke="#a8874a" stroke-width="3.5"/>
+<path d="M528 182l-13-6l1 13z" fill="#a8874a"/>
+<rect x="36" y="722" width="648" height="96" fill="#e9e2cf" stroke="#d9cfb8"/>
+<text x="56" y="752" font-size="19" fill="#2a2723">图例</text>
+<path d="M120 746h54" stroke="#b5322b" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="186" y="752" font-size="17" fill="#2a2723">拜占庭学者与希腊抄本西来</text>
+<path d="M120 784h54" stroke="#a8874a" stroke-width="3.5"/>
+<text x="186" y="790" font-size="17" fill="#2a2723">印本扩散方向（1450 起自美因茨）</text>
+<circle cx="446" cy="746" r="6" fill="#b5322b"/>
+<text x="460" y="752" font-size="17" fill="#2a2723">宗教改革节点</text>
+<circle cx="446" cy="784" r="6" fill="#3d6b5e"/>
+<text x="460" y="790" font-size="17" fill="#2a2723">意大利城市</text>
+<text x="36" y="858" font-size="20" fill="#2a2723">读图提示</text>
+<text x="36" y="890" font-size="17" fill="#5c554a">印刷术在四十年内走完美因茨—科隆—巴黎—威尼斯的路线，</text>
+<text x="36" y="916" font-size="17" fill="#5c554a">而路德与加尔文的城市分别落在德意志中部与西部的节点上；</text>
+<text x="36" y="942" font-size="17" fill="#5c554a">希腊学者带来的是文本，印本带来的是速度，两者叠加才有了后来的分裂。</text>
+<text x="36" y="984" font-size="15" fill="#7a7264">示意图 · 据《文艺复兴简史》等通史与城市史资料绘制，方位与距离均经简化</text>
+</svg>

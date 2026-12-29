@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/><rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="50" font-size="24" font-weight="700" fill="#2a2723">摊丁入亩：从人头税到田亩税</text>
+<text x="32" y="76" font-size="15" fill="#7a7264">雍正元年（1723）起施行，丁银并入田赋</text>
+<rect x="36" y="104" width="150" height="66" fill="none" stroke="#2a2723" stroke-width="2"/>
+<text x="111" y="130" font-size="18" text-anchor="middle" fill="#2a2723">旧制：丁银</text>
+<text x="111" y="154" font-size="14" text-anchor="middle" fill="#7a7264">按丁征收，无地者亦纳</text>
+<path d="M190 137 L244 137" stroke="#2a2723" stroke-width="2.5"/><path d="M236 131 L244 137 L236 143" fill="#2a2723" stroke="#2a2723" stroke-width="1.5"/>
+<rect x="248" y="116" width="120" height="42" fill="#e8d9b2" stroke="#2a2723" stroke-width="2"/>
+<text x="308" y="143" font-size="18" text-anchor="middle" fill="#2a2723">按亩摊派</text>
+<path d="M372 137 L426 137" stroke="#2a2723" stroke-width="2.5"/><path d="M418 131 L426 137 L418 143" fill="#2a2723" stroke="#2a2723" stroke-width="1.5"/>
+<rect x="430" y="104" width="174" height="66" fill="#e8d9b2" stroke="#2a2723" stroke-width="2"/>
+<text x="517" y="130" font-size="18" text-anchor="middle" fill="#2a2723">地丁合一</text>
+<text x="517" y="154" font-size="14" text-anchor="middle" fill="#7a7264">一丁一粮，税基转向田亩</text>
+<text x="36" y="212" font-size="17" fill="#2a2723">地丁银的构成</text>
+<rect x="36" y="226" width="468" height="34" fill="#a8874a" opacity="0.8"/>
+<rect x="504" y="226" width="52" height="34" fill="#b5322b" opacity="0.85"/>
+<text x="60" y="249" font-size="16" fill="#2a2723">田赋银（约九成）</text>
+<text x="530" y="249" font-size="15" fill="#fff" text-anchor="middle">丁银</text>
+<text x="564" y="249" font-size="15" fill="#b5322b">（约一成）</text>
+<rect x="36" y="282" width="568" height="46" fill="#efe9d8" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="52" y="302" font-size="16" fill="#5c554a">受益者：无地少地者不再按丁纳税，官府也不能靠清查人头加税。</text>
+<text x="52" y="322" font-size="16" fill="#5c554a">代价者：丁银转嫁给有田户，土地兼并越彻底，税负越集中。</text>
+<text x="36" y="366" font-size="16" fill="#7a7264">地丁银中丁银所占比例，各省不一，此处取常见估算。</text>
+<text x="36" y="408" font-size="15" fill="#8a8175">示意图 · 据《大清会典》地丁则例与《清史稿·食货志》绘制</text>
+</svg>

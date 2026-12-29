@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1040" viewBox="0 0 720 1040" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1040" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1020" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="58" font-size="34" font-weight="700" fill="#2a2723">一本书的两条流水线</text>
+<text x="36" y="90" font-size="20" fill="#5c554a">从抄本作坊到印本工场，再到教派化的信仰市场</text>
+<rect x="36" y="112" width="648" height="238" fill="#eae2cd"/>
+<text x="56" y="146" font-size="22" font-weight="700" fill="#2a2723">上：印本的生产</text>
+<rect x="56" y="166" width="150" height="86" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<text x="72" y="196" font-size="18" fill="#2a2723">铸字与排版</text>
+<text x="72" y="222" font-size="16" fill="#5c554a">字模、字盘与上墨</text>
+<rect x="286" y="166" width="150" height="86" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<text x="302" y="196" font-size="18" fill="#2a2723">压印成张</text>
+<text x="302" y="222" font-size="16" fill="#5c554a">螺杆加压印纸</text>
+<rect x="516" y="166" width="150" height="86" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<text x="532" y="196" font-size="18" fill="#2a2723">装订成书</text>
+<text x="532" y="222" font-size="16" fill="#5c554a">折页、线装订</text>
+<path d="M212 209h66" stroke="#b5322b" stroke-width="3"/>
+<path d="M278 209l-12-7v14z" fill="#b5322b"/>
+<path d="M442 209h66" stroke="#b5322b" stroke-width="3"/>
+<path d="M508 209l-12-7v14z" fill="#b5322b"/>
+<text x="56" y="290" font-size="17" fill="#2a2723">一名印刷工一天可完成约 250 次压印；一部大部头印本数十天即可上市</text>
+<text x="56" y="318" font-size="17" fill="#5c554a">同期抄本书坊仍靠手工誊写，一部大书常耗数月，价格高出数倍</text>
+<rect x="36" y="372" width="648" height="322" fill="#eae2cd"/>
+<text x="56" y="406" font-size="22" font-weight="700" fill="#2a2723">下：信仰市场的分化（1555 年后）</text>
+<rect x="60" y="430" width="290" height="96" fill="#efe6d2" stroke="#b5322b" stroke-width="2"/>
+<text x="76" y="460" font-size="19" fill="#2a2723">天主教区</text>
+<text x="76" y="486" font-size="16" fill="#5c554a">特伦特会议定下的教义与礼仪</text>
+<text x="76" y="510" font-size="16" fill="#5c554a">耶稣会办学布道扩张</text>
+<rect x="370" y="430" width="290" height="96" fill="#efe6d2" stroke="#3d6b5e" stroke-width="2"/>
+<text x="386" y="460" font-size="19" fill="#2a2723">路德宗诸邦</text>
+<text x="386" y="486" font-size="16" fill="#5c554a">1521 沃尔姆斯后承认信仰自由</text>
+<text x="386" y="510" font-size="16" fill="#5c554a">各邦自定教会与教育</text>
+<rect x="60" y="546" width="290" height="96" fill="#efe6d2" stroke="#a8874a" stroke-width="2"/>
+<text x="76" y="576" font-size="19" fill="#2a2723">加尔文宗诸邦</text>
+<text x="76" y="602" font-size="16" fill="#5c554a">日内瓦式议会与加尔文式教会</text>
+<text x="76" y="626" font-size="16" fill="#5c554a">与天、路两宗长期角力</text>
+<rect x="370" y="546" width="290" height="96" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<text x="386" y="576" font-size="19" fill="#2a2723">再洗礼派等少数派</text>
+<text x="386" y="602" font-size="16" fill="#5c554a">不受和约保护，被迫流散</text>
+<text x="386" y="626" font-size="16" fill="#5c554a">1525 后在德意志多地被镇压</text>
+<path d="M350 478h14" stroke="#8a8175" stroke-width="2.5"/>
+<path d="M350 594h14" stroke="#8a8175" stroke-width="2.5"/>
+<text x="60" y="672" font-size="17" fill="#2a2723">1555 年奥格斯堡和约只让两大阵营共处，并未消除冲突</text>
+<rect x="36" y="716" width="648" height="120" fill="#e9e2cf" stroke="#d9cfb8"/>
+<text x="56" y="748" font-size="20" fill="#2a2723">因果链</text>
+<text x="56" y="778" font-size="17" fill="#2a2723">印本降低文本成本 → 人文主义与改教主张同时获得读者</text>
+<text x="56" y="804" font-size="17" fill="#2a2723">教义分歧遇上诸侯利益 → 帝国战争、教派制度与学校体系成型</text>
+<text x="56" y="830" font-size="17" fill="#5c554a">原本同属一个拉丁基督教世界的读者，开始分属不同的信仰市场</text>
+<text x="36" y="880" font-size="20" fill="#2a2723">读图提示</text>
+<text x="36" y="910" font-size="17" fill="#5c554a">两条流水线互相喂养：印刷术让争论可以被印成小册子在市集上流通，</text>
+<text x="36" y="936" font-size="17" fill="#5c554a">而争夺读者与信徒，又反过来让印刷所成为政治与宗教的枢纽。</text>
+<text x="36" y="990" font-size="15" fill="#7a7264">示意图 · 据《宗教改革简史》《文艺复兴简史》等通史与专题研究绘制，结构为归纳示意</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/><rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="52" font-size="26" font-weight="700" fill="#2a2723">1965年投票权法案</text>
+<text x="32" y="80" font-size="15" fill="#7a7160">1965年8月6日签署</text>
+
+<rect x="32" y="106" width="180" height="86" rx="6" fill="#fbf8ef" stroke="#b5322b" stroke-width="1.8"/>
+<text x="122" y="136" font-size="17" font-weight="700" fill="#b5322b" text-anchor="middle">暂停识字测试</text>
+<text x="122" y="164" font-size="15" fill="#2a2723" text-anchor="middle">南方各州原有的</text>
+<text x="122" y="184" font-size="15" fill="#2a2723" text-anchor="middle">选民资格门槛被中止</text>
+<rect x="230" y="106" width="180" height="86" rx="6" fill="#fbf8ef" stroke="#b5322b" stroke-width="1.8"/>
+<text x="320" y="136" font-size="17" font-weight="700" fill="#b5322b" text-anchor="middle">联邦监察员</text>
+<text x="320" y="164" font-size="15" fill="#2a2723" text-anchor="middle">在县一级直接为</text>
+<text x="320" y="184" font-size="15" fill="#2a2723" text-anchor="middle">黑人登记选民</text>
+<rect x="428" y="106" width="180" height="86" rx="6" fill="#fbf8ef" stroke="#b5322b" stroke-width="1.8"/>
+<text x="518" y="136" font-size="17" font-weight="700" fill="#b5322b" text-anchor="middle">选区事先审核</text>
+<text x="518" y="164" font-size="15" fill="#2a2723" text-anchor="middle">改动选区划分前</text>
+<text x="518" y="184" font-size="15" fill="#2a2723" text-anchor="middle">须经联邦批准</text>
+<defs><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5a5142"/></marker></defs>
+<rect x="32" y="216" width="270" height="54" rx="5" fill="#f1e9d8" stroke="#8a8175" stroke-width="1.4"/>
+<text x="167" y="250" font-size="17" fill="#2a2723" text-anchor="middle">地方登记官：仍可拒人</text>
+<rect x="338" y="216" width="270" height="54" rx="5" fill="#f1e9d8" stroke="#3d6b5e" stroke-width="1.4"/>
+<text x="473" y="250" font-size="17" fill="#2a2723" text-anchor="middle">联邦接管：联邦法警护送</text>
+<path d="M302 243 L338 243" stroke="#5a5142" stroke-width="2.4" fill="none" marker-end="url(#av)"/>
+<text x="32" y="312" font-size="16" fill="#2a2723">效果：密西西比州黑人登记率由百分之几升至接近六成</text>
+<text x="32" y="340" font-size="16" fill="#2a2723">（不同统计口径有出入）。</text>
+<text x="32" y="374" font-size="15" fill="#7a7160">2013年肖利县案认定其关键授权条款失效。</text>
+<text x="32" y="418" font-size="11" fill="#8a8175">示意图 · 据判决与法律条文归纳绘制</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="0 0 720 960" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="960" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="940" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="58" font-size="34" font-weight="700" fill="#2a2723">一百年的加速</text>
+<text x="36" y="90" font-size="20" fill="#5c554a">从彼特拉克到奥格斯堡和约（1304—1555）· 时间轴</text>
+<path d="M360 120V880" stroke="#a8874a" stroke-width="3"/>
+<g font-size="17" fill="#2a2723">
+<circle cx="360" cy="140" r="6" fill="#2a2723"/><text x="340" y="146" text-anchor="end">1304 彼特拉克生</text>
+<circle cx="360" cy="176" r="6" fill="#2a2723"/><text x="380" y="182">1348 黑死病席卷欧洲</text>
+<circle cx="360" cy="212" r="6" fill="#2a2723"/><text x="340" y="218" text-anchor="end">1367 薄伽丘生</text>
+<circle cx="360" cy="248" r="6" fill="#2a2723"/><text x="380" y="254">1374 彼特拉克卒</text>
+<circle cx="360" cy="284" r="6" fill="#2a2723"/><text x="340" y="290" text-anchor="end">1397 古腾堡生</text>
+<circle cx="360" cy="320" r="6" fill="#2a2723"/><text x="380" y="326">1439 佛罗伦萨会议</text>
+<circle cx="360" cy="356" r="6" fill="#3d6b5e"/><text x="340" y="362" text-anchor="end">1440—50 人文主义成形</text>
+<circle cx="360" cy="392" r="6" fill="#b5322b"/><text x="380" y="398">约1450 美因茨铸金属活字</text>
+<circle cx="360" cy="428" r="6" fill="#b5322b"/><text x="340" y="434" text-anchor="end">约1455 《美因茨圣经》</text>
+<circle cx="360" cy="464" r="6" fill="#2a2723"/><text x="380" y="470">1469 洛伦佐·美第奇卒</text>
+<circle cx="360" cy="500" r="6" fill="#2a2723"/><text x="340" y="506" text-anchor="end">1475 米开朗基罗生</text>
+<circle cx="360" cy="536" r="6" fill="#2a2723"/><text x="380" y="542">1492 哥伦布抵美洲</text>
+<circle cx="360" cy="572" r="6" fill="#3d6b5e"/><text x="340" y="578" text-anchor="end">1502 教皇尤利乌斯二世</text>
+<circle cx="360" cy="608" r="6" fill="#3d6b5e"/><text x="380" y="614">1506 圣彼得大教堂重建奠基</text>
+<circle cx="360" cy="644" r="6" fill="#2a2723"/><text x="340" y="650" text-anchor="end">1516 伊拉斯谟希腊文新约</text>
+<circle cx="360" cy="680" r="6" fill="#b5322b"/><text x="380" y="686">1517 《九十五条论纲》</text>
+<circle cx="360" cy="716" r="6" fill="#2a2723"/><text x="340" y="722" text-anchor="end">1519 达·芬奇卒</text>
+<circle cx="360" cy="752" r="6" fill="#b5322b"/><text x="380" y="758">1521 沃尔姆斯帝国议会</text>
+<circle cx="360" cy="788" r="6" fill="#b5322b"/><text x="340" y="794" text-anchor="end">1525 再洗礼派兴起</text>
+<circle cx="360" cy="824" r="6" fill="#b5322b"/><text x="380" y="830">1524—25 德意志农民战争</text>
+<circle cx="360" cy="860" r="6" fill="#2a2723"/><text x="340" y="866" text-anchor="end">1534 英国《至尊法案》</text>
+</g>
+<rect x="36" y="862" width="648" height="60" fill="#e9e2cf" stroke="#d9cfb8"/>
+<text x="52" y="888" font-size="16.5" fill="#2a2723">续：1536 加尔文《基督教要义》· 1540 耶稣会成立 · 1543 哥白尼《天体运行论》</text>
+<text x="52" y="914" font-size="16.5" fill="#2a2723">与维萨里《人体构造》· 1545 特伦特会议· 1555 奥格斯堡和约</text>
+<text x="36" y="946" font-size="14.5" fill="#7a7264">示意图 · 据通史年表与宗教改革史著作整理绘制</text>
+</svg>

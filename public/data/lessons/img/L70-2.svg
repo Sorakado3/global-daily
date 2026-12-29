@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1080" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1060" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="60" font-size="34" font-weight="700" fill="#2a2723">帝国治理的两条线</text>
+<text x="40" y="94" font-size="20" fill="#5c554a">信息自上而下直发，赋税自下而上归集</text>
+<rect x="40" y="118" width="640" height="420" fill="#efe9d8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="150" font-size="20" font-weight="700" fill="#b5322b">一、信息：皇帝的文书路线</text>
+<rect x="300" y="168" width="120" height="52" fill="#f6f1e3" stroke="#2a2723" stroke-width="2"/>
+<text x="360" y="201" font-size="22" text-anchor="middle" fill="#2a2723">皇帝</text>
+<path d="M360 220 L360 252" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M352 246 L360 254 L368 246" fill="#2a2723" stroke="#2a2723" stroke-width="1.5"/>
+<rect x="240" y="254" width="240" height="62" fill="#e8d9b2" stroke="#2a2723" stroke-width="2"/>
+<text x="360" y="280" font-size="21" text-anchor="middle" fill="#2a2723">军机处（1729）</text>
+<text x="360" y="304" font-size="16" text-anchor="middle" fill="#5c554a">跪受笔录·当日发出</text>
+<path d="M240 300 Q160 300 160 350 L160 372" fill="none" stroke="#8a8175" stroke-width="2.5" stroke-dasharray="7 5"/>
+<path d="M153 366 L160 376 L167 366" fill="#8a8175" stroke="#8a8175" stroke-width="1.5"/>
+<rect x="55" y="376" width="210" height="54" fill="none" stroke="#8a8175" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="160" y="400" font-size="19" text-anchor="middle" fill="#2a2723">六部·理藩院</text>
+<text x="160" y="421" font-size="15" text-anchor="middle" fill="#7a7264">承行而已·不可驳回</text>
+<path d="M480 300 Q560 300 560 350 L560 372" fill="none" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M553 366 L560 376 L567 366" fill="#2a2723" stroke="#2a2723" stroke-width="1.5"/>
+<rect x="455" y="376" width="210" height="54" fill="#e8d9b2" stroke="#2a2723" stroke-width="2"/>
+<text x="560" y="400" font-size="19" text-anchor="middle" fill="#2a2723">督抚（省）</text>
+<text x="560" y="421" font-size="15" text-anchor="middle" fill="#5c554a">廷寄直达·无须票拟</text>
+<path d="M560 430 L560 462" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M552 456 L560 464 L568 456" fill="#2a2723" stroke="#2a2723" stroke-width="1.5"/>
+<rect x="455" y="464" width="210" height="52" fill="none" stroke="#2a2723" stroke-width="2"/>
+<text x="560" y="488" font-size="19" text-anchor="middle" fill="#2a2723">府州县</text>
+<text x="560" y="509" font-size="15" text-anchor="middle" fill="#7a7264">征丁、征粮、征差</text>
+<text x="62" y="458" font-size="16" fill="#7a7264">虚线：承行不决策</text>
+<text x="62" y="486" font-size="17" fill="#5c554a">边地另设：乌里雅苏台、伊犁、</text>
+<text x="62" y="510" font-size="17" fill="#5c554a">驻藏大臣与理藩院直辖事务</text>
+<rect x="40" y="562" width="640" height="400" fill="#efe9d8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="594" font-size="20" font-weight="700" fill="#b5322b">二、钱：赋税归集与再分配</text>
+<rect x="62" y="620" width="150" height="54" fill="none" stroke="#2a2723" stroke-width="2"/>
+<text x="137" y="644" font-size="18" text-anchor="middle" fill="#2a2723">田主与耕户</text>
+<text x="137" y="665" font-size="15" text-anchor="middle" fill="#7a7264">一丁一粮</text>
+<path d="M212 647 L268 647" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M260 641 L268 647 L260 653" fill="#2a2723" stroke="#2a2723" stroke-width="1.5"/>
+<rect x="268" y="620" width="170" height="54" fill="#e8d9b2" stroke="#2a2723" stroke-width="2"/>
+<text x="353" y="644" font-size="18" text-anchor="middle" fill="#2a2723">田赋·地丁银</text>
+<text x="353" y="665" font-size="15" text-anchor="middle" fill="#7a7264">丁银摊入田亩</text>
+<path d="M438 647 L494 647" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M486 641 L494 647 L486 653" fill="#2a2723" stroke="#2a2723" stroke-width="1.5"/>
+<rect x="494" y="620" width="164" height="54" fill="#e8d9b2" stroke="#2a2723" stroke-width="2"/>
+<text x="576" y="644" font-size="18" text-anchor="middle" fill="#2a2723">耗羡归公</text>
+<text x="576" y="665" font-size="15" text-anchor="middle" fill="#7a7264">火耗明定比例</text>
+<path d="M576 674 L576 710" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M568 704 L576 712 L584 704" fill="#2a2723" stroke="#2a2723" stroke-width="1.5"/>
+<rect x="494" y="712" width="164" height="54" fill="none" stroke="#2a2723" stroke-width="2"/>
+<text x="576" y="736" font-size="18" text-anchor="middle" fill="#2a2723">公库</text>
+<text x="576" y="757" font-size="15" text-anchor="middle" fill="#7a7264">耗羡银与正赋</text>
+<path d="M494 739 L438 739" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M446 733 L438 739 L446 745" fill="#2a2723" stroke="#2a2723" stroke-width="1.5"/>
+<rect x="268" y="712" width="170" height="54" fill="none" stroke="#2a2723" stroke-width="2"/>
+<text x="353" y="736" font-size="18" text-anchor="middle" fill="#2a2723">养廉银</text>
+<text x="353" y="757" font-size="15" text-anchor="middle" fill="#7a7264">补贴地方官俸</text>
+<path d="M268 739 L212 739" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M220 733 L212 739 L220 745" fill="#2a2723" stroke="#2a2723" stroke-width="1.5"/>
+<rect x="62" y="712" width="150" height="54" fill="none" stroke="#2a2723" stroke-width="2"/>
+<text x="137" y="736" font-size="18" text-anchor="middle" fill="#2a2723">州县官</text>
+<text x="137" y="757" font-size="15" text-anchor="middle" fill="#7a7264">俸禄有常</text>
+<path d="M353 674 L353 712" stroke="#3d6b5e" stroke-width="2.5"/>
+<path d="M345 704 L353 712 L361 704" fill="#3d6b5e" stroke="#3d6b5e" stroke-width="1.5"/>
+<rect x="62" y="800" width="596" height="52" fill="#e6dfc9" stroke="#a8874a" stroke-width="2"/>
+<text x="360" y="822" font-size="17" text-anchor="middle" fill="#2a2723">乾隆中期正额钱粮常在四千万两上下（口径不同有出入）</text>
+<text x="360" y="843" font-size="15" text-anchor="middle" fill="#5c554a">地丁银中丁银约占一成；漕粮、军费与赈济另由公库支销</text>
+<text x="40" y="1046" font-size="17" fill="#7a7264">示意图 · 据《大清会典》、王昶《续三通》等制度文献归纳绘制</text>
+</svg>

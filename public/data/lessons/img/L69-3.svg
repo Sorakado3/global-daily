@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="64" font-size="34" font-weight="700" fill="#2a2723">巴士底狱的一夜</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">1789年7月14日凌晨 · 巴黎东郊（场景线描，非等比）</text>
+
+<rect x="40" y="130" width="640" height="520" fill="#e9e4d2" stroke="#d9cfb8" stroke-width="1.5"/>
+
+<path d="M60 610 L660 610 L660 300 L520 300 L520 250 L470 250 L470 300 L430 300 L430 250 L380 250 L380 300 L340 300 L340 250 L290 250 L290 300 L200 300 L200 610 Z" fill="#ddd5bf" stroke="#2a2723" stroke-width="2"/>
+<rect x="120" y="330" width="70" height="280" fill="#d3cbb4" stroke="#2a2723" stroke-width="2"/>
+<rect x="540" y="330" width="70" height="280" fill="#d3cbb4" stroke="#2a2723" stroke-width="2"/>
+<rect x="120" y="300" width="70" height="30" fill="#c9c0a6" stroke="#2a2723" stroke-width="2"/>
+<rect x="540" y="300" width="70" height="30" fill="#c9c0a6" stroke="#2a2723" stroke-width="2"/>
+<path d="M125 300 L125 275 L140 275 L140 300 M155 300 L155 275 L170 275 L170 300 M545 300 L545 275 L560 275 L560 300 M575 300 L575 275 L590 275 L590 300" fill="#c9c0a6" stroke="#2a2723" stroke-width="1.6"/>
+<rect x="230" y="360" width="60" height="90" fill="#c9c0a6" stroke="#2a2723" stroke-width="1.8"/>
+<rect x="430" y="360" width="60" height="90" fill="#c9c0a6" stroke="#2a2723" stroke-width="1.8"/>
+<rect x="310" y="430" width="100" height="180" fill="#cfc6ae" stroke="#2a2723" stroke-width="2"/>
+<text x="360" y="528" font-size="16" fill="#5c554a" text-anchor="middle">主入口</text>
+
+<line x1="200" y1="330" x2="200" y2="300" stroke="#b5322b" stroke-width="2.4"/>
+<circle cx="200" cy="330" r="5" fill="#b5322b"/>
+<text x="80" y="286" font-size="18" fill="#b5322b">东塔</text>
+<text x="80" y="264" font-size="15" fill="#8a8175">最先被民众攻破的塔楼</text>
+
+<circle cx="575" cy="330" r="5" fill="#a8874a"/>
+<line x1="575" y1="330" x2="566" y2="290" stroke="#a8874a" stroke-width="2.4"/>
+<text x="486" y="272" font-size="18" fill="#7a6230">主楼与内院</text>
+<text x="452" y="224" font-size="15" fill="#8a8175">守军退入内院后投降</text>
+
+<circle cx="360" cy="610" r="5" fill="#3d6b5e"/>
+<line x1="360" y1="610" x2="360" y2="654" stroke="#3d6b5e" stroke-width="2.4"/>
+<text x="386" y="672" font-size="18" fill="#3d6b5e">攻破的门槛</text>
+<text x="386" y="694" font-size="15" fill="#8a8175">要塞被改成公共监狱</text>
+
+<path d="M60 672 L660 672 L660 652 L60 652 Z" fill="#d5cdb6" stroke="#8a8175" stroke-width="1.5"/>
+<g fill="#8a8175">
+<circle cx="110" cy="712" r="9"/><circle cx="152" cy="718" r="9"/><circle cx="196" cy="714" r="9"/>
+<circle cx="242" cy="708" r="9"/><circle cx="288" cy="716" r="9"/><circle cx="336" cy="710" r="9"/>
+<circle cx="386" cy="718" r="9"/><circle cx="436" cy="710" r="9"/><circle cx="486" cy="716" r="9"/>
+<circle cx="536" cy="708" r="9"/><circle cx="586" cy="714" r="9"/><circle cx="626" cy="718" r="9"/>
+</g>
+<g fill="#b5322b">
+<path d="M110 700 L104 688 L116 688 Z"/><path d="M242 696 L236 684 L248 684 Z"/>
+<path d="M386 706 L380 694 L392 694 Z"/><path d="M536 696 L530 684 L542 684 Z"/>
+</g>
+<line x1="150" y1="672" x2="150" y2="702" stroke="#2a2723" stroke-width="2"/>
+<path d="M150 672 L186 684 L150 696 Z" fill="#b5322b"/>
+<text x="206" y="700" font-size="16" fill="#2a2723">戴自由帽的起义者</text>
+
+<rect x="40" y="726" width="640" height="180" fill="#efe8d6" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="62" y="760" font-size="22" font-weight="700" fill="#2a2723">这一夜真正发生的事</text>
+<text x="62" y="792" font-size="17" fill="#2a2723">要塞内只有七名被判定伪造硬币的囚犯，其中并无重要人物。</text>
+<text x="62" y="818" font-size="17" fill="#2a2723">守军拒绝交出火药，民众在得知军队调走后自行拆塔。</text>
+<text x="62" y="844" font-size="17" fill="#2a2723">拆毁的是王权对这座城市可以任意处置的象征。</text>
+<text x="62" y="870" font-size="17" fill="#2a2723">消息传到凡尔赛，议会被迫承认事实已不可逆转。</text>
+<text x="62" y="896" font-size="17" fill="#2a2723">象征一旦被拿下，旧制度的政治算术随即失效。</text>
+<text x="40" y="962" font-size="16" fill="#8a8175">示意图 · 据《旧制度与大革命》与巴黎市档案通行叙述绘制，非等比场景</text>
+</svg>

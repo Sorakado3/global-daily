@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="52" font-size="26" font-weight="700" fill="#2a2723">单一作物经济</text>
+<text x="32" y="80" font-size="15" fill="#7a7160">殖民地—宗主国的出口链条与财政依赖流向</text>
+<defs>
+<marker id="ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5a5142"/></marker>
+</defs>
+<text x="168" y="112" font-size="13" fill="#7a7160" text-anchor="middle">出口作物</text>
+<text x="314" y="112" font-size="13" fill="#7a7160" text-anchor="middle">运抵宗主国</text>
+<text x="464" y="112" font-size="13" fill="#7a7160" text-anchor="middle">税收与利润</text>
+<rect x="36" y="126" width="118" height="62" rx="5" fill="#fbf8ef" stroke="#2a2723" stroke-width="1.6"/>
+<text x="95" y="152" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">殖民地种植园</text>
+<text x="95" y="172" font-size="13" fill="#7a7160" text-anchor="middle">可可·花生·棉花</text>
+<rect x="182" y="126" width="118" height="62" rx="5" fill="#fbf8ef" stroke="#2a2723" stroke-width="1.6"/>
+<text x="241" y="152" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">港口与商船</text>
+<text x="241" y="172" font-size="13" fill="#7a7160" text-anchor="middle">拉各斯·蒙巴萨</text>
+<rect x="336" y="126" width="118" height="62" rx="5" fill="#fbf8ef" stroke="#2a2723" stroke-width="1.6"/>
+<text x="395" y="152" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">宗主国市场</text>
+<text x="395" y="172" font-size="13" fill="#7a7160" text-anchor="middle">加工·消费·销售</text>
+<rect x="486" y="126" width="118" height="62" rx="5" fill="#fbf8ef" stroke="#b5322b" stroke-width="1.8"/>
+<text x="545" y="152" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">宗主国财政</text>
+<text x="545" y="172" font-size="13" fill="#7a7160" text-anchor="middle">税收·股息·贷款</text>
+<path d="M156 157L180 157" stroke="#5a5142" stroke-width="2.4" fill="none" marker-end="url(#ar3)"/>
+<path d="M302 157L326 157" stroke="#5a5142" stroke-width="2.4" fill="none" marker-end="url(#ar3)"/>
+<path d="M452 157L476 157" stroke="#5a5142" stroke-width="2.4" fill="none" marker-end="url(#ar3)"/>
+<path d="M545 188L545 214L95 214L95 196" stroke="#b5322b" stroke-width="2.2" fill="none" marker-end="url(#ar3)"/>
+<text x="320" y="240" font-size="15" fill="#b5322b" text-anchor="middle">进口品、贷款与宗主国投资回流</text>
+<rect x="36" y="262" width="270" height="78" rx="6" fill="#f1e9d8" stroke="#a8874a" stroke-width="1.5"/>
+<text x="54" y="290" font-size="17" font-weight="700" fill="#b5322b">财政依赖</text>
+<text x="54" y="312" font-size="14" fill="#2a2723">出口作物税收占殖民地财政的</text>
+<text x="54" y="332" font-size="14" fill="#2a2723">大部分，价格下跌即入不敷出</text>
+<rect x="334" y="262" width="270" height="78" rx="6" fill="#f1e9d8" stroke="#a8874a" stroke-width="1.5"/>
+<text x="352" y="290" font-size="17" font-weight="700" fill="#b5322b">单一作物</text>
+<text x="352" y="312" font-size="14" fill="#2a2723">土地被指定只种出口作物，</text>
+<text x="352" y="332" font-size="14" fill="#2a2723">本地粮食与手工业萎缩</text>
+<text x="36" y="366" font-size="15" fill="#2a2723">殖民地被压缩为宗主国的原料产地与销售市场，财政难以自主。</text>
+<text x="36" y="390" font-size="15" fill="#2a2723">加纳的金矿与可可、阿尔及利亚的葡萄园，都是同一结构的不同版本。</text>
+<text x="32" y="420" font-size="12" fill="#8a8175">示意图 · 据单一作物经济与殖民财政史实归纳绘制</text>
+</svg>

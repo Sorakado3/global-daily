@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1120" viewBox="0 0 720 1120" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1120" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1100" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">清代疆域与四边疆</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">顺治至乾隆 · 方位示意（非等比地图）</text>
+<path d="M90 175 Q260 130 420 165 Q560 150 640 185 Q680 230 660 300 Q690 380 650 430 Q660 500 620 560 Q640 640 600 700 Q560 780 470 790 Q380 840 300 800 Q210 830 160 760 Q90 720 105 650 Q60 590 95 520 Q60 460 100 400 Q70 330 100 260 Q80 215 90 175Z" fill="#e6dfc9" stroke="#a8874a" stroke-width="2.5"/>
+<path d="M100 420 Q220 385 320 400 Q400 410 470 380" fill="none" stroke="#c9bfa4" stroke-width="10" stroke-linecap="round" opacity="0.75"/>
+<text x="120" y="470" font-size="17" fill="#7a7264">天山</text>
+<path d="M120 590 Q210 555 320 570" fill="none" stroke="#c9bfa4" stroke-width="10" stroke-linecap="round" opacity="0.75"/>
+<text x="128" y="628" font-size="17" fill="#7a7264">喜马拉雅</text>
+<path d="M360 500 Q400 470 440 450 Q470 440 500 460" fill="none" stroke="#3b6a8f" stroke-width="3.5"/>
+<text x="452" y="432" font-size="16" fill="#3b6a8f">黄河</text>
+<path d="M300 700 Q380 660 430 620" fill="none" stroke="#3b6a8f" stroke-width="3.5"/>
+<text x="392" y="600" font-size="16" fill="#3b6a8f">长江</text>
+<text x="230" y="255" font-size="18" fill="#7a7264">喀尔喀蒙古</text>
+<text x="640" y="585" font-size="17" fill="#8a8175" text-anchor="end">东海</text>
+<text x="430" y="845" font-size="17" fill="#8a8175">南海</text>
+<path d="M470 700 Q500 690 520 660" fill="none" stroke="#8a8175" stroke-width="3"/>
+<circle cx="588" cy="168" r="7" fill="#b5322b"/>
+<text x="573" y="159" font-size="19" fill="#2a2723" text-anchor="end">瑷珲</text>
+<text x="573" y="179" font-size="14" fill="#5c554a" text-anchor="end">雅克萨战场</text>
+<circle cx="498" cy="218" r="7" fill="#b5322b"/>
+<text x="513" y="214" font-size="19" fill="#2a2723">尼布楚</text>
+<text x="513" y="234" font-size="14" fill="#5c554a">1689年划定北界</text>
+<circle cx="505" cy="285" r="7" fill="#b5322b"/>
+<text x="490" y="281" font-size="19" fill="#2a2723" text-anchor="end">盛京</text>
+<text x="490" y="301" font-size="14" fill="#5c554a" text-anchor="end">清发祥地</text>
+<circle cx="450" cy="325" r="9" fill="#2a2723"/>
+<text x="467" y="321" font-size="20" font-weight="700" fill="#2a2723">北京</text>
+<text x="467" y="342" font-size="14" fill="#5c554a">皇都与中枢</text>
+<circle cx="320" cy="290" r="7" fill="#b5322b"/>
+<text x="305" y="286" font-size="19" fill="#2a2723" text-anchor="end">乌里雅苏台</text>
+<text x="305" y="306" font-size="14" fill="#5c554a" text-anchor="end">漠北粮运前线</text>
+<circle cx="250" cy="418" r="7" fill="#b5322b"/>
+<text x="265" y="414" font-size="19" fill="#2a2723">伊犁·惠远城</text>
+<text x="265" y="434" font-size="14" fill="#5c554a">1762年设伊犁将军</text>
+<circle cx="178" cy="468" r="7" fill="#b5322b"/>
+<text x="162" y="464" font-size="19" fill="#2a2723" text-anchor="end">喀什噶尔</text>
+<text x="162" y="484" font-size="14" fill="#5c554a" text-anchor="end">1759年归入版图</text>
+<circle cx="195" cy="586" r="7" fill="#b5322b"/>
+<text x="212" y="582" font-size="19" fill="#2a2723">拉萨</text>
+<text x="212" y="602" font-size="14" fill="#5c554a">1793年颁善后章程</text>
+<circle cx="330" cy="642" r="7" fill="#b5322b"/>
+<text x="314" y="638" font-size="19" fill="#2a2723" text-anchor="end">云南</text>
+<text x="314" y="658" font-size="14" fill="#5c554a" text-anchor="end">雍正年间改土归流</text>
+<circle cx="465" cy="668" r="7" fill="#b5322b"/>
+<text x="480" y="664" font-size="19" fill="#2a2723">广州</text>
+<text x="480" y="684" font-size="14" fill="#5c554a">1757年一口通商</text>
+<circle cx="555" cy="642" r="7" fill="#b5322b"/>
+<text x="570" y="638" font-size="19" fill="#2a2723">台湾</text>
+<text x="570" y="658" font-size="14" fill="#5c554a">1684年设台湾府</text>
+<circle cx="215" cy="700" r="7" fill="#b5322b"/>
+<text x="232" y="696" font-size="19" fill="#2a2723">廓尔喀</text>
+<text x="232" y="716" font-size="14" fill="#5c554a">1792年击退入侵</text>
+<rect x="40" y="880" width="640" height="180" fill="#efe9d8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="912" font-size="20" font-weight="700" fill="#2a2723">图例</text>
+<rect x="62" y="928" width="26" height="18" fill="#e6dfc9" stroke="#a8874a" stroke-width="2"/>
+<text x="98" y="943" font-size="17" fill="#5c554a">清朝直辖与管辖区域（示意）</text>
+<rect x="380" y="928" width="26" height="18" fill="none" stroke="#a8874a" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="416" y="943" font-size="17" fill="#5c554a">边疆界线</text>
+<circle cx="70" cy="978" r="7" fill="#b5322b"/>
+<text x="86" y="984" font-size="17" fill="#5c554a">关键城市与治所</text>
+<circle cx="300" cy="978" r="8" fill="#2a2723"/>
+<text x="316" y="984" font-size="17" fill="#5c554a">皇都</text>
+<path d="M480 978 Q500 968 520 978" fill="none" stroke="#3b6a8f" stroke-width="3.5"/>
+<text x="530" y="984" font-size="17" fill="#5c554a">主要河流</text>
+<text x="62" y="1024" font-size="17" fill="#5c554a">乾隆年间疆域约一千三百万平方公里，人口在两亿至三亿之间</text>
+<text x="40" y="1092" font-size="17" fill="#7a7264">示意图 · 据《清史稿·地理志》与中国历史地图集相关资料绘制（方位示意，非等比）</text>
+</svg>

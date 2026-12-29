@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1200" viewBox="0 0 720 1200" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1200" fill="#f6f1e3"/><rect x="10" y="10" width="700" height="1180" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="60" font-size="34" font-weight="700" fill="#2a2723">1954—1968：十四年里的关键节点</text>
+<text x="40" y="94" font-size="20" fill="#5c554a">判决、立法与街头行动彼此咬合的一条时间轴</text>
+<circle cx="52" cy="130" r="8" fill="#b5322b"/><text x="70" y="137" font-size="17" fill="#2a2723">法院判决与联邦立法</text>
+<circle cx="290" cy="130" r="8" fill="#3d6b5e"/><text x="308" y="137" font-size="17" fill="#2a2723">群众行动与组织成立</text>
+<circle cx="500" cy="130" r="8" fill="#a8874a"/><text x="518" y="137" font-size="17" fill="#2a2723">抵制与暴力对抗</text>
+<line x1="118" y1="170" x2="118" y2="1120" stroke="#c9bda0" stroke-width="3"/><circle cx="118" cy="197" r="9" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="100" y="204" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">1954</text>
+<text x="146" y="204" font-size="19" fill="#2a2723">布朗诉托皮卡案：学校隔离违宪</text>
+<circle cx="118" cy="259" r="9" fill="#3d6b5e" stroke="#f6f1e3" stroke-width="2"/>
+<text x="100" y="266" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">1955</text>
+<text x="146" y="266" font-size="19" fill="#2a2723">蒙哥马利抵制开始，联合改善协会成立</text>
+<circle cx="118" cy="321" r="9" fill="#a8874a" stroke="#f6f1e3" stroke-width="2"/>
+<text x="100" y="328" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">1956</text>
+<text x="146" y="328" font-size="19" fill="#2a2723">南方宣言提出，公车隔离被判违法</text>
+<circle cx="118" cy="383" r="9" fill="#a8874a" stroke="#f6f1e3" stroke-width="2"/>
+<text x="100" y="390" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">1957</text>
+<text x="146" y="390" font-size="19" fill="#2a2723">联邦派兵护送小石城九名学生入学</text>
+<circle cx="118" cy="445" r="9" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="100" y="452" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">1957</text>
+<text x="146" y="452" font-size="19" fill="#2a2723">第一部民权法案通过，内容有限</text>
+<circle cx="118" cy="507" r="9" fill="#3d6b5e" stroke="#f6f1e3" stroke-width="2"/>
+<text x="100" y="514" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">1960</text>
+<text x="146" y="514" font-size="19" fill="#2a2723">格林斯伯勒静坐，学生组织成立</text>
+<circle cx="118" cy="569" r="9" fill="#3d6b5e" stroke="#f6f1e3" stroke-width="2"/>
+<text x="100" y="576" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">1961</text>
+<text x="146" y="576" font-size="19" fill="#2a2723">自由乘车，两批车队南下</text>
+<circle cx="118" cy="631" r="9" fill="#a8874a" stroke="#f6f1e3" stroke-width="2"/>
+<text x="100" y="638" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">1962</text>
+<text x="146" y="638" font-size="19" fill="#2a2723">梅雷迪斯进入密西西比大学</text>
+<circle cx="118" cy="693" r="9" fill="#3d6b5e" stroke="#f6f1e3" stroke-width="2"/>
+<text x="100" y="700" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">1963</text>
+<text x="146" y="700" font-size="19" fill="#2a2723">伯明翰儿童十字军，华盛顿大游行</text>
+<circle cx="118" cy="755" r="9" fill="#a8874a" stroke="#f6f1e3" stroke-width="2"/>
+<text x="100" y="762" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">1963</text>
+<text x="146" y="762" font-size="19" fill="#2a2723">梅德加·埃弗斯在杰克逊遇刺</text>
+<circle cx="118" cy="817" r="9" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="100" y="824" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">1964</text>
+<text x="146" y="824" font-size="19" fill="#2a2723">民权法案签署，公共领域禁歧视</text>
+<circle cx="118" cy="879" r="9" fill="#a8874a" stroke="#f6f1e3" stroke-width="2"/>
+<text x="100" y="886" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">1964</text>
+<text x="146" y="886" font-size="19" fill="#2a2723">自由之夏：三名志愿者在密西西比遇害</text>
+<circle cx="118" cy="941" r="9" fill="#3d6b5e" stroke="#f6f1e3" stroke-width="2"/>
+<text x="100" y="948" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">1965</text>
+<text x="146" y="948" font-size="19" fill="#2a2723">塞尔玛游行与血腥星期日</text>
+<circle cx="118" cy="1003" r="9" fill="#b5322b" stroke="#f6f1e3" stroke-width="2"/>
+<text x="100" y="1010" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">1965</text>
+<text x="146" y="1010" font-size="19" fill="#2a2723">投票权法案签署，识字测试暂停</text>
+<circle cx="118" cy="1065" r="9" fill="#a8874a" stroke="#f6f1e3" stroke-width="2"/>
+<text x="100" y="1072" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">1968</text>
+<text x="146" y="1072" font-size="19" fill="#2a2723">马丁·路德·金遇刺，公平住房法通过</text>
+<text x="40" y="1164" font-size="17" fill="#7a7160">示意图 · 依据判决日期、运动档案与国会立法记录绘制</text>
+</svg>

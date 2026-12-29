@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="52" font-size="26" font-weight="700" fill="#2a2723">间接统治与直接统治</text>
+<text x="32" y="80" font-size="15" fill="#7a7160">两种殖民统治结构：借本土酋长治理，或由殖民官僚直接接管</text>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5a5142"/></marker>
+</defs>
+<rect x="32" y="104" width="272" height="240" rx="6" fill="#fbf8ef" stroke="#a8874a" stroke-width="1.8"/>
+<rect x="336" y="104" width="272" height="240" rx="6" fill="#fbf8ef" stroke="#a8874a" stroke-width="1.8"/>
+<line x1="320" y1="104" x2="320" y2="344" stroke="#d9cfb8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="168" y="132" font-size="17" font-weight="700" fill="#a8874a" text-anchor="middle">间接统治</text>
+<text x="472" y="132" font-size="17" font-weight="700" fill="#a8874a" text-anchor="middle">直接统治</text>
+<rect x="48" y="144" width="240" height="34" rx="4" fill="#f1e9d8" stroke="#2a2723" stroke-width="1.6"/>
+<text x="168" y="167" font-size="15" fill="#2a2723" text-anchor="middle">宗主国：法国 / 英国</text>
+<rect x="48" y="196" width="240" height="34" rx="4" fill="#f1e9d8" stroke="#2a2723" stroke-width="1.6"/>
+<text x="168" y="219" font-size="15" fill="#2a2723" text-anchor="middle">殖民政府：总督辖区</text>
+<rect x="48" y="248" width="240" height="34" rx="4" fill="#e8e1cd" stroke="#b5322b" stroke-width="1.8"/>
+<text x="168" y="271" font-size="15" fill="#2a2723" text-anchor="middle">本土酋长：世袭传统权威</text>
+<rect x="48" y="300" width="240" height="34" rx="4" fill="#f1e9d8" stroke="#2a2723" stroke-width="1.6"/>
+<text x="168" y="323" font-size="15" fill="#2a2723" text-anchor="middle">村民：纳税、服役、耕种</text>
+<path d="M168 178L168 194" stroke="#5a5142" stroke-width="2.2" fill="none" marker-end="url(#ar)"/>
+<path d="M168 230L168 246" stroke="#5a5142" stroke-width="2.2" fill="none" marker-end="url(#ar)"/>
+<path d="M168 282L168 298" stroke="#5a5142" stroke-width="2.2" fill="none" marker-end="url(#ar)"/>
+<rect x="352" y="144" width="240" height="34" rx="4" fill="#f1e9d8" stroke="#2a2723" stroke-width="1.6"/>
+<text x="472" y="167" font-size="15" fill="#2a2723" text-anchor="middle">宗主国：法国</text>
+<rect x="352" y="196" width="240" height="34" rx="4" fill="#f1e9d8" stroke="#2a2723" stroke-width="1.6"/>
+<text x="472" y="219" font-size="15" fill="#2a2723" text-anchor="middle">殖民政府：总督</text>
+<rect x="352" y="248" width="240" height="34" rx="4" fill="#e8e1cd" stroke="#b5322b" stroke-width="1.8"/>
+<text x="472" y="271" font-size="15" fill="#2a2723" text-anchor="middle">殖民官僚与定居殖民者</text>
+<rect x="352" y="300" width="240" height="34" rx="4" fill="#f1e9d8" stroke="#2a2723" stroke-width="1.6"/>
+<text x="472" y="323" font-size="15" fill="#2a2723" text-anchor="middle">本地人口：直接登记征税</text>
+<path d="M472 178L472 194" stroke="#5a5142" stroke-width="2.2" fill="none" marker-end="url(#ar)"/>
+<path d="M472 230L472 246" stroke="#5a5142" stroke-width="2.2" fill="none" marker-end="url(#ar)"/>
+<path d="M472 282L472 298" stroke="#5a5142" stroke-width="2.2" fill="none" marker-end="url(#ar)"/>
+<text x="32" y="368" font-size="15" fill="#2a2723">统治成本较低，借本土精英收税</text>
+<text x="32" y="390" font-size="15" fill="#2a2723">酋长为殖民者兜底，抵抗被压向下层</text>
+<text x="336" y="368" font-size="15" fill="#2a2723">取消本土中间层，直接统治</text>
+<text x="336" y="390" font-size="15" fill="#2a2723">把居民分作统治者与被统治者</text>
+<text x="32" y="420" font-size="12" fill="#8a8175">示意图 · 据英属尼日利亚与法属北非的统治方式归纳绘制</text>
+</svg>

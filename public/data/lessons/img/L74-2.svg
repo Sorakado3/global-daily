@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1240" viewBox="0 0 720 1240" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1240" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1220" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">条约与扩员年表</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">1923—2022 · 从一份宣言到二十七国</text>
+
+<line x1="150" y1="140" x2="150" y2="1100" stroke="#2a2723" stroke-width="2.5"/>
+
+<circle cx="150" cy="170" r="8" fill="#b5322b"/>
+<text x="175" y="176" font-size="21" fill="#2a2723">1923 库登霍夫-卡莱基《泛欧》</text>
+<circle cx="150" cy="224" r="8" fill="#3d6b5e"/>
+<text x="175" y="230" font-size="21" fill="#2a2723">1946 丘吉尔苏黎世演讲</text>
+<circle cx="150" cy="278" r="8" fill="#3d6b5e"/>
+<text x="175" y="284" font-size="21" fill="#2a2723">1948 马歇尔计划与欧洲经济合作组织</text>
+<circle cx="150" cy="332" r="8" fill="#b5322b"/>
+<text x="175" y="338" font-size="21" fill="#2a2723">1950.5.9 舒曼宣言</text>
+<circle cx="150" cy="386" r="8" fill="#b5322b"/>
+<text x="175" y="392" font-size="21" fill="#2a2723">1951.4.18 巴黎条约 · 1952 煤钢共同体</text>
+<circle cx="150" cy="440" r="8" fill="#8a8175"/>
+<text x="175" y="446" font-size="21" fill="#2a2723">1955 华约成立</text>
+<circle cx="150" cy="494" r="8" fill="#b5322b"/>
+<text x="175" y="500" font-size="21" fill="#2a2723">1957.3.25 罗马条约 · 1958 EEC 生效</text>
+<circle cx="150" cy="548" r="8" fill="#a8874a"/>
+<text x="175" y="554" font-size="21" fill="#2a2723">1962 共同农业政策全面推行</text>
+<circle cx="150" cy="602" r="8" fill="#8a8175"/>
+<text x="175" y="608" font-size="21" fill="#2a2723">1965 空椅子危机 · 1966 卢森堡妥协</text>
+<circle cx="150" cy="656" r="8" fill="#3d6b5e"/>
+<text x="175" y="662" font-size="21" fill="#2a2723">1969 海牙峰会 · 1973 英丹爱入盟</text>
+<circle cx="150" cy="710" r="8" fill="#3b6a8f"/>
+<text x="175" y="716" font-size="21" fill="#2a2723">1979 欧洲议会直选 · 货币体系</text>
+<circle cx="150" cy="764" r="8" fill="#3b6a8f"/>
+<text x="175" y="770" font-size="21" fill="#2a2723">1985 申根协定 · 1986 单一欧洲法案</text>
+<circle cx="150" cy="818" r="8" fill="#b5322b"/>
+<text x="175" y="824" font-size="21" fill="#2a2723">1992 马斯特里赫特条约 · 1993 欧盟成立</text>
+<circle cx="150" cy="872" r="8" fill="#a8874a"/>
+<text x="175" y="878" font-size="21" fill="#2a2723">1999 欧元记账 · 2002 纸币流通</text>
+<circle cx="150" cy="926" r="8" fill="#3d6b5e"/>
+<text x="175" y="932" font-size="21" fill="#2a2723">2004—2013 三轮东扩至 28 国</text>
+<circle cx="150" cy="980" r="8" fill="#b5322b"/>
+<text x="175" y="986" font-size="21" fill="#2a2723">2009 里斯本条约 · 2016 英国公投</text>
+<circle cx="150" cy="1034" r="8" fill="#b5322b"/>
+<text x="175" y="1040" font-size="21" fill="#2a2723">2020 英国退出 · 2022 俄乌战争</text>
+
+<rect x="40" y="1108" width="640" height="88" fill="#ece5d2" stroke="#8a8175" stroke-width="1.5"/>
+<circle cx="76" cy="1140" r="8" fill="#b5322b"/>
+<text x="94" y="1146" font-size="18" fill="#5c554a">条约与宣言</text>
+<circle cx="216" cy="1140" r="8" fill="#a8874a"/>
+<text x="234" y="1146" font-size="18" fill="#5c554a">政策与货币</text>
+<circle cx="366" cy="1140" r="8" fill="#3d6b5e"/>
+<text x="384" y="1146" font-size="18" fill="#5c554a">会议与扩员</text>
+<circle cx="496" cy="1140" r="8" fill="#3b6a8f"/>
+<text x="514" y="1146" font-size="18" fill="#5c554a">选举与法案</text>
+<circle cx="620" cy="1140" r="8" fill="#8a8175"/>
+<text x="638" y="1146" font-size="18" fill="#5c554a">军事</text>
+<text x="76" y="1180" font-size="17" fill="#5c554a">由上至下按时间排列；圆点颜色对应下方图例分类</text>
+
+<text x="40" y="1222" font-size="17" fill="#8a8175">示意图 · 据欧洲共同体与欧盟条约年表绘制</text>
+</svg>

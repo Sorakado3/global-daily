@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1120" viewBox="0 0 720 1120" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1120" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1100" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="36" font-weight="700" fill="#2a2723">从查文到利马的两千年</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">安第斯文明的演进与印加帝国的兴亡（年代均为学界常用估计）</text>
+<line x1="120" y1="140" x2="120" y2="1040" stroke="#2a2723" stroke-width="3"/>
+<g font-size="22" fill="#2a2723">
+<circle cx="120" cy="170" r="8" fill="#2a2723"/><text x="150" y="176">前900年 查文文化：陶器、纺织与祭礼</text>
+<text x="150" y="200" font-size="17" fill="#5c554a">高原与海岸并行，尚未出现国家形态</text>
+<circle cx="120" cy="250" r="8" fill="#2a2723"/><text x="150" y="256">约前200—前100年 纳斯卡地画</text>
+<text x="150" y="280" font-size="17" fill="#5c554a">荒漠巨线，功能至今存争议</text>
+<circle cx="120" cy="330" r="8" fill="#2a2723"/><text x="150" y="336">约100—700年 莫切文化</text>
+<text x="150" y="360" font-size="17" fill="#5c554a">北岸灌溉农业与 Moche 肖像陶</text>
+<circle cx="120" cy="410" r="8" fill="#2a2723"/><text x="150" y="416">约600—1000年 蒂瓦纳科与瓦里</text>
+<text x="150" y="440" font-size="17" fill="#5c554a">高原城市、结绳记事与竖石纪念物</text>
+<circle cx="120" cy="490" r="8" fill="#2a2723"/><text x="150" y="496">约1000—1470年 奇穆王国</text>
+<text x="150" y="520" font-size="17" fill="#5c554a">都城昌昌，砖墙与水利灌溉</text>
+<circle cx="120" cy="570" r="8" fill="#2a2723"/><text x="150" y="576">约1200—1438年 库斯科小王国</text>
+<text x="150" y="600" font-size="17" fill="#5c554a">传说中曼科·卡帕克建城</text>
+<circle cx="120" cy="650" r="9" fill="#b5322b"/><text x="150" y="656" fill="#b5322b">1438年 帕查库特克即位</text>
+<text x="150" y="680" font-size="17" fill="#5c554a">库斯科小国转为扩张中的帝国</text>
+<circle cx="120" cy="730" r="8" fill="#b5322b"/><text x="150" y="736">约1450年 马丘比丘建成</text>
+<circle cx="120" cy="790" r="8" fill="#2a2723"/><text x="150" y="796">1532年 卡哈马卡：阿塔瓦尔帕被俘</text>
+<circle cx="120" cy="850" r="8" fill="#2a2723"/><text x="150" y="856">1533年 处死阿塔瓦尔帕，占领库斯科</text>
+<circle cx="120" cy="910" r="8" fill="#2a2723"/><text x="150" y="916">1536—1537年 曼科·印加起义</text>
+<circle cx="120" cy="970" r="8" fill="#2a2723"/><text x="150" y="976">1542年 新法：新大陆首部成文法</text>
+<circle cx="120" cy="1030" r="8" fill="#2a2723"/><text x="150" y="1036">1545年后 波托西白银涌入世界市场</text>
+</g>
+<text x="40" y="1090" font-size="17" fill="#7a7264">示意图 · 据《印加王室述评》、瓜曼·波马《新编年史与善政》及考古年代绘制</text>
+</svg>

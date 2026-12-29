@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="920" viewBox="0 0 720 920" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="920" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="900" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="64" font-size="34" font-weight="700" fill="#2a2723">两条线：统治的骨架与动员的回路</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">英属印度的权力分层，与国大党从请愿到分治的路径</text>
+
+<rect x="40" y="130" width="300" height="44" fill="#2a2723"/>
+<text x="190" y="160" font-size="23" font-weight="700" fill="#f6f1e3" text-anchor="middle">统治线：伦敦—加尔各答</text>
+<rect x="60" y="200" width="260" height="40" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="190" y="226" font-size="20" fill="#2a2723" text-anchor="middle">英国议会与印度事务部</text>
+<path d="M190 240v22" stroke="#2a2723" stroke-width="2"/>
+<rect x="60" y="262" width="260" height="40" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="190" y="288" font-size="20" fill="#2a2723" text-anchor="middle">总督与省督（文官体系）</text>
+<path d="M190 302v22" stroke="#2a2723" stroke-width="2"/>
+<rect x="60" y="324" width="260" height="40" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="190" y="350" font-size="20" fill="#2a2723" text-anchor="middle">驻邦专员与土邦王</text>
+<path d="M190 364v22" stroke="#2a2723" stroke-width="2"/>
+<rect x="60" y="386" width="260" height="40" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="190" y="412" font-size="20" fill="#2a2723" text-anchor="middle">警察、军队与法院</text>
+<path d="M190 426v22" stroke="#2a2723" stroke-width="2"/>
+<rect x="60" y="448" width="260" height="40" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="190" y="474" font-size="20" fill="#2a2723" text-anchor="middle">乡村：地主、佃农、工人</text>
+<text x="60" y="516" font-size="16" fill="#5c554a">分工制衡：文官管人，军人管兵，伦敦管钱</text>
+
+<rect x="380" y="130" width="300" height="44" fill="#b5322b"/>
+<text x="530" y="160" font-size="23" font-weight="700" fill="#f6f1e3" text-anchor="middle">动员线：国大党到分治</text>
+<rect x="400" y="200" width="260" height="40" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="530" y="226" font-size="20" fill="#2a2723" text-anchor="middle">请愿与精英大会（1885）</text>
+<path d="M530 240v22" stroke="#2a2723" stroke-width="2"/>
+<rect x="400" y="262" width="260" height="40" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="530" y="288" font-size="20" fill="#2a2723" text-anchor="middle">乡村试验与工人罢工（1917）</text>
+<path d="M530 302v22" stroke="#2a2723" stroke-width="2"/>
+<rect x="400" y="324" width="260" height="40" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="530" y="350" font-size="20" fill="#2a2723" text-anchor="middle">不合作与公民不服从</text>
+<path d="M530 364v22" stroke="#2a2723" stroke-width="2"/>
+<rect x="400" y="386" width="260" height="40" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="530" y="412" font-size="20" fill="#2a2723" text-anchor="middle">谈判与圆桌会议（1930年代）</text>
+<path d="M530 426v22" stroke="#2a2723" stroke-width="2"/>
+<rect x="400" y="448" width="260" height="40" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="530" y="474" font-size="20" fill="#2a2723" text-anchor="middle">两个自治领（1947）</text>
+<text x="400" y="516" font-size="16" fill="#5c554a">每一级都伴随让步、逮捕与再谈判</text>
+
+<path d="M320 226 L380 226" stroke="#8a8175" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M372 220 L380 226 L372 232" fill="#8a8175"/>
+<path d="M320 368 L380 368" stroke="#8a8175" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M372 362 L380 368 L372 374" fill="#8a8175"/>
+<text x="350" y="212" font-size="15" fill="#7a7264" text-anchor="middle">压制</text>
+<text x="350" y="354" font-size="15" fill="#7a7264" text-anchor="middle">回应</text>
+
+<rect x="40" y="556" width="640" height="304" fill="#efe8d5" stroke="#d9cfb8" stroke-width="2"/>
+<text x="60" y="592" font-size="23" font-weight="700" fill="#2a2723">关键因果：分治方案如何落定</text>
+<rect x="60" y="612" width="130" height="52" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="125" y="636" font-size="17" fill="#2a2723" text-anchor="middle">1946年</text>
+<text x="125" y="656" font-size="17" fill="#2a2723" text-anchor="middle">战后财政吃紧</text>
+<path d="M190 638h26" stroke="#2a2723" stroke-width="2"/>
+<path d="M208 632l10 6-10 6" fill="none" stroke="#2a2723" stroke-width="2"/>
+<rect x="220" y="612" width="140" height="52" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<text x="290" y="636" font-size="17" fill="#2a2723" text-anchor="middle">内阁使团方案</text>
+<text x="290" y="656" font-size="17" fill="#2a2723" text-anchor="middle">被真纳否决</text>
+<path d="M360 638h26" stroke="#2a2723" stroke-width="2"/>
+<path d="M378 632l10 6-10 6" fill="none" stroke="#2a2723" stroke-width="2"/>
+<rect x="390" y="612" width="140" height="52" fill="#e3d3b4" stroke="#2a2723" stroke-width="2"/>
+<text x="460" y="636" font-size="17" fill="#2a2723" text-anchor="middle">1947年6月3日</text>
+<text x="460" y="656" font-size="17" fill="#2a2723" text-anchor="middle">蒙巴顿方案</text>
+<path d="M530 638h26" stroke="#2a2723" stroke-width="2"/>
+<path d="M548 632l10 6-10 6" fill="none" stroke="#2a2723" stroke-width="2"/>
+<rect x="560" y="612" width="100" height="52" fill="#e3d3b4" stroke="#2a2723" stroke-width="2"/>
+<text x="610" y="636" font-size="16" fill="#2a2723" text-anchor="middle">边界委员会</text>
+<text x="610" y="656" font-size="16" fill="#2a2723" text-anchor="middle">拉德克利夫</text>
+
+<rect x="60" y="692" width="600" height="66" fill="#e9e2cf" stroke="#a8874a" stroke-width="2"/>
+<text x="80" y="720" font-size="18" fill="#2a2723">代价：约1400万至1500万人被迫迁徙</text>
+<text x="80" y="746" font-size="18" fill="#2a2723">死亡估计从几十万到两百万不等，学界尚无定论</text>
+
+<rect x="60" y="778" width="600" height="62" fill="#e9e2cf" stroke="#a8874a" stroke-width="2"/>
+<text x="80" y="806" font-size="18" fill="#2a2723">遗留：克什米尔归属未定，边界线迟至8月17日公布</text>
+<text x="80" y="830" font-size="16" fill="#7a7264">难民的亲属后来在克什米尔与旁遮普再次流离</text>
+
+<text x="40" y="892" font-size="16" fill="#7a7264">示意图 · 据蒙巴顿方案文本、勒克瑙协定与国大党历年年鉴绘制</text>
+</svg>

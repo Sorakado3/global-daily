@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1180" viewBox="0 0 720 1180" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1180" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1160" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="64" font-size="34" font-weight="700" fill="#2a2723">革命的舞台：法国与欧洲</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">巴黎周边关键地点 · 战场与反叛区 · 同盟国方位（示意，非等比地图）</text>
+
+# 欧洲大陆底色
+<path d="M60 250 Q120 200 220 205 Q300 150 420 160 Q520 120 640 170 L660 420 Q600 470 560 520 Q520 560 500 640 Q430 690 350 700 Q270 720 200 680 Q140 640 120 560 Q80 470 60 400 Z" fill="#e7e0cd" stroke="#8a8175" stroke-width="1.5"/>
+<text x="560" y="215" font-size="18" fill="#5c554a">普鲁士</text>
+<text x="625" y="330" font-size="18" fill="#5c554a">奥地利</text>
+<text x="468" y="604" font-size="18" fill="#5c554a">萨伏依</text>
+<text x="104" y="270" font-size="18" fill="#5c554a">英国</text>
+<text x="86" y="292" font-size="15" fill="#8a8175">对手·海上封锁</text>
+
+# 海
+<path d="M60 700 Q180 730 300 720 Q440 712 560 748 L660 760 L660 1040 L60 1040 Z" fill="#e2ecf0" stroke="#3b6a8f" stroke-width="1.2"/>
+<text x="80" y="800" font-size="18" fill="#3b6a8f">大西洋</text>
+<text x="470" y="790" font-size="18" fill="#3b6a8f">地中海</text>
+
+# 巴黎
+<circle cx="300" cy="430" r="9" fill="#b5322b"/>
+<text x="318" y="424" font-size="22" fill="#2a2723">巴黎</text>
+<text x="318" y="447" font-size="16" fill="#5c554a">1789—1799 革命的中心</text>
+<circle cx="286" cy="452" r="5" fill="#b5322b"/>
+<text x="200" y="478" font-size="16" fill="#5c554a">凡尔赛</text>
+<text x="200" y="497" font-size="15" fill="#8a8175">三级会议与王室</text>
+<circle cx="316" cy="452" r="5" fill="#b5322b"/>
+<text x="336" y="470" font-size="16" fill="#5c554a">巴士底狱</text>
+<text x="336" y="489" font-size="15" fill="#8a8175">1789.7.14 攻占</text>
+
+# 东北边境战场
+<circle cx="392" cy="398" r="6" fill="#a8874a"/>
+<text x="404" y="392" font-size="19" fill="#2a2723">瓦尔米</text>
+<text x="404" y="413" font-size="15" fill="#7a6230">1792.9.20 共和派获胜</text>
+<circle cx="468" cy="330" r="5" fill="#a8874a"/>
+<text x="480" y="326" font-size="17" fill="#5c554a">莱茵</text>
+<text x="480" y="345" font-size="15" fill="#8a8175">1792—1795 法军占领</text>
+
+# 西南反叛
+<ellipse cx="238" cy="622" rx="72" ry="46" fill="#b5322b" fill-opacity="0.16" stroke="#b5322b" stroke-width="1.8" stroke-dasharray="6 5"/>
+<text x="196" y="618" font-size="19" fill="#b5322b">旺代</text>
+<text x="176" y="640" font-size="15" fill="#8a8175">1793 内战与镇压</text>
+<circle cx="172" cy="548" r="5" fill="#b5322b"/>
+<text x="116" y="552" font-size="16" fill="#5c554a">南特</text>
+<text x="96" y="572" font-size="15" fill="#8a8175">清剿与处决</text>
+<circle cx="322" cy="600" r="5" fill="#b5322b"/>
+<text x="334" y="596" font-size="16" fill="#5c554a">里昂</text>
+<text x="334" y="615" font-size="15" fill="#8a8175">1793—1794 围攻</text>
+
+# 西部与东部方向
+<path d="M300 430 Q250 470 230 560" fill="none" stroke="#b5322b" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="150" y="500" font-size="16" fill="#b5322b">西线 · 旺代</text>
+<path d="M300 430 Q370 420 400 396" fill="none" stroke="#3d6b5e" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="286" y="372" font-size="16" fill="#3d6b5e">东北 · 瓦尔米</text>
+<path d="M300 430 Q220 410 150 380" fill="none" stroke="#3b6a8f" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="120" y="360" font-size="16" fill="#3b6a8f">布列塔尼与西印度</text>
+
+# 图例
+<rect x="40" y="860" width="640" height="200" fill="#efe8d6" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="62" y="896" font-size="22" font-weight="700" fill="#2a2723">图例</text>
+<circle cx="74" cy="928" r="7" fill="#b5322b"/>
+<text x="92" y="935" font-size="19" fill="#2a2723">革命事件发生地</text>
+<circle cx="330" cy="928" r="7" fill="#a8874a"/>
+<text x="348" y="935" font-size="19" fill="#2a2723">战场与占领区</text>
+<ellipse cx="74" cy="968" rx="12" ry="8" fill="#b5322b" fill-opacity="0.16" stroke="#b5322b" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="92" y="975" font-size="19" fill="#2a2723">反叛与内战区域</text>
+<rect x="330" y="962" width="26" height="13" fill="#e2ecf0" stroke="#3b6a8f" stroke-width="1.2"/>
+<text x="368" y="975" font-size="19" fill="#2a2723">海与外海战场</text>
+<path d="M60 1000 Q200 980 340 1002" fill="none" stroke="#b5322b" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="60" y="1032" font-size="18" fill="#5c554a">虚线为革命力量的推进方向</text>
+<text x="40" y="1146" font-size="16" fill="#8a8175">示意图 · 据《法国大革命史》通行叙述绘制，方位为示意，非等比地图</text>
+</svg>

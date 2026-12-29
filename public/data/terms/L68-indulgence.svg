@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="30" y="46" font-size="26" font-weight="700" fill="#2a2723">赎罪券的银钱流向</text>
+<text x="30" y="72" font-size="16" fill="#5c554a">1510—1517：一次为圣彼得大教堂筹钱的营销</text>
+<rect x="40" y="120" width="140" height="80" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<text x="54" y="150" font-size="18" fill="#2a2723">信徒</text>
+<text x="54" y="176" font-size="15" fill="#5c554a">交钱、听布道</text>
+<rect x="250" y="120" width="140" height="80" fill="#efe6d2" stroke="#b5322b" stroke-width="2"/>
+<text x="264" y="150" font-size="18" fill="#2a2723">赎罪券经销</text>
+<text x="264" y="176" font-size="15" fill="#5c554a">主教授权、金融代理</text>
+<rect x="460" y="100" width="150" height="52" fill="#e9e2cf" stroke="#3d6b5e" stroke-width="2"/>
+<text x="472" y="124" font-size="17" fill="#2a2723">圣彼得大教堂工程</text>
+<text x="472" y="144" font-size="15" fill="#5c554a">布拉曼特、西斯廷方案</text>
+<rect x="460" y="168" width="150" height="52" fill="#e9e2cf" stroke="#3d6b5e" stroke-width="2"/>
+<text x="472" y="192" font-size="17" fill="#2a2723">教廷日常开支</text>
+<text x="472" y="212" font-size="15" fill="#5c554a">行政、军队、外交</text>
+<path d="M186 150h56" stroke="#b5322b" stroke-width="3.5"/>
+<path d="M242 150l-12-7v14z" fill="#b5322b"/>
+<text x="188" y="138" font-size="15" fill="#b5322b">钱</text>
+<path d="M396 140h56" stroke="#b5322b" stroke-width="3.5"/>
+<path d="M452 140l-12-7v14z" fill="#b5322b"/>
+<path d="M396 172h56" stroke="#b5322b" stroke-width="3.5"/>
+<path d="M452 172l-12-7v14z" fill="#b5322b"/>
+<text x="300" y="238" font-size="16" fill="#2a2723">赎罪券宣称：捐银可减免炼狱之罚</text>
+<path d="M110 210v46h420v-40" fill="none" stroke="#8a8175" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M530 216l-4 12l-10-6z" fill="#8a8175"/>
+<text x="40" y="286" font-size="17" fill="#2a2723">1517 年的争议点</text>
+<text x="40" y="312" font-size="16" fill="#5c554a">· 为什么穷人也得为获救付钱</text>
+<text x="40" y="338" font-size="16" fill="#5c554a">· 教皇是否有权代赎罪</text>
+<text x="40" y="364" font-size="16" fill="#5c554a">· 钱最终流向谁的口袋</text>
+<text x="400" y="312" font-size="16" fill="#b5322b">路德《九十五条论纲》</text>
+<text x="400" y="338" font-size="16" fill="#b5322b">把财务问题写成神学问题</text>
+<text x="30" y="414" font-size="15" fill="#7a7264">示意图 · 据宗教改革史与教会财政研究绘制，金额未按比例</text>
+</svg>

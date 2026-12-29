@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/><rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="50" font-size="24" font-weight="700" fill="#2a2723">耗羡归公：火耗从私分到公库</text>
+<text x="32" y="76" font-size="15" fill="#7a7264">雍正年间推行，各省比例不同</text>
+<rect x="36" y="106" width="164" height="62" fill="none" stroke="#8a8175" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="118" y="132" font-size="18" text-anchor="middle" fill="#2a2723">旧：火耗私分</text>
+<text x="118" y="155" font-size="14" text-anchor="middle" fill="#7a7264">上级默许，陋规自肥</text>
+<path d="M204 137 L250 137" stroke="#2a2723" stroke-width="2.5"/><path d="M242 131 L250 137 L242 143" fill="#2a2723" stroke="#2a2723" stroke-width="1.5"/>
+<rect x="254" y="106" width="164" height="62" fill="#e8d9b2" stroke="#2a2723" stroke-width="2"/>
+<text x="336" y="132" font-size="18" text-anchor="middle" fill="#2a2723">耗羡归公</text>
+<text x="336" y="155" font-size="14" text-anchor="middle" fill="#7a7264">明定比例，一省一则</text>
+<path d="M422 137 L468 137" stroke="#2a2723" stroke-width="2.5"/><path d="M460 131 L468 137 L460 143" fill="#2a2723" stroke="#2a2723" stroke-width="1.5"/>
+<rect x="472" y="106" width="132" height="62" fill="#e8d9b2" stroke="#2a2723" stroke-width="2"/>
+<text x="538" y="146" font-size="19" text-anchor="middle" fill="#2a2723">公库</text>
+<path d="M538 168 L538 198" stroke="#3d6b5e" stroke-width="2.5"/><path d="M530 192 L538 200 L546 192" fill="#3d6b5e" stroke="#3d6b5e" stroke-width="1.5"/>
+<rect x="396" y="200" width="208" height="46" fill="none" stroke="#3d6b5e" stroke-width="2"/>
+<text x="500" y="228" font-size="17" text-anchor="middle" fill="#2a2723">养廉银 → 官员俸禄</text>
+<rect x="36" y="200" width="330" height="46" fill="#efe9d8" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="52" y="220" font-size="15" fill="#5c554a">好处：小吏少一层盘剥，官俸有常，</text>
+<text x="52" y="239" font-size="15" fill="#5c554a">地方财政多一道明账。</text>
+<rect x="36" y="264" width="568" height="70" fill="#efe9d8" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="52" y="286" font-size="16" fill="#2a2723">代价：田赋的实际征收率随之抬高，税额变得刚性。</text>
+<text x="52" y="308" font-size="16" fill="#2a2723">遇上灾荒之年，减赋弹性尽失，被追比、被预征的多是歉收者。</text>
+<text x="52" y="326" font-size="14" fill="#7a7264">养廉银由山西先行，其后推行各省。</text>
+<text x="32" y="368" font-size="16" fill="#7a7264">火耗是征收田赋时的折耗与杂费，历来是地方惯例。</text>
+<text x="32" y="408" font-size="15" fill="#8a8175">示意图 · 据《清史稿·食货志》与清代赋税文书说明绘制</text>
+</svg>

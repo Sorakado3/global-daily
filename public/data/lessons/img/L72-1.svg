@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1180" viewBox="0 0 720 1180" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1180" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1160" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="64" font-size="34" font-weight="700" fill="#2a2723">1947年的印度与巴基斯坦</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">分治前后 · 关键地点与国界示意（方位相对，非等比地图）</text>
+
+<path d="M60 200 Q170 170 300 190 Q430 165 560 185 L640 175 L640 150 L60 150 Z" fill="#dcd6c4" stroke="#8a8175" stroke-width="1.5"/>
+<text x="300" y="182" font-size="18" fill="#5c554a">喜马拉雅山脉</text>
+
+<path d="M150 300 Q260 262 380 292 Q480 318 590 300" fill="none" stroke="#3b6a8f" stroke-width="4"/>
+<text x="424" y="284" font-size="17" fill="#3b6a8f">恒河</text>
+<path d="M300 240 Q282 330 292 420 Q300 470 320 520" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+
+<path d="M100 300 Q230 250 350 300 Q470 350 560 430 Q610 480 600 540 Q520 600 420 590 Q300 580 220 520 Q140 450 100 380 Z" fill="#e4dcc6" stroke="#a8874a" stroke-width="2"/>
+
+<path d="M120 235 Q185 208 235 250 Q258 288 224 316 Q168 330 128 300 Q108 265 120 235 Z" fill="#3d6b5e" fill-opacity="0.55" stroke="#3d6b5e" stroke-width="2"/>
+<path d="M566 252 Q606 246 630 276 Q642 316 612 338 Q578 344 562 306 Q554 276 566 252 Z" fill="#3d6b5e" fill-opacity="0.55" stroke="#3d6b5e" stroke-width="2"/>
+
+<text x="324" y="414" font-size="16" fill="#3b6a8f">亚穆纳河</text>
+<text x="344" y="470" font-size="21" fill="#7a6230">德干高原</text>
+<text x="334" y="498" font-size="16" fill="#5c554a">英属印度主体</text>
+
+<circle cx="150" cy="252" r="7" fill="#b5322b"/>
+<text x="166" y="246" font-size="20" fill="#2a2723">拉合尔</text>
+<text x="166" y="268" font-size="15" fill="#5c554a">后归巴基斯坦</text>
+
+<circle cx="268" cy="372" r="7" fill="#b5322b"/>
+<text x="284" y="366" font-size="20" fill="#2a2723">德里</text>
+<text x="284" y="388" font-size="15" fill="#5c554a">1911—1931年首都</text>
+
+<circle cx="505" cy="375" r="7" fill="#b5322b"/>
+<text x="519" y="370" font-size="20" fill="#2a2723">加尔各答</text>
+<text x="519" y="392" font-size="15" fill="#5c554a">国大党总部</text>
+
+<circle cx="168" cy="452" r="7" fill="#b5322b"/>
+<text x="182" y="446" font-size="20" fill="#2a2723">阿姆利则</text>
+<text x="182" y="468" font-size="15" fill="#5c554a">1919年枪声发生地</text>
+
+<circle cx="300" cy="530" r="7" fill="#b5322b"/>
+<text x="314" y="524" font-size="20" fill="#2a2723">孟买</text>
+<text x="314" y="546" font-size="15" fill="#5c554a">棉纺港口</text>
+
+<circle cx="452" cy="600" r="7" fill="#b5322b"/>
+<text x="466" y="594" font-size="20" fill="#2a2723">马德拉斯</text>
+<text x="466" y="616" font-size="15" fill="#5c554a">南部省与土邦枢纽</text>
+
+<circle cx="150" cy="790" r="7" fill="#b5322b"/>
+<text x="164" y="784" font-size="20" fill="#2a2723">丹地</text>
+<text x="164" y="806" font-size="15" fill="#5c554a">1930年盐进军终点</text>
+
+<path d="M152 780 Q186 706 236 654 Q268 620 296 594" fill="none" stroke="#b5322b" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="40" y="700" font-size="16" fill="#b5322b">盐进军路线</text>
+<text x="40" y="846" font-size="16" fill="#b5322b">1930年3月12日—4月6日</text>
+
+<path d="M60 900 Q150 870 250 890 M470 900 Q560 880 660 900" fill="none" stroke="#8a8175" stroke-width="3"/>
+<text x="60" y="868" font-size="18" fill="#5c554a">阿拉伯海</text>
+<text x="520" y="930" font-size="18" fill="#5c554a">孟加拉湾</text>
+
+<rect x="40" y="960" width="640" height="150" fill="#efe8d5" stroke="#d9cfb8" stroke-width="2"/>
+<text x="60" y="994" font-size="22" font-weight="700" fill="#2a2723">图例</text>
+<rect x="60" y="1010" width="26" height="16" fill="#3d6b5e" fill-opacity="0.55" stroke="#3d6b5e" stroke-width="1.5"/>
+<text x="96" y="1024" font-size="17" fill="#3d3a33">划归巴基斯坦的穆斯林多数地区</text>
+<rect x="60" y="1042" width="26" height="16" fill="#e4dcc6" stroke="#a8874a" stroke-width="1.5"/>
+<text x="96" y="1056" font-size="17" fill="#3d3a33">留在印度的英属省与土邦</text>
+<path d="M400 1018h40" stroke="#b5322b" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="450" y="1024" font-size="17" fill="#3d3a33">甘地盐进军路线</text>
+<path d="M400 1050h40" stroke="#3b6a8f" stroke-width="4"/>
+<text x="450" y="1056" font-size="17" fill="#3d3a33">恒河与亚穆纳河水系</text>
+
+<text x="40" y="1146" font-size="16" fill="#7a7264">示意图 · 据1947年《印度独立法》与蒙巴顿方案绘制的方位关系图</text>
+</svg>

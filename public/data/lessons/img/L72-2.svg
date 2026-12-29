@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1080" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1060" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="64" font-size="34" font-weight="700" fill="#2a2723">从兵变到分治：九十年时间轴</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">1857—1948 · 从王室直辖到两个自治领</text>
+
+<path d="M120 140V1010" stroke="#a8874a" stroke-width="4"/>
+
+<circle cx="120" cy="160" r="9" fill="#b5322b"/>
+<text x="160" y="152" font-size="24" font-weight="700" fill="#2a2723">1857—1858　兵变与王室直辖</text>
+<text x="160" y="180" font-size="17" fill="#5c554a">德里老城起事被镇压，东印度公司废除，改由英王统治</text>
+
+<circle cx="120" cy="262" r="9" fill="#b5322b"/>
+<text x="160" y="254" font-size="24" font-weight="700" fill="#2a2723">1885—1916　政党与分治前奏</text>
+<text x="160" y="282" font-size="17" fill="#5c554a">国大党成立；孟加拉分治激起斯瓦德西；穆斯林联盟与勒克瑙协定</text>
+
+<circle cx="120" cy="364" r="9" fill="#b5322b"/>
+<text x="160" y="356" font-size="24" font-weight="700" fill="#2a2723">1919　罗拉特法案与阿姆利则</text>
+<text x="160" y="384" font-size="17" fill="#5c554a">4月13日戴尔将军下令开火，官方记379死、约1200伤</text>
+
+<circle cx="120" cy="466" r="9" fill="#b5322b"/>
+<text x="160" y="458" font-size="24" font-weight="700" fill="#2a2723">1920—1922　第一次不合作</text>
+<text x="160" y="486" font-size="17" fill="#5c554a">国大党改组为群众组织；乔里乔拉事件后甘地停战</text>
+
+<circle cx="120" cy="568" r="9" fill="#b5322b"/>
+<text x="160" y="560" font-size="24" font-weight="700" fill="#2a2723">1930—1931　盐进军与协定</text>
+<text x="160" y="588" font-size="17" fill="#5c554a">24天徒步至丹地取盐；《甘地-欧文协定》后进入圆桌会议</text>
+
+<circle cx="120" cy="670" r="9" fill="#b5322b"/>
+<text x="160" y="662" font-size="24" font-weight="700" fill="#2a2723">1935—1940　宪法化与两种建国方案</text>
+<text x="160" y="690" font-size="17" fill="#5c554a">省自治与选举；1937年国大党组阁；1940年拉合尔决议</text>
+
+<circle cx="120" cy="772" r="9" fill="#b5322b"/>
+<text x="160" y="764" font-size="24" font-weight="700" fill="#2a2723">1942—1943　全面动员与饥荒</text>
+<text x="160" y="792" font-size="17" fill="#5c554a">退出印度运动与领袖被捕；孟加拉大饥荒死约200万至300万人</text>
+
+<circle cx="120" cy="874" r="9" fill="#b5322b"/>
+<text x="160" y="866" font-size="24" font-weight="700" fill="#2a2723">1946—1947　危机与分治</text>
+<text x="160" y="894" font-size="17" fill="#5c554a">孟买海军起义、加尔各答屠杀；蒙巴顿方案与两个自治领</text>
+
+<circle cx="120" cy="966" r="9" fill="#b5322b"/>
+<text x="160" y="958" font-size="24" font-weight="700" fill="#2a2723">1948　甘地被刺</text>
+<text x="160" y="986" font-size="17" fill="#5c554a">1月30日在新德里遇刺，凶手为印度教民族主义者</text>
+
+<text x="40" y="1046" font-size="16" fill="#7a7264">示意图 · 据《印度的发现》、国大党历年年鉴与蒙巴顿方案文本整理</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="50" font-size="26" font-weight="700" fill="#2a2723">结绳记事</text>
+<text x="32" y="78" font-size="17" fill="#7a7264">印加人没有文字，用绳结、颜色与位置记录数字与分类</text>
+<rect x="40" y="104" width="560" height="18" fill="#8a8175"/>
+<text x="610" y="140" font-size="16" fill="#5c554a" text-anchor="end">主绳（水平挂起）</text>
+<g stroke="#2a2723" stroke-width="2">
+<line x1="110" y1="122" x2="110" y2="300"/><line x1="190" y1="122" x2="190" y2="270"/>
+<line x1="270" y1="122" x2="270" y2="320"/><line x1="350" y1="122" x2="350" y2="250"/>
+<line x1="430" y1="122" x2="430" y2="290"/><line x1="510" y1="122" x2="510" y2="260"/>
+</g>
+<g fill="none" stroke="#b5322b" stroke-width="3">
+<path d="M100 250 q10 -14 20 0 q10 14 20 0"/>
+<path d="M180 230 q10 -14 20 0"/>
+<path d="M260 260 q10 -14 20 0 q10 14 20 0 q10 14 20 0"/>
+<path d="M340 220 q10 -14 20 0"/>
+<path d="M420 250 q10 -14 20 0 q10 14 20 0"/>
+<path d="M500 230 q10 -14 20 0"/>
+</g>
+<g fill="none" stroke="#3d6b5e" stroke-width="3">
+<path d="M100 200 q10 -14 20 0 q10 14 20 0 q10 14 20 0"/>
+<path d="M260 220 q10 -14 20 0"/>
+<path d="M420 200 q10 -14 20 0"/>
+</g>
+<circle cx="190" cy="270" r="7" fill="#a8874a"/><circle cx="350" cy="250" r="7" fill="#a8874a"/>
+<circle cx="510" cy="260" r="7" fill="#a8874a"/>
+<text x="40" y="350" font-size="18" fill="#2a2723">结的位置＝记录类别</text>
+<text x="40" y="378" font-size="18" fill="#b5322b">结的个数＝数量的十进制单位</text>
+<text x="40" y="406" font-size="18" fill="#3d6b5e">绳的颜色＝物资与人群分类</text>
+<text x="470" y="404" font-size="15" fill="#7a7264" text-anchor="end">示意图 · 据结绳记事研究绘制</text>
+</svg>

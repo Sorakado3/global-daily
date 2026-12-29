@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="8" y="8" width="624" height="424" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="30" y="48" font-size="30" font-weight="700" fill="#2a2723">海牙峰会与四轮扩大</text>
+<text x="30" y="76" font-size="19" fill="#5c554a">1969年决定扩大，1995年加入东欧与中欧</text>
+<line x1="70" y1="130" x2="70" y2="360" stroke="#2a2723" stroke-width="2"/>
+<rect x="60" y="140" width="20" height="46" fill="#b5322b"/>
+<text x="96" y="162" font-size="21" fill="#b5322b">1952 创始六国</text>
+<text x="96" y="186" font-size="16" fill="#5c554a">法 · 西德 · 意 · 比 · 荷 · 卢</text>
+<rect x="60" y="210" width="20" height="46" fill="#3d6b5e"/>
+<text x="96" y="232" font-size="21" fill="#3d6b5e">1973 第一次扩大</text>
+<text x="96" y="256" font-size="16" fill="#5c554a">英国 · 丹麦 · 爱尔兰</text>
+<rect x="60" y="280" width="20" height="46" fill="#a8874a"/>
+<text x="96" y="302" font-size="21" fill="#7a6230">1995 第二次</text>
+<text x="96" y="326" font-size="16" fill="#5c554a">奥地利 · 芬兰 · 瑞典</text>
+<rect x="60" y="350" width="20" height="46" fill="#3b6a8f"/>
+<text x="96" y="372" font-size="21" fill="#3b6a8f">2004 起 三轮东扩</text>
+<text x="96" y="396" font-size="16" fill="#5c554a">至2013年克罗地亚，共28国</text>
+<text x="30" y="424" font-size="16" fill="#8a8175">示意图 · 据1969年海牙峰会与欧盟扩员历程绘制</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">蒙巴顿方案</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">1947年6月3日公布的印巴分治框架</text>
+
+<rect x="40" y="100" width="270" height="300" fill="#e9e2cf" stroke="#2a2723" stroke-width="2"/>
+<text x="175" y="130" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">印度</text>
+<text x="60" y="160" font-size="16" fill="#3d3a33">孟买省 · 奥里萨</text>
+<text x="60" y="186" font-size="16" fill="#3d3a33">中央邦 · 联合邦</text>
+<text x="60" y="212" font-size="16" fill="#3d3a33">比哈尔 · 马德拉斯</text>
+<text x="60" y="238" font-size="16" fill="#3d3a33">西孟加拉（后归印度）</text>
+<text x="60" y="272" font-size="16" fill="#7a7264">多数土邦随印度加入</text>
+<text x="60" y="298" font-size="16" fill="#7a7264">少数土邦转归巴基斯坦</text>
+<rect x="330" y="100" width="270" height="140" fill="#e3d3b4" stroke="#2a2723" stroke-width="2"/>
+<text x="465" y="130" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">巴基斯坦</text>
+<text x="350" y="160" font-size="16" fill="#3d3a33">信德省</text>
+<text x="350" y="186" font-size="16" fill="#3d3a33">西旁遮普</text>
+<text x="350" y="212" font-size="16" fill="#3d3a33">西北边境省</text>
+<rect x="330" y="260" width="270" height="140" fill="#e3d3b4" stroke="#2a2723" stroke-width="2"/>
+<text x="465" y="290" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">东巴基斯坦</text>
+<text x="350" y="320" font-size="16" fill="#3d3a33">东孟加拉</text>
+<text x="350" y="346" font-size="16" fill="#7a7264">1971年独立为孟加拉国</text>
+<path d="M312 100v300" stroke="#b5322b" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="60" y="424" font-size="13" fill="#7a7264">示意图 · 据蒙巴顿方案与《印度独立法》整理绘制</text>
+</svg>
