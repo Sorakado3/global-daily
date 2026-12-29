@@ -1,5 +1,6 @@
 import { ChevronDown, ChevronLeft, ChevronRight, ChevronUp, Pause, Play, X } from 'lucide-react';
 import { useState } from 'react';
+import { VOICE_PRESETS, type VoicePresetId } from '../lib/speech';
 
 interface Props {
   playing: boolean;
@@ -15,6 +16,7 @@ interface Props {
   onNext: () => void;
   onStop: () => void;
   rates?: { value: number; onChange: (r: number) => void };
+  voice?: { value: VoicePresetId; onChange: (id: VoicePresetId) => void; note?: string };
 }
 
 export default function ReadBar({
@@ -29,6 +31,7 @@ export default function ReadBar({
   onNext,
   onStop,
   rates,
+  voice,
 }: Props) {
   const [expanded, setExpanded] = useState(false);
   const n = Math.max(1, total);
@@ -81,20 +84,41 @@ export default function ReadBar({
         </div>
       </div>
       {expanded && <p className="rb-text">{lineText}</p>}
-      {rates && (
-        <div className="rb-rates" role="group" aria-label="语速">
-          {[0.8, 1, 1.25].map((r) => (
-            <button
-              key={r}
-              type="button"
-              className={`rb-rate${rates.value === r ? ' is-active' : ''}`}
-              onClick={() => rates.onChange(r)}
-            >
-              {r}×
-            </button>
-          ))}
+      {(voice || rates) && (
+        <div className="rb-foot">
+          {voice && (
+            <div className="rb-voices" role="group" aria-label="声线">
+              {VOICE_PRESETS.map((p) => (
+                <button
+                  key={p.id}
+                  type="button"
+                  className={`rb-voice${voice.value === p.id ? ' is-active' : ''}`}
+                  aria-pressed={voice.value === p.id}
+                  title={p.label}
+                  onClick={() => voice.onChange(p.id)}
+                >
+                  {p.short}
+                </button>
+              ))}
+            </div>
+          )}
+          {rates && (
+            <div className="rb-rates" role="group" aria-label="语速">
+              {[0.8, 1, 1.25].map((r) => (
+                <button
+                  key={r}
+                  type="button"
+                  className={`rb-rate${rates.value === r ? ' is-active' : ''}`}
+                  onClick={() => rates.onChange(r)}
+                >
+                  {r}×
+                </button>
+              ))}
+            </div>
+          )}
         </div>
       )}
+      {voice?.note && <p className="rb-voice-note">{voice.note}</p>}
     </div>
   );
 }

@@ -843,6 +843,7 @@ export default function CourseSheet({
           onNext={speech.next}
           onStop={speech.stop}
           rates={{ value: rate, onChange: changeRate }}
+          voice={{ value: speech.voiceId, onChange: speech.changeVoice, note: speech.voiceNote }}
         />
       )}
     </div>

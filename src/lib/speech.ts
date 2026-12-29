@@ -1,6 +1,113 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 
-/** 浏览器语音合成：优先中文普通话，没有语音引擎时按字数估算逐句高亮 */
+export type VoicePresetId = 'gentle' | 'clear' | 'calm' | 'lullaby';
+
+export interface VoicePresetDef {
+  id: VoicePresetId;
+  /** 完整名称（弹层/aria 用） */
+  label: string;
+  /** 短标签（朗读条小按钮） */
+  short: string;
+  gender: 'female' | 'male';
+  /** 音调（Web Speech pitch，1 为默认） */
+  pitch: number;
+  /** 语速系数（叠加在用户选的 0.8/1/1.25 上） */
+  rateFactor: number;
+  /** 名字命中这些词的语音优先（音色更贴近该档位） */
+  prefer: RegExp;
+}
+
+/** 四档声线：两档女声、两档男声，最后一档压低音调与语速，适合睡前听 */
+export const VOICE_PRESETS: VoicePresetDef[] = [
+  {
+    id: 'gentle',
+    label: '温柔女声',
+    short: '温柔',
+    gender: 'female',
+    pitch: 1.0,
+    rateFactor: 1.0,
+    prefer: /xiaoxiao|晓晓|xiaoyi|晓伊|xiaohan|晓涵|xiaomeng|晓梦|huihui|慧慧|yaoyao|瑶瑶|xiaoxuan|晓萱|xiaomo|晓墨|meijia|美嘉/i,
+  },
+  {
+    id: 'clear',
+    label: '清亮女声',
+    short: '清亮',
+    gender: 'female',
+    pitch: 1.1,
+    rateFactor: 1.03,
+    prefer: /xiaoyi|晓伊|xiaoxiao|晓晓|xiaoshuang|晓双|xiaorui|晓睿|xiaoyan|晓颜|xiaoyou|晓悠|xiaozhen|晓甄|huihui|慧慧|yaoyao|瑶瑶|xiaohan|晓涵/i,
+  },
+  {
+    id: 'calm',
+    label: '沉稳男声',
+    short: '沉稳',
+    gender: 'male',
+    pitch: 0.92,
+    rateFactor: 0.96,
+    prefer: /yunjian|云健|yunxi|云希|kangkang|康康|wanlung|云龙|zhiwei|志伟|danny|丹尼|eddy|埃迪/i,
+  },
+  {
+    id: 'lullaby',
+    label: '低沉催眠',
+    short: '催眠',
+    gender: 'male',
+    pitch: 0.8,
+    rateFactor: 0.82,
+    prefer: /yunyang|云扬|yunze|云哲|yunfeng|云枫|yunye|云野|yunhao|云皓|yunxi|云希|yunlong|云龙|kangkang|康康/i,
+  },
+];
+
+const VOICE_PREF_KEY = 'hqd:voice';
+
+export function readVoicePreset(): VoicePresetId {
+  try {
+    const v = localStorage.getItem(VOICE_PREF_KEY);
+    if (v && VOICE_PRESETS.some((p) => p.id === v)) return v as VoicePresetId;
+  } catch {
+    /* localStorage 不可用时用默认 */
+  }
+  return 'gentle';
+}
+
+function saveVoicePreset(id: VoicePresetId): void {
+  try {
+    localStorage.setItem(VOICE_PREF_KEY, id);
+  } catch {
+    /* ignore */
+  }
+}
+
+function isZh(v: SpeechSynthesisVoice): boolean {
+  return /^zh/i.test(v.lang) || /chinese|中文|普通话|國語|粵語/i.test(v.name);
+}
+
+type VoiceGender = 'male' | 'female' | 'unknown';
+
+const MALE_NAME =
+  /yunxi|云希|yunjian|云健|yunyang|云扬|yunze|云哲|yunfeng|云枫|yunye|云野|yunhao|云皓|yunlong|云龙|kangkang|康康|wanlung|云龙|zhiwei|志伟|danny|丹尼|eddy|埃迪/i;
+const FEMALE_NAME =
+  /xiaoxiao|晓晓|xiaoyi|晓伊|xiaohan|晓涵|xiaomeng|晓梦|xiaomo|晓墨|xiaorui|晓睿|xiaoshuang|晓双|xiaoxuan|晓萱|xiaoyan|晓颜|xiaoyou|晓悠|xiaozhen|晓甄|huihui|慧慧|yaoyao|瑶瑶|meijia|美嘉|tracy|善怡|sinji|hiu|fun|yuk|曉|晓|女|female/i;
+
+function classifyVoice(v: SpeechSynthesisVoice): VoiceGender {
+  if (MALE_NAME.test(v.name) || /男|male/i.test(v.name)) return 'male';
+  if (FEMALE_NAME.test(v.name)) return 'female';
+  return 'unknown';
+}
+
+function pickVoice(
+  voices: SpeechSynthesisVoice[],
+  preset: VoicePresetDef,
+): { voice: SpeechSynthesisVoice | null; simulated: boolean } {
+  const zh = voices.filter(isZh);
+  if (!zh.length) return { voice: null, simulated: false };
+  const matches = zh.filter((v) => classifyVoice(v) === preset.gender);
+  const pool = matches.length ? matches : zh;
+  const voice = pool.find((v) => preset.prefer.test(v.name)) ?? pool[0];
+  // 当前档位需要的性别在本机没有可用语音时，用现有语音 + 音调/语速变调近似
+  return { voice, simulated: matches.length === 0 };
+}
+
+/** 浏览器语音合成：取系统里的全部中文语音 */
 export function useVoices() {
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
   useEffect(() => {
@@ -12,8 +119,13 @@ export function useVoices() {
   }, []);
   return useMemo(
     () =>
-      voices.find((v) => v.lang.startsWith('zh') && v.lang.includes('CN')) ??
-      voices.find((v) => v.lang.startsWith('zh')),
+      voices
+        .filter(isZh)
+        .sort((a, b) => {
+          const aCN = /^zh[-_]CN/i.test(a.lang) ? 0 : 1;
+          const bCN = /^zh[-_]CN/i.test(b.lang) ? 0 : 1;
+          return aCN - bCN || a.name.localeCompare(b.name);
+        }),
     [voices],
   );
 }
@@ -50,12 +162,16 @@ function writePos(key: string | undefined, i: number): void {
  * - session：一次朗读会话是否开启（播放中或暂停中都算，用于显示浮动控制条）
  * - start(i)：从第 i 句开始朗读；toggle()：播放/暂停；stop()：结束并清空进度
  * - storageKey：按「课 + 难度 + 是否完整版」记住上次听到第几句，下次打开可续读
+ * - 声线：按系统可用语音自动匹配；选男声而本机没有男声语音时用变调近似，并给出提示
  */
 export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string) {
   const [playing, setPlaying] = useState(false);
   const [session, setSession] = useState(false);
   const [idx, setIdx] = useState(() => readPos(storageKey));
-  const zhVoice = useVoices();
+  const [voiceId, setVoiceId] = useState<VoicePresetId>(() => readVoicePreset());
+  const zhVoices = useVoices();
+  const preset = VOICE_PRESETS.find((p) => p.id === voiceId) ?? VOICE_PRESETS[0];
+  const picked = useMemo(() => pickVoice(zhVoices, preset), [zhVoices, preset]);
   const cancelled = useRef(true);
   /** 每次开始/打断/结束时自增：旧语音的 onend/onerror 回调据此作废，避免打断后旧句子把进度抢回去 */
   const gen = useRef(0);
@@ -66,14 +182,20 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
   rateRef.current = rate;
   const linesRef = useRef(lines);
   linesRef.current = lines;
-  const voiceRef = useRef(zhVoice);
-  voiceRef.current = zhVoice;
+  const voiceRef = useRef(picked.voice);
+  voiceRef.current = picked.voice;
+  const pitchRef = useRef(preset.pitch);
+  pitchRef.current = preset.pitch;
+  const factorRef = useRef(preset.rateFactor);
+  factorRef.current = preset.rateFactor;
   const idxRef = useRef(idx);
   idxRef.current = idx;
   const playingRef = useRef(playing);
   playingRef.current = playing;
   const keyRef = useRef(storageKey);
   keyRef.current = storageKey;
+  const voiceIdRef = useRef(voiceId);
+  voiceIdRef.current = voiceId;
 
   const clearTimer = () => {
     if (timer.current) {
@@ -104,9 +226,10 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
     writePos(keyRef.current, i);
     const line = list[i];
     const voice = voiceRef.current;
+    const effectiveRate = rateRef.current * factorRef.current;
     const fallbackNext = () => {
       // 浏览器语音引擎不可用 / 立即报错时，至少让高亮按字数节奏走下去
-      const dur = Math.max(1800, (line.text.length * 165) / rateRef.current);
+      const dur = Math.max(1800, (line.text.length * 165) / effectiveRate);
       timer.current = window.setTimeout(() => {
         if (!cancelled.current && myGen === gen.current && idxRef.current === i) speakFrom(i + 1);
       }, dur);
@@ -115,7 +238,8 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
       const u = new SpeechSynthesisUtterance(line.text);
       currentUtt.current = u;
       u.voice = voice;
-      u.rate = rateRef.current;
+      u.rate = Math.max(0.5, Math.min(2, effectiveRate));
+      u.pitch = pitchRef.current;
       u.lang = voice.lang;
       const startedAt = Date.now();
       let fellBack = false;
@@ -209,6 +333,15 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
     }, 90);
   };
 
+  /** 切换声线：立即记住偏好；若正在朗读，从当前句用新声线重播 */
+  const changeVoice = (id: VoicePresetId) => {
+    if (id === voiceIdRef.current) return;
+    voiceIdRef.current = id;
+    setVoiceId(id);
+    saveVoicePreset(id);
+    if (playingRef.current) restartCurrent();
+  };
+
   // 换课 / 换难度 / 展开完整版：停止当前朗读，读取新位置（不删除已保存进度）
   useEffect(() => {
     cancelled.current = true;
@@ -240,12 +373,21 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
     [],
   );
 
+  const voiceNote = !picked.voice
+    ? '本机没有可用中文语音，将按计时逐段高亮'
+    : picked.simulated
+      ? `本机未找到${preset.gender === 'male' ? '男声' : '女声'}语音，已用变调近似`
+      : undefined;
+
   return {
     playing,
     session,
     idx,
     total: lines.length,
-    voiceAvailable: Boolean(zhVoice),
+    voiceAvailable: Boolean(picked.voice),
+    voiceId,
+    changeVoice,
+    voiceNote,
     toggle,
     stop,
     start,

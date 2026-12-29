@@ -16,7 +16,7 @@ import ReadBar from '../components/ReadBar';
 import type { IssueData, NewsIndexItem } from '../lib/data';
 import { loadIssue, matchKeywords } from '../lib/data';
 import type { ScriptLine } from '../lib/speech';
-import { useSpeech } from '../lib/speech';
+import { VOICE_PRESETS, useSpeech } from '../lib/speech';
 import { useDoubleRead } from '../lib/useDoubleRead';
 import { getKeywords, getRate, saveKeywords, saveRate } from '../lib/store';
 
@@ -568,6 +568,20 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
                 </button>
               ))}
             </div>
+            <div className="voice-voices" role="group" aria-label="声线">
+              {VOICE_PRESETS.map((p) => (
+                <button
+                  key={p.id}
+                  type="button"
+                  className={`voice-voice${speech.voiceId === p.id ? ' is-active' : ''}`}
+                  aria-pressed={speech.voiceId === p.id}
+                  onClick={() => speech.changeVoice(p.id)}
+                >
+                  {p.short}
+                </button>
+              ))}
+              <span className="voice-voice-note">{speech.voiceNote ?? '系统声线'}</span>
+            </div>
             <span className="voice-line" aria-hidden="true">
               {speech.playing && <i key={speech.idx + '-' + rate} style={{ '--line-d': lineDur + 'ms' } as CSSProperties} />}
             </span>
@@ -722,6 +736,7 @@ export default function NewsPage({ newsIndex, latestIssue, onIssueChange, onGoQu
           onPrev={speech.prev}
           onNext={speech.next}
           onStop={speech.stop}
+          voice={{ value: speech.voiceId, onChange: speech.changeVoice, note: speech.voiceNote }}
         />
       )}
 
