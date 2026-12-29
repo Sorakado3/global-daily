@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1200" viewBox="0 0 720 1200" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1200" fill="#f6f1e3"/>
+<rect x="12" y="12" width="696" height="1176" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs>
+<pattern id="emp" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="12" height="12" fill="#e7e3d6"/>
+<path d="M0 0V12" stroke="#a9a08a" stroke-width="1"/>
+</pattern>
+<pattern id="mtn" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+<path d="M0 8L5 2L10 8" fill="none" stroke="#b4a98e" stroke-width="1.2"/>
+</pattern>
+<marker id="ar" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+<path d="M0 0L9 4L0 8z" fill="#b5322b"/>
+</marker>
+</defs>
+<text x="36" y="52" font-size="34" font-weight="700" fill="#2a2723">亚历山大东征路线图</text>
+<text x="36" y="82" font-size="19" fill="#6f6759">公元前334—前326年：从马其顿到印度河，约一万五千公里的行军</text>
+<path d="M80 170L250 140L400 170L520 230L620 320L660 420L600 520L420 530L300 480L180 440L90 380L60 280Z" fill="url(#emp)" stroke="#9a9078" stroke-width="1.6" stroke-dasharray="6 4"/>
+<path d="M24 506L110 486L180 500L196 556L60 600L20 556Z" fill="#bcd6e4" stroke="#7ea8c4" stroke-width="1.2"/>
+<ellipse cx="336" cy="232" rx="13" ry="26" fill="#bcd6e4" stroke="#7ea8c4" stroke-width="1.2"/>
+<path d="M250 246C256 300 254 360 266 424" fill="none" stroke="#7ea8c4" stroke-width="2"/>
+<path d="M262 246C268 300 266 360 278 424" fill="none" stroke="#7ea8c4" stroke-width="2"/>
+<path d="M600 392C608 418 616 440 626 468" fill="none" stroke="#7ea8c4" stroke-width="2"/>
+<rect x="486" y="244" width="84" height="42" fill="url(#mtn)" stroke="#b4a98e" stroke-width="1"/>
+<rect x="44" y="186" width="34" height="26" fill="#e6c9c2" stroke="#b5322b" stroke-width="1.6"/>
+<path d="M60 200L110 214L204 292L194 366L138 414Q170 330 280 296L376 437Q480 424 596 382" fill="none" stroke="#b5322b" stroke-width="3.2" marker-end="url(#ar)"/>
+<circle cx="60" cy="200" r="7" fill="#2a2723"/>
+<circle cx="110" cy="214" r="7" fill="#b5322b"/>
+<circle cx="204" cy="292" r="7" fill="#b5322b"/>
+<circle cx="194" cy="366" r="7" fill="#b5322b"/>
+<circle cx="138" cy="414" r="7" fill="#b5322b"/>
+<circle cx="280" cy="296" r="7" fill="#b5322b"/>
+<circle cx="376" cy="437" r="7" fill="#b5322b"/>
+<circle cx="596" cy="382" r="7" fill="#a8874a"/>
+<text x="54" y="160" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">佩拉</text>
+<text x="54" y="180" font-size="16" fill="#6f6759" text-anchor="middle">马其顿都城</text>
+<text x="110" y="244" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">格拉迪库斯</text>
+<text x="110" y="264" font-size="16" fill="#6f6759" text-anchor="middle">前334年 首战</text>
+<text x="188" y="286" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">伊苏斯</text>
+<text x="188" y="308" font-size="16" fill="#6f6759" text-anchor="end">前333年 大胜</text>
+<text x="186" y="372" font-size="22" font-weight="700" fill="#2a2723" text-anchor="end">提尔</text>
+<text x="186" y="394" font-size="16" fill="#6f6759" text-anchor="end">前332年 围城七月</text>
+<text x="150" y="418" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">亚历山大里亚</text>
+<text x="150" y="440" font-size="16" fill="#6f6759" text-anchor="middle">前332年 入埃及</text>
+<text x="298" y="268" font-size="22" font-weight="700" fill="#2a2723">高加米拉</text>
+<text x="298" y="290" font-size="16" fill="#6f6759">前331年 决定会战</text>
+<text x="386" y="468" font-size="22" font-weight="700" fill="#2a2723">波斯波利斯</text>
+<text x="386" y="490" font-size="16" fill="#6f6759">前330年 被焚</text>
+<text x="592" y="344" font-size="22" font-weight="700" fill="#2a2723" text-anchor="middle">希达斯佩斯河</text>
+<text x="592" y="366" font-size="16" fill="#6f6759" text-anchor="middle">前326年 战波鲁斯</text>
+<text x="336" y="196" font-size="16" fill="#6f6759" text-anchor="middle">里海</text>
+<text x="62" y="548" font-size="16" fill="#5d7f96">地中海</text>
+<text x="36" y="586" font-size="17" fill="#6f6759">路线为示意，非精确比例；折返段落表示亚历山大自埃及与叙利亚北上决战，</text>
+<text x="36" y="610" font-size="17" fill="#6f6759">再向东行进入美索不达米亚与波斯高原。</text>
+<line x1="36" y1="632" x2="684" y2="632" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="670" font-size="23" font-weight="700" fill="#2a2723">图例</text>
+<rect x="40" y="694" width="34" height="20" fill="url(#emp)" stroke="#9a9078" stroke-width="1.2"/>
+<text x="88" y="710" font-size="18" fill="#2a2723">阿契美尼德波斯帝国疆域</text>
+<line x1="40" y1="742" x2="74" y2="742" stroke="#b5322b" stroke-width="3.2"/>
+<text x="88" y="748" font-size="18" fill="#2a2723">亚历山大的行军路线</text>
+<circle cx="57" cy="780" r="7" fill="#b5322b"/>
+<text x="88" y="786" font-size="18" fill="#2a2723">关键城市与战场</text>
+<rect x="40" y="808" width="34" height="20" fill="#bcd6e4" stroke="#7ea8c4" stroke-width="1.2"/>
+<text x="88" y="824" font-size="18" fill="#2a2723">海与主要河流</text>
+<text x="380" y="670" font-size="23" font-weight="700" fill="#2a2723">关键数字</text>
+<text x="380" y="702" font-size="18" fill="#2a2723">佩拉到印度河直线</text>
+<text x="684" y="702" font-size="18" fill="#b5322b" text-anchor="end">约4,000公里</text>
+<text x="380" y="736" font-size="18" fill="#2a2723">十年实际行程</text>
+<text x="684" y="736" font-size="18" fill="#b5322b" text-anchor="end">逾15,000公里</text>
+<text x="380" y="770" font-size="18" fill="#2a2723">远征时间</text>
+<text x="684" y="770" font-size="18" fill="#b5322b" text-anchor="end">约十年</text>
+<text x="380" y="804" font-size="18" fill="#2a2723">马其顿军队</text>
+<text x="684" y="804" font-size="18" fill="#b5322b" text-anchor="end">约四万余人</text>
+<text x="380" y="838" font-size="18" fill="#2a2723">最东界线</text>
+<text x="684" y="838" font-size="18" fill="#b5322b" text-anchor="end">印度河上游</text>
+<text x="380" y="872" font-size="18" fill="#2a2723">行程终点</text>
+<text x="684" y="872" font-size="18" fill="#b5322b" text-anchor="end">前323年巴比伦</text>
+<line x1="36" y1="902" x2="684" y2="902" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="940" font-size="23" font-weight="700" fill="#2a2723">读图提示</text>
+<text x="36" y="974" font-size="18" fill="#2a2723">一、疆域是底色，行军是叠加在底色上的路径：远征不是横穿空白地带，</text>
+<text x="36" y="1002" font-size="18" fill="#2a2723">而是沿着帝国已有的道路、港口与行省税务系统推进，补给才跟得上。</text>
+<text x="36" y="1040" font-size="18" fill="#2a2723">二、折返段最值得注意：前332年入埃及在前，前333年伊苏斯在后，</text>
+<text x="36" y="1068" font-size="18" fill="#2a2723">前331年才东进决战；海东与地中海始终是他真正经营的方向。</text>
+<text x="36" y="1106" font-size="18" fill="#2a2723">三、最东端的圆点用金色标出：前326年后军队再未东进，边界就此固定。</text>
+<text x="36" y="1152" font-size="16" fill="#8a8175">示意图 · 据阿里安《亚历山大远征记》与《剑桥古代史》第七卷绘制</text>
+</svg>

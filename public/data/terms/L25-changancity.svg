@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="56" font-size="25" font-weight="700" fill="#2a2723">长安城：一轴百坊</text>
+<text x="34" y="84" font-size="16" fill="#5c554a">东西约九点七公里 南北约八点六公里</text>
+<rect x="60" y="110" width="520" height="270" fill="none" stroke="#2a2723" stroke-width="2.5"/>
+<rect x="200" y="110" width="240" height="60" fill="#f1e9d8" stroke="#b5322b" stroke-width="1.8"/>
+<text x="320" y="136" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">宫城与皇城</text>
+<text x="320" y="158" font-size="15" fill="#5c554a" text-anchor="middle">大明宫含元殿在北</text>
+<rect x="316" y="170" width="8" height="210" fill="#f6f1e3"/>
+<path d="M320 170 L320 380" stroke="#8a8175" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="332" y="290" font-size="16" fill="#5c554a">朱雀大街</text>
+<g fill="#fbf8ef" stroke="#8a8175" stroke-width="1.3">
+<rect x="80" y="190" width="100" height="60"/><rect x="200" y="190" width="100" height="60"/>
+<rect x="360" y="190" width="100" height="60"/><rect x="480" y="190" width="100" height="60"/>
+<rect x="80" y="270" width="100" height="60"/><rect x="200" y="270" width="100" height="60"/>
+<rect x="360" y="270" width="100" height="60"/><rect x="480" y="270" width="100" height="60"/>
+</g>
+<rect x="80" y="350" width="100" height="26" fill="#f1e9d8" stroke="#a8874a" stroke-width="1.6"/>
+<text x="130" y="369" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">东市</text>
+<rect x="460" y="350" width="100" height="26" fill="#f1e9d8" stroke="#a8874a" stroke-width="1.6"/>
+<text x="510" y="369" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">西市</text>
+<text x="80" y="405" font-size="16" fill="#5c554a">一百零八坊 · 坊门晨开昏闭 · 曲江池在南</text>
+</svg>

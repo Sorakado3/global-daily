@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1120" viewBox="0 0 720 1120" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1120" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1100" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">公元四—五世纪的欧亚双舞台</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">迁徙路线与关键地点 · 方位相对正确，非等比地图</text>
+<rect x="40" y="125" width="640" height="540" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="152" font-size="22" font-weight="700" fill="#2a2723">西部罗马：越河、入意大利、下北非</text>
+<path d="M60 172 L660 172 L660 330 L620 332 L598 302 L556 322 L514 302 L470 322 L432 312 L400 344 L358 334 L330 364 L300 356 L278 386 L250 378 L236 414 L202 408 L186 436 L150 434 L120 438 L60 436 Z" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<path d="M60 470 L660 470 L660 640 L60 640 Z" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<rect x="60" y="436" width="600" height="34" fill="#dde8ee"/>
+<path d="M250 380 L268 382 L277 408 L268 432 L257 434 L251 410 L243 384 Z" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<path d="M332 362 L348 370 L342 382 L326 376 Z" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<ellipse cx="420" cy="278" rx="50" ry="24" fill="#dde8ee" stroke="#8a8175" stroke-width="1.5"/>
+<path d="M92 198 q18 -22 40 -12 q20 12 6 30 q-16 18 -40 8 q-16 -10 -6 -26 Z" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<path d="M232 322 C280 306, 330 292, 380 284" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<path d="M380 284 L398 278" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<text x="252" y="238" font-size="24" font-weight="700" fill="#3b6a8f">多瑙河</text>
+<text x="420" y="242" font-size="24" font-weight="700" fill="#3b6a8f" text-anchor="middle">黑海</text>
+<path d="M386 268 C342 272, 306 288, 284 320 C300 350, 288 372, 272 392" fill="none" stroke="#b5322b" stroke-width="4" stroke-dasharray="11 7"/>
+<path d="M284 320 C244 322, 200 336, 168 350" fill="none" stroke="#3d6b5e" stroke-width="4" stroke-dasharray="11 7"/>
+<path d="M168 356 C196 426, 228 462, 262 482" fill="none" stroke="#3d6b5e" stroke-width="4" stroke-dasharray="11 7"/>
+<path d="M482 292 C438 288, 400 284, 380 280 C330 296, 300 306, 286 316" fill="none" stroke="#a8874a" stroke-width="4" stroke-dasharray="11 7"/>
+<path d="M286 316 C250 308, 216 300, 190 298" fill="none" stroke="#a8874a" stroke-width="4" stroke-dasharray="11 7"/>
+<polygon points="186,298 200,292 200,304" fill="#a8874a"/>
+<polygon points="268,392 258,382 268,378" fill="#b5322b"/>
+<polygon points="258,480 250,466 264,470" fill="#3d6b5e"/>
+<circle cx="272" cy="392" r="7" fill="#b5322b"/><text x="288" y="400" font-size="24" font-weight="700" fill="#2a2723">罗马</text>
+<circle cx="430" cy="320" r="7" fill="#b5322b"/><text x="446" y="328" font-size="24" font-weight="700" fill="#2a2723">君士坦丁堡</text>
+<circle cx="264" cy="486" r="7" fill="#b5322b"/><text x="280" y="494" font-size="24" font-weight="700" fill="#2a2723">迦太基</text>
+<circle cx="186" cy="298" r="7" fill="#b5322b"/><text x="170" y="292" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">高卢</text>
+<circle cx="126" cy="214" r="7" fill="#b5322b"/><text x="156" y="222" font-size="24" font-weight="700" fill="#2a2723">不列颠</text>
+<circle cx="168" cy="352" r="7" fill="#b5322b"/><text x="160" y="392" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">西班牙</text>
+<circle cx="150" cy="258" r="7" fill="#b5322b"/><text x="166" y="265" font-size="24" font-weight="700" fill="#2a2723">法兰克人</text>
+<text x="500" y="366" font-size="22" font-weight="700" fill="#a8874a">匈人推进</text>
+<text x="500" y="394" font-size="20" fill="#5c554a">434年阿提拉即位</text>
+<text x="386" y="630" font-size="18" fill="#5c554a">北非行省：小麦与橄榄油的产地</text>
+<g stroke-width="4" fill="none">
+<path d="M70 520 h42" stroke="#b5322b" stroke-dasharray="11 7"/>
+<path d="M300 520 h42" stroke="#3d6b5e" stroke-dasharray="11 7"/>
+<path d="M500 520 h42" stroke="#a8874a" stroke-dasharray="11 7"/>
+</g>
+<circle cx="91" cy="520" r="6" fill="#b5322b"/>
+<text x="120" y="527" font-size="17" fill="#2a2723">哥特人路线</text>
+<text x="350" y="527" font-size="17" fill="#2a2723">汪达尔人路线</text>
+<text x="550" y="527" font-size="17" fill="#2a2723">匈人进军</text>
+<g stroke-width="4" fill="none">
+<path d="M70 556 h42" stroke="#b5322b"/>
+<path d="M300 556 h42" stroke="#3b6a8f"/>
+<path d="M500 556 h42" stroke="#8a8175"/>
+</g>
+<circle cx="91" cy="556" r="6" fill="#b5322b"/>
+<text x="120" y="563" font-size="17" fill="#2a2723">罗马城市</text>
+<text x="350" y="563" font-size="17" fill="#2a2723">河流与海域</text>
+<text x="550" y="563" font-size="17" fill="#2a2723">边界与耕地</text>
+<text x="60" y="600" font-size="17" fill="#5c554a">376年哥特人渡多瑙河 · 410年洗劫罗马 · 429年汪达尔人渡海 · 439年占迦太基</text>
+<rect x="40" y="690" width="640" height="360" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="718" font-size="22" font-weight="700" fill="#2a2723">中国北方：五胡内迁与北魏</text>
+<path d="M90 762 C160 792, 240 822, 330 846 C400 862, 440 872, 472 878" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<path d="M110 962 C220 986, 340 996, 470 990" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<text x="94" y="744" font-size="20" font-weight="700" fill="#3b6a8f">黄河</text>
+<text x="118" y="948" font-size="20" font-weight="700" fill="#3b6a8f">长江</text>
+<path d="M366 740 L366 830" fill="none" stroke="#b5322b" stroke-width="4" stroke-dasharray="10 7"/>
+<polygon points="366,840 360,826 372,826" fill="#b5322b"/>
+<text x="378" y="782" font-size="20" font-weight="700" fill="#b5322b">五胡南迁</text>
+<path d="M250 792 C268 810, 284 822, 294 838" fill="none" stroke="#3d6b5e" stroke-width="4"/>
+<polygon points="296,848 286,836 298,832" fill="#3d6b5e"/>
+<text x="92" y="898" font-size="18" fill="#3d6b5e">北魏自平城南下，439年统一北方</text>
+<path d="M398 912 L446 958" fill="none" stroke="#3d6b5e" stroke-width="4" stroke-dasharray="10 7"/>
+<polygon points="452,966 438,960 444,948" fill="#3d6b5e"/>
+<text x="392" y="908" font-size="18" fill="#3d6b5e">晋室南渡</text>
+<circle cx="245" cy="782" r="7" fill="#b5322b"/><text x="245" y="762" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">平城</text>
+<circle cx="300" cy="846" r="8" fill="#b5322b"/><text x="300" y="884" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">洛阳</text>
+<circle cx="140" cy="814" r="7" fill="#b5322b"/><text x="140" y="792" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">长安</text>
+<circle cx="452" cy="972" r="7" fill="#b5322b"/><text x="496" y="966" font-size="24" font-weight="700" fill="#2a2723">建康</text>
+<text x="60" y="1032" font-size="17" fill="#5c554a">311年洛阳陷落 · 383年淝水之战 · 398年迁都平城 · 494年孝文帝迁都洛阳</text>
+<text x="40" y="1088" font-size="17" fill="#7a7264">示意图 · 据《晋书》《魏书》《资治通鉴》及罗马史料绘制</text>
+</svg>

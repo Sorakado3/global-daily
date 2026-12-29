@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="50" font-size="26" font-weight="700" fill="#2a2723">屯田</text>
+<text x="32" y="76" font-size="15" fill="#7a7264">曹操 196 年许下屯田：官给牛种，收成按比例分成</text>
+
+<rect x="40" y="100" width="560" height="110" fill="#efe7d2" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="58" y="126" font-size="18" font-weight="700" fill="#2a2723">建安元年（196）：募民屯田于许下</text>
+<text x="58" y="152" font-size="16" fill="#5c554a">裴松之注引《魏书》：是岁乃募民屯田许下，得谷百万斛。</text>
+<text x="58" y="176" font-size="16" fill="#5c554a">建安九年（204）定赋：田租亩四升，户出绢二匹、绵二斤。</text>
+<rect x="40" y="226" width="170" height="86" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="1.8"/>
+<text x="58" y="252" font-size="17" font-weight="700" fill="#2f5749">民屯客</text>
+<text x="58" y="278" font-size="15" fill="#5c554a">口粮、农具、种子</text>
+<text x="58" y="300" font-size="15" fill="#5c554a">由官府供给</text>
+<rect x="235" y="226" width="170" height="86" fill="#f6f1e3" stroke="#a8874a" stroke-width="1.8"/>
+<text x="253" y="252" font-size="17" font-weight="700" fill="#7d6330">国有土地</text>
+<text x="253" y="278" font-size="15" fill="#5c554a">荒地、战乱弃田</text>
+<text x="253" y="300" font-size="15" fill="#5c554a">统一经营</text>
+<rect x="430" y="226" width="170" height="86" fill="#f0dcd6" stroke="#b5322b" stroke-width="1.8"/>
+<text x="448" y="252" font-size="17" font-weight="700" fill="#8c2a24">分成与军需</text>
+<text x="448" y="278" font-size="15" fill="#5c554a">粮食入库，供给军队</text>
+<text x="448" y="300" font-size="15" fill="#5c554a">不再千里运粮</text>
+<path d="M210 268 L232 268" stroke="#8a8175" stroke-width="2.4"/>
+<path d="M405 268 L427 268" stroke="#8a8175" stroke-width="2.4"/>
+<text x="40" y="344" font-size="16" fill="#5c554a">代价：屯田客的人身与土地同时归属官府，流动性被锁死。</text>
+<text x="40" y="370" font-size="16" fill="#5c554a">好处：国家第一次重新握住粮食，也就重新握住了兵源。</text>
+<text x="32" y="412" font-size="14" fill="#7a7264">示意图 · 据《三国志·魏书·武帝纪》裴注引《魏书》绘制</text>
+
+</svg>

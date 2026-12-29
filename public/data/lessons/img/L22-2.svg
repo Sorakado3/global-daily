@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1240" viewBox="0 0 720 1240" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1240" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1220" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="66" font-size="34" font-weight="700" fill="#2a2723">元首制：壳与手</text>
+<text x="40" y="100" font-size="21" fill="#5c554a">皇帝的实权怎样装进共和的程序里</text>
+<text x="40" y="140" font-size="22" font-weight="700" fill="#b5322b">一、权力的两副面孔</text>
+<rect x="240" y="164" width="240" height="72" fill="#f1e9d8" stroke="#b5322b" stroke-width="2.4"/>
+<text x="360" y="196" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">元首 · 奥古斯都</text>
+<text x="360" y="220" font-size="16" fill="#5c554a" text-anchor="middle">执政官 · 终身保民官 · 最高统帅</text>
+<path d="M270,238 L150,300" fill="none" stroke="#b5322b" stroke-width="2.6"/>
+<path d="M360,238 L360,300" fill="none" stroke="#b5322b" stroke-width="2.6"/>
+<path d="M450,238 L570,300" fill="none" stroke="#b5322b" stroke-width="2.6"/>
+<path d="M150,300 L262,242" fill="none" stroke="#8a8175" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M570,300 L458,242" fill="none" stroke="#8a8175" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="60" y="300" width="180" height="66" fill="#fbf8ef" stroke="#8a8175" stroke-width="1.8"/>
+<text x="150" y="326" font-size="19" fill="#2a2723" text-anchor="middle">元老院</text>
+<text x="150" y="350" font-size="15" fill="#5c554a" text-anchor="middle">名义共治 · 财政把关</text>
+<rect x="270" y="300" width="180" height="66" fill="#fbf8ef" stroke="#8a8175" stroke-width="1.8"/>
+<text x="360" y="326" font-size="19" fill="#2a2723" text-anchor="middle">执政官与保民官</text>
+<text x="360" y="350" font-size="15" fill="#5c554a" text-anchor="middle">共和选官 · 一年任期</text>
+<rect x="480" y="300" width="180" height="66" fill="#f1e9d8" stroke="#b5322b" stroke-width="1.8"/>
+<text x="570" y="326" font-size="19" fill="#2a2723" text-anchor="middle">行省与军团</text>
+<text x="570" y="350" font-size="15" fill="#5c554a" text-anchor="middle">真正的执行力</text>
+<path d="M60,392 L100,392" stroke="#b5322b" stroke-width="2.6"/><text x="112" y="398" font-size="17" fill="#3a342c">委任：皇帝任命行省总督与将领</text>
+<path d="M60,420 L100,420" stroke="#8a8175" stroke-width="2" stroke-dasharray="6 6"/><text x="112" y="426" font-size="17" fill="#3a342c">推举：共和官职与元老院的形式授权</text>
+<text x="60" y="456" font-size="17" fill="#3a342c">外壳让共和的贵族继续有官可做，也让士兵继续以共和国之名出征；</text>
+<text x="60" y="480" font-size="17" fill="#3a342c">真正的变化是：钱、兵与行省不再经过共和程序，而是直接听命于一人。</text>
+<text x="40" y="524" font-size="22" font-weight="700" fill="#b5322b">二、从内战到秩序的因果链</text>
+<rect x="60" y="546" width="600" height="66" fill="#fbf8ef" stroke="#8a8175" stroke-width="1.8"/>
+<text x="80" y="574" font-size="19" font-weight="700" fill="#2a2723">公元前49—前31年 · 三方混战</text>
+<text x="80" y="600" font-size="16" fill="#5c554a">恺撒、庞培、屋大维逐鹿，罗马城几度易主，军队成为各党的私产</text>
+<path d="M360,612 L360,636" stroke="#b5322b" stroke-width="2.6"/>
+<rect x="60" y="636" width="600" height="66" fill="#fbf8ef" stroke="#8a8175" stroke-width="1.8"/>
+<text x="80" y="664" font-size="19" font-weight="700" fill="#2a2723">公元前31年 · 亚克兴</text>
+<text x="80" y="690" font-size="16" fill="#5c554a">屋大维击败安东尼与克利奥帕特拉，东地中海的航路与粮仓归于一统</text>
+<path d="M360,702 L360,726" stroke="#b5322b" stroke-width="2.6"/>
+<rect x="60" y="726" width="600" height="66" fill="#f1e9d8" stroke="#b5322b" stroke-width="2.2"/>
+<text x="80" y="754" font-size="19" font-weight="700" fill="#2a2723">公元前27年 · 元首制</text>
+<text x="80" y="780" font-size="16" fill="#5c554a">他不称王也不复位：保留元老院与选官，却独揽军权、财权与行省任命</text>
+<path d="M360,792 L360,816" stroke="#b5322b" stroke-width="2.6"/>
+<rect x="60" y="816" width="600" height="66" fill="#fbf8ef" stroke="#8a8175" stroke-width="1.8"/>
+<text x="80" y="844" font-size="19" font-weight="700" fill="#2a2723">行省与二十八个军团</text>
+<text x="80" y="870" font-size="16" fill="#5c554a">边境由军团驻守，行省按税册向罗马缴粮、缴税、缴人</text>
+<path d="M360,882 L360,906" stroke="#b5322b" stroke-width="2.6"/>
+<rect x="60" y="906" width="600" height="66" fill="#fbf8ef" stroke="#8a8175" stroke-width="1.8"/>
+<text x="80" y="934" font-size="19" font-weight="700" fill="#2a2723">道路、驿站与法典</text>
+<text x="80" y="960" font-size="16" fill="#5c554a">秩序铺开，商人与士兵在同一条路上流动，帝国获得稳定的税源</text>
+<path d="M360,972 L360,996" stroke="#8a8175" stroke-width="2.6" stroke-dasharray="6 6"/>
+<rect x="60" y="996" width="600" height="66" fill="#f1e9d8" stroke="#8a8175" stroke-width="1.8"/>
+<text x="80" y="1024" font-size="19" font-weight="700" fill="#2a2723">代价：征服与贡赋</text>
+<text x="80" y="1050" font-size="16" fill="#5c554a">和平的另一面是被征服的行省、庄园里的奴隶与被押上船的战俘</text>
+<text x="40" y="1104" font-size="17" fill="#3a342c">读这张图要留意：箭头是因果，可「和平」并不等于没有代价。</text>
+<text x="40" y="1150" font-size="15" fill="#8a8175">示意图 · 据《世界历史长卷》课程 L22 与公开史料绘制</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="50" font-size="26" font-weight="700" fill="#2a2723">长矛方阵：靠队形取胜</text>
+<text x="34" y="78" font-size="15" fill="#7a7264">小圆盾与长矛组成的密集阵列，个人勇力让位于整体协同</text>
+<text x="320" y="106" font-size="16" fill="#6f6759" text-anchor="middle">长矛约四至六米，斜举遮顶</text>
+<g stroke="#b5322b" stroke-width="2.4">
+<path d="M258 262V134"/><path d="M300 262V124"/><path d="M342 262V134"/><path d="M384 262V124"/>
+</g>
+<path d="M258 134l-6 14h12zM300 124l-6 14h12zM342 134l-6 14h12zM384 124l-6 14h12z" fill="#b5322b"/>
+<g fill="#e9e2cf" stroke="#2a2723" stroke-width="2">
+<ellipse cx="288" cy="286" rx="44" ry="50"/>
+<ellipse cx="352" cy="286" rx="44" ry="50"/>
+<ellipse cx="416" cy="286" rx="44" ry="50"/>
+</g>
+<ellipse cx="224" cy="286" rx="44" ry="50" fill="#e6c9c2" stroke="#b5322b" stroke-width="2"/>
+<text x="224" y="294" font-size="19" font-weight="700" fill="#b5322b" text-anchor="middle">盾</text>
+<text x="320" y="294" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">盾</text>
+<text x="416" y="294" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">盾</text>
+<g fill="#dfe7e2" stroke="#2a2723" stroke-width="2">
+<path d="M500 200C500 174 516 160 538 160C560 160 576 174 576 200C576 222 560 234 538 234C516 234 500 222 500 200Z"/>
+</g>
+<path d="M576 194C586 182 586 168 576 158C568 152 558 156 556 164" fill="none" stroke="#2a2723" stroke-width="2"/>
+<path d="M516 234L512 268M544 234L548 268M568 224L576 262" stroke="#2a2723" stroke-width="2" fill="none"/>
+<path d="M500 198L480 184" stroke="#3d6b5e" stroke-width="3" fill="none"/>
+<text x="538" y="296" font-size="16" fill="#3d6b5e" text-anchor="middle">骑兵在两翼寻隙</text>
+<text x="34" y="368" font-size="17" fill="#2a2723">前排：盾墙相接　·　纵深约二十列　·　长矛斜举遮挡头顶</text>
+<text x="34" y="396" font-size="17" fill="#2a2723">阵列越密，个人空间越小；胜负取决于整列能否同时动作。</text>
+<text x="34" y="418" font-size="13" fill="#8a8175">示意图 · 据马其顿方阵研究通行结论绘制</text>
+</svg>

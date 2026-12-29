@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1120" viewBox="0 0 720 1120" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1120" fill="#f6f1e3"/>
+<rect x="12" y="12" width="696" height="1096" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs>
+<marker id="a2" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+<path d="M0 0L9 4L0 8z" fill="#b5322b"/>
+</marker>
+<marker id="a3" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+<path d="M0 0L9 4L0 8z" fill="#3d6b5e"/>
+</marker>
+</defs>
+<text x="36" y="52" font-size="34" font-weight="700" fill="#2a2723">十年东征时间轴与帝国结构</text>
+<text x="36" y="82" font-size="20" fill="#6f6759">上行：公元前355—前321年关键节点　下行：征服之后谁在收钱、谁在花钱</text>
+<line x1="70" y1="130" x2="70" y2="700" stroke="#a8874a" stroke-width="3"/>
+<circle cx="70" cy="150" r="8" fill="#b5322b"/>
+<text x="96" y="144" font-size="22" font-weight="700" fill="#2a2723">前355年</text>
+<text x="96" y="168" font-size="18" fill="#4a443a">腓力二世组建科林斯同盟，希腊城邦结成远征联盟</text>
+<circle cx="70" cy="204" r="8" fill="#b5322b"/>
+<text x="96" y="198" font-size="22" font-weight="700" fill="#2a2723">前336年</text>
+<text x="96" y="222" font-size="18" fill="#4a443a">腓力二世遇刺；亚历山大即位；底比斯被夷平</text>
+<circle cx="70" cy="258" r="8" fill="#b5322b"/>
+<text x="96" y="252" font-size="22" font-weight="700" fill="#2a2723">前334年</text>
+<text x="96" y="276" font-size="18" fill="#4a443a">渡赫勒斯滂海峡；格拉迪库斯河首战告捷</text>
+<circle cx="70" cy="312" r="8" fill="#b5322b"/>
+<text x="96" y="306" font-size="22" font-weight="700" fill="#2a2723">前333年</text>
+<text x="96" y="330" font-size="18" fill="#4a443a">伊苏斯大胜，波斯西翼门户洞开</text>
+<circle cx="70" cy="366" r="8" fill="#b5322b"/>
+<text x="96" y="360" font-size="22" font-weight="700" fill="#2a2723">前332年</text>
+<text x="96" y="384" font-size="18" fill="#4a443a">围提尔七月；入埃及，受法老称号，建亚历山大里亚</text>
+<circle cx="70" cy="420" r="8" fill="#b5322b"/>
+<text x="96" y="414" font-size="22" font-weight="700" fill="#2a2723">前331年</text>
+<text x="96" y="438" font-size="18" fill="#4a443a">高加米拉会战；进巴比伦与苏萨</text>
+<circle cx="70" cy="474" r="8" fill="#b5322b"/>
+<text x="96" y="468" font-size="22" font-weight="700" fill="#2a2723">前330年</text>
+<text x="96" y="492" font-size="18" fill="#4a443a">劫掠并焚毁波斯波利斯；大流士三世被部将贝苏斯所杀</text>
+<circle cx="70" cy="528" r="8" fill="#b5322b"/>
+<text x="96" y="522" font-size="22" font-weight="700" fill="#2a2723">前329—前328年</text>
+<text x="96" y="546" font-size="18" fill="#4a443a">平定中亚：锡尔河之战、索格底诸城</text>
+<circle cx="70" cy="582" r="8" fill="#b5322b"/>
+<text x="96" y="576" font-size="22" font-weight="700" fill="#2a2723">前326年</text>
+<text x="96" y="600" font-size="18" fill="#4a443a">希达斯佩斯河战波鲁斯；翌年军队哗变拒绝东进</text>
+<circle cx="70" cy="636" r="8" fill="#2a2723"/>
+<text x="96" y="630" font-size="22" font-weight="700" fill="#2a2723">前323年</text>
+<text x="96" y="654" font-size="18" fill="#4a443a">六月卒于巴比伦，终年三十二岁，帝国未及安排继承</text>
+<circle cx="70" cy="690" r="8" fill="#3d6b5e"/>
+<text x="96" y="684" font-size="22" font-weight="700" fill="#2a2723">前321—前301年</text>
+<text x="96" y="708" font-size="18" fill="#4a443a">继业者瓜分帝国；塞琉古、托勒密、安提柯各自建国</text>
+<rect x="36" y="740" width="648" height="336" fill="#efe9d8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="56" y="778" font-size="26" font-weight="700" fill="#2a2723">帝国的三层收支结构</text>
+<rect x="56" y="800" width="180" height="120" fill="#e6c9c2" stroke="#b5322b" stroke-width="2"/>
+<text x="146" y="830" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">钱的来源</text>
+<text x="70" y="858" font-size="17" fill="#4a443a">攻陷城市的战利品</text>
+<text x="70" y="882" font-size="17" fill="#4a443a">宫廷与神庙的金库</text>
+<text x="70" y="906" font-size="17" fill="#4a443a">行省定额贡赋</text>
+<rect x="270" y="800" width="180" height="120" fill="#dfe7e2" stroke="#3d6b5e" stroke-width="2"/>
+<text x="360" y="830" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">钱的去处</text>
+<text x="284" y="858" font-size="17" fill="#4a443a">军饷与赏赐</text>
+<text x="284" y="882" font-size="17" fill="#4a443a">新建城市的营造</text>
+<text x="284" y="906" font-size="17" fill="#4a443a">御道、驿站与船运</text>
+<rect x="484" y="800" width="180" height="120" fill="#e7e3d6" stroke="#a8874a" stroke-width="2"/>
+<text x="574" y="830" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">承担者</text>
+<text x="498" y="858" font-size="17" fill="#4a443a">行省农户与工匠</text>
+<text x="498" y="882" font-size="17" fill="#4a443a">神庙地产的租户</text>
+<text x="498" y="906" font-size="17" fill="#4a443a">被强征的车马劳役</text>
+<line x1="236" y1="860" x2="268" y2="860" stroke="#b5322b" stroke-width="2.6" marker-end="url(#a2)"/>
+<line x1="450" y1="860" x2="482" y2="860" stroke="#3d6b5e" stroke-width="2.6" marker-end="url(#a3)"/>
+<text x="56" y="960" font-size="19" fill="#2a2723">关键机制：军队走到哪里，贡赋就流到哪里，而没有人能问账。</text>
+<text x="56" y="990" font-size="19" fill="#2a2723">赏赐一旦不足，忠诚立刻变成问题——前323年之后的分裂由此埋下伏笔。</text>
+<text x="56" y="1020" font-size="19" fill="#2a2723">亚历山大靠混合统治维持这一体系：波斯王衔、埃及法老身份</text>
+<text x="56" y="1046" font-size="19" fill="#2a2723">与希腊城邦自治并存。</text>
+<text x="36" y="1104" font-size="16" fill="#8a8175">示意图 · 据阿里安《亚历山大远征记》与《剑桥古代史》第七卷绘制</text>
+</svg>

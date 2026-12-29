@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1020" viewBox="0 0 720 1020" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1020" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1000" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="60" font-size="34" font-weight="700" fill="#2a2723">器物与工事线描</text>
+<text x="40" y="94" font-size="20" fill="#5c554a">铜车马 · 弩机 · 长城夯土层：三件东西背后的技术</text>
+
+<text x="40" y="150" font-size="22" font-weight="700" fill="#b5322b">一 · 铜车马</text>
+<text x="40" y="176" font-size="16" fill="#5c554a">秦始皇陵西侧车马坑出土 · 铜铸鎏金并施彩绘</text>
+<g>
+<rect x="120" y="210" width="320" height="58" fill="#efe7d3" stroke="#2a2723" stroke-width="2.5"/>
+<rect x="120" y="196" width="320" height="14" fill="#e3dcc8" stroke="#2a2723" stroke-width="2"/>
+<path d="M150 268 V210 M200 268 V210 M250 268 V210 M300 268 V210 M350 268 V210 M400 268 V210" stroke="#8a8175" stroke-width="1.2"/>
+<circle cx="180" cy="316" r="40" fill="none" stroke="#2a2723" stroke-width="3"/>
+<circle cx="180" cy="316" r="8" fill="none" stroke="#2a2723" stroke-width="2"/>
+<path d="M180 276 v80 M140 316 h80 M150 286 l60 60 M210 286 l-60 60" stroke="#8a8175" stroke-width="1.2"/>
+<circle cx="380" cy="316" r="40" fill="none" stroke="#2a2723" stroke-width="2.5"/>
+<circle cx="380" cy="316" r="8" fill="none" stroke="#2a2723" stroke-width="2"/>
+<path d="M380 276 v80 M340 316 h80 M350 286 l60 60 M410 286 l-60 60" stroke="#8a8175" stroke-width="1.2"/>
+<path d="M120 224 H70 M440 224 H490" stroke="#2a2723" stroke-width="2.5"/>
+<circle cx="280" cy="240" r="13" fill="#e3dcc8" stroke="#2a2723" stroke-width="2"/>
+<path d="M280 253 v16 M273 240 h14" stroke="#2a2723" stroke-width="1.6"/>
+<path d="M294 246 q26 -8 46 -2" fill="none" stroke="#a8874a" stroke-width="2"/>
+</g>
+<text x="512" y="228" font-size="17" fill="#5c554a">舆厢与车篷</text>
+<text x="512" y="254" font-size="17" fill="#5c554a">铜铸御者</text>
+<text x="512" y="280" font-size="17" fill="#5c554a">车衡与辔绳</text>
+<text x="512" y="306" font-size="17" fill="#5c554a">车轮：辐条与轮辋</text>
+<text x="512" y="332" font-size="17" fill="#5c554a">马：鎏金马体</text>
+
+<text x="40" y="424" font-size="22" font-weight="700" fill="#b5322b">二 · 弩机</text>
+<text x="40" y="450" font-size="16" fill="#5c554a">秦弩部件尺寸一致，机件可互换</text>
+<g>
+<path d="M100 494 q60 -44 120 0 q60 -44 120 0" fill="none" stroke="#2a2723" stroke-width="3"/>
+<path d="M100 494 q60 44 120 0 q60 44 120 0" fill="none" stroke="#2a2723" stroke-width="3"/>
+<path d="M100 494 L340 494" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M220 494 L220 466" stroke="#2a2723" stroke-width="3"/>
+<path d="M220 466 L220 454" stroke="#2a2723" stroke-width="2"/>
+<path d="M204 480 L236 480" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M220 454 L216 442" stroke="#a8874a" stroke-width="2"/>
+<path d="M204 446 L236 446" stroke="#a8874a" stroke-width="2"/>
+<rect x="196" y="494" width="48" height="34" fill="#e3dcc8" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M220 510 l14 12 l-14 12" fill="none" stroke="#b5322b" stroke-width="2"/>
+<path d="M100 494 L82 528 M340 494 L358 528" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M66 528 h32 M342 528 h32" stroke="#2a2723" stroke-width="2.5"/>
+</g>
+<text x="416" y="464" font-size="17" fill="#5c554a">弩臂（张开状态）</text>
+<text x="416" y="492" font-size="17" fill="#5c554a">矢与箭</text>
+<text x="416" y="520" font-size="17" fill="#5c554a">机：弩机盒</text>
+<text x="416" y="548" font-size="17" fill="#5c554a">牛角与扳机</text>
+
+<text x="40" y="612" font-size="22" font-weight="700" fill="#b5322b">三 · 长城夯土层</text>
+<text x="40" y="638" font-size="16" fill="#5c554a">分层夯筑：断面里能读出修筑的先后</text>
+<path d="M110 900 L110 668 L190 668 L190 648 L270 648 L270 668 L350 668 L350 648 L430 648 L430 668 L510 668 L510 688 L590 688 L590 900 Z" fill="#efe7d3" stroke="#2a2723" stroke-width="2.5"/>
+<line x1="110" y1="748" x2="590" y2="748" stroke="#a8874a" stroke-width="1.6"/>
+<line x1="110" y1="828" x2="590" y2="828" stroke="#a8874a" stroke-width="1.6"/>
+<line x1="110" y1="886" x2="590" y2="886" stroke="#a8874a" stroke-width="1.6"/>
+<path d="M130 708 h120 M290 708 h100 M450 708 h120 M130 788 h180 M350 788 h140 M180 858 h120 M340 858 h160 M520 858 h60" stroke="#8a8175" stroke-width="1.2"/>
+<text x="602" y="694" font-size="16" fill="#5c554a">夯层</text>
+<text x="602" y="774" font-size="16" fill="#5c554a">夯层</text>
+<text x="602" y="854" font-size="16" fill="#5c554a">夯层</text>
+<text x="602" y="912" font-size="16" fill="#5c554a">夯层</text>
+<path d="M110 918 L590 918" stroke="#2a2723" stroke-width="2"/>
+<text x="40" y="950" font-size="18" fill="#5c554a">基面：沿山脊与河谷的台地展开，墙高依地势</text>
+<text x="40" y="990" font-size="15" fill="#7a7264">示意图 · 据秦始皇陵车马坑、秦弩出土实物与秦长城遗址调查资料绘制</text>
+</svg>

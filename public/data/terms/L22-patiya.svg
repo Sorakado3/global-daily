@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="'Noto Serif CJK SC','Source Han Serif SC','Songti SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs><marker id="d1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b5322b"/></marker></defs>
+<text x="32" y="56" font-size="25" font-weight="700" fill="#3a342c">两河之间的角力</text>
+<text x="32" y="84" font-size="14" fill="#7a7160">罗马与帕提亚：不是决战，是长久的僵持</text>
+<rect x="30" y="110" width="200" height="120" rx="4" fill="#fbf8ef" stroke="#3d6b5e" stroke-width="2"/>
+<text x="130" y="140" font-size="19" font-weight="700" fill="#3a342c" text-anchor="middle">罗马</text>
+<text x="130" y="166" font-size="13" fill="#7a7160" text-anchor="middle">军团与行省：叙利亚、埃及</text>
+<text x="130" y="188" font-size="13" fill="#7a7160" text-anchor="middle">西边的税源与航路</text>
+<text x="130" y="210" font-size="13" fill="#7a7160" text-anchor="middle">需要向东展示战功</text>
+<rect x="410" y="110" width="200" height="120" rx="4" fill="#fbf8ef" stroke="#a8874a" stroke-width="2"/>
+<text x="510" y="140" font-size="19" font-weight="700" fill="#3a342c" text-anchor="middle">帕提亚</text>
+<text x="510" y="166" font-size="13" fill="#7a7160" text-anchor="middle">伊朗高原与两河下游</text>
+<text x="510" y="188" font-size="13" fill="#7a7160" text-anchor="middle">骑兵与安息式转口贸易</text>
+<text x="510" y="210" font-size="13" fill="#7a7160" text-anchor="middle">卡在中间做中间商</text>
+<rect x="252" y="118" width="136" height="104" rx="4" fill="#f1e9d8" stroke="#b5322b" stroke-width="2"/>
+<text x="320" y="148" font-size="18" font-weight="700" fill="#3a342c" text-anchor="middle">亚美尼亚</text>
+<text x="320" y="172" font-size="13" fill="#7a7160" text-anchor="middle">必争之地</text>
+<text x="320" y="194" font-size="13" fill="#7a7160" text-anchor="middle">归属反复易手</text>
+<path d="M232 158 L248 158" stroke="#b5322b" stroke-width="2.2" fill="none" marker-end="url(#d1)"/>
+<path d="M408 158 L392 158" stroke="#b5322b" stroke-width="2.2" fill="none" marker-end="url(#d1)"/>
+<rect x="34" y="252" width="572" height="82" rx="4" fill="#fbf8ef" stroke="#d9cfb8" stroke-width="1.4"/>
+<text x="50" y="276" font-size="15" fill="#3a342c">两条可追溯的因果链</text>
+<text x="50" y="298" font-size="13" fill="#7a7160">公元前53年卡莱：罗马统帅克拉苏败于帕提亚骑兵，此后罗马再未在这条路上得手</text>
+<text x="50" y="320" font-size="13" fill="#7a7160">双方长期不谈判：皇帝需要战功，帕提亚需要缓冲，于是亚美尼亚成为常设的战场</text>
+<text x="34" y="364" font-size="14" fill="#3a342c">商路上的货物照常流动：丝绸与香料经帕提亚之手进入地中海，</text>
+<text x="34" y="386" font-size="14" fill="#3a342c">中间的加价与信息垄断，让双方都从对峙中赚到钱。</text>
+<text x="34" y="424" font-size="12" fill="#8a8175">示意图 · 据《世界历史长卷》课程 L22 绘制</text>
+</svg>

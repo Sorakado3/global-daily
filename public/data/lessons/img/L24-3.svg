@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="900" viewBox="0 0 720 900" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="900" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="880" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">提尔米尼石碑：刻在石头上的边界</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">公元387年 · 罗马人与哥特人划定耕种范围 · 场景线描</text>
+<path d="M470 150 C500 140, 540 160, 570 148 C600 138, 630 156, 660 148" fill="none" stroke="#3b6a8f" stroke-width="4"/>
+<text x="474" y="128" font-size="24" font-weight="700" fill="#3b6a8f">多瑙河</text>
+<text x="474" y="186" font-size="17" fill="#5c554a">对岸：仍在等待渡河的人群</text>
+<path d="M270 660 L270 330 C270 282, 302 250, 360 250 C418 250, 450 282, 450 330 L450 660 Z" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M288 330 L432 330 L432 432 L288 432 Z" fill="#e3d7b8" stroke="#2a2723" stroke-width="1.8"/>
+<g stroke="#5c554a" stroke-width="2" stroke-linecap="round">
+<path d="M300 350 H420"/><path d="M300 368 H408"/><path d="M300 386 H424"/><path d="M300 404 H396"/><path d="M300 420 H416"/>
+<path d="M300 460 H414"/><path d="M300 478 H420"/><path d="M300 496 H392"/><path d="M300 514 H418"/><path d="M300 532 H404"/><path d="M300 550 H386"/>
+</g>
+<path d="M288 444 H432" stroke="#b5322b" stroke-width="2"/>
+<text x="460" y="356" font-size="17" fill="#2a2723">拉丁文条款</text>
+<text x="460" y="382" font-size="17" fill="#2a2723">写明双方权利</text>
+<text x="460" y="470" font-size="17" fill="#2a2723">古日耳曼语段落</text>
+<text x="460" y="496" font-size="17" fill="#2a2723">最早的哥特语铭文</text>
+<path d="M432 356 H452" stroke="#8a8175" stroke-width="1.6"/>
+<path d="M432 470 H452" stroke="#8a8175" stroke-width="1.6"/>
+<path d="M60 660 H660" stroke="#8a8175" stroke-width="2"/>
+<g stroke="#b3a482" stroke-width="1.8" fill="none">
+<path d="M70 694 C180 686, 300 702, 420 694 C520 688, 600 700, 655 694"/>
+<path d="M70 722 C180 714, 300 730, 420 722 C520 716, 600 728, 655 722"/>
+<path d="M70 750 C180 742, 300 758, 420 750 C520 744, 600 756, 655 750"/>
+</g>
+<circle cx="192" cy="530" r="15" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<path d="M192 546 L192 610 M192 566 L164 552 M192 566 L222 548 M192 610 L176 660 M192 610 L210 660" stroke="#2a2723" stroke-width="2.2" fill="none"/>
+<path d="M206 600 L246 654" stroke="#2a2723" stroke-width="2.2"/>
+<text x="150" y="500" font-size="17" fill="#2a2723" text-anchor="end">罗马测量官</text>
+<path d="M152 494 H178" stroke="#8a8175" stroke-width="1.6"/>
+<circle cx="530" cy="560" r="14" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<path d="M530 575 L530 630 M530 592 L502 578 M530 592 L500 606 M530 630 L516 660 M530 630 L546 660" stroke="#2a2723" stroke-width="2.2" fill="none"/>
+<text x="606" y="540" font-size="17" fill="#2a2723">哥特农人</text>
+<path d="M558 546 H600" stroke="#8a8175" stroke-width="1.6"/>
+<text x="60" y="800" font-size="18" fill="#2a2723">石碑两侧是划定的界田，耕种权与租税一并写进铭文</text>
+<text x="60" y="828" font-size="17" fill="#5c554a">石碑立在边境线上，取代口头约定；日后争议以刻字为准</text>
+<text x="40" y="866" font-size="17" fill="#7a7264">示意图 · 据公元387年提尔米尼界碑形制与相关史料绘制</text>
+</svg>

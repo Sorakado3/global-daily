@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="52" font-size="26" font-weight="700" fill="#2a2723">御道：波斯帝国的高速公路</text>
+<text x="34" y="80" font-size="15" fill="#7a7264">从萨迪斯到苏萨，沿途设驿站换马，供信使与军需使用</text>
+<line x1="70" y1="230" x2="570" y2="230" stroke="#a8874a" stroke-width="4"/>
+<circle cx="70" cy="230" r="9" fill="#b5322b"/>
+<circle cx="172" cy="230" r="6" fill="#8a8175"/>
+<circle cx="274" cy="230" r="6" fill="#8a8175"/>
+<circle cx="376" cy="230" r="6" fill="#8a8175"/>
+<circle cx="478" cy="230" r="6" fill="#8a8175"/>
+<circle cx="570" cy="230" r="9" fill="#b5322b"/>
+<text x="70" y="270" font-size="19" font-weight="700" fill="#2a2723">萨迪斯</text>
+<text x="70" y="292" font-size="15" fill="#6f6759">小亚细亚行省首府</text>
+<text x="570" y="270" font-size="19" font-weight="700" fill="#2a2723" text-anchor="end">苏萨</text>
+<text x="570" y="292" font-size="15" fill="#6f6759" text-anchor="end">波斯都城，冬季王室驻地</text>
+<text x="274" y="206" font-size="15" fill="#6f6759" text-anchor="middle">驿站换马</text>
+<text x="376" y="206" font-size="15" fill="#6f6759" text-anchor="middle">驿站换马</text>
+<rect x="46" y="120" width="248" height="74" fill="#e6c9c2" stroke="#b5322b" stroke-width="2"/>
+<text x="66" y="150" font-size="18" font-weight="700" fill="#2a2723">信使接力</text>
+<text x="66" y="176" font-size="15" fill="#5c554a">官方文书数日内可抵苏萨</text>
+<rect x="316" y="120" width="278" height="74" fill="#dfe7e2" stroke="#3d6b5e" stroke-width="2"/>
+<text x="336" y="150" font-size="18" font-weight="700" fill="#2a2723">军需与贡赋同路</text>
+<text x="336" y="176" font-size="15" fill="#5c554a">行省的赋税也沿这条路北运</text>
+<text x="34" y="330" font-size="17" fill="#2a2723">亚历山大沿用这套系统：军队走到哪里，行省的定额贡赋就汇到哪里。</text>
+<text x="34" y="358" font-size="17" fill="#2a2723">路修好了，统治才有骨架；路断在哪里，帝国就在哪里失去弹性。</text>
+<text x="34" y="398" font-size="14" fill="#8a8175">示意图 · 据希罗多德《历史》第五卷与《剑桥古代史》第七卷绘制</text>
+</svg>

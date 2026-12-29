@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="54" font-size="24" font-weight="700" fill="#2a2723">郡县制</text>
+<text x="34" y="80" font-size="15" fill="#7a7264">中央任免的地方官，与土地不世袭绑定</text>
+<rect x="240" y="104" width="160" height="46" fill="#b5322b" stroke="#2a2723" stroke-width="2"/>
+<text x="320" y="134" font-size="21" font-weight="700" fill="#f6f1e3" text-anchor="middle">皇帝</text>
+<path d="M320 150 V182" stroke="#2a2723" stroke-width="2"/>
+<path d="M180 182 H460" stroke="#2a2723" stroke-width="2"/>
+<path d="M180 182 V206 M460 182 V206" stroke="#2a2723" stroke-width="2"/>
+<rect x="90" y="206" width="180" height="62" fill="#efe7d3" stroke="#2a2723" stroke-width="2"/>
+<text x="180" y="234" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">郡</text>
+<text x="180" y="258" font-size="15" fill="#5c554a" text-anchor="middle">郡守：三年一任</text>
+<rect x="370" y="206" width="180" height="62" fill="#efe7d3" stroke="#2a2723" stroke-width="2"/>
+<text x="460" y="234" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">县</text>
+<text x="460" y="258" font-size="15" fill="#5c554a" text-anchor="middle">县令、丞、尉</text>
+<path d="M180 268 V300 H100" stroke="#2a2723" stroke-width="2" fill="none"/>
+<path d="M460 268 V300 H540" stroke="#2a2723" stroke-width="2" fill="none"/>
+<rect x="30" y="300" width="140" height="56" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.6"/>
+<text x="100" y="326" font-size="17" fill="#2a2723" text-anchor="middle">文书上计</text>
+<text x="100" y="346" font-size="14" fill="#5c554a" text-anchor="middle">年终逐级上报</text>
+<rect x="470" y="300" width="140" height="56" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.6"/>
+<text x="540" y="326" font-size="17" fill="#2a2723" text-anchor="middle">刑名与治安</text>
+<text x="540" y="346" font-size="14" fill="#5c554a" text-anchor="middle">连坐与逃亡追究</text>
+<text x="34" y="396" font-size="16" fill="#5c554a">前221年分天下为三十六郡，郡置守、尉、监</text>
+<text x="34" y="420" font-size="15" fill="#7a7264">示意图 · 据《史记·秦始皇本纪》绘制</text>
+</svg>

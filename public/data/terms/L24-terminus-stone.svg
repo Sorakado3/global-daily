@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">提尔米尼石碑</text>
+<text x="36" y="78" font-size="17" fill="#7a7264">公元387年罗马人所立界碑，铭文记下哥特人与罗马的占地权利</text>
+<path d="M170 400 L170 190 C170 156, 192 132, 236 132 C280 132, 302 156, 302 190 L302 400 Z" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<path d="M184 206 L288 206 L288 282 L184 282 Z" fill="#e3d7b8" stroke="#2a2723" stroke-width="1.6"/>
+<g stroke="#5c554a" stroke-width="1.8" stroke-linecap="round">
+<path d="M194 220 H278"/><path d="M194 236 H266"/><path d="M194 252 H280"/><path d="M194 268 H256"/>
+<path d="M194 302 H272"/><path d="M194 318 H264"/><path d="M194 334 H278"/><path d="M194 350 H252"/>
+</g>
+<path d="M184 292 H288" stroke="#b5322b" stroke-width="1.8"/>
+<path d="M120 400 H352" stroke="#8a8175" stroke-width="2"/>
+<path d="M330 214 H360" stroke="#8a8175" stroke-width="1.5"/>
+<text x="366" y="220" font-size="17" fill="#2a2723">拉丁文条款</text>
+<path d="M330 318 H360" stroke="#8a8175" stroke-width="1.5"/>
+<text x="366" y="324" font-size="17" fill="#2a2723">古日耳曼语段落</text>
+<text x="36" y="418" font-size="17" fill="#7a7264">示意图 · 据公元387年界碑形制绘制</text>
+</svg>

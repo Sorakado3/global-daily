@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">均田制</text>
+<text x="36" y="78" font-size="17" fill="#7a7264">北魏按户口授田，并以租调制折算赋役</text>
+<rect x="120" y="104" width="400" height="52" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<text x="320" y="137" font-size="20" text-anchor="middle" fill="#2a2723">国家按户口授田（露田、桑田）</text>
+<path d="M320 156 V196" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M312 190 L320 202 L328 190 Z" fill="#2a2723"/>
+<rect x="120" y="202" width="400" height="66" fill="#e3d3b4" stroke="#2a2723" stroke-width="2"/>
+<text x="320" y="230" font-size="19" text-anchor="middle" fill="#2a2723">一夫一妇：露田四十亩，妇人另授桑田</text>
+<text x="320" y="254" font-size="17" text-anchor="middle" fill="#5c554a">奴婢依良民，露田还受于身没</text>
+<path d="M320 268 V308" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M312 302 L320 314 L328 302 Z" fill="#2a2723"/>
+<rect x="120" y="314" width="400" height="60" fill="#f7e3dc" stroke="#2a2723" stroke-width="2"/>
+<text x="320" y="340" font-size="19" text-anchor="middle" fill="#2a2723">租调制：帛二匹、粟二石，男丁加粟</text>
+<text x="320" y="364" font-size="17" text-anchor="middle" fill="#5c554a">另有徭役，按三长制编户逐级征发</text>
+<text x="36" y="418" font-size="17" fill="#7a7264">示意图 · 据《魏书·食货志》所载均田与租调制绘制</text>
+</svg>

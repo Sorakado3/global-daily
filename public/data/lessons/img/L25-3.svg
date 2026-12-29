@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="58" font-size="32" font-weight="700" fill="#2a2723">西市与运河码头</text>
+<text x="40" y="92" font-size="19" fill="#5c554a">长安市井与漕运码头的合理还原场景 · 线描</text>
+<line x1="40" y1="120" x2="680" y2="120" stroke="#d9cfb8" stroke-width="2"/>
+<rect x="50" y="160" width="180" height="230" fill="none" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M50 160 L140 120 L230 160" fill="none" stroke="#2a2723" stroke-width="2.5"/>
+<rect x="95" y="230" width="90" height="160" fill="#f6f1e3" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M95 230 L140 250 L185 230" fill="none" stroke="#2a2723" stroke-width="2"/>
+<path d="M140 250 L140 390" stroke="#2a2723" stroke-width="2"/>
+<rect x="60" y="196" width="40" height="24" fill="#f1e9d8" stroke="#a8874a" stroke-width="1.6"/>
+<text x="80" y="213" font-size="17" fill="#8a4b12" text-anchor="middle">市</text>
+<rect x="180" y="196" width="40" height="24" fill="#f1e9d8" stroke="#a8874a" stroke-width="1.6"/>
+<text x="200" y="213" font-size="17" fill="#8a4b12" text-anchor="middle">市</text>
+<rect x="40" y="150" width="200" height="30" fill="#f1e9d8" stroke="#b5322b" stroke-width="1.8"/>
+<text x="140" y="171" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">西市 · 二百余行</text>
+<g stroke="#2a2723" stroke-width="2.2" fill="none">
+<path d="M300 380 C300 340 340 340 340 372 L340 392 C340 400 300 400 300 392 Z"/>
+<path d="M340 372 C344 340 356 320 370 322 C384 324 384 340 374 342"/>
+<path d="M300 380 C290 376 288 366 296 362"/>
+<path d="M320 396 L320 418 M332 396 L332 418"/>
+</g>
+<g stroke="#2a2723" stroke-width="2" fill="none">
+<path d="M420 390 C420 356 452 356 452 382 L452 400 C452 406 420 406 420 400 Z"/>
+<path d="M452 382 C456 352 466 336 478 338 C490 340 490 354 482 356"/>
+<path d="M420 390 C412 386 410 378 416 374"/>
+<path d="M436 404 L436 424 M446 404 L446 424"/>
+</g>
+<rect x="270" y="430" width="230" height="90" fill="#f6f1e3" stroke="#2a2723" stroke-width="2.2"/>
+<rect x="270" y="430" width="230" height="22" fill="#f1e9d8" stroke="#2a2723" stroke-width="2.2"/>
+<text x="385" y="447" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">波斯邸 · 胡商赁店</text>
+<text x="385" y="478" font-size="17" fill="#5c554a" text-anchor="middle">宝石 琉璃 胡桃</text>
+<text x="385" y="504" font-size="17" fill="#5c554a" text-anchor="middle">结算用绢帛 而非铜钱</text>
+<g stroke="#2a2723" stroke-width="2.2" fill="none">
+<path d="M545 400 C545 366 577 366 577 392 L577 410 C577 416 545 416 545 410 Z"/>
+<path d="M577 392 C581 362 591 346 603 348 C615 350 615 364 607 366"/>
+<path d="M545 400 C537 396 535 388 541 384"/>
+<path d="M561 414 L561 434 M571 414 L571 434"/>
+</g>
+<text x="555" y="460" font-size="17" fill="#5c554a">驼队</text>
+<text x="555" y="482" font-size="17" fill="#5c554a">运石与绢</text>
+<path d="M40 560 L680 560" stroke="#3b6a8f" stroke-width="3"/>
+<text x="40" y="596" font-size="21" font-weight="700" fill="#3b6a8f">大运河码头 · 漕船入洛</text>
+<g stroke="#2a2723" stroke-width="2.2" fill="none">
+<path d="M90 700 C150 700 210 700 268 694 L268 660 L90 660 Z"/>
+<path d="M268 694 L300 706 L300 716 L268 716"/>
+<path d="M130 660 L130 624 M190 660 L190 630"/>
+</g>
+<rect x="120" y="590" width="80" height="34" fill="#f1e9d8" stroke="#2a2723" stroke-width="2"/>
+<text x="160" y="613" font-size="17" fill="#2a2723" text-anchor="middle">米 绢</text>
+<g stroke="#2a2723" stroke-width="2.2" fill="none">
+<circle cx="360" cy="706" r="9"/><path d="M360 715 L360 740 M360 722 L348 730 M360 722 L372 730 M360 740 L352 758 M360 740 L368 758"/>
+</g>
+<g stroke="#2a2723" stroke-width="2.2" fill="none">
+<circle cx="410" cy="706" r="9"/><path d="M410 715 L410 740 M410 722 L398 730 M410 722 L422 730 M410 740 L402 758 M410 740 L418 758"/>
+</g>
+<g stroke="#2a2723" stroke-width="2.2" fill="none">
+<path d="M470 716 C510 716 550 716 590 712 L590 676 L470 676 Z"/>
+<path d="M590 712 L618 722"/>
+</g>
+<rect x="330" y="600" width="180" height="30" fill="#f1e9d8" stroke="#b5322b" stroke-width="1.8"/>
+<text x="420" y="622" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">漕船 · 关东余粮入洛</text>
+<text x="330" y="790" font-size="18" fill="#2a2723" font-weight="700">一个可以想象的转运点</text>
+<text x="330" y="818" font-size="17" fill="#5c554a">仓吏按簿点收 · 力夫搬运 · 船户候装</text>
+<text x="330" y="844" font-size="17" fill="#5c554a">粮食北上 绢帛南下 · 关中与江南互相供给</text>
+<text x="40" y="960" font-size="16" fill="#8a8175">示意图 · 据《唐六典》、唐代墓葬与运河考古资料绘制</text>
+</svg>

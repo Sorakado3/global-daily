@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="50" font-size="26" font-weight="700" fill="#2a2723">四帝共治</text>
+<text x="32" y="76" font-size="15" fill="#7a7264">戴克里先 293 年：两位奥古斯都分治东西，各带一位凯撒</text>
+
+<rect x="40" y="104" width="270" height="150" fill="#f6f1e3" stroke="#b5322b" stroke-width="2"/>
+<text x="60" y="132" font-size="19" font-weight="700" fill="#8c2a24">西部：戴克里先</text>
+<rect x="60" y="146" width="230" height="42" fill="#f0dcd6" stroke="#b5322b" stroke-width="1.6"/>
+<text x="76" y="172" font-size="17" fill="#2a2723">奥古斯都 · 戴克里先</text>
+<rect x="60" y="200" width="230" height="42" fill="#efe7d2" stroke="#a8874a" stroke-width="1.6"/>
+<text x="76" y="226" font-size="17" fill="#2a2723">凯撒 · 马克西米安</text>
+<rect x="330" y="104" width="270" height="150" fill="#f6f1e3" stroke="#3d6b5e" stroke-width="2"/>
+<text x="350" y="132" font-size="19" font-weight="700" fill="#2f5749">东部：加莱里乌斯</text>
+<rect x="350" y="146" width="230" height="42" fill="#dde8e2" stroke="#3d6b5e" stroke-width="1.6"/>
+<text x="366" y="172" font-size="17" fill="#2a2723">奥古斯都 · 加莱里乌斯</text>
+<rect x="350" y="200" width="230" height="42" fill="#efe7d2" stroke="#a8874a" stroke-width="1.6"/>
+<text x="366" y="226" font-size="17" fill="#2a2723">凯撒 · 君士坦提乌斯</text>
+<path d="M310 179 L330 179" stroke="#8a8175" stroke-width="2.4"/>
+<text x="40" y="288" font-size="16" fill="#5c554a">晋升规则：</text>
+<rect x="40" y="300" width="560" height="52" fill="#efe7d2" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="58" y="324" font-size="16" fill="#2a2723">凯撒任职期满后升为奥古斯都，再按序让位给另一名凯撒。</text>
+<text x="58" y="346" font-size="16" fill="#2a2723">皇位第一次有了不依赖某个将军拥立的规则。</text>
+<text x="32" y="386" font-size="14" fill="#7a7264">示意图 · 据《剑桥古代史》第十二卷绘制</text>
+
+</svg>

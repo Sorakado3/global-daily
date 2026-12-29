@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="60" font-size="34" font-weight="700" fill="#2a2723">秦疆域与经营路线</text>
+<text x="40" y="94" font-size="20" fill="#5c554a">前221年统一后的版图与北攻南取的几条线 · 非等比示意</text>
+
+<path d="M170 300 L430 250 L590 330 L605 450 L560 550 L615 640 L575 755 L460 815 L340 790 L255 690 L190 600 L150 470 Z" fill="#efe7d3" stroke="#2a2723" stroke-width="2.5"/>
+
+<path d="M150 470 Q135 370 200 325 Q300 258 430 250 Q510 262 590 330" fill="none" stroke="#2a2723" stroke-width="5"/>
+<path d="M150 470 Q135 370 200 325 Q300 258 430 250 Q510 262 590 330" fill="none" stroke="#f6f1e3" stroke-width="1.6" stroke-dasharray="9 9"/>
+
+<path d="M345 470 L330 300 L322 268" fill="none" stroke="#a8874a" stroke-width="4" stroke-dasharray="10 8"/>
+<path d="M345 470 L255 520 L225 555" fill="none" stroke="#3d6b5e" stroke-width="3.5"/>
+<path d="M345 470 L520 495 L578 512" fill="none" stroke="#3d6b5e" stroke-width="3.5"/>
+<path d="M345 470 L392 690 L428 752" fill="none" stroke="#3d6b5e" stroke-width="3.5"/>
+<path d="M428 752 L452 782" fill="none" stroke="#3b6a8f" stroke-width="5"/>
+
+<circle cx="345" cy="470" r="11" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="368" y="452" font-size="23" font-weight="700" fill="#2a2723">咸阳</text>
+<text x="368" y="476" font-size="16" fill="#5c554a">都城 · 驰道枢纽</text>
+
+<circle cx="322" cy="268" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="2.5"/>
+<text x="340" y="252" font-size="20" font-weight="700" fill="#2a2723">九原</text>
+<text x="340" y="274" font-size="15" fill="#5c554a">北疆屯戍终点</text>
+
+<text x="46" y="186" font-size="19" font-weight="700" fill="#a8874a">秦直道</text>
+<text x="46" y="210" font-size="15" fill="#5c554a">自咸阳北抵九原郡，约七百公里</text>
+
+<text x="46" y="546" font-size="19" font-weight="700" fill="#2a2723">长城一线</text>
+<text x="46" y="570" font-size="15" fill="#5c554a">西起临洮，东至辽东</text>
+
+<circle cx="270" cy="552" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="2.5"/>
+<text x="286" y="548" font-size="18" font-weight="700" fill="#2a2723">郑国渠</text>
+<text x="286" y="570" font-size="15" fill="#5c554a">关中灌渠，前246年开</text>
+
+<circle cx="225" cy="555" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="2.5"/>
+<text x="228" y="600" font-size="20" font-weight="700" fill="#2a2723">函谷关</text>
+<text x="228" y="622" font-size="15" fill="#5c554a">关中门户</text>
+
+<circle cx="578" cy="512" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="2.5"/>
+<text x="592" y="490" font-size="19" font-weight="700" fill="#2a2723">东海</text>
+<text x="592" y="512" font-size="15" fill="#5c554a">东尽海暨朝鲜</text>
+
+<circle cx="428" cy="752" r="7" fill="#f6f1e3" stroke="#3b6a8f" stroke-width="2.5"/>
+<text x="380" y="744" font-size="17" font-weight="700" fill="#3b6a8f">灵渠</text>
+
+<circle cx="452" cy="782" r="6" fill="#f6f1e3" stroke="#3b6a8f" stroke-width="2"/>
+<circle cx="500" cy="790" r="6" fill="#f6f1e3" stroke="#3b6a8f" stroke-width="2"/>
+<circle cx="545" cy="762" r="6" fill="#f6f1e3" stroke="#3b6a8f" stroke-width="2"/>
+<text x="452" y="826" font-size="19" font-weight="700" fill="#2a2723">岭南三郡</text>
+<text x="452" y="848" font-size="15" fill="#5c554a">桂林 · 象郡 · 南海</text>
+
+<circle cx="590" cy="330" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="2.5"/>
+<text x="520" y="304" font-size="19" font-weight="700" fill="#2a2723">辽东</text>
+
+<circle cx="200" cy="325" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="2.5"/>
+<text x="150" y="300" font-size="19" font-weight="700" fill="#2a2723">临洮</text>
+
+<text x="596" y="700" font-size="17" font-weight="700" fill="#3d6b5e">驰道</text>
+
+<rect x="40" y="880" width="640" height="86" fill="#e9e2cf" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="58" y="906" font-size="17" font-weight="700" fill="#2a2723">图例</text>
+<line x1="60" y1="928" x2="104" y2="928" stroke="#2a2723" stroke-width="5"/><text x="116" y="934" font-size="16" fill="#5c554a">长城</text>
+<line x1="196" y1="928" x2="240" y2="928" stroke="#a8874a" stroke-width="4" stroke-dasharray="10 8"/><text x="252" y="934" font-size="16" fill="#5c554a">直道</text>
+<line x1="332" y1="928" x2="376" y2="928" stroke="#3d6b5e" stroke-width="3.5"/><text x="388" y="934" font-size="16" fill="#5c554a">驰道</text>
+<line x1="468" y1="928" x2="512" y2="928" stroke="#3b6a8f" stroke-width="5"/><text x="524" y="934" font-size="16" fill="#5c554a">灵渠</text>
+<circle cx="62" cy="952" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="2.5"/><text x="80" y="958" font-size="16" fill="#5c554a">郡治与据点</text>
+<circle cx="250" cy="952" r="9" fill="#b5322b" stroke="#b5322b" stroke-width="3"/><text x="270" y="958" font-size="16" fill="#5c554a">都城</text>
+<text x="40" y="982" font-size="15" fill="#7a7264">示意图 · 据《史记·秦始皇本纪》与秦代水利、边防资料绘制</text>
+</svg>

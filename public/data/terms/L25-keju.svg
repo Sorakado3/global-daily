@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="56" font-size="25" font-weight="700" fill="#2a2723">科举取士：一条窄门</text>
+<text x="34" y="84" font-size="16" fill="#5c554a">隋炀帝设进士科，武则天创殿试与武举</text>
+<rect x="40" y="108" width="130" height="52" rx="3" fill="#fbf8ef" stroke="#a8874a" stroke-width="1.6"/>
+<text x="105" y="132" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">生徒与乡贡</text>
+<text x="105" y="152" font-size="14" fill="#5c554a" text-anchor="middle">报名或被举荐</text>
+<path d="M105 160 L105 190" stroke="#8a8175" stroke-width="1.6"/>
+<rect x="40" y="192" width="130" height="52" rx="3" fill="#fbf8ef" stroke="#a8874a" stroke-width="1.6"/>
+<text x="105" y="216" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">州县试</text>
+<text x="105" y="236" font-size="14" fill="#5c554a" text-anchor="middle">初试后解送</text>
+<path d="M105 244 L105 274" stroke="#8a8175" stroke-width="1.6"/>
+<rect x="40" y="276" width="130" height="52" rx="3" fill="#f1e9d8" stroke="#b5322b" stroke-width="1.8"/>
+<text x="105" y="300" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">礼部省试</text>
+<text x="105" y="320" font-size="14" fill="#5c554a" text-anchor="middle">开元二十一年定型</text>
+<path d="M170 302 L210 302" stroke="#8a8175" stroke-width="1.6"/>
+<rect x="212" y="276" width="130" height="52" rx="3" fill="#fbf8ef" stroke="#a8874a" stroke-width="1.6"/>
+<text x="277" y="300" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">吏部铨选</text>
+<text x="277" y="320" font-size="14" fill="#5c554a" text-anchor="middle">授官 · 守选</text>
+<path d="M342 302 L382 302" stroke="#8a8175" stroke-width="1.6"/>
+<rect x="384" y="276" width="150" height="52" rx="3" fill="#f1e9d8" stroke="#b5322b" stroke-width="1.8"/>
+<text x="459" y="300" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">及第授官</text>
+<text x="459" y="320" font-size="14" fill="#5c554a" text-anchor="middle">天子门生</text>
+<text x="40" y="372" font-size="16" fill="#5c554a">一年取中不过数十人，多则百余人</text>
+<text x="40" y="398" font-size="16" fill="#5c554a">殿试创于681年 · 武举创于702年</text>
+</svg>

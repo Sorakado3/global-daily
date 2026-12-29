@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="'Noto Serif CJK SC','Source Han Serif SC','Songti SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs><marker id="c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3d6b5e"/></marker></defs>
+<text x="32" y="56" font-size="25" font-weight="700" fill="#3a342c">早期教会的城市扩散</text>
+<text x="32" y="84" font-size="14" fill="#7a7160">靠商路、抄本与家宅，而不是靠军队</text>
+<path d="M60 250 L580 250" stroke="#8a8175" stroke-width="2" stroke-dasharray="8 8"/>
+<text x="60" y="276" font-size="13" fill="#7a7160">帝国商路：保罗的三次旅行大致沿着它走</text>
+<circle cx="92" cy="250" r="15" fill="#b5322b"/>
+<text x="92" y="256" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">1</text>
+<text x="92" y="228" font-size="17" font-weight="700" fill="#3a342c" text-anchor="middle">耶路撒冷</text>
+<text x="92" y="300" font-size="12" fill="#7a7160" text-anchor="middle">圣殿与拉比传统</text>
+<circle cx="216" cy="250" r="15" fill="#3d6b5e"/>
+<text x="216" y="256" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">2</text>
+<text x="216" y="228" font-size="17" font-weight="700" fill="#3a342c" text-anchor="middle">安提阿</text>
+<text x="216" y="300" font-size="12" fill="#7a7160" text-anchor="middle">向外传教的第一个据点</text>
+<circle cx="340" cy="250" r="15" fill="#3d6b5e"/>
+<text x="340" y="256" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">3</text>
+<text x="340" y="228" font-size="17" font-weight="700" fill="#3a342c" text-anchor="middle">以弗所·腓立比</text>
+<text x="340" y="300" font-size="12" fill="#7a7160" text-anchor="middle">商埠与家宅教会</text>
+<circle cx="464" cy="250" r="15" fill="#3d6b5e"/>
+<text x="464" y="256" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">4</text>
+<text x="464" y="228" font-size="17" font-weight="700" fill="#3a342c" text-anchor="middle">哥林底</text>
+<text x="464" y="300" font-size="12" fill="#7a7160" text-anchor="middle">保罗写书的城市</text>
+<circle cx="580" cy="250" r="15" fill="#a8874a"/>
+<text x="580" y="256" font-size="16" font-weight="700" fill="#f6f1e3" text-anchor="middle">5</text>
+<text x="580" y="228" font-size="17" font-weight="700" fill="#3a342c" text-anchor="middle">罗马</text>
+<text x="580" y="300" font-size="12" fill="#7a7160" text-anchor="middle">皇帝之城</text>
+<path d="M108 250 L198 250" stroke="#3d6b5e" stroke-width="2.2" fill="none" marker-end="url(#c1)"/>
+<path d="M232 250 L322 250" stroke="#3d6b5e" stroke-width="2.2" fill="none" marker-end="url(#c1)"/>
+<path d="M356 250 L446 250" stroke="#3d6b5e" stroke-width="2.2" fill="none" marker-end="url(#c1)"/>
+<path d="M480 250 L562 250" stroke="#a8874a" stroke-width="2.2" fill="none" marker-end="url(#c1)"/>
+<rect x="34" y="324" width="264" height="80" rx="4" fill="#fbf8ef" stroke="#d9cfb8" stroke-width="1.4"/>
+<text x="48" y="348" font-size="15" fill="#3a342c">三种载体</text>
+<text x="48" y="370" font-size="13" fill="#7a7160">口述 · 希腊语抄本 · 商人与差旅</text>
+<text x="48" y="392" font-size="13" fill="#7a7160">组织单位是「家」：聚会、礼拜与庇护</text>
+<rect x="310" y="324" width="296" height="80" rx="4" fill="#fbf8ef" stroke="#d9cfb8" stroke-width="1.4"/>
+<text x="324" y="348" font-size="15" fill="#3a342c">为什么快过军队</text>
+<text x="324" y="370" font-size="13" fill="#7a7160">商船一次带走一整批书籍与旅客</text>
+<text x="324" y="392" font-size="13" fill="#7a7160">社群规模不大，却已嵌入贸易与慈善网络</text>
+<text x="34" y="428" font-size="12" fill="#8a8175">示意图 · 据《世界历史长卷》课程 L22 绘制</text>
+</svg>

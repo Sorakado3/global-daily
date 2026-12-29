@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="58" font-size="34" font-weight="700" fill="#2a2723">两个时代的日常场景</text>
+<text x="40" y="92" font-size="20" fill="#5c554a">左：帕尔米拉柱廊街市　　右：汉代屯田聚落（线描示意）</text>
+
+<rect x="30" y="114" width="330" height="600" fill="#fffdf8" stroke="#d9cfb8" stroke-width="1.5"/>
+<rect x="380" y="114" width="310" height="600" fill="#fffdf8" stroke="#d9cfb8" stroke-width="1.5"/>
+
+<text x="50" y="150" font-size="22" font-weight="700" fill="#8c2a24">帕尔米拉 · 柱廊街</text>
+<text x="50" y="176" font-size="16" fill="#5c554a">沙漠绿洲城，商队与税关</text>
+<rect x="44" y="194" width="302" height="330" fill="#f6f1e3" stroke="#d9cfb8" stroke-width="1.2"/>
+
+<g fill="#efe7d2" stroke="#2a2723" stroke-width="1.7">
+<rect x="56" y="252" width="22" height="120"/><rect x="98" y="252" width="22" height="120"/>
+<rect x="140" y="252" width="22" height="120"/><rect x="182" y="252" width="22" height="120"/>
+<rect x="224" y="252" width="22" height="120"/><rect x="266" y="252" width="22" height="120"/>
+<rect x="308" y="252" width="22" height="120"/>
+</g>
+<g fill="none" stroke="#2a2723" stroke-width="1.7">
+<path d="M46 236 L340 236"/><path d="M46 250 L340 250"/>
+<path d="M56 236 L67 216 L78 236 M98 236 L109 216 L120 236 M140 236 L151 216 L162 236 M182 236 L193 216 L204 236 M224 236 L235 216 L246 236 M266 236 L277 216 L288 236 M308 236 L319 216 L330 236"/>
+</g>
+<text x="50" y="212" font-size="16" fill="#8c2a24">柱廊：商铺与遮阳的长廊</text>
+<path d="M44 372 L346 372" stroke="#c8bda1" stroke-width="1.4"/>
+<path d="M44 468 L346 468" stroke="#c8bda1" stroke-width="1.4"/>
+
+<path d="M72 468 L72 414 L96 390 L120 414 L120 468" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M64 414 L96 382 L128 414" fill="none" stroke="#2a2723" stroke-width="1.8"/>
+<rect x="86" y="436" width="18" height="32" fill="none" stroke="#2a2723" stroke-width="1.6"/>
+<text x="134" y="410" font-size="16" fill="#5c554a">神庙</text>
+
+<path d="M190 468 L190 444 Q194 426 212 422 L226 426 L240 420 L250 432 L246 450 L240 468" fill="#efe7d2" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M202 426 L202 408 Q202 398 194 398 Q188 398 190 406" fill="none" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M196 468 L196 452 M224 468 L224 452 M250 468 L250 456" stroke="#2a2723" stroke-width="1.8"/>
+<rect x="208" y="426" width="22" height="14" fill="#e3dcc8" stroke="#2a2723" stroke-width="1.4"/>
+<text x="256" y="436" font-size="16" fill="#5c554a">商队</text>
+
+<g fill="none" stroke="#8a8175" stroke-width="2">
+<circle cx="286" cy="440" r="7"/><path d="M286 447 L286 468 M276 468 L286 455 L296 468"/>
+<circle cx="312" cy="450" r="6"/><path d="M312 456 L312 468 M304 468 L312 456 L320 468"/>
+</g>
+<text x="262" y="492" font-size="16" fill="#5c554a">行商与挑夫</text>
+
+<rect x="44" y="540" width="302" height="158" fill="#f6f1e3" stroke="#d9cfb8" stroke-width="1.2"/>
+<text x="60" y="570" font-size="18" font-weight="700" fill="#2a2723">这座城靠转运吃饭</text>
+<text x="60" y="598" font-size="16" fill="#2a2723">柱廊既是商场，也是遮阳的长廊</text>
+<text x="60" y="624" font-size="16" fill="#2a2723">税关抽成决定城市的兴衰</text>
+<text x="60" y="650" font-size="16" fill="#2a2723">272 年被奥勒良攻破之后，</text>
+<text x="60" y="676" font-size="16" fill="#2a2723">财富被运走，抵抗者转投波斯</text>
+
+<text x="400" y="150" font-size="22" font-weight="700" fill="#2f5749">许下附近 · 屯田聚落</text>
+<text x="400" y="176" font-size="16" fill="#5c554a">官给牛种，收成按比例分成</text>
+<rect x="394" y="194" width="282" height="330" fill="#f6f1e3" stroke="#d9cfb8" stroke-width="1.2"/>
+
+<path d="M406 400 L406 316 L660 316 L660 400" fill="none" stroke="#2a2723" stroke-width="2.4"/>
+<rect x="416" y="282" width="34" height="34" fill="#efe7d2" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M410 282 L433 262 L456 282" fill="none" stroke="#2a2723" stroke-width="1.8"/>
+<text x="462" y="290" font-size="16" fill="#5c554a">夯土墙与望楼</text>
+<path d="M406 400 L660 400" stroke="#c8bda1" stroke-width="1.4"/>
+
+<path d="M470 400 L470 348 L496 328 L522 348 L522 400 Z" fill="#efe7d2" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M462 348 L496 320 L530 348" fill="none" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M540 400 L540 356 L564 338 L588 356 L588 400 Z" fill="#efe7d2" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M532 356 L564 330 L596 356" fill="none" stroke="#2a2723" stroke-width="1.8"/>
+<rect x="490" y="366" width="14" height="22" fill="none" stroke="#2a2723" stroke-width="1.4"/>
+<text x="466" y="312" font-size="16" fill="#5c554a">夯土房</text>
+
+<path d="M616 400 L616 384 Q622 376 634 378 L644 382 L650 376 L656 384 L652 392 L648 400" fill="none" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M626 380 L626 368 Q626 362 620 362" fill="none" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M622 400 L622 394 M640 400 L640 394" stroke="#2a2723" stroke-width="1.8"/>
+<text x="606" y="366" font-size="16" fill="#5c554a">官牛</text>
+
+<path d="M394 400 L676 400" stroke="#c8bda1" stroke-width="1.4"/>
+<g stroke="#8a8175" stroke-width="1.4">
+<path d="M400 420 L670 420"/><path d="M400 440 L670 440"/><path d="M400 460 L670 460"/><path d="M400 480 L670 480"/><path d="M400 500 L670 500"/>
+</g>
+<g fill="none" stroke="#6f8f5e" stroke-width="1.6">
+<path d="M408 424 q7 -10 14 0 M442 424 q7 -10 14 0 M476 424 q7 -10 14 0 M510 424 q7 -10 14 0 M544 424 q7 -10 14 0 M578 424 q7 -10 14 0 M612 424 q7 -10 14 0 M646 424 q7 -10 14 0"/>
+<path d="M408 444 q7 -10 14 0 M442 444 q7 -10 14 0 M476 444 q7 -10 14 0 M510 444 q7 -10 14 0 M544 444 q7 -10 14 0 M578 444 q7 -10 14 0 M612 444 q7 -10 14 0 M646 444 q7 -10 14 0"/>
+<path d="M408 464 q7 -10 14 0 M442 464 q7 -10 14 0 M476 464 q7 -10 14 0 M510 464 q7 -10 14 0 M544 464 q7 -10 14 0 M578 464 q7 -10 14 0 M612 464 q7 -10 14 0 M646 464 q7 -10 14 0"/>
+<path d="M408 484 q7 -10 14 0 M442 484 q7 -10 14 0 M476 484 q7 -10 14 0 M510 484 q7 -10 14 0 M544 484 q7 -10 14 0 M578 484 q7 -10 14 0 M612 484 q7 -10 14 0 M646 484 q7 -10 14 0"/>
+</g>
+<text x="400" y="518" font-size="16" fill="#5c554a">田垄与耕牛</text>
+
+<rect x="394" y="556" width="282" height="142" fill="#f6f1e3" stroke="#d9cfb8" stroke-width="1.2"/>
+<text x="410" y="586" font-size="18" font-weight="700" fill="#2a2723">这份账是这样算的</text>
+<text x="410" y="614" font-size="16" fill="#2a2723">196 年许下屯田，得谷百万斛</text>
+<text x="410" y="640" font-size="16" fill="#2a2723">204 年定下田租亩四升</text>
+<text x="410" y="666" font-size="16" fill="#2a2723">户出绢二匹、绵二斤</text>
+<text x="410" y="692" font-size="16" fill="#2a2723">活得下去，人却不再是自由身</text>
+
+<rect x="30" y="732" width="660" height="140" fill="#efe7d2" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="52" y="764" font-size="21" font-weight="700" fill="#2a2723">两种生计，两种代价</text>
+<text x="52" y="794" font-size="17" fill="#2a2723">左边的商人有流动和风险，右边的屯田客有土地和束缚；两边共同点是，</text>
+<text x="52" y="820" font-size="17" fill="#2a2723">普通人被牢牢嵌进一张不由自己决定规模的账里——税重、兵重、病重，</text>
+<text x="52" y="846" font-size="17" fill="#2a2723">最后都压在最没有转圜余地的人身上。</text>
+<text x="40" y="906" font-size="16" fill="#7a7264">示意图 · 据《三国志·魏书·武帝纪》裴注引《魏书》与《剑桥古代史》绘制</text>
+</svg>

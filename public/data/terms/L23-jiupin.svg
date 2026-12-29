@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="50" font-size="26" font-weight="700" fill="#2a2723">九品中正制</text>
+<text x="32" y="76" font-size="15" fill="#7a7264">曹丕采纳陈群之议：选才权从中央吏部转到地方大族手中</text>
+
+<rect x="40" y="100" width="560" height="64" fill="#efe7d2" stroke="#8a8175" stroke-width="1.8"/>
+<text x="60" y="126" font-size="18" font-weight="700" fill="#2a2723">中正官：设在本州郡，考察本乡士人</text>
+<text x="60" y="152" font-size="16" fill="#5c554a">由朝廷任命的官员主持，但实际由本州豪族把持</text>
+<path d="M320 164 L320 194" stroke="#8a8175" stroke-width="2.4"/>
+<text x="332" y="184" font-size="15" fill="#5c554a">品评定等</text>
+<rect x="40" y="198" width="560" height="126" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.8"/>
+<text x="58" y="224" font-size="17" font-weight="700" fill="#2a2723">品第九等</text>
+<g font-size="15" fill="#2a2723">
+<rect x="58" y="234" width="86" height="26" fill="#f0dcd6" stroke="#b5322b" stroke-width="1.2"/><text x="72" y="252">上上品</text>
+<rect x="150" y="234" width="86" height="26" fill="#f0dcd6" stroke="#b5322b" stroke-width="1.2"/><text x="164" y="252">上中品</text>
+<rect x="242" y="234" width="86" height="26" fill="#f0dcd6" stroke="#b5322b" stroke-width="1.2"/><text x="256" y="252">上下品</text>
+<rect x="334" y="234" width="86" height="26" fill="#f0dcd6" stroke="#b5322b" stroke-width="1.2"/><text x="348" y="252">中上品</text>
+<rect x="426" y="234" width="86" height="26" fill="#efe7d2" stroke="#a8874a" stroke-width="1.2"/><text x="440" y="252">中中品</text>
+<rect x="518" y="234" width="70" height="26" fill="#efe7d2" stroke="#a8874a" stroke-width="1.2"/><text x="532" y="252">中下品</text>
+<rect x="58" y="268" width="86" height="26" fill="#efe7d2" stroke="#a8874a" stroke-width="1.2"/><text x="72" y="286">下上品</text>
+<rect x="150" y="268" width="86" height="26" fill="#efe7d2" stroke="#a8874a" stroke-width="1.2"/><text x="164" y="286">下中品</text>
+<rect x="242" y="268" width="86" height="26" fill="#e3dcc8" stroke="#8a8175" stroke-width="1.2"/><text x="256" y="286">下下品</text>
+</g>
+<text x="40" y="352" font-size="16" fill="#5c554a">吏部按品第授官：上品入清要，下品仅任武职。</text>
+<text x="40" y="378" font-size="16" fill="#5c554a">门阀由此把持仕途，也埋下了此后数百年的士族政治。</text>
+<text x="32" y="412" font-size="14" fill="#7a7264">示意图 · 据《三国志·陈群传》相关记载绘制</text>
+
+</svg>

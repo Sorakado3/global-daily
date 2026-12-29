@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="50" font-size="26" font-weight="700" fill="#2a2723">坞堡</text>
+<text x="32" y="76" font-size="15" fill="#7a7264">东汉末北方大族筑墙聚居：墙内自成秩序，墙外是国家的荒田</text>
+
+<rect x="40" y="98" width="560" height="222" fill="#f6f1e3" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M62 320 L62 140 L578 140 L578 320" fill="none" stroke="#2a2723" stroke-width="3"/>
+<path d="M62 140 L96 116 L130 140 M502 140 L536 116 L570 140" fill="none" stroke="#2a2723" stroke-width="2.4"/>
+<rect x="86" y="188" width="86" height="66" fill="#efe7d2" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M78 188 L129 160 L180 188" fill="none" stroke="#2a2723" stroke-width="1.8"/>
+<text x="96" y="286" font-size="16" fill="#5c554a">宗族院</text>
+<rect x="212" y="200" width="86" height="54" fill="#efe7d2" stroke="#2a2723" stroke-width="1.8"/>
+<text x="222" y="286" font-size="16" fill="#5c554a">宾客佃户</text>
+<rect x="338" y="200" width="86" height="54" fill="#efe7d2" stroke="#2a2723" stroke-width="1.8"/>
+<text x="348" y="286" font-size="16" fill="#5c554a">部曲部众</text>
+<rect x="464" y="188" width="86" height="66" fill="#efe7d2" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M456 188 L507 160 L558 188" fill="none" stroke="#2a2723" stroke-width="1.8"/>
+<text x="474" y="286" font-size="16" fill="#5c554a">坞主宅院</text>
+
+<path d="M300 296 L300 320" stroke="#8a8175" stroke-width="2"/>
+<text x="40" y="324" font-size="16" fill="#5c554a">墙内：依附者交租服役，坞主提供保护与救济。</text>
+<text x="40" y="348" font-size="16" fill="#5c554a">墙外：官府收不到税，也征不到兵。</text>
+<text x="32" y="418" font-size="14" fill="#7a7264">示意图 · 据《后汉书》《三国志》相关记载绘制</text>
+
+</svg>

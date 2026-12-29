@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1020" viewBox="0 0 720 1020" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1020" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1000" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="58" font-size="34" font-weight="700" fill="#2a2723">两端同步失速的因果结构</text>
+<text x="40" y="92" font-size="20" fill="#5c554a">军队、税收、土地三者互锁，外压落在同一个缺口上</text>
+
+<rect x="40" y="118" width="640" height="104" fill="#eae3d0" stroke="#a99e85" stroke-width="1.6"/>
+<text x="60" y="150" font-size="20" font-weight="700" fill="#5f574b">外压</text>
+<rect x="126" y="134" width="158" height="32" fill="#f0dcd6" stroke="#b5322b" stroke-width="1.4"/>
+<text x="140" y="156" font-size="17" fill="#2a2723">瘟疫 165 与 249</text>
+<rect x="300" y="134" width="158" height="32" fill="#f0dcd6" stroke="#b5322b" stroke-width="1.4"/>
+<text x="314" y="156" font-size="17" fill="#2a2723">气候转冷与减产</text>
+<rect x="474" y="134" width="186" height="32" fill="#f0dcd6" stroke="#b5322b" stroke-width="1.4"/>
+<text x="488" y="156" font-size="17" fill="#2a2723">边疆外敌与人口内迁</text>
+<text x="60" y="190" font-size="16" fill="#5c554a">罗马：安敦尼瘟疫、塞浦里安瘟疫、日耳曼与波斯</text>
+<text x="60" y="212" font-size="16" fill="#5c554a">中国：汉末大疫、降温旱蝗、羌与鲜卑内迁</text>
+
+<defs><marker id="ar" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#8a8175"/></marker></defs>
+<path d="M200 222 L200 250" stroke="#8a8175" stroke-width="2.4" marker-end="url(#ar)"/>
+<path d="M520 222 L520 250" stroke="#8a8175" stroke-width="2.4" marker-end="url(#ar)"/>
+
+<rect x="40" y="256" width="320" height="418" fill="#fffdf8" stroke="#b5322b" stroke-width="1.8"/>
+<text x="60" y="290" font-size="24" font-weight="700" fill="#8c2a24">罗马：三世纪危机</text>
+<rect x="360" y="256" width="320" height="418" fill="#fffdf8" stroke="#3d6b5e" stroke-width="1.8"/>
+<text x="380" y="290" font-size="24" font-weight="700" fill="#2f5749">汉末：帝国解体</text>
+
+<rect x="58" y="308" width="284" height="58" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.4"/>
+<text x="72" y="332" font-size="18" font-weight="700" fill="#2a2723">军饷与军职成了皇位的唯一来源</text>
+<text x="72" y="356" font-size="16" fill="#5c554a">五十余年间，二十余位皇帝</text>
+<path d="M200 366 L200 382" stroke="#8a8175" stroke-width="2.2" marker-end="url(#ar)"/>
+<rect x="58" y="386" width="284" height="58" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.4"/>
+<text x="72" y="410" font-size="18" font-weight="700" fill="#2a2723">银币减重，物价与税额同时失控</text>
+<text x="72" y="434" font-size="16" fill="#5c554a">金币成色降至原来的 5% 左右</text>
+<path d="M200 444 L200 460" stroke="#8a8175" stroke-width="2.2" marker-end="url(#ar)"/>
+<rect x="58" y="464" width="284" height="58" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.4"/>
+<text x="72" y="488" font-size="18" font-weight="700" fill="#2a2723">行省自筹军费，土地转向依附</text>
+<text x="72" y="512" font-size="16" fill="#5c554a">隶农不得离开土地，庄园自建武装</text>
+<path d="M200 522 L200 538" stroke="#8a8175" stroke-width="2.2" marker-end="url(#ar)"/>
+<rect x="58" y="542" width="284" height="58" fill="#f0dcd6" stroke="#b5322b" stroke-width="1.6"/>
+<text x="72" y="566" font-size="18" font-weight="700" fill="#8c2a24">中央权威崩解，帝国裂成数十块</text>
+<text x="72" y="590" font-size="16" fill="#8c2a24">260 年瓦勒良被俘，六帝之乱</text>
+<rect x="58" y="608" width="284" height="58" fill="#eae3d0" stroke="#a8874a" stroke-width="1.6"/>
+<text x="72" y="632" font-size="18" font-weight="700" fill="#7d6330">戴克里先：分权、重税、重铸币</text>
+<text x="72" y="656" font-size="16" fill="#7d6330">293 年四帝共治，续命约两百年</text>
+
+<rect x="378" y="308" width="284" height="58" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.4"/>
+<text x="392" y="332" font-size="18" font-weight="700" fill="#2a2723">州牧掌兵，外戚宦官轮流专权</text>
+<text x="392" y="356" font-size="16" fill="#5c554a">184 年之后，中央号令出不了洛阳</text>
+<path d="M520 366 L520 382" stroke="#8a8175" stroke-width="2.2" marker-end="url(#ar)"/>
+<rect x="378" y="386" width="284" height="58" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.4"/>
+<text x="392" y="410" font-size="18" font-weight="700" fill="#2a2723">税基流失，编户齐民逃入坞堡</text>
+<text x="392" y="434" font-size="16" fill="#5c554a">豪强既收不到税，也征不到兵</text>
+<path d="M520 444 L520 460" stroke="#8a8175" stroke-width="2.2" marker-end="url(#ar)"/>
+<rect x="378" y="464" width="284" height="58" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.4"/>
+<text x="392" y="488" font-size="18" font-weight="700" fill="#2a2723">军阀以私人依附组织资源</text>
+<text x="392" y="512" font-size="16" fill="#5c554a">屯田与召募把流民绑回土地上</text>
+<path d="M520 522 L520 538" stroke="#8a8175" stroke-width="2.2" marker-end="url(#ar)"/>
+<rect x="378" y="542" width="284" height="58" fill="#f0dcd6" stroke="#b5322b" stroke-width="1.6"/>
+<text x="392" y="566" font-size="18" font-weight="700" fill="#8c2a24">皇位空悬，帝国裂成魏蜀吴</text>
+<text x="392" y="590" font-size="16" fill="#8c2a24">220 年曹丕受禅，280 年西晋统一</text>
+<rect x="378" y="608" width="284" height="58" fill="#eae3d0" stroke="#a8874a" stroke-width="1.6"/>
+<text x="392" y="632" font-size="18" font-weight="700" fill="#7d6330">结果：更长久的分裂与南迁</text>
+<text x="392" y="656" font-size="16" fill="#7d6330">八王之乱、永嘉之乱，重心南移</text>
+
+<rect x="40" y="696" width="640" height="118" fill="#efe7d2" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="730" font-size="22" font-weight="700" fill="#2a2723">共同的落点</text>
+<text x="60" y="760" font-size="17" fill="#2a2723">两端都不是被敌人攻垮的，而是被自己最依赖的三样东西勒住：</text>
+<text x="60" y="786" font-size="17" fill="#2a2723">军队要钱，钱要从土地上出，土地又要靠军队去守——环一紧，</text>
+<text x="60" y="808" font-size="17" fill="#2a2723">皇帝、官府与百姓都从最软的那一环开始碎裂。</text>
+
+<text x="40" y="852" font-size="20" font-weight="700" fill="#2a2723">两条不同的出路</text>
+<rect x="40" y="866" width="320" height="94" fill="#fffdf8" stroke="#b5322b" stroke-width="1.6"/>
+<text x="58" y="894" font-size="18" font-weight="700" fill="#8c2a24">罗马：把权力切开，再加税</text>
+<text x="58" y="920" font-size="16" fill="#2a2723">皇帝、恺撒、禁卫军分层，代价是</text>
+<text x="58" y="944" font-size="16" fill="#2a2723">徭役赋税加重，边境变成债务</text>
+<rect x="380" y="866" width="320" height="94" fill="#fffdf8" stroke="#3d6b5e" stroke-width="1.6"/>
+<text x="398" y="894" font-size="18" font-weight="700" fill="#2f5749">中国：把土地与户口重新绑定</text>
+<text x="398" y="920" font-size="16" fill="#2a2723">屯田、占田课田、宗族坞堡，代价是</text>
+<text x="398" y="944" font-size="16" fill="#2a2723">门阀坐大与北方人口的耗散</text>
+<text x="40" y="996" font-size="16" fill="#7a7264">示意图 · 据《晋书》《后汉书》《三国志》与《剑桥古代史》绘制</text>
+</svg>

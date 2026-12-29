@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="56" font-size="25" font-weight="700" fill="#2a2723">三种治理深度</text>
+<text x="34" y="84" font-size="16" fill="#5c554a">同一片国土 · 不同一套法律与赋役</text>
+<rect x="40" y="110" width="560" height="76" rx="3" fill="#fbf8ef" stroke="#2a2723" stroke-width="1.8"/>
+<text x="60" y="142" font-size="19" font-weight="700" fill="#2a2723">州县</text>
+<text x="60" y="168" font-size="16" fill="#5c554a">编户齐民 · 租庸调 · 唐律疏议 · 官员由科举铨选</text>
+<rect x="40" y="204" width="560" height="76" rx="3" fill="#fbf8ef" stroke="#3d6b5e" stroke-width="1.8"/>
+<text x="60" y="236" font-size="19" font-weight="700" fill="#2a2723">都护府与羁縻州</text>
+<text x="60" y="262" font-size="16" fill="#5c554a">安西 北庭统辖 · 蕃汉不殊 · 折冲收纳 · 质子与互市</text>
+<rect x="40" y="298" width="560" height="76" rx="3" fill="#fbf8ef" stroke="#3d6b5e" stroke-width="1.8"/>
+<text x="60" y="330" font-size="19" font-weight="700" fill="#2a2723">蕃部</text>
+<text x="60" y="356" font-size="16" fill="#5c554a">首领世袭 · 部落自治 · 争议多由都护府调停</text>
+<text x="40" y="404" font-size="16" fill="#5c554a">治理越浅 帝国的成本越低 而控制力也越弱</text>
+</svg>

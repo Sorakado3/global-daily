@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1080" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1060" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="58" font-size="32" font-weight="700" fill="#2a2723">诏令如何变成命令</text>
+<text x="40" y="92" font-size="19" fill="#5c554a">三省六部 · 科举取士 · 州县、都护府与羁縻州的三层治理</text>
+<line x1="40" y1="120" x2="680" y2="120" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="158" font-size="22" font-weight="700" fill="#b5322b">科举取士</text>
+<rect x="40" y="176" width="170" height="58" rx="3" fill="#fbf8ef" stroke="#a8874a" stroke-width="1.6"/>
+<text x="125" y="200" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">生徒与乡贡</text>
+<text x="125" y="222" font-size="15" fill="#5c554a" text-anchor="middle">生徒报名或地方举荐</text>
+<path d="M125 234 L125 262" stroke="#8a8175" stroke-width="1.6"/>
+<rect x="40" y="264" width="170" height="58" rx="3" fill="#fbf8ef" stroke="#a8874a" stroke-width="1.6"/>
+<text x="125" y="288" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">州县试</text>
+<text x="125" y="310" font-size="15" fill="#5c554a" text-anchor="middle">州县初试，解送</text>
+<path d="M125 322 L125 350" stroke="#8a8175" stroke-width="1.6"/>
+<rect x="40" y="352" width="170" height="58" rx="3" fill="#fbf8ef" stroke="#a8874a" stroke-width="1.6"/>
+<text x="125" y="376" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">礼部省试</text>
+<text x="125" y="398" font-size="15" fill="#5c554a" text-anchor="middle">开元二十一年后定型</text>
+<path d="M125 410 L125 438" stroke="#8a8175" stroke-width="1.6"/>
+<rect x="40" y="440" width="170" height="58" rx="3" fill="#fbf8ef" stroke="#a8874a" stroke-width="1.6"/>
+<text x="125" y="464" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">吏部铨选</text>
+<text x="125" y="486" font-size="15" fill="#5c554a" text-anchor="middle">授官 · 释褐</text>
+<path d="M125 498 L125 526" stroke="#8a8175" stroke-width="1.6"/>
+<rect x="40" y="528" width="170" height="58" rx="3" fill="#f1e9d8" stroke="#b5322b" stroke-width="1.8"/>
+<text x="125" y="552" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">及第授官</text>
+<text x="125" y="574" font-size="15" fill="#5c554a" text-anchor="middle">一年取中不过数十人</text>
+<text x="40" y="626" font-size="16" fill="#5c554a">殿试创于681年，武举创于702年</text>
+<text x="40" y="652" font-size="16" fill="#5c554a">吏部铨选后仍需守选</text>
+<text x="40" y="700" font-size="22" font-weight="700" fill="#b5322b">中书 · 门下 · 尚书</text>
+<rect x="380" y="150" width="240" height="62" rx="3" fill="#b5322b" stroke="#b5322b" stroke-width="1.8"/>
+<text x="500" y="178" font-size="22" font-weight="700" fill="#f6f1e3" text-anchor="middle">皇帝</text>
+<text x="500" y="200" font-size="15" fill="#f6f1e3" text-anchor="middle">诏令的最终来源</text>
+<path d="M500 212 L500 246" stroke="#8a8175" stroke-width="1.8"/>
+<rect x="380" y="248" width="240" height="62" rx="3" fill="#fbf8ef" stroke="#2a2723" stroke-width="1.6"/>
+<text x="500" y="276" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">中书省 · 起草</text>
+<text x="500" y="298" font-size="15" fill="#5c554a" text-anchor="middle">拟定诏令</text>
+<path d="M500 310 L500 344" stroke="#8a8175" stroke-width="1.8"/>
+<rect x="380" y="346" width="240" height="62" rx="3" fill="#fbf8ef" stroke="#2a2723" stroke-width="1.6"/>
+<text x="500" y="374" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">门下省 · 审议封驳</text>
+<text x="500" y="396" font-size="15" fill="#5c554a" text-anchor="middle">可退回重拟</text>
+<path d="M500 408 L500 442" stroke="#8a8175" stroke-width="1.8"/>
+<rect x="380" y="444" width="240" height="62" rx="3" fill="#fbf8ef" stroke="#2a2723" stroke-width="1.6"/>
+<text x="500" y="472" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">尚书省 · 执行</text>
+<text x="500" y="494" font-size="15" fill="#5c554a" text-anchor="middle">政事堂议政</text>
+<path d="M500 506 L500 540" stroke="#8a8175" stroke-width="1.8"/>
+<text x="245" y="562" font-size="20" font-weight="700" fill="#2a2723">六部</text>
+<g font-size="17" fill="#2a2723" text-anchor="middle">
+<rect x="246" y="542" width="62" height="44" rx="3" fill="#f1e9d8" stroke="#8a8175" stroke-width="1.4"/><text x="277" y="570" font-size="15" fill="#2a2723" text-anchor="middle">吏部</text><rect x="313" y="542" width="62" height="44" rx="3" fill="#f1e9d8" stroke="#8a8175" stroke-width="1.4"/><text x="344" y="570" font-size="15" fill="#2a2723" text-anchor="middle">户部</text><rect x="380" y="542" width="62" height="44" rx="3" fill="#f1e9d8" stroke="#8a8175" stroke-width="1.4"/><text x="411" y="570" font-size="15" fill="#2a2723" text-anchor="middle">礼部</text><rect x="447" y="542" width="62" height="44" rx="3" fill="#f1e9d8" stroke="#8a8175" stroke-width="1.4"/><text x="478" y="570" font-size="15" fill="#2a2723" text-anchor="middle">兵部</text><rect x="514" y="542" width="62" height="44" rx="3" fill="#f1e9d8" stroke="#8a8175" stroke-width="1.4"/><text x="545" y="570" font-size="15" fill="#2a2723" text-anchor="middle">刑部</text><rect x="581" y="542" width="62" height="44" rx="3" fill="#f1e9d8" stroke="#8a8175" stroke-width="1.4"/><text x="612" y="570" font-size="15" fill="#2a2723" text-anchor="middle">工部</text></g><path d="M500 588 L500 618" stroke="#8a8175" stroke-width="1.8"/><text x="330" y="616" font-size="18" font-weight="700" fill="#2a2723">地方三层</text>
+<rect x="250" y="622" width="120" height="70" rx="3" fill="#fbf8ef" stroke="#2a2723" stroke-width="1.6"/>
+<text x="310" y="650" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">州县</text>
+<text x="310" y="674" font-size="15" fill="#5c554a" text-anchor="middle">编户齐民</text>
+<rect x="390" y="622" width="120" height="70" rx="3" fill="#fbf8ef" stroke="#3d6b5e" stroke-width="1.6"/>
+<text x="450" y="650" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">都护府</text>
+<text x="450" y="674" font-size="15" fill="#5c554a" text-anchor="middle">羁縻州</text>
+<rect x="530" y="622" width="120" height="70" rx="3" fill="#fbf8ef" stroke="#3d6b5e" stroke-width="1.6"/>
+<text x="590" y="650" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">蕃部</text>
+<text x="590" y="674" font-size="15" fill="#5c554a" text-anchor="middle">首领世袭</text>
+<text x="310" y="716" font-size="16" fill="#5c554a" text-anchor="middle">法律与赋役齐备</text>
+<text x="450" y="716" font-size="16" fill="#5c554a" text-anchor="middle">蕃汉不殊 · 折冲收纳</text>
+<text x="590" y="716" font-size="16" fill="#5c554a" text-anchor="middle">质子与互市</text>
+<path d="M500 720 L500 760" stroke="#8a8175" stroke-width="1.8"/>
+<rect x="250" y="762" width="190" height="72" rx="3" fill="#f1e9d8" stroke="#a8874a" stroke-width="1.6"/>
+<text x="345" y="790" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">户部 · 租庸调</text>
+<text x="345" y="814" font-size="15" fill="#5c554a" text-anchor="middle">租粟 · 庸绢布 · 调绢</text>
+<rect x="460" y="762" width="190" height="72" rx="3" fill="#f1e9d8" stroke="#a8874a" stroke-width="1.6"/>
+<text x="555" y="790" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">兵部 · 府兵募兵</text>
+<text x="555" y="814" font-size="15" fill="#5c554a" text-anchor="middle">折冲府轮番 · 长征健儿</text>
+<text x="250" y="880" font-size="18" fill="#2a2723" font-weight="700">一条诏令的寿命</text>
+<text x="250" y="908" font-size="16" fill="#5c554a">起草→审议→执行→州县或羁縻州，层层落纸，也层层变形</text>
+<text x="250" y="934" font-size="16" fill="#5c554a">中晚唐：斜封诏令、宦官用事、藩镇自专，程序最先失效</text>
+<text x="40" y="1010" font-size="16" fill="#8a8175">示意图 · 据《唐六典》《新唐书·百官志》绘制</text>
+</svg>
