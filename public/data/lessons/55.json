@@ -148,12 +148,12 @@
       "title": "参考资料：彼得·布朗《古代晚期的世界》，王班班译，九州出版社，2023年"
     }
   ],
-    "terms": [
+  "terms": [
     {
       "term": "查士丁尼",
       "note": "527年即位的东罗马皇帝，38年间三次用兵意大利与北非，并主持编纂了《民法大全》。",
       "img": "/data/terms/L55-justinian.jpg",
-      "caption": "拉文纳圣索菲亚大教堂后殿的查士丁尼马赛克",
+      "caption": "拉文纳圣维塔莱教堂后殿的查士丁尼马赛克",
       "credit": "图：Culture Frontier",
       "real": true
     },
@@ -161,15 +161,15 @@
       "term": "狄奥多拉",
       "note": "查士丁尼的皇后，出身竞技场的舞者与驯兽人之家，527年成为皇后，532年暴动时劝皇帝留守首都。",
       "img": "/data/terms/L55-theodora.jpg",
-      "caption": "狄奥多拉马赛克局部：珠串头饰与金质胸饰",
-      "credit": "图：大英百科全书（Encyclopædia Britannica）",
+      "caption": "拉文纳圣维塔莱教堂的狄奥多拉马赛克：皇后与女侍",
+      "credit": "图源：百度百科（艺术史图片库）",
       "real": true
     },
     {
       "term": "拉文纳",
       "note": "554年设意大利行省后成为新的西都，圣索菲亚大教堂的查士丁尼与狄奥多拉马赛克即在此。",
       "img": "/data/terms/L55-ravenna.jpg",
-      "caption": "拉文纳教堂内查士丁尼马赛克（局部）",
+      "caption": "拉文纳圣维塔莱教堂的查士丁尼马赛克（局部）",
       "credit": "图：大英百科全书（Encyclopædia Britannica）",
       "real": true
     },
@@ -193,7 +193,7 @@
       "term": "君士坦丁堡",
       "note": "帝国东半部的都城，建在伸入博斯普鲁斯海峡的半岛上，城区约十二到十四平方公里。",
       "img": "/data/terms/L55-constantinople.jpg",
-      "caption": "今日伊斯坦布尔：狄奥多西城墙与马尔马拉海一侧",
+      "caption": "今日伊斯坦布尔：狄奥多西城墙遗址与清真寺宣礼塔",
       "credit": "图源：百度图片",
       "real": true
     },

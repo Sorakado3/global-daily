@@ -204,6 +204,11 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
   onlineUrlRef.current = onlineUrl;
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const audioUrlRef = useRef<string | null>(null);
+  /** 在线语音预取缓存：按「声线|语速|段号」缓存 Blob，播放当前段时提前合成后面几段 */
+  const ttsCache = useRef<Map<string, Blob>>(new Map());
+  const ttsInflight = useRef<Map<string, Promise<Blob>>>(new Map());
+  /** 在线接口一次失败后本会话不再重试（避免每段都等超时），切换声线/重新开始时恢复 */
+  const onlineDown = useRef(false);
   const preset = VOICE_PRESETS.find((p) => p.id === voiceId) ?? VOICE_PRESETS[0];
   const picked = useMemo(() => pickVoice(zhVoices, preset), [zhVoices, preset]);
   const cancelled = useRef(true);
@@ -270,6 +275,59 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
     if ('speechSynthesis' in window) window.speechSynthesis.cancel();
   };
 
+  const fetchTts = (i: number): Promise<Blob> => {
+    const key = `${voiceIdRef.current}|${rateRef.current}|${i}`;
+    const hit = ttsCache.current.get(key);
+    if (hit) return Promise.resolve(hit);
+    const running = ttsInflight.current.get(key);
+    if (running) return running;
+    const line = linesRef.current[i];
+    const url = `${onlineUrlRef.current}/v1/audio/speech`;
+    const vp = VOICE_PRESETS.find((p) => p.id === voiceIdRef.current) ?? VOICE_PRESETS[0];
+    const body = JSON.stringify({
+      input: line.text,
+      voice: ONLINE_VOICE[voiceIdRef.current],
+      speed: Math.max(0.5, Math.min(2, rateRef.current * vp.rateFactor)),
+      pitch: '0%',
+      style: 'general',
+    });
+    const ctl = new AbortController();
+    const t = window.setTimeout(() => ctl.abort(), 8000);
+    const p = fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body, signal: ctl.signal })
+      .then((r) => {
+        window.clearTimeout(t);
+        if (!r.ok) throw new Error(`tts ${r.status}`);
+        return r.blob();
+      })
+      .then((blob) => {
+        if (ttsCache.current.size > 36) {
+          const firstKey = ttsCache.current.keys().next().value;
+          if (firstKey !== undefined) ttsCache.current.delete(firstKey);
+        }
+        ttsCache.current.set(key, blob);
+        ttsInflight.current.delete(key);
+        return blob;
+      })
+      .catch((e) => {
+        window.clearTimeout(t);
+        ttsInflight.current.delete(key);
+        throw e;
+      });
+    ttsInflight.current.set(key, p);
+    return p;
+  };
+
+  /** 预取从 i 开始的后 3 段，让在线语音一段接一段不中断 */
+  const prefetch = (i: number) => {
+    if (engineRef.current !== 'online' || onlineDown.current || !onlineUrlRef.current) return;
+    const n = linesRef.current.length;
+    for (let k = i; k < Math.min(n, i + 3); k += 1) {
+      void fetchTts(k).catch(() => {
+        /* 真正的失败在播放当前段时统一处理并回退系统语音 */
+      });
+    }
+  };
+
   const speakFrom = (i: number, forceSystem = false) => {
     const list = linesRef.current;
     if (i >= list.length) {
@@ -288,25 +346,11 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
     const line = list[i];
     const voice = voiceRef.current;
     const effectiveRate = rateRef.current * factorRef.current;
-    // 在线神经语音：请求 Worker 合成当前段，用 <audio> 播放；失败自动退回系统语音
-    if (!forceSystem && engineRef.current === 'online' && onlineUrlRef.current) {
-      const url = `${onlineUrlRef.current}/v1/audio/speech`;
-      const body = JSON.stringify({
-        input: line.text,
-        voice: ONLINE_VOICE[preset.id],
-        speed: Math.max(0.5, Math.min(2, effectiveRate)),
-        pitch: '0%',
-        style: 'general',
-      });
-      const alive = () => !cancelled.current && myGen === gen.current && idxRef.current === i;
-      const ctl = new AbortController();
-      const timer = setTimeout(() => ctl.abort(), 6000);
-      fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body, signal: ctl.signal })
-        .then((r) => {
-          clearTimeout(timer);
-          if (!r.ok) throw new Error(`tts ${r.status}`);
-          return r.blob();
-        })
+    // 在线神经语音：优先用预取缓存，无缓存则请求 Worker 合成，用 <audio> 播放；失败自动退回系统语音
+    if (!forceSystem && engineRef.current === 'online' && onlineUrlRef.current && !onlineDown.current) {
+      // 注意：不要用 idxRef 校验（state/render 有延迟；缓存命中时 promise 微任务先于渲染完成）
+      const alive = () => !cancelled.current && myGen === gen.current;
+      fetchTts(i)
         .then((blob) => {
           if (!alive()) return;
           const objUrl = URL.createObjectURL(blob);
@@ -320,15 +364,19 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
           };
           a.onerror = () => {
             if (!alive()) return;
+            onlineDown.current = true;
             speakFrom(i, true);
           };
+          // 播放当前段的同时继续预取后面几段（第一段已在 start 时预取）
+          prefetch(i + 1);
           void a.play().catch(() => {
             if (!alive()) return;
+            onlineDown.current = true;
             speakFrom(i, true);
           });
         })
         .catch(() => {
-          clearTimeout(timer);
+          onlineDown.current = true;
           if (alive()) speakFrom(i, true);
         });
       return;
@@ -377,8 +425,10 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
     gen.current += 1; // 作废旧语音可能迟到的 onend/onerror
     cancelSynth();
     cancelled.current = false;
+    onlineDown.current = false;
     setSession(true);
     setPlaying(true);
+    prefetch(at);
     // 有的浏览器（iOS/安卓 WebView）cancel 之后立刻 speak 会被吞掉，给 cancel 一点时间收尾
     window.setTimeout(() => {
       if (!cancelled.current) speakFrom(at);
@@ -434,6 +484,8 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
     gen.current += 1;
     cancelSynth();
     cancelled.current = false;
+    onlineDown.current = false;
+    prefetch(at);
     window.setTimeout(() => {
       if (!cancelled.current) speakFrom(at);
     }, 90);
@@ -445,6 +497,7 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
     voiceIdRef.current = id;
     setVoiceId(id);
     saveVoicePreset(id);
+    onlineDown.current = false;
     if (playingRef.current) restartCurrent();
   };
 
@@ -467,6 +520,13 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
       setIdx(Math.max(0, lines.length - 1));
     }
   }, [lines.length]);
+
+  // 打开课程/晚报、切换难度或完整版时，提前预热当前段与后面两段的在线语音，减少首次点击的等待
+  useEffect(() => {
+    const n = linesRef.current.length;
+    if (n) prefetch(Math.min(idxRef.current, n - 1));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [lines.length, storageKey]);
 
   // 卸载时只停声，不删除进度
   useEffect(
@@ -495,6 +555,7 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
     if (!url) return;
     engineRef.current = 'online';
     setEngine('online');
+    onlineDown.current = false;
     try {
       localStorage.setItem(ENGINE_KEY, 'online');
     } catch {
