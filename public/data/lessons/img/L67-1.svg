@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1180" viewBox="0 0 720 1180" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1180" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1160" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="64" font-size="34" font-weight="700" fill="#2a2723">莫卧儿帝国的舞台</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">北印度 · 中亚通道 · 德干 · 印度洋出口（方位示意，非等比地图）</text>
+
+<polygon points="60,190 150,160 240,200 330,160 430,195 520,155 610,190 660,175 660,150 60,150" fill="#dcd6c4" stroke="#8a8175" stroke-width="1.5"/>
+<text x="430" y="188" font-size="18" fill="#5c554a">喜马拉雅山脉</text>
+
+<path d="M60 235 Q150 215 250 245" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+
+<path d="M640 330 Q480 305 330 322 Q200 342 90 362" fill="none" stroke="#3b6a8f" stroke-width="4"/>
+<text x="500" y="300" font-size="18" fill="#3b6a8f">恒河</text>
+<path d="M300 250 Q288 330 292 400 Q296 440 310 480" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+<text x="318" y="300" font-size="17" fill="#3b6a8f">亚穆纳河</text>
+
+<ellipse cx="330" cy="700" rx="150" ry="110" fill="#e4dcc6" stroke="#a8874a" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="292" y="694" font-size="20" fill="#7a6230">德干高原</text>
+<text x="252" y="722" font-size="16" fill="#5c554a">十七世纪后帝国</text>
+<text x="252" y="744" font-size="16" fill="#5c554a">用兵最久的边疆</text>
+
+<path d="M60 960 Q160 935 250 960" fill="none" stroke="#8a8175" stroke-width="3"/>
+<text x="60" y="930" font-size="18" fill="#5c554a">阿拉伯海</text>
+<path d="M560 960 Q630 940 660 960" fill="none" stroke="#8a8175" stroke-width="3"/>
+<text x="528" y="992" font-size="18" fill="#5c554a">孟加拉湾</text>
+
+<path d="M120 300 Q170 260 250 270 Q340 280 380 330 Q420 360 470 375 Q520 385 570 390" fill="none" stroke="#a8874a" stroke-width="16" stroke-opacity="0.45"/>
+<text x="340" y="462" font-size="16" fill="#7a6230">阿克巴时代核心统治区（示意）</text>
+
+<circle cx="96" cy="205" r="7" fill="#b5322b"/>
+<text x="110" y="201" font-size="19" fill="#2a2723">喀布尔</text>
+<text x="110" y="222" font-size="15" fill="#5c554a">1504年巴布尔以此为据</text>
+
+<circle cx="330" cy="205" r="7" fill="#b5322b"/>
+<text x="345" y="201" font-size="19" fill="#2a2723">拉合尔</text>
+<text x="345" y="222" font-size="15" fill="#5c554a">西北门户与采邑重镇</text>
+
+<circle cx="122" cy="320" r="7" fill="#b5322b"/>
+<text x="136" y="316" font-size="19" fill="#2a2723">帕尼帕特</text>
+<text x="136" y="341" font-size="15" fill="#5c554a">1526年决战地</text>
+
+<circle cx="258" cy="300" r="7" fill="#b5322b"/>
+<text x="272" y="296" font-size="19" fill="#2a2723">德里</text>
+<text x="272" y="317" font-size="15" fill="#5c554a">苏丹国旧都</text>
+
+<circle cx="252" cy="378" r="7" fill="#b5322b"/>
+<text x="266" y="374" font-size="19" fill="#2a2723">阿格拉</text>
+<text x="266" y="395" font-size="15" fill="#5c554a">莫卧儿都城</text>
+
+<circle cx="192" cy="428" r="7" fill="#b5322b"/>
+<text x="206" y="424" font-size="18" fill="#2a2723">法泰赫普尔西克里</text>
+<text x="206" y="445" font-size="15" fill="#5c554a">1574年营建的新都</text>
+
+<circle cx="256" cy="508" r="7" fill="#b5322b"/>
+<text x="270" y="504" font-size="19" fill="#2a2723">马尔瓦</text>
+<text x="270" y="525" font-size="15" fill="#5c554a">1561年征服</text>
+
+<circle cx="188" cy="548" r="7" fill="#b5322b"/>
+<text x="202" y="544" font-size="19" fill="#2a2723">古吉拉特</text>
+<text x="202" y="565" font-size="15" fill="#5c554a">1573年归附</text>
+
+<circle cx="108" cy="608" r="7" fill="#b5322b"/>
+<text x="122" y="604" font-size="19" fill="#2a2723">苏拉特港</text>
+<text x="122" y="625" font-size="15" fill="#5c554a">1612年英商驻此</text>
+
+<circle cx="558" cy="398" r="7" fill="#b5322b"/>
+<text x="572" y="394" font-size="19" fill="#2a2723">孟加拉</text>
+<text x="572" y="415" font-size="15" fill="#5c554a">棉布与胡椒产地</text>
+
+<circle cx="300" cy="668" r="7" fill="#b5322b"/>
+<text x="314" y="664" font-size="19" fill="#2a2723">德干</text>
+<text x="314" y="685" font-size="15" fill="#5c554a">奥朗则布的战场</text>
+
+<circle cx="252" cy="712" r="7" fill="#b5322b"/>
+<text x="266" y="708" font-size="18" fill="#2a2723">艾哈迈德讷格尔</text>
+<text x="266" y="729" font-size="15" fill="#5c554a">1598—1599年归附</text>
+
+<path d="M96 205 Q100 250 122 312" fill="none" stroke="#b5322b" stroke-width="4" stroke-dasharray="9 6"/>
+<path d="M122 312 l -8 -14 l 17 4 z" fill="#b5322b"/>
+<text x="34" y="300" font-size="17" fill="#b5322b">巴布尔进军</text>
+
+<path d="M252 378 Q215 460 190 540" fill="none" stroke="#b5322b" stroke-width="4"/>
+<path d="M190 540 l -10 -13 l 18 2 z" fill="#b5322b"/>
+<path d="M252 378 Q400 350 552 394" fill="none" stroke="#3d6b5e" stroke-width="4"/>
+<path d="M552 394 l -16 -8 l 5 17 z" fill="#3d6b5e"/>
+<path d="M252 378 Q250 520 258 700" fill="none" stroke="#a8874a" stroke-width="4"/>
+<path d="M258 700 l -12 -15 l 19 4 z" fill="#a8874a"/>
+
+<rect x="40" y="1006" width="640" height="92" fill="#efe7d2" stroke="#d9cfb8" stroke-width="1.5"/>
+<rect x="56" y="1024" width="26" height="16" fill="#a8874a" fill-opacity="0.45" stroke="#a8874a" stroke-width="1"/>
+<text x="92" y="1038" font-size="17" fill="#2a2723">核心统治区（示意）</text>
+<line x1="56" y1="1062" x2="82" y2="1062" stroke="#b5322b" stroke-width="4" stroke-dasharray="9 6"/>
+<text x="92" y="1068" font-size="17" fill="#2a2723">巴布尔进军路线</text>
+<line x1="300" y1="1062" x2="326" y2="1062" stroke="#3d6b5e" stroke-width="4"/>
+<text x="336" y="1068" font-size="17" fill="#2a2723">向孟加拉的征服</text>
+<line x1="520" y1="1062" x2="546" y2="1062" stroke="#a8874a" stroke-width="4"/>
+<text x="556" y="1068" font-size="17" fill="#2a2723">德干战争</text>
+<text x="40" y="1140" font-size="17" fill="#8a8175">示意图 · 据巴布尔《回忆录》、阿布·法兹尔《阿克巴本纪》与今印度地望绘制</text>
+</svg>

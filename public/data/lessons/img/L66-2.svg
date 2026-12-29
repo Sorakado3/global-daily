@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1060" viewBox="0 0 720 1060" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1060" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1040" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="58" font-size="34" font-weight="700" fill="#2a2723">从索古特到君士坦丁堡</text>
+<text x="40" y="92" font-size="20" fill="#5c554a">1299—1453年：一次征服如何变成一台制度机器</text>
+<path d="M112 152 V884" stroke="#c9bda0" stroke-width="3"/>
+<circle cx="112" cy="866" r="7" fill="#b5322b"/>
+<circle cx="112" cy="866" r="3" fill="#f6f1e3"/>
+<g font-size="24" fill="#2a2723">
+<circle cx="112" cy="170" r="7" fill="#b5322b"/><text x="88" y="178" font-size="26" font-weight="700" fill="#a8874a" text-anchor="end">1299</text><text x="140" y="178">索古特贝伊自立，帝国起点</text>
+<circle cx="112" cy="233" r="7" fill="#b5322b"/><text x="88" y="241" font-size="26" font-weight="700" fill="#a8874a" text-anchor="end">1326</text><text x="140" y="241">奥尔汗取布尔萨，奥斯曼设都</text>
+<circle cx="112" cy="296" r="6" fill="#2a2723"/><text x="88" y="304" font-size="26" font-weight="700" fill="#a8874a" text-anchor="end">1331</text><text x="140" y="304">塞尔柱苏丹被杀，安纳托利亚分裂</text>
+<circle cx="112" cy="359" r="6" fill="#2a2723"/><text x="88" y="367" font-size="26" font-weight="700" fill="#a8874a" text-anchor="end">1347</text><text x="140" y="367">黑死病扫过安纳托利亚与爱琴</text>
+<circle cx="112" cy="422" r="7" fill="#b5322b"/><text x="88" y="430" font-size="26" font-weight="700" fill="#a8874a" text-anchor="end">1354</text><text x="140" y="430">加尼沙里常备步兵成形</text>
+<circle cx="112" cy="485" r="7" fill="#b5322b"/><text x="88" y="493" font-size="26" font-weight="700" fill="#a8874a" text-anchor="end">1361</text><text x="140" y="493">阿德里安堡陷落，欧亚陆桥打通</text>
+<circle cx="112" cy="548" r="7" fill="#b5322b"/><text x="88" y="556" font-size="26" font-weight="700" fill="#a8874a" text-anchor="end">1389</text><text x="140" y="556">科索沃战役，苏丹穆拉德阵亡</text>
+<circle cx="112" cy="611" r="7" fill="#b5322b"/><text x="88" y="619" font-size="26" font-weight="700" fill="#a8874a" text-anchor="end">1396</text><text x="140" y="619">尼科波利斯击溃十字军联军</text>
+<circle cx="112" cy="674" r="7" fill="#b5322b"/><text x="88" y="682" font-size="26" font-weight="700" fill="#a8874a" text-anchor="end">1402</text><text x="140" y="682">安卡拉败于帖木儿，苏丹被俘</text>
+<circle cx="112" cy="737" r="6" fill="#2a2723"/><text x="88" y="745" font-size="26" font-weight="700" fill="#a8874a" text-anchor="end">1413</text><text x="140" y="745">穆罕默德一世重建，结束大空位</text>
+<circle cx="112" cy="800" r="7" fill="#b5322b"/><text x="88" y="808" font-size="26" font-weight="700" fill="#a8874a" text-anchor="end">1444</text><text x="140" y="808">瓦尔纳败十字军，进军巴尔干</text>
+</g>
+<circle cx="112" cy="866" r="8" fill="#b5322b"/>
+<text x="88" y="874" font-size="26" font-weight="700" fill="#b5322b" text-anchor="end">1453</text>
+<text x="140" y="874" font-size="24" font-weight="700" fill="#2a2723">君士坦丁堡陷落，帝国重心东移</text>
+<rect x="40" y="906" width="640" height="106" fill="#f3ecdb" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="62" y="938" font-size="19" fill="#5f584c">红点为改变格局的节点：设都、建军、破城；</text>
+<text x="62" y="966" font-size="19" fill="#5f584c">墨点为背景事件：分裂、疫情、重建与疫情。</text>
+<text x="62" y="994" font-size="19" fill="#5f584c">每一步都把新地方编进旧帝国的税册与法度。</text>
+<text x="40" y="1036" font-size="17" fill="#8a8175">示意图 · 据奥斯曼编年史与通行断代研究绘制</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1080" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1060" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">泰姬陵的形制与尺度</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">沙贾汗在位时营建：1632年动工，主体在1650年代初基本落成</text>
+
+<rect x="110" y="700" width="500" height="60" fill="#e7dfc9" stroke="#a8874a" stroke-width="2"/>
+<text x="120" y="726" font-size="17" fill="#5c554a">大理石台基</text>
+<text x="120" y="750" font-size="16" fill="#8a8175">高约7米</text>
+
+<rect x="280" y="480" width="160" height="220" fill="#f0ece0" stroke="#b5322b" stroke-width="2.5"/>
+<path d="M296 480 Q296 356 360 330 Q424 356 424 480 Z" fill="#efe9db" stroke="#b5322b" stroke-width="2.5"/>
+<line x1="360" y1="330" x2="360" y2="286" stroke="#b5322b" stroke-width="2"/>
+<circle cx="360" cy="280" r="7" fill="none" stroke="#b5322b" stroke-width="2"/>
+<path d="M335 700 L335 610 Q335 570 360 570 Q385 570 385 610 L385 700" fill="#e0d8c4" stroke="#b5322b" stroke-width="2"/>
+<rect x="292" y="470" width="26" height="26" fill="none" stroke="#a8874a" stroke-width="2"/>
+<rect x="402" y="470" width="26" height="26" fill="none" stroke="#a8874a" stroke-width="2"/>
+
+<rect x="212" y="452" width="17" height="248" fill="#f0ece0" stroke="#b5322b" stroke-width="2"/>
+<rect x="206" y="436" width="29" height="18" fill="none" stroke="#a8874a" stroke-width="2"/>
+<rect x="491" y="452" width="17" height="248" fill="#f0ece0" stroke="#b5322b" stroke-width="2"/>
+<rect x="485" y="436" width="29" height="18" fill="none" stroke="#a8874a" stroke-width="2"/>
+<rect x="243" y="496" width="13" height="204" fill="#efe9db" stroke="#8a8175" stroke-width="1.8"/>
+<rect x="464" y="496" width="13" height="204" fill="#efe9db" stroke="#8a8175" stroke-width="1.8"/>
+
+<line x1="60" y1="760" x2="660" y2="760" stroke="#3d6b5e" stroke-width="2"/>
+<line x1="40" y1="800" x2="680" y2="800" stroke="#3d6b5e" stroke-width="3"/>
+<text x="44" y="788" font-size="17" fill="#3d6b5e">花园轴线与四分水道</text>
+<text x="470" y="828" font-size="18" fill="#3b6a8f">亚穆纳河</text>
+<path d="M360 800 Q430 786 500 800 Q570 814 640 800" fill="none" stroke="#3b6a8f" stroke-width="3"/>
+
+<line x1="80" y1="700" x2="80" y2="280" stroke="#8a8175" stroke-width="1.5"/>
+<path d="M80 280 l -6 12 l 12 0 z" fill="#8a8175"/>
+<path d="M80 700 l -6 -12 l 12 0 z" fill="#8a8175"/>
+<text x="60" y="500" font-size="17" fill="#5c554a" transform="rotate(-90 60 500)">陵墓总高约73米</text>
+
+
+<text x="420" y="244" font-size="18" fill="#b5322b">洋葱顶，高约35米</text>
+<line x1="424" y1="250" x2="372" y2="278" stroke="#b5322b" stroke-width="1.5"/>
+<line x1="545" y1="445" x2="508" y2="445" stroke="#b5322b" stroke-width="1.5"/>
+<text x="552" y="450" font-size="17" fill="#b5322b">宣礼塔，高约40米</text>
+
+<text x="436" y="512" font-size="17" fill="#b5322b">主殿</text>
+<text x="392" y="650" font-size="17" fill="#b5322b">拱门</text>
+<line x1="418" y1="500" x2="472" y2="522" stroke="#a8874a" stroke-width="1.5"/>
+<text x="478" y="530" font-size="16" fill="#7a6230">四角凉亭</text>
+
+<rect x="40" y="866" width="640" height="106" fill="#efe7d2" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="896" font-size="19" fill="#2a2723">两种材料，两种政治</text>
+<rect x="60" y="912" width="26" height="18" fill="#b5322b" fill-opacity="0.8" stroke="#b5322b" stroke-width="1"/>
+<text x="98" y="927" font-size="17" fill="#2a2723">红砂岩：法泰赫普尔西克里与阿格拉堡的墙面与柱础</text>
+<rect x="60" y="940" width="26" height="18" fill="#f0ece0" stroke="#8a8175" stroke-width="1.5"/>
+<text x="98" y="955" font-size="17" fill="#2a2723">白色大理石：泰姬陵的主体，以莹润对撞恒河的光</text>
+
+<text x="40" y="1012" font-size="17" fill="#8a8175">示意图 · 据泰姬陵实测尺度与莫卧儿陵墓建筑形制绘制</text>
+<text x="40" y="1038" font-size="17" fill="#8a8175">示意图 · 世界历史长卷</text>
+</svg>

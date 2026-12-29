@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="8" y="8" width="624" height="424" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="30" y="50" font-size="26" font-weight="700" fill="#2a2723">扎布特：把土地量成数字</text>
+<text x="30" y="78" font-size="17" fill="#5c554a">阿克巴时期在托达·马尔主持下推行</text>
+
+<rect x="30" y="96" width="330" height="50" fill="#efe7d2" stroke="#b5322b" stroke-width="1.8"/>
+<text x="46" y="118" font-size="18" fill="#2a2723">一、清丈土地</text>
+<text x="46" y="138" font-size="15" fill="#5c554a">逐块丈量，按土壤与灌溉分等</text>
+<path d="M195 148 l -7 -11 l 14 0 z" fill="#b5322b"/>
+
+<rect x="30" y="156" width="330" height="50" fill="#efe7d2" stroke="#b5322b" stroke-width="1.8"/>
+<text x="46" y="178" font-size="18" fill="#2a2723">二、定出税率</text>
+<text x="46" y="198" font-size="15" fill="#5c554a">名义约收成十分之一至五分之一</text>
+<path d="M195 208 l -7 -11 l 14 0 z" fill="#b5322b"/>
+
+<rect x="30" y="216" width="330" height="50" fill="#efe7d2" stroke="#b5322b" stroke-width="1.8"/>
+<text x="46" y="238" font-size="18" fill="#2a2723">三、折算实物</text>
+<text x="46" y="258" font-size="15" fill="#5c554a">折成金币或作物，运抵府库</text>
+<path d="M195 268 l -7 -11 l 14 0 z" fill="#b5322b"/>
+
+<rect x="30" y="276" width="330" height="50" fill="#efe7d2" stroke="#b5322b" stroke-width="1.8"/>
+<text x="46" y="298" font-size="18" fill="#2a2723">四、村社代征</text>
+<text x="46" y="318" font-size="15" fill="#5c554a">头人与书吏协助收取并担保</text>
+<path d="M195 328 l -7 -11 l 14 0 z" fill="#b5322b"/>
+
+<rect x="30" y="336" width="330" height="50" fill="#efe7d2" stroke="#b5322b" stroke-width="1.8"/>
+<text x="46" y="358" font-size="18" fill="#2a2723">五、核定与减免</text>
+<text x="46" y="378" font-size="15" fill="#5c554a">账目上报，灾年可核减</text>
+
+<text x="392" y="118" font-size="16" fill="#a8874a">谁来量</text>
+<text x="392" y="140" font-size="15" fill="#5c554a">托达·马尔</text>
+<text x="392" y="160" font-size="15" fill="#5c554a">领测量队</text>
+
+<text x="392" y="200" font-size="16" fill="#a8874a">按什么收</text>
+<text x="392" y="222" font-size="15" fill="#5c554a">金币与作物</text>
+<text x="392" y="242" font-size="15" fill="#5c554a">外加村社摊派</text>
+
+<text x="392" y="282" font-size="16" fill="#a8874a">谁承担</text>
+<text x="392" y="304" font-size="15" fill="#5c554a">连年耕作的</text>
+<text x="392" y="324" font-size="15" fill="#5c554a">农户与无地者</text>
+
+<text x="392" y="364" font-size="15" fill="#8a8175">名义税率与实收</text>
+<text x="392" y="384" font-size="15" fill="#8a8175">常有很大差距</text>
+<text x="30" y="418" font-size="15" fill="#8a8175">示意图 · 据阿布·法兹尔《阿克巴制度》与阿克巴时期土地清丈的记载绘制</text>
+</svg>

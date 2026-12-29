@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1290" viewBox="0 0 720 1290" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1290" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1270" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">莫卧儿王朝的君主与节点</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">1483—1707年（时间轴按实际年份比例绘制）</text>
+
+<line x1="70" y1="300" x2="655" y2="300" stroke="#2a2723" stroke-width="2"/>
+<text x="60" y="288" font-size="17" fill="#5c554a">1483</text>
+<text x="300" y="288" font-size="17" fill="#5c554a">1550</text>
+<text x="615" y="288" font-size="17" fill="#5c554a">1707</text>
+
+<rect x="146" y="140" width="10" height="160" fill="#b5322b"/>
+<text x="60" y="130" font-size="19" fill="#b5322b">巴布尔</text>
+<text x="60" y="322" font-size="15" fill="#5c554a">1526—1530</text>
+
+<rect x="156" y="140" width="22" height="160" fill="#3d6b5e"/>
+<text x="196" y="130" font-size="19" fill="#3d6b5e">胡马雍</text>
+<text x="188" y="322" font-size="15" fill="#5c554a">1530—1540 · 1555—1556</text>
+
+<rect x="178" y="140" width="12" height="160" fill="#8a8175"/>
+<text x="150" y="108" font-size="17" fill="#5c554a">舍尔沙</text>
+
+<rect x="198" y="140" width="126" height="160" fill="#a8874a"/>
+<text x="232" y="108" font-size="19" fill="#7a6230">阿克巴 1556—1605</text>
+
+<rect x="324" y="140" width="54" height="160" fill="#3b6a8f"/>
+<text x="336" y="130" font-size="19" fill="#3b6a8f">贾汉吉尔</text>
+
+<rect x="378" y="140" width="78" height="160" fill="#3d6b5e"/>
+<text x="384" y="130" font-size="19" fill="#3d6b5e">沙贾汗</text>
+
+<rect x="456" y="140" width="122" height="160" fill="#b5322b"/>
+<text x="470" y="130" font-size="19" fill="#b5322b">奥朗则布 1658—1707</text>
+
+<text x="60" y="366" font-size="19" fill="#2a2723">王位更替之外，帝国的每一次扩张都对应着一次财政重算</text>
+
+<line x1="60" y1="392" x2="660" y2="392" stroke="#d9cfb8" stroke-width="2"/>
+
+<text x="60" y="432" font-size="20" font-weight="700" fill="#2a2723">关键节点</text>
+
+<g font-size="18" fill="#2a2723">
+<text x="60" y="470"><tspan fill="#b5322b" font-weight="700">1483年</tspan><tspan dx="12">巴布尔生于费尔干纳，父系为帖木儿后裔</tspan></text>
+<text x="60" y="508"><tspan fill="#b5322b" font-weight="700">1504年</tspan><tspan dx="12">巴布尔据喀布尔，以此为进攻印度的基地</tspan></text>
+<text x="60" y="546"><tspan fill="#b5322b" font-weight="700">1526年4月</tspan><tspan dx="12">帕尼帕特败洛迪王朝军，德里苏丹国终结</tspan></text>
+<text x="60" y="584"><tspan fill="#b5322b" font-weight="700">1530年</tspan><tspan dx="12">巴布尔去世，胡马雍在阿格拉即位</tspan></text>
+<text x="60" y="622"><tspan fill="#b5322b" font-weight="700">1540年</tspan><tspan dx="12">舍尔沙击败胡马雍，苏尔王朝统治德里</tspan></text>
+<text x="60" y="660"><tspan fill="#b5322b" font-weight="700">1555—1556年</tspan><tspan dx="12">胡马雍复位后去世，阿克巴十三岁继位</tspan></text>
+<text x="60" y="698"><tspan fill="#b5322b" font-weight="700">1561—1562年</tspan><tspan dx="12">征服马尔瓦，拉贾普特诸王结盟</tspan></text>
+<text x="60" y="736"><tspan fill="#b5322b" font-weight="700">1573年</tspan><tspan dx="12">古吉拉特归附，帝国取得西海岸出海口</tspan></text>
+<text x="60" y="774"><tspan fill="#b5322b" font-weight="700">1574年</tspan><tspan dx="12">营建法泰赫普尔西克里，五年后废弃</tspan></text>
+<text x="60" y="812"><tspan fill="#b5322b" font-weight="700">1579年</tspan><tspan dx="12">颁布无谬敕令，1582年创立丁·伊拉希</tspan></text>
+<text x="60" y="850"><tspan fill="#b5322b" font-weight="700">1605年</tspan><tspan dx="12">阿克巴去世，帝国版图与税制同时定型</tspan></text>
+<text x="60" y="888"><tspan fill="#b5322b" font-weight="700">1612年</tspan><tspan dx="12">东印度公司在苏拉特取得贸易特许</tspan></text>
+<text x="60" y="926"><tspan fill="#b5322b" font-weight="700">1632年</tspan><tspan dx="12">泰姬陵动工，主体工程历时近二十年</tspan></text>
+<text x="60" y="964"><tspan fill="#b5322b" font-weight="700">1658年</tspan><tspan dx="12">奥朗则布即位，德干战争随即展开</tspan></text>
+<text x="60" y="1002"><tspan fill="#b5322b" font-weight="700">1674年</tspan><tspan dx="12">希瓦吉称王，马拉塔势力坐大</tspan></text>
+<text x="60" y="1040"><tspan fill="#b5322b" font-weight="700">1699年</tspan><tspan dx="12">锡克教卡尔萨成立</tspan></text>
+<text x="60" y="1078"><tspan fill="#b5322b" font-weight="700">1707年</tspan><tspan dx="12">奥朗则布去世，帝国进入继承战争</tspan></text>
+<text x="60" y="1116"><tspan fill="#b5322b" font-weight="700">1739年</tspan><tspan dx="12">纳迪尔沙洗劫德里，孔雀宝座被掠走</tspan></text>
+<text x="60" y="1154"><tspan fill="#b5322b" font-weight="700">1757年</tspan><tspan dx="12">普拉西之战，英国东印度公司取得孟加拉</tspan></text>
+</g>
+
+<line x1="60" y1="1194" x2="660" y2="1194" stroke="#d9cfb8" stroke-width="2"/>
+<text x="60" y="1232" font-size="17" fill="#8a8175">示意图 · 据巴布尔《回忆录》、阿布·法兹尔《阿克巴本纪》与后世编年所记年份绘制</text>
+<text x="60" y="1258" font-size="17" fill="#8a8175">示意图 · 世界历史长卷</text>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1180" viewBox="0 0 720 1180" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1180" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1160" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="58" font-size="34" font-weight="700" fill="#2a2723">1453年围城的因果与战术</text>
+<text x="40" y="92" font-size="20" fill="#5c554a">陆墙轰击、陆上行舟与热那亚中立：一条链条上的六个环节</text>
+<rect x="40" y="120" width="640" height="540" fill="#efe9d6" stroke="#d9cfb8" stroke-width="1.5"/>
+<rect x="40" y="120" width="640" height="170" fill="#cfe0e4"/>
+<path d="M620 185 C585 218 540 240 470 258" fill="none" stroke="#a8874a" stroke-width="4" stroke-dasharray="10 7"/>
+<path d="M462 252 L478 256 L468 266 Z" fill="#a8874a"/>
+<text x="615" y="152" font-size="19" fill="#2a2723" text-anchor="end">船队自陆上拖入金角湾</text>
+<text x="655" y="252" font-size="17" fill="#3b6a8f" text-anchor="end">博斯普鲁斯海峡</text>
+<text x="392" y="284" font-size="19" fill="#3b6a8f" text-anchor="start">金角湾</text>
+<path d="M96 168 L132 168 L124 186 L102 186 Z" fill="#2a2723"/>
+<path d="M114 168 L114 156 L114 168" stroke="#2a2723" stroke-width="2"/>
+<text x="125" y="158" font-size="19" fill="#2a2723">热那亚商船：保持中立</text>
+<text x="125" y="212" font-size="17" fill="#5f584c">停在加拉塔观望，两不相帮</text>
+<rect x="620" y="290" width="60" height="370" fill="#cfe0e4"/>
+<text transform="translate(662,560) rotate(-90)" font-size="18" fill="#3b6a8f">马尔马拉海</text>
+<path d="M300 330 L300 400" stroke="#b5322b" stroke-width="10" stroke-linecap="butt"/>
+<path d="M300 448 L300 520" stroke="#b5322b" stroke-width="10" stroke-linecap="butt"/>
+<path d="M300 400 L288 414 L312 424 L290 440 L306 448" fill="none" stroke="#b5322b" stroke-width="5"/>
+<g fill="#b5322b">
+<rect x="292" y="322" width="16" height="16"/>
+<rect x="292" y="362" width="16" height="16"/>
+<rect x="292" y="500" width="16" height="16"/>
+</g>
+<text x="285" y="352" font-size="24" font-weight="600" fill="#2a2723" text-anchor="end">狄奥多西陆墙</text>
+<text x="318" y="428" font-size="19" font-weight="700" fill="#b5322b">突破口</text>
+<circle cx="150" cy="410" r="27" fill="#f6f1e3" stroke="#2a2723" stroke-width="4"/>
+<circle cx="150" cy="410" r="9" fill="#2a2723"/>
+<path d="M177 403 L255 403 L255 417 L177 417 Z" fill="#2a2723"/>
+<text x="150" y="362" font-size="24" font-weight="600" fill="#2a2723" text-anchor="middle">乌尔班巨炮</text>
+<text x="150" y="474" font-size="17" fill="#5f584c" text-anchor="middle">十七吨级铸铁巨炮</text>
+<path d="M180 366 Q240 348 288 396" fill="none" stroke="#8a8175" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="238" y="320" font-size="18" fill="#5f584c" text-anchor="middle">射程约1600米</text>
+<rect x="330" y="320" width="280" height="200" fill="#efe9d6" stroke="#b3a68a" stroke-width="2"/>
+<text x="350" y="366" font-size="24" font-weight="600" fill="#2a2723">城内：居民区与守军</text>
+<text x="350" y="400" font-size="19" fill="#5f584c">圣索菲亚大教堂、清真寺与街坊</text>
+<text x="350" y="478" font-size="19" fill="#5f584c">君士坦丁十一世拒绝退位</text>
+<g fill="#b5322b">
+<rect x="66" y="440" width="14" height="20"/>
+<rect x="90" y="440" width="14" height="20"/>
+<rect x="114" y="440" width="14" height="20"/>
+</g>
+<text x="60" y="500" font-size="19" fill="#2a2723">奥斯曼营地与攻城器械</text>
+<text x="40" y="612" font-size="19" fill="#5f584c">守方据海而攻方据陆：两种地理优势不可兼得，必须绕开它。</text>
+<text x="40" y="642" font-size="19" fill="#5f584c">巨炮破墙、陆上行舟、热那亚弃守，三件事互为因果。</text>
+<text x="40" y="692" font-size="24" font-weight="700" fill="#2a2723">一条因果链：六个环节</text>
+<g font-size="19" font-weight="700" fill="#2a2723">
+<rect x="40" y="708" width="310" height="66" fill="#f3ecdb" stroke="#b3a68a" stroke-width="1.6"/>
+<text x="195" y="736" text-anchor="middle">一 · 热那亚中立</text>
+<text x="195" y="762" font-size="17" font-weight="400" fill="#5f584c" text-anchor="middle">守方失去外援与船</text>
+<path d="M352 741 L368 741" stroke="#b5322b" stroke-width="3"/>
+<path d="M362 735 L372 741 L362 747 Z" fill="#b5322b"/>
+<rect x="372" y="708" width="308" height="66" fill="#f3ecdb" stroke="#b3a68a" stroke-width="1.6"/>
+<text x="526" y="736" text-anchor="middle">二 · 海上封锁</text>
+<text x="526" y="762" font-size="17" font-weight="400" fill="#5f584c" text-anchor="middle">补给只能靠陆路</text>
+<path d="M526 778 L526 800" stroke="#b5322b" stroke-width="3"/>
+<path d="M520 794 L526 804 L532 794 Z" fill="#b5322b"/>
+<rect x="372" y="804" width="308" height="66" fill="#f3ecdb" stroke="#b3a68a" stroke-width="1.6"/>
+<text x="526" y="832" text-anchor="middle">三 · 巨炮轰墙</text>
+<text x="526" y="858" font-size="17" font-weight="400" fill="#5f584c" text-anchor="middle">陆墙出现缺口</text>
+<path d="M368 837 L352 837" stroke="#b5322b" stroke-width="3"/>
+<path d="M358 831 L348 837 L358 843 Z" fill="#b5322b"/>
+<rect x="40" y="804" width="308" height="66" fill="#f3ecdb" stroke="#b3a68a" stroke-width="1.6"/>
+<text x="194" y="832" text-anchor="middle">六 · 城破与清真寺</text>
+<text x="194" y="858" font-size="17" font-weight="400" fill="#5f584c" text-anchor="middle">帝国重心东移</text>
+<path d="M194 874 L194 900" stroke="#b5322b" stroke-width="3"/>
+<path d="M188 894 L194 904 L200 894 Z" fill="#b5322b"/>
+<rect x="40" y="904" width="308" height="66" fill="#f3ecdb" stroke="#b3a68a" stroke-width="1.6"/>
+<text x="194" y="932" text-anchor="middle">五 · 内湾登陆</text>
+<text x="194" y="958" font-size="17" font-weight="400" fill="#5f584c" text-anchor="middle">横链与守备同时失效</text>
+<path d="M352 937 L368 937" stroke="#b5322b" stroke-width="3"/>
+<path d="M362 931 L372 937 L362 943 Z" fill="#b5322b"/>
+<rect x="372" y="904" width="308" height="66" fill="#f3ecdb" stroke="#b3a68a" stroke-width="1.6"/>
+<text x="526" y="932" text-anchor="middle">四 · 陆上行舟</text>
+<text x="526" y="958" font-size="17" font-weight="400" fill="#5f584c" text-anchor="middle">船队被拖过山岭</text>
+<path d="M40 1004 L680 1004" stroke="#c9bda0" stroke-width="1.5"/>
+<text x="40" y="1040" font-size="19" fill="#5f584c">城墙不是被砸开的，是被绕过又凿开的：五十三天里每一环都在喂给下一环。</text>
+<text x="40" y="1072" font-size="19" fill="#5f584c">代价随后落在城里的人身上，收益则落在三条大陆的税册上。</text>
+<text x="40" y="1116" font-size="17" fill="#8a8175">示意图 · 据《1453——君士坦丁堡之战》等通行史料绘制</text>
+</svg>
