@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1020" viewBox="0 0 720 1020" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1020" fill="#f6f1e3"/><rect x="10" y="10" width="700" height="1000" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">一套制度如何运转</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">札撒定规则 · 怯薛耳目 · 千户万户征发 · 站赤传令收税</text>
+<rect x="230" y="126" width="260" height="80" fill="#fbf0e8" stroke="#b5322b" stroke-width="2.5"/>
+<text x="286" y="164" font-size="26" font-weight="700" fill="#b5322b">大汗</text>
+<text x="256" y="192" font-size="18" fill="#5c554a">由忽里台推举或指定</text>
+<rect x="60" y="246" width="200" height="96" fill="#fffdf8" stroke="#2a2723" stroke-width="2"/>
+<text x="80" y="282" font-size="24" font-weight="700" fill="#2a2723">怯薛</text>
+<text x="80" y="312" font-size="18" fill="#5c554a">亲卫、宫廷、账目</text>
+<text x="80" y="334" font-size="18" fill="#5c554a">诸王子弟入卫为质</text>
+<rect x="300" y="246" width="360" height="96" fill="#fffdf8" stroke="#2a2723" stroke-width="2"/>
+<text x="320" y="282" font-size="24" font-weight="700" fill="#2a2723">札撒</text>
+<text x="320" y="312" font-size="18" fill="#5c554a">抢劫、收编、逃亡、通敌皆有罚</text>
+<text x="320" y="334" font-size="18" fill="#5c554a">重大案件可交受害方处置</text>
+<line x1="330" y1="206" x2="200" y2="246" stroke="#2a2723" stroke-width="2.5"/>
+<line x1="390" y1="206" x2="450" y2="246" stroke="#2a2723" stroke-width="2.5"/>
+<rect x="60" y="392" width="600" height="140" fill="#fffdf8" stroke="#a8874a" stroke-width="2.5"/>
+<text x="80" y="428" font-size="24" font-weight="700" fill="#2a2723">千户制 · 万户制</text>
+<text x="80" y="458" font-size="18" fill="#5c554a">十户 → 百户 → 千户 → 万户：户籍、兵役与赋税合一</text>
+<text x="80" y="484" font-size="18" fill="#5c554a">首领按战功与投奔先后授予；军户免税而须自备马匹随军</text>
+<text x="80" y="510" font-size="18" fill="#5c554a">万户领封地与属民，是帝国分封的基本单位</text>
+<line x1="360" y1="342" x2="360" y2="392" stroke="#a8874a" stroke-width="2.5"/>
+<rect x="60" y="582" width="600" height="130" fill="#fffdf8" stroke="#3d6b5e" stroke-width="2.5"/>
+<text x="80" y="618" font-size="24" font-weight="700" fill="#2a2723">站赤（驿站网络）</text>
+<text x="80" y="648" font-size="18" fill="#5c554a">从蒙古本土经中亚、波斯直抵地中海东岸，换马不换人</text>
+<text x="80" y="674" font-size="18" fill="#5c554a">传递公文、运送援军与贡品，同时收集商旅与间谍情报</text>
+<text x="80" y="700" font-size="18" fill="#5c554a">代价：由地方供养马匹、人手与粮食，后被多次裁撤</text>
+<line x1="360" y1="532" x2="360" y2="582" stroke="#3d6b5e" stroke-width="2.5"/>
+<rect x="60" y="762" width="600" height="160" fill="#fffdf8" stroke="#3b6a8f" stroke-width="2.5"/>
+<text x="80" y="798" font-size="24" font-weight="700" fill="#2a2723">三条流向</text>
+<text x="80" y="832" font-size="18" fill="#b5322b">兵役：牧户 → 千户 → 万户 → 军队</text>
+<text x="80" y="860" font-size="18" fill="#a8874a">税赋：编户农与工匠 → 税吏 → 大汗与诸王</text>
+<text x="80" y="888" font-size="18" fill="#3d6b5e">信息：商人与使者的口音 → 驿站登记簿 → 大汗的耳目</text>
+<text x="80" y="912" font-size="17" fill="#5c554a">同一批人被登记三次，因此帝国既能征税，也能征兵</text>
+<line x1="200" y1="712" x2="200" y2="762" stroke="#b5322b" stroke-width="2.5"/>
+<line x1="420" y1="712" x2="420" y2="762" stroke="#a8874a" stroke-width="2.5"/>
+<line x1="560" y1="712" x2="560" y2="762" stroke="#3d6b5e" stroke-width="2.5"/>
+<text x="40" y="972" font-size="17" fill="#8a8175">示意图 · 据《蒙古秘史》《元史·兵志》《元史·食货志》与拉施特《史集》所记制度绘制</text>
+</svg>

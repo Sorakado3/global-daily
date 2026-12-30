@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/><rect x="8" y="8" width="624" height="424" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="30" y="48" font-size="28" font-weight="700" fill="#2a2723">站赤驿传网络</text>
+<text x="30" y="76" font-size="17" fill="#5c554a">换马不换人：横贯欧亚的通信与运输线</text>
+<line x1="60" y1="200" x2="580" y2="200" stroke="#2a2723" stroke-width="4"/>
+<circle cx="60" cy="200" r="9" fill="#3d6b5e" stroke="#2a2723" stroke-width="1.6"/><text x="20" y="166" font-size="17" fill="#2a2723">大都</text>
+<circle cx="146.5" cy="200" r="9" fill="#3d6b5e" stroke="#2a2723" stroke-width="1.6"/><text x="106.5" y="166" font-size="17" fill="#2a2723">上都</text>
+<circle cx="233" cy="200" r="9" fill="#3d6b5e" stroke="#2a2723" stroke-width="1.6"/><text x="193" y="166" font-size="17" fill="#2a2723">和林</text>
+<circle cx="319.5" cy="200" r="9" fill="#3d6b5e" stroke="#2a2723" stroke-width="1.6"/><text x="279.5" y="166" font-size="17" fill="#2a2723">别失八里</text>
+<circle cx="406" cy="200" r="9" fill="#3d6b5e" stroke="#2a2723" stroke-width="1.6"/><text x="366" y="166" font-size="17" fill="#2a2723">撒马尔罕</text>
+<circle cx="492.5" cy="200" r="9" fill="#3d6b5e" stroke="#2a2723" stroke-width="1.6"/><text x="452.5" y="166" font-size="17" fill="#2a2723">大不里士</text>
+<circle cx="579" cy="200" r="9" fill="#3d6b5e" stroke="#2a2723" stroke-width="1.6"/><text x="539" y="166" font-size="17" fill="#2a2723">阿勒颇</text>
+<path d="M60 200 L580 200" stroke="#3d6b5e" stroke-width="1.6" stroke-dasharray="6 6"/>
+<rect x="40" y="240" width="270" height="150" fill="#fffdf8" stroke="#d9cfb8" stroke-width="1.6"/>
+<text x="58" y="272" font-size="20" font-weight="700" fill="#2a2723">驿站承担三件事</text>
+<text x="58" y="304" font-size="17" fill="#5c554a">传公文：敕令数十天可达伊利汗国</text>
+<text x="58" y="332" font-size="17" fill="#5c554a">运人货：援军、伤兵、贡品接力</text>
+<text x="58" y="360" font-size="17" fill="#5c554a">收情报：登记过往使者与货物</text>
+<rect x="330" y="240" width="270" height="150" fill="#fffdf8" stroke="#d9cfb8" stroke-width="1.6"/>
+<text x="348" y="272" font-size="20" font-weight="700" fill="#b5322b">代价与结局</text>
+<text x="348" y="304" font-size="17" fill="#5c554a">驿站由地方养马出人运粮</text>
+<text x="348" y="332" font-size="17" fill="#5c554a">伊利汗与元朝后来多次裁撤</text>
+<text x="348" y="360" font-size="17" fill="#5c554a">驿传制度影响了此后的欧亚</text>
+<text x="30" y="418" font-size="16" fill="#8a8175">示意图 · 据《元史·兵志》及伊利汗国波斯史料所记驿制绘制</text>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+
+<text x="40" y="58" font-size="34" font-weight="700" fill="#2a2723">从 1405 到 1433：一次停摆</text>
+<text x="40" y="92" font-size="20" fill="#5c554a">上：七次远航的年份 · 下：三条同时收紧的绳子</text>
+<rect x="40" y="120" width="640" height="300" fill="#f2ecda" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="62" y="152" font-size="24" font-weight="700" fill="#2a2723">时间轴</text>
+<path d="M 70 230 L 662 230" stroke="#8a8175" stroke-width="3"/>
+<path d="M 88 230 L 601 230" stroke="#b5322b" stroke-width="4"/>
+<g font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">
+<text x="88" y="206">1405</text><text x="161" y="206">1407</text><text x="235" y="206">1409</text>
+<text x="308" y="206">1413</text><text x="381" y="206">1417</text><text x="455" y="206">1421</text>
+<text x="528" y="206">1425</text><text x="601" y="206">1433</text>
+</g>
+<g fill="#b5322b">
+<circle cx="88" cy="230" r="7"/><circle cx="161" cy="230" r="7"/><circle cx="235" cy="230" r="7"/>
+<circle cx="308" cy="230" r="7"/><circle cx="381" cy="230" r="7"/><circle cx="455" cy="230" r="7"/>
+<circle cx="601" cy="230" r="7"/>
+</g>
+<circle cx="528" cy="230" r="9" fill="#f6f1e3" stroke="#8a8175" stroke-width="4"/>
+<g font-size="16" fill="#5c554a" text-anchor="middle">
+<text x="88" y="264">首航占城</text>
+<text x="161" y="264">擒陈祖义</text>
+<text x="235" y="264">再攻锡兰</text>
+<text x="308" y="264">十九国贡</text>
+<text x="381" y="264">迁都北京</text>
+<text x="455" y="264">护使臣归</text>
+<text x="528" y="264">停造宝船</text>
+<text x="601" y="264">末次归航</text>
+</g>
+<g font-size="16" fill="#7a7264" text-anchor="middle">
+<text x="88" y="288">抵麻林</text>
+<text x="161" y="288">献麒麟</text>
+<text x="235" y="288">犀牛入贡</text>
+<text x="308" y="288">至木骨都束</text>
+<text x="381" y="288">运回异兽</text>
+<text x="455" y="288">十九国使臣</text>
+<text x="528" y="288">守备南京</text>
+<text x="601" y="288">此后再无</text>
+</g>
+<text x="40" y="452" font-size="26" font-weight="700" fill="#2a2723">为什么停下：三条同时收紧的绳子</text>
+<g>
+<rect x="40" y="470" width="204" height="176" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="60" y="500" font-size="24" font-weight="700" fill="#2a2723">钱</text>
+<g font-size="18" fill="#2a2723">
+<text x="60" y="534">七次远航皆净支出</text>
+<text x="60" y="562">户部与文官反对</text>
+<text x="60" y="590">江南匠户被摊派</text>
+<text x="60" y="618">宣德朝缺钱仍重启</text>
+</g>
+<rect x="258" y="470" width="204" height="176" fill="#f0ece0" stroke="#a8874a" stroke-width="2"/>
+<text x="278" y="500" font-size="24" font-weight="700" fill="#2a2723">北</text>
+<g font-size="18" fill="#2a2723">
+<text x="278" y="534">五次北征耗银两</text>
+<text x="278" y="562">边防与船队争用</text>
+<text x="278" y="590">瓦剌压力持续</text>
+<text x="278" y="618">土木之变后更紧</text>
+</g>
+<rect x="476" y="470" width="204" height="176" fill="#e4ebe6" stroke="#3d6b5e" stroke-width="2"/>
+<text x="496" y="500" font-size="24" font-weight="700" fill="#2a2723">皇帝</text>
+<g font-size="18" fill="#2a2723">
+<text x="496" y="534">成祖崩后转向</text>
+<text x="496" y="562">仁宗停船停造</text>
+<text x="496" y="590">宣宗因诸番不至重启</text>
+<text x="496" y="618">档案散佚难动员</text>
+</g>
+</g>
+<path d="M 142 646 L 142 676 M 360 646 L 360 676 M 578 646 L 578 676" stroke="#8a8175" stroke-width="2.5"/>
+<path d="M 142 676 L 578 676" stroke="#8a8175" stroke-width="2.5"/>
+<path d="M 360 676 L 360 700" stroke="#8a8175" stroke-width="2.5"/>
+<polygon points="360,700 352,688 368,688" fill="#8a8175"/>
+<rect x="150" y="700" width="420" height="76" fill="#f7e3dc" stroke="#b5322b" stroke-width="2.5"/>
+<text x="360" y="732" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">1433 年：末次归航</text>
+<text x="360" y="760" font-size="19" fill="#2a2723" text-anchor="middle">此后官方远航停止，朝贡体系仍在运转</text>
+<text x="360" y="826" font-size="19" fill="#5c554a" text-anchor="middle">海禁未松：贸易转入走私，东南沿海倭患自此渐起</text>
+<text x="360" y="856" font-size="19" fill="#5c554a" text-anchor="middle">朝贡名单还在，运货的船没了</text>
+<text x="40" y="940" font-size="17" fill="#7a7264">示意图 · 据《明史·郑和传》《明实录》及今人研究绘制</text>
+</svg>

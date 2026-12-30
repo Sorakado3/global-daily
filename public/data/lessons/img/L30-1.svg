@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1150" viewBox="0 0 720 1150" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1150" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1130" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+
+<text x="40" y="58" font-size="34" font-weight="700" fill="#2a2723">七下西洋：船队走过的海</text>
+<text x="40" y="92" font-size="18" fill="#5c554a">刘家港 → 满剌加 → 古里 → 忽鲁谟斯 → 木骨都束 · 方位示意，非等比投影</text>
+<rect x="40" y="118" width="640" height="790" fill="#dde8ee" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M 700 120 L 610 132 L 566 172 L 552 236 L 566 292 L 600 330 L 640 326 L 672 250 L 700 214 Z" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<path d="M 566 292 L 588 320 L 578 372 L 570 424 L 586 470 L 566 486 L 552 430 L 556 370 L 548 322 Z" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<path d="M 470 320 L 428 344 L 400 392 L 392 452 L 412 500 L 434 512 L 456 470 L 470 400 Z" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<path d="M 352 402 L 318 420 L 288 462 L 262 508 L 274 540 L 306 526 L 330 486 L 356 452 Z" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<path d="M 300 570 L 268 604 L 246 660 L 236 726 L 250 790 L 232 842 L 206 900 L 150 900 L 150 640 L 190 596 L 250 566 Z" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<ellipse cx="600" cy="510" rx="50" ry="12" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<ellipse cx="642" cy="546" rx="44" ry="11" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<ellipse cx="428" cy="556" rx="12" ry="17" fill="#efe6d2" stroke="#8a8175" stroke-width="2"/>
+<text x="640" y="152" font-size="20" font-weight="700" fill="#5c554a">明</text>
+<text x="120" y="386" font-size="20" font-weight="700" fill="#3b6a8f">印度洋</text>
+<text x="300" y="612" font-size="18" font-weight="700" fill="#3b6a8f">阿拉伯海</text>
+<path d="M 620 178 L 586 268 L 638 540 L 566 486 L 414 496 L 428 558 L 288 474 L 226 652 L 250 728" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="11 7"/>
+<polygon points="640,536 630,526 626,540" fill="#b5322b"/>
+<polygon points="566,486 558,494 572,494" fill="#b5322b"/>
+<polygon points="288,474 296,466 296,480" fill="#b5322b"/>
+<polygon points="226,652 234,642 236,656" fill="#b5322b"/>
+<path d="M 250 728 L 232 662 L 296 486 L 420 512 L 566 500 L 640 560 L 592 282 L 616 190" fill="none" stroke="#3d6b5e" stroke-width="3" stroke-dasharray="6 7"/>
+<polygon points="616,190 608,200 622,200" fill="#3d6b5e"/>
+<circle cx="620" cy="178" r="8" fill="#b5322b" stroke="#2a2723" stroke-width="2"/>
+<text x="606" y="150" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">刘家港</text>
+<text x="606" y="172" font-size="17" fill="#5c554a" text-anchor="end">今江苏太仓</text>
+<circle cx="586" cy="268" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="2"/>
+<text x="602" y="256" font-size="24" font-weight="700" fill="#2a2723">占城</text>
+<text x="602" y="278" font-size="17" fill="#5c554a">越南南部</text>
+<circle cx="642" cy="546" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="2"/>
+<text x="660" y="578" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">爪哇</text>
+<circle cx="566" cy="486" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="2"/>
+<text x="556" y="428" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">满剌加</text>
+<text x="556" y="450" font-size="17" fill="#5c554a" text-anchor="end">今马六甲</text>
+<text x="560" y="604" font-size="18" font-weight="700" fill="#3b6a8f" text-anchor="middle">马六甲海峡</text>
+<circle cx="414" cy="496" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="2"/>
+<text x="430" y="486" font-size="24" font-weight="700" fill="#2a2723">古里</text>
+<text x="430" y="508" font-size="17" fill="#5c554a">今印度科泽科德</text>
+<circle cx="428" cy="558" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="2"/>
+<text x="414" y="572" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">锡兰山</text>
+<text x="414" y="594" font-size="17" fill="#5c554a" text-anchor="end">今斯里兰卡</text>
+<circle cx="288" cy="474" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="2"/>
+<text x="272" y="446" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">忽鲁谟斯</text>
+<text x="272" y="494" font-size="17" fill="#5c554a" text-anchor="end">今霍尔木兹</text>
+<circle cx="226" cy="652" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="2"/>
+<text x="210" y="638" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">木骨都束</text>
+<text x="210" y="686" font-size="17" fill="#5c554a" text-anchor="end">今摩加迪沙</text>
+<circle cx="250" cy="728" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="2"/>
+<text x="268" y="736" font-size="24" font-weight="700" fill="#2a2723">麻林</text>
+<text x="268" y="758" font-size="17" fill="#5c554a">今马林迪</text>
+<rect x="58" y="170" width="286" height="146" fill="#f7f1e0" stroke="#a8874a" stroke-width="1.5"/>
+<text x="76" y="200" font-size="22" font-weight="700" fill="#2a2723">季风决定往返</text>
+<path d="M 92 228 L 258 222" stroke="#a8874a" stroke-width="3"/>
+<polygon points="258,222 246,216 246,228" fill="#a8874a"/>
+<text x="92" y="252" font-size="18" fill="#3d6b5e">冬季东北季风：向南推</text>
+<path d="M 258 274 L 92 280" stroke="#3d6b5e" stroke-width="3"/>
+<polygon points="92,280 104,274 104,286" fill="#3d6b5e"/>
+<text x="92" y="300" font-size="18" fill="#3d6b5e">夏季西南季风：送回航</text>
+<rect x="58" y="930" width="604" height="130" fill="#efe6d2" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="74" y="958" font-size="22" font-weight="700" fill="#2a2723">图例</text>
+<path d="M 78 980 L 132 980" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="11 7"/>
+<text x="146" y="987" font-size="19" fill="#2a2723">宝船队去程：1405—1433 年七次往返</text>
+<path d="M 78 1012 L 132 1012" stroke="#3d6b5e" stroke-width="3" stroke-dasharray="6 7"/>
+<text x="146" y="1019" font-size="19" fill="#2a2723">回程：借夏季西南季风东返</text>
+<path d="M 78 1044 L 132 1044" stroke="#a8874a" stroke-width="3"/>
+<text x="146" y="1051" font-size="19" fill="#2a2723">季风方向；灰色块为陆地与岛屿</text>
+<text x="680" y="1112" font-size="17" fill="#7a7264" text-anchor="end">示意图 · 据《郑和航海图》《明史·郑和传》等绘制</text>
+</svg>

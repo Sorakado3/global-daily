@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1120" viewBox="0 0 720 1120" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1120" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1100" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="30" font-weight="700" fill="#2a2723">公元1000年前后的两条贸易路线</text>
+<text x="40" y="94" font-size="18" fill="#5c554a">上：中国的运河—海路体系　下：欧洲的地中海—北海通道（示意图，非等比地图）</text>
+
+<rect x="34" y="120" width="652" height="462" fill="#efe6d2" stroke="#c9bfa6" stroke-width="1.5"/>
+<text x="54" y="152" font-size="24" font-weight="700" fill="#b5322b">中国：内河串起南北，海路通向印度洋</text>
+<path d="M50 196 Q 200 168 380 186 Q 540 200 670 176" fill="none" stroke="#3b6a8f" stroke-width="4"/>
+<text x="470" y="176" font-size="17" fill="#3b6a8f">黄河</text>
+<line x1="50" y1="246" x2="670" y2="246" stroke="#8a8175" stroke-width="1" stroke-dasharray="5 6"/>
+<text x="52" y="236" font-size="17" fill="#5c554a">北方边境：榷场所在</text>
+<path d="M60 520 Q 190 548 320 512" fill="none" stroke="#3b6a8f" stroke-width="4"/>
+<text x="290" y="500" font-size="17" fill="#3b6a8f">长江</text>
+
+<circle cx="200" cy="296" r="10" fill="#b5322b"/>
+<text x="218" y="290" font-size="21" font-weight="700" fill="#2a2723">开封（汴京）</text>
+<text x="218" y="310" font-size="16" fill="#5c554a">人口百万 · 夜市 · 三司</text>
+<circle cx="78" cy="352" r="9" fill="#3d6b5e"/>
+<text x="96" y="346" font-size="20" font-weight="700" fill="#2a2723">成都</text>
+<text x="96" y="368" font-size="16" fill="#5c554a">交子务</text>
+<text x="96" y="390" font-size="15" fill="#5c554a">1023年置</text>
+<path d="M200 300 Q 250 380 292 452" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="9 6"/>
+<text x="120" y="418" font-size="18" fill="#b5322b">汴河—运河</text>
+<circle cx="245" cy="396" r="9" fill="#3d6b5e"/>
+<text x="264" y="392" font-size="18" font-weight="700" fill="#2a2723">汴河漕运</text>
+<circle cx="292" cy="452" r="9" fill="#3d6b5e"/>
+<text x="312" y="448" font-size="20" font-weight="700" fill="#2a2723">临安（江南）</text>
+<text x="312" y="470" font-size="16" fill="#5c554a">稻作高产区</text>
+<circle cx="430" cy="512" r="10" fill="#b5322b"/>
+<text x="448" y="506" font-size="21" font-weight="700" fill="#2a2723">泉州</text>
+<text x="448" y="528" font-size="16" fill="#5c554a">市舶司1087年置</text>
+<circle cx="300" cy="548" r="9" fill="#3d6b5e"/>
+<text x="146" y="554" font-size="18" font-weight="700" fill="#2a2723">广州（市舶司）</text>
+<path d="M430 512 Q 530 536 646 520" fill="none" stroke="#a8874a" stroke-width="3.5"/>
+<path d="M300 548 Q 400 574 470 560" fill="none" stroke="#a8874a" stroke-width="3.5"/>
+<text x="470" y="560" font-size="17" font-weight="700" fill="#a8874a">占城·三佛齐 → 印度洋</text>
+
+<rect x="34" y="606" width="652" height="462" fill="#efe6d2" stroke="#c9bfa6" stroke-width="1.5"/>
+<text x="54" y="638" font-size="24" font-weight="700" fill="#3b6a8f">欧洲：地中海内海与北海通道</text>
+<path d="M60 936 Q 200 920 330 940 Q 470 962 620 928" fill="none" stroke="#3b6a8f" stroke-width="4"/>
+<text x="250" y="912" font-size="17" fill="#3b6a8f">地中海</text>
+<path d="M212 676 Q 238 740 258 800 Q 272 848 302 886" fill="none" stroke="#3b6a8f" stroke-width="3.5"/>
+<text x="96" y="690" font-size="17" fill="#3b6a8f">莱茵河</text>
+
+<circle cx="212" cy="676" r="9" fill="#3b6a8f"/>
+<text x="232" y="662" font-size="20" font-weight="700" fill="#2a2723">科隆·莱茵</text>
+<text x="232" y="684" font-size="16" fill="#5c554a">自由城市</text>
+<circle cx="104" cy="746" r="9" fill="#3d6b5e"/>
+<text x="122" y="740" font-size="20" font-weight="700" fill="#2a2723">英格兰</text>
+<text x="122" y="762" font-size="16" fill="#5c554a">诺曼征服后</text>
+<circle cx="258" cy="802" r="9" fill="#3d6b5e"/>
+<text x="278" y="796" font-size="20" font-weight="700" fill="#2a2723">巴黎</text>
+<text x="278" y="818" font-size="16" fill="#5c554a">王都 · 特许状城市</text>
+<circle cx="150" cy="876" r="10" fill="#b5322b"/>
+<text x="168" y="862" font-size="20" font-weight="700" fill="#2a2723">威尼斯·热那亚</text>
+<text x="168" y="884" font-size="16" fill="#5c554a">海运 · 十字军生意</text>
+<circle cx="470" cy="770" r="9" fill="#b5322b"/>
+<text x="488" y="764" font-size="20" font-weight="700" fill="#2a2723">君士坦丁堡</text>
+<text x="488" y="786" font-size="16" fill="#5c554a">东西方中介</text>
+<circle cx="576" cy="846" r="9" fill="#b5322b"/>
+<text x="566" y="832" font-size="20" font-weight="700" fill="#2a2723" text-anchor="end">耶路撒冷</text>
+<text x="566" y="854" font-size="16" fill="#5c554a" text-anchor="end">1099年十字军攻占</text>
+<path d="M212 676 Q 340 722 470 770 Q 528 812 566 840" fill="none" stroke="#b5322b" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="330" y="702" font-size="18" font-weight="700" fill="#b5322b">十字军东行</text>
+<path d="M150 876 Q 220 984 360 1002 Q 500 1014 610 1004" fill="none" stroke="#a8874a" stroke-width="3" stroke-dasharray="4 6"/>
+<text x="150" y="1038" font-size="17" font-weight="700" fill="#a8874a">香料、黄金与布料的海路</text>
+<text x="500" y="1042" font-size="18" font-weight="700" fill="#a8874a">北非·埃及</text>
+
+<rect x="40" y="1084" width="640" height="26" fill="#efe6d2" stroke="#c9bfa6" stroke-width="1"/>
+<text x="52" y="1103" font-size="16" fill="#8a8175">示意图 · 据《宋史·食货志》《东京梦华录》与中世纪欧洲城市史料绘制，非等比地图</text>
+</svg>

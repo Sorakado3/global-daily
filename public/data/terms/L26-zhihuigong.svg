@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="30" y="48" font-size="26" font-weight="700" fill="#2a2723">智慧宫：巴格达的翻译工坊</text>
+<text x="30" y="74" font-size="15" fill="#7a7264">公元830年前后，希腊、波斯、梵文典籍被译成阿拉伯文</text>
+<rect x="25" y="104" width="102" height="118" rx="4" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<text x="76" y="133" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">原本</text>
+<text x="76" y="164" font-size="15" fill="#5c554a" text-anchor="middle">希腊文</text>
+<text x="76" y="187" font-size="15" fill="#5c554a" text-anchor="middle">波斯文</text>
+<text x="76" y="210" font-size="15" fill="#5c554a" text-anchor="middle">梵文</text>
+<rect x="146" y="104" width="102" height="118" rx="4" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<text x="197" y="133" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">口译</text>
+<text x="197" y="164" font-size="15" fill="#5c554a" text-anchor="middle">通晓原文</text>
+<text x="197" y="187" font-size="15" fill="#5c554a" text-anchor="middle">的学者</text>
+<text x="197" y="210" font-size="15" fill="#5c554a" text-anchor="middle">现场译述</text>
+<rect x="267" y="104" width="102" height="118" rx="4" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<text x="318" y="133" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">抄写</text>
+<text x="318" y="164" font-size="15" fill="#5c554a" text-anchor="middle">阿拉伯书法家</text>
+<text x="318" y="187" font-size="15" fill="#5c554a" text-anchor="middle">用纸誊清</text>
+<text x="318" y="210" font-size="15" fill="#5c554a" text-anchor="middle">存为正本</text>
+<rect x="388" y="104" width="102" height="118" rx="4" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<text x="439" y="133" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">校订</text>
+<text x="439" y="164" font-size="15" fill="#5c554a" text-anchor="middle">医官</text>
+<text x="439" y="187" font-size="15" fill="#5c554a" text-anchor="middle">几何学家</text>
+<text x="439" y="210" font-size="15" fill="#5c554a" text-anchor="middle">语法学家</text>
+<rect x="509" y="104" width="102" height="118" rx="4" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<text x="560" y="133" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">成书</text>
+<text x="560" y="164" font-size="15" fill="#5c554a" text-anchor="middle">纸本抄本</text>
+<text x="560" y="187" font-size="15" fill="#5c554a" text-anchor="middle">便于复制</text>
+<text x="560" y="210" font-size="15" fill="#5c554a" text-anchor="middle">流传后世</text>
+<path d="M130,163 L135,163" stroke="#2a2723" stroke-width="2.4" fill="none"/><path d="M128,157 L136,163 L128,169" stroke="#2a2723" stroke-width="2.4" fill="none"/>
+<path d="M251,163 L256,163" stroke="#2a2723" stroke-width="2.4" fill="none"/><path d="M249,157 L257,163 L249,169" stroke="#2a2723" stroke-width="2.4" fill="none"/>
+<path d="M372,163 L377,163" stroke="#2a2723" stroke-width="2.4" fill="none"/><path d="M370,157 L378,163 L370,169" stroke="#2a2723" stroke-width="2.4" fill="none"/>
+<path d="M493,163 L498,163" stroke="#2a2723" stroke-width="2.4" fill="none"/><path d="M491,157 L499,163 L491,169" stroke="#2a2723" stroke-width="2.4" fill="none"/>
+<rect x="30" y="240" width="580" height="118" rx="4" fill="#e9e2cf" stroke="#d9cfb8" stroke-width="1.6"/>
+<text x="48" y="272" font-size="16" fill="#2a2723"><tspan font-weight="700">口译与笔译并行</tspan>：译者、抄写者、校订者分工协作</text>
+<text x="48" y="300" font-size="16" fill="#2a2723"><tspan font-weight="700">纸本抄本便于复制</tspan>：希腊、波斯、印度典籍随之广传</text>
+<text x="48" y="328" font-size="16" fill="#b5322b"><tspan font-weight="700">存疑</tspan>：是否存在集中藏书的“智慧宫”，学界仍有争论</text>
+<text x="48" y="350" font-size="15" fill="#7a7264">纸张的普及，是翻译与抄写得以规模化的关键条件</text>
+<text x="30" y="416" font-size="13" fill="#8a8175">示意图 · 依据史实绘制（智慧宫的实际规模尚存争议）</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1110" viewBox="0 0 720 1110" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1110" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1090" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="56" font-size="34" font-weight="700" fill="#2a2723">1492—1522：新航路与世界的合拢</text>
+<text x="36" y="92" font-size="20" fill="#6f6759">大西洋—印度洋—太平洋三条航线与八个关键地点（示意）</text>
+
+<rect x="30" y="112" width="660" height="492" fill="#efe8d6" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M45 185 Q55 142 112 136 Q175 132 205 168 Q218 194 205 226 Q175 258 112 262 Q60 258 45 228 Z" fill="#efe7d2" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M115 262 Q132 272 152 292 L146 304 Q126 292 108 274 Z" fill="#efe7d2" stroke="#2a2723" stroke-width="2"/>
+<path d="M146 300 Q192 310 218 358 Q244 414 232 476 Q220 538 186 580 Q160 598 154 562 Q146 506 140 456 Q130 402 136 344 Z" fill="#efe7d2" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M228 196 q9 -5 17 0 q8 6 -2 11 q-9 4 -15 -3 Z" fill="#efe7d2" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M226 252 q12 -6 22 1 q9 8 -3 13 q-12 4 -19 -5 Z" fill="#efe7d2" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M500 138 Q560 126 615 140 Q660 152 668 180 Q600 192 540 185 Q500 180 492 160 Z" fill="#efe7d2" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M478 225 Q545 220 588 248 Q612 300 598 375 Q580 450 540 498 Q505 490 495 442 Q478 370 468 300 Q465 252 478 225 Z" fill="#efe7d2" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M600 262 Q648 250 690 262 L690 340 Q646 356 606 330 Z" fill="#efe7d2" stroke="#2a2723" stroke-width="2"/>
+<text x="56" y="168" font-size="22" font-weight="700" fill="#2a2723">北美洲</text>
+<text x="158" y="380" font-size="22" font-weight="700" fill="#2a2723">南美洲</text>
+<text x="572" y="172" font-size="22" font-weight="700" fill="#2a2723">欧洲</text>
+<text x="524" y="360" font-size="22" font-weight="700" fill="#2a2723">非洲</text>
+<text x="626" y="308" font-size="20" font-weight="700" fill="#2a2723">印度</text>
+
+<path d="M498 170 C 440 166 380 172 336 180 C 300 186 268 194 240 200 C 232 218 230 236 232 250 C 210 268 182 280 156 292" fill="none" stroke="#b5322b" stroke-width="4.5"/>
+<path d="M252 194 L236 200 L250 206 Z" fill="#b5322b"/>
+<path d="M244 236 L232 252 L248 250 Z" fill="#b5322b"/>
+<path d="M146 288 L158 294 L148 302 Z" fill="#b5322b"/>
+<path d="M498 160 C 468 230 452 330 462 420 C 468 460 482 490 496 502 C 540 520 600 500 630 440 C 652 380 650 310 640 264" fill="none" stroke="#a8874a" stroke-width="4.5"/>
+<path d="M488 496 L500 506 L490 512 Z" fill="#a8874a"/>
+<path d="M632 278 L641 266 L650 280 Z" fill="#a8874a"/>
+
+<circle cx="505" cy="158" r="6" fill="#2a2723"/>
+<path d="M500 156 L474 142" stroke="#2a2723" stroke-width="1.4"/>
+<text x="404" y="134" font-size="19" font-weight="700" fill="#2a2723">里斯本</text>
+<circle cx="236" cy="200" r="6" fill="#b5322b"/>
+<path d="M240 204 L282 224" stroke="#2a2723" stroke-width="1.4"/>
+<text x="288" y="230" font-size="19" font-weight="700" fill="#2a2723">圣萨尔瓦多岛</text>
+<circle cx="232" cy="252" r="6" fill="#b5322b"/>
+<path d="M238 252 L286 250" stroke="#2a2723" stroke-width="1.4"/>
+<text x="292" y="258" font-size="19" font-weight="700" fill="#2a2723">伊斯帕尼奥拉岛</text>
+<circle cx="156" cy="292" r="6" fill="#b5322b"/>
+<path d="M160 290 L288 296" stroke="#2a2723" stroke-width="1.4"/>
+<text x="294" y="304" font-size="19" font-weight="700" fill="#2a2723">特诺奇蒂特兰</text>
+<circle cx="196" cy="440" r="6" fill="#8a8175"/>
+<path d="M202 438 L256 434" stroke="#2a2723" stroke-width="1.4"/>
+<text x="262" y="442" font-size="20" font-weight="700" fill="#2a2723">库斯科</text>
+<circle cx="226" cy="492" r="6" fill="#8a8175"/>
+<path d="M232 492 L270 498" stroke="#2a2723" stroke-width="1.4"/>
+<text x="276" y="506" font-size="20" font-weight="700" fill="#2a2723">波托西</text>
+<circle cx="496" cy="502" r="6" fill="#a8874a"/>
+<text x="506" y="540" font-size="20" font-weight="700" fill="#2a2723">好望角</text>
+<circle cx="640" cy="264" r="6" fill="#a8874a"/>
+<text x="686" y="238" font-size="19" font-weight="700" fill="#2a2723" text-anchor="end">卡利卡特</text>
+
+<rect x="30" y="614" width="660" height="76" fill="#fffdf8" stroke="#d9cfb8" stroke-width="1.5"/>
+<line x1="52" y1="640" x2="94" y2="640" stroke="#b5322b" stroke-width="4.5"/>
+<text x="108" y="647" font-size="19" fill="#2a2723">哥伦布 1492：加勒比海诸岛</text>
+<line x1="360" y1="640" x2="402" y2="640" stroke="#a8874a" stroke-width="4.5"/>
+<text x="416" y="647" font-size="19" fill="#2a2723">达·伽马 1498：印度洋</text>
+<line x1="52" y1="674" x2="94" y2="674" stroke="#3d6b5e" stroke-width="4.5"/>
+<text x="108" y="681" font-size="19" fill="#2a2723">麦哲伦 1519—1522：环球（见下图）</text>
+
+<rect x="30" y="700" width="660" height="374" fill="#fffdf8" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="48" y="740" font-size="24" font-weight="700" fill="#2a2723">麦哲伦船队 1519—1522：把地球走成一个圈</text>
+<path d="M62 872 C 105 846 150 852 188 872 C 226 892 270 846 310 872 C 350 898 392 850 434 872 C 476 894 520 850 560 872 C 600 894 622 868 643 872" fill="none" stroke="#3d6b5e" stroke-width="4.5"/>
+<circle cx="62" cy="872" r="8" fill="#3d6b5e"/>
+<circle cx="145" cy="858" r="8" fill="#3d6b5e"/>
+<circle cx="228" cy="872" r="8" fill="#3d6b5e"/>
+<circle cx="311" cy="864" r="8" fill="#3d6b5e"/>
+<circle cx="394" cy="872" r="8" fill="#3d6b5e"/>
+<circle cx="477" cy="868" r="8" fill="#3d6b5e"/>
+<circle cx="560" cy="872" r="8" fill="#3d6b5e"/>
+<circle cx="643" cy="872" r="8" fill="#3d6b5e"/>
+<text x="62" y="820" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">西班牙</text>
+<text x="145" y="820" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">南美南岸</text>
+<text x="228" y="820" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">麦哲伦海峡</text>
+<text x="311" y="820" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">太平洋</text>
+<text x="394" y="820" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">马尼拉</text>
+<text x="477" y="820" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">香料群岛</text>
+<text x="560" y="820" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">好望角</text>
+<text x="643" y="820" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">塞维利亚</text>
+<text x="62" y="924" font-size="17" fill="#6f6759" text-anchor="middle">1519</text>
+<text x="145" y="924" font-size="17" fill="#6f6759" text-anchor="middle">1520</text>
+<text x="228" y="924" font-size="17" fill="#6f6759" text-anchor="middle">1520</text>
+<text x="311" y="924" font-size="17" fill="#6f6759" text-anchor="middle">1520—21</text>
+<text x="394" y="924" font-size="17" fill="#6f6759" text-anchor="middle">1521</text>
+<text x="477" y="924" font-size="17" fill="#6f6759" text-anchor="middle">1521—22</text>
+<text x="560" y="924" font-size="17" fill="#6f6759" text-anchor="middle">1522</text>
+<text x="643" y="924" font-size="17" fill="#6f6759" text-anchor="middle">1522</text>
+<text x="48" y="972" font-size="17" fill="#2a2723">1521年4月麦哲伦在菲律宾马克坦岛战死，船队由埃尔卡诺接替指挥；</text>
+<text x="48" y="1000" font-size="17" fill="#2a2723">1522年9月仅存的「维多利亚」号载18名幸存者回到西班牙桑卢卡尔港。</text>
+<text x="48" y="1046" font-size="17" fill="#6f6759">示意图 · 据通史与1492年后航海史料绘制 · 地点与航线为示意，非精确比例</text>
+</svg>

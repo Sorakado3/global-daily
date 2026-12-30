@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1080" fill="#f6f1e3"/><rect x="10" y="10" width="700" height="1060" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">蒙古扩张时间轴</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">1202—1279 · 草原统一到南宋覆灭</text>
+<rect x="40" y="124" width="640" height="330" fill="#fffdf8" stroke="#d9cfb8" stroke-width="1.6"/>
+<text x="60" y="156" font-size="19" fill="#8a8175">主要阶段（条块长度为示意）</text>
+<rect x="60" y="176" width="80" height="32" fill="#a8874a"/><text x="70" y="199" font-size="16" fill="#fffdf8">1202—06</text>
+<rect x="140" y="176" width="100" height="32" fill="#2a2723"/><text x="150" y="199" font-size="16" fill="#fffdf8">1211—34</text>
+<rect x="240" y="176" width="100" height="32" fill="#b5322b"/><text x="250" y="199" font-size="16" fill="#fffdf8">1219—25</text>
+<rect x="340" y="176" width="100" height="32" fill="#3d6b5e"/><text x="350" y="199" font-size="16" fill="#fffdf8">1237—42</text>
+<rect x="440" y="176" width="120" height="32" fill="#3b6a8f"/><text x="450" y="199" font-size="16" fill="#fffdf8">1242—60</text>
+<rect x="560" y="176" width="100" height="32" fill="#8a8175"/><text x="570" y="199" font-size="16" fill="#fffdf8">1260—79</text>
+<text x="60" y="242" font-size="17" fill="#a8874a">■</text><text x="82" y="242" font-size="17" fill="#2a2723">草原统一 · 攻金与灭南宋</text>
+<text x="300" y="242" font-size="17" fill="#b5322b">■</text><text x="322" y="242" font-size="17" fill="#2a2723">第一次西征</text>
+<text x="460" y="242" font-size="17" fill="#3d6b5e">■</text><text x="482" y="242" font-size="17" fill="#2a2723">第二次西征</text>
+<text x="60" y="270" font-size="17" fill="#3b6a8f">■</text><text x="82" y="270" font-size="17" fill="#2a2723">汗位之争</text>
+<text x="220" y="270" font-size="17" fill="#8a8175">■</text><text x="242" y="270" font-size="17" fill="#2a2723">统一与元朝建立</text>
+<text x="60" y="308" font-size="19" fill="#2a2723">西征（1219—1225）与攻金伐宋诸役（1211—1279）几乎同时进行</text>
+<text x="60" y="336" font-size="19" fill="#2a2723">两条战线共用同一批兵源与驮马，这是后勤而非勇气的问题</text>
+<text x="60" y="364" font-size="19" fill="#2a2723">1242年拔都东返、1259年蒙哥死于钓鱼城，两线同时停摆</text>
+<text x="60" y="392" font-size="19" fill="#2a2723">此后汗位继承的争执决定了下半世纪的走向</text>
+<text x="60" y="432" font-size="22" font-weight="700" fill="#2a2723">关键节点</text>
+<line x1="96" y1="458" x2="96" y2="962" stroke="#2a2723" stroke-width="2.5"/>
+<circle cx="96" cy="476" r="7" fill="#b5322b"/><text x="120" y="484" font-size="22" font-weight="700" fill="#2a2723">1202</text><text x="212" y="484" font-size="19" fill="#5c554a">灭克烈部，统一草原的顽固对手清除</text>
+<circle cx="96" cy="516" r="7" fill="#b5322b"/><text x="120" y="524" font-size="22" font-weight="700" fill="#2a2723">1206</text><text x="212" y="524" font-size="19" fill="#5c554a">斡难河忽里台，称成吉思汗，立千户制与怯薛</text>
+<circle cx="96" cy="556" r="7" fill="#b5322b"/><text x="120" y="564" font-size="22" font-weight="700" fill="#2a2723">1211</text><text x="212" y="564" font-size="19" fill="#5c554a">起兵攻金，蒙古与金的臣属关系破裂</text>
+<circle cx="96" cy="596" r="7" fill="#b5322b"/><text x="120" y="604" font-size="22" font-weight="700" fill="#2a2723">1215</text><text x="212" y="604" font-size="19" fill="#5c554a">攻陷金中都，今北京首次入蒙古之手</text>
+<circle cx="96" cy="636" r="7" fill="#b5322b"/><text x="120" y="644" font-size="22" font-weight="700" fill="#2a2723">1219</text><text x="212" y="644" font-size="19" fill="#5c554a">亲征花剌子模，报复商队被杀之仇</text>
+<circle cx="96" cy="676" r="7" fill="#b5322b"/><text x="120" y="684" font-size="22" font-weight="700" fill="#2a2723">1221</text><text x="212" y="684" font-size="19" fill="#5c554a">撒马尔罕陷落，中亚绿洲城市遭重创</text>
+<circle cx="96" cy="716" r="7" fill="#b5322b"/><text x="120" y="724" font-size="22" font-weight="700" fill="#2a2723">1222</text><text x="212" y="724" font-size="19" fill="#5c554a">花剌子模城破，灌溉系统与人口长期未复</text>
+<circle cx="96" cy="756" r="7" fill="#b5322b"/><text x="120" y="764" font-size="22" font-weight="700" fill="#2a2723">1227</text><text x="212" y="764" font-size="19" fill="#5c554a">成吉思汗卒于征西夏途中，西夏亡</text>
+<circle cx="96" cy="796" r="7" fill="#b5322b"/><text x="120" y="804" font-size="22" font-weight="700" fill="#2a2723">1229</text><text x="212" y="804" font-size="19" fill="#5c554a">窝阔台在忽里台上被推为大汗</text>
+<circle cx="96" cy="836" r="7" fill="#b5322b"/><text x="120" y="844" font-size="22" font-weight="700" fill="#2a2723">1258</text><text x="212" y="844" font-size="19" fill="#5c554a">旭烈兀攻陷巴格达，哈里发政权终结</text>
+<circle cx="96" cy="876" r="7" fill="#b5322b"/><text x="120" y="884" font-size="22" font-weight="700" fill="#2a2723">1259</text><text x="212" y="884" font-size="19" fill="#5c554a">蒙哥死于合州钓鱼城，东征停顿</text>
+<circle cx="96" cy="916" r="7" fill="#b5322b"/><text x="120" y="924" font-size="22" font-weight="700" fill="#2a2723">1279</text><text x="212" y="924" font-size="19" fill="#5c554a">崖山海战后南宋覆灭</text>
+<text x="40" y="1030" font-size="17" fill="#8a8175">示意图 · 年份据《元史·太祖本纪》与后世编年记载；阶段比例为示意</text>
+</svg>

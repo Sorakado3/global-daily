@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1120" viewBox="0 0 720 1120" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1120" fill="#f6f1e3"/><rect x="10" y="10" width="700" height="1100" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">蒙古帝国的扩张路线</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">1206—1279 · 东西两条战线与欧亚商路（示意，非等比）</text>
+<rect x="40" y="120" width="640" height="700" fill="#fffdf8" stroke="#d9cfb8" stroke-width="1.6"/>
+<text x="60" y="152" font-size="17" fill="#8a8175">西（欧洲） ←——————————————————→ 东（中国）</text>
+<text x="60" y="176" font-size="17" fill="#8a8175">北（草原）</text>
+<text x="418" y="152" font-size="19" fill="#8a8175">蒙古高原</text>
+<ellipse cx="150" cy="700" rx="118" ry="52" fill="#dfe7ea" stroke="#3b6a8f" stroke-width="1.4"/>
+<text x="96" y="706" font-size="19" fill="#3b6a8f">地中海</text>
+<ellipse cx="352" cy="560" rx="44" ry="64" fill="#dfe7ea" stroke="#3b6a8f" stroke-width="1.4"/>
+<text x="332" y="566" font-size="18" fill="#3b6a8f">里海</text>
+<ellipse cx="176" cy="520" rx="36" ry="28" fill="#dfe7ea" stroke="#3b6a8f" stroke-width="1.4"/>
+<text x="158" y="526" font-size="17" fill="#3b6a8f">黑海</text>
+<ellipse cx="318" cy="672" rx="52" ry="26" fill="#dfe7ea" stroke="#3b6a8f" stroke-width="1.4"/>
+<text x="292" y="678" font-size="17" fill="#3b6a8f">波斯湾</text>
+<circle cx="470" cy="188" r="7" fill="#2a2723"/><text x="486" y="196" font-size="20" fill="#2a2723">哈拉和林</text>
+<text x="418" y="262" font-size="20" fill="#2a2723">西夏·河西</text>
+<circle cx="452" cy="276" r="6" fill="#2a2723"/><text x="468" y="284" font-size="19" fill="#2a2723">兴庆</text>
+<circle cx="556" cy="328" r="6" fill="#2a2723"/><text x="572" y="320" font-size="19" fill="#2a2723">金中都</text><text x="572" y="344" font-size="17" fill="#8a8175">今北京</text>
+<circle cx="536" cy="420" r="6" fill="#2a2723"/><text x="548" y="452" font-size="20" fill="#2a2723">合州·钓鱼城</text>
+<circle cx="578" cy="492" r="6" fill="#2a2723"/><text x="592" y="486" font-size="19" fill="#2a2723">临安</text><text x="592" y="510" font-size="17" fill="#8a8175">1276降</text>
+<circle cx="326" cy="344" r="6" fill="#2a2723"/><text x="342" y="338" font-size="19" fill="#2a2723">别失八里</text><text x="342" y="360" font-size="17" fill="#8a8175">今新疆</text>
+<circle cx="284" cy="424" r="6" fill="#2a2723"/><text x="300" y="418" font-size="19" fill="#2a2723">撒马尔罕</text><text x="300" y="440" font-size="17" fill="#8a8175">1221陷</text>
+<circle cx="382" cy="466" r="6" fill="#2a2723"/><text x="398" y="458" font-size="19" fill="#2a2723">花剌子模</text><text x="398" y="480" font-size="17" fill="#8a8175">1222陷</text>
+<circle cx="248" cy="606" r="6" fill="#2a2723"/><text x="264" y="600" font-size="19" fill="#2a2723">巴格达</text><text x="264" y="622" font-size="17" fill="#8a8175">1258陷</text>
+<circle cx="176" cy="376" r="6" fill="#2a2723"/><text x="192" y="370" font-size="19" fill="#2a2723">罗斯诸公国</text><text x="192" y="394" font-size="17" fill="#8a8175">基辅 1240陷</text>
+<circle cx="92" cy="448" r="6" fill="#2a2723"/><text x="108" y="440" font-size="19" fill="#2a2723">卡尔卡河</text><text x="108" y="464" font-size="17" fill="#8a8175">1223败</text>
+<text x="52" y="336" font-size="19" fill="#8a8175">欧洲</text>
+<text x="52" y="596" font-size="19" fill="#8a8175">西亚</text>
+<path d="M470 196 C 430 256 400 300 330 338" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="9 5"/>
+<path d="M282 424 C 300 448 340 460 378 464" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="9 5"/>
+<path d="M378 474 C 330 538 290 578 252 602" fill="none" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="9 5"/>
+<path d="M464 200 C 360 190 260 300 180 372" fill="none" stroke="#3d6b5e" stroke-width="3.5" stroke-dasharray="3 6"/>
+<path d="M176 386 C 148 406 118 430 96 444" fill="none" stroke="#3d6b5e" stroke-width="3.5" stroke-dasharray="3 6"/>
+<path d="M474 194 C 520 240 545 280 554 324" fill="none" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="12 5"/>
+<path d="M558 336 C 552 380 546 400 538 416" fill="none" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="12 5"/>
+<path d="M540 428 C 556 452 570 476 578 488" fill="none" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="12 5"/>
+<rect x="40" y="850" width="640" height="150" fill="#fffdf8" stroke="#d9cfb8" stroke-width="1.6"/>
+<line x1="70" y1="886" x2="150" y2="886" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="9 5"/><text x="162" y="893" font-size="19" fill="#2a2723">第一次西征 1219—1225（花剌子模方向）</text>
+<line x1="70" y1="924" x2="150" y2="924" stroke="#3d6b5e" stroke-width="3.5" stroke-dasharray="3 6"/><text x="162" y="931" font-size="19" fill="#2a2723">第二次西征 1237—1242（罗斯与匈牙利方向）</text>
+<line x1="70" y1="962" x2="150" y2="962" stroke="#a8874a" stroke-width="3.5" stroke-dasharray="12 5"/><text x="162" y="969" font-size="19" fill="#2a2723">东征 1211—1279（金、西夏与南宋方向）</text>
+<text x="40" y="1058" font-size="17" fill="#8a8175">示意图 · 据《元史》本纪、志费尼《蒙古征服史》等记载绘制；位置为示意，非等比投影</text>
+</svg>

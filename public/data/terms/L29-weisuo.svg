@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="48" font-size="24" font-weight="700" fill="#2a2723">卫所：军籍与屯田</text>
+<text x="32" y="74" font-size="15" fill="#7a7264">明初以卫所安置军队，兵户合一，世袭充军</text>
+<rect x="40" y="100" width="250" height="66" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="165" y="128" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">卫</text>
+<text x="165" y="152" font-size="14" fill="#5c554a" text-anchor="middle">统辖若干所，五千余人为一卫</text>
+<path d="M290,133 L330,133" stroke="#8a8175" stroke-width="2"/>
+<polygon points="330,127 344,133 330,139" fill="#8a8175"/>
+<rect x="350" y="100" width="250" height="66" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="475" y="128" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">所</text>
+<text x="475" y="152" font-size="14" fill="#5c554a" text-anchor="middle">千余人为一所，百户为旗</text>
+<path d="M475,166 L475,196" stroke="#8a8175" stroke-width="2"/>
+<polygon points="469,196 481,196 475,208" fill="#8a8175"/>
+<g fill="#efe6d2" stroke="#2a2723" stroke-width="1.8">
+<rect x="40" y="214" width="170" height="74" rx="4"/>
+<rect x="234" y="214" width="170" height="74" rx="4"/>
+<rect x="428" y="214" width="170" height="74" rx="4"/>
+</g>
+<text x="125" y="244" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">守城</text>
+<text x="125" y="270" font-size="14" fill="#5c554a" text-anchor="middle">分番守备城防</text>
+<text x="319" y="244" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">屯田</text>
+<text x="319" y="270" font-size="14" fill="#5c554a" text-anchor="middle">三分守城七分屯种</text>
+<text x="513" y="244" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">军籍</text>
+<text x="513" y="270" font-size="14" fill="#5c554a" text-anchor="middle">父子相承，缺伍则勾军</text>
+<path d="M125,288 L125,318" stroke="#b5322b" stroke-width="2.4"/>
+<path d="M319,288 L319,318" stroke="#3d6b5e" stroke-width="2.4"/>
+<path d="M513,288 L513,318" stroke="#a8874a" stroke-width="2.4"/>
+<text x="32" y="352" font-size="16" fill="#2a2723">屯田之粮以供军食，逃亡则由家户补伍</text>
+<text x="32" y="382" font-size="15" fill="#7a7264">卫所兵来自元末群雄与溃兵，流民与军户身份由此重排</text>
+<text x="32" y="408" font-size="15" fill="#7a7264">代价：军户逃亡、匠户怠工，役力成为国家最紧的资源</text>
+</svg>

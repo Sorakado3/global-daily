@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="8" y="8" width="624" height="424" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="30" y="46" font-size="26" font-weight="700" fill="#2a2723">市舶司：一条海船怎样被国家管住</text>
+<rect x="60" y="86" width="170" height="120" fill="#efe6d2" stroke="#3b6a8f" stroke-width="1.5"/>
+<text x="145" y="118" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">海船入港</text>
+<text x="76" y="148" font-size="16" fill="#5c554a">泉州、明州、广州</text>
+<text x="76" y="172" font-size="16" fill="#5c554a">设市舶司抽解</text>
+<text x="76" y="194" font-size="16" fill="#5c554a">蕃商与华商同受</text>
+<path d="M240 146 L276 146" stroke="#2a2723" stroke-width="3" fill="none"/>
+<path d="M266 138 L278 146 L266 154" stroke="#2a2723" stroke-width="3" fill="none"/>
+<rect x="286" y="86" width="200" height="120" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="386" y="118" font-size="21" font-weight="700" fill="#b5322b" text-anchor="middle">市舶司</text>
+<text x="302" y="148" font-size="16" fill="#5c554a">抽解：按比例征税</text>
+<text x="302" y="172" font-size="16" fill="#5c554a">博买：优先由官收买</text>
+<text x="302" y="194" font-size="16" fill="#5c554a">招徕远人，禁抑私商</text>
+<path d="M496 146 L532 146" stroke="#2a2723" stroke-width="3" fill="none"/>
+<path d="M522 138 L534 146 L522 154" stroke="#2a2723" stroke-width="3" fill="none"/>
+<rect x="540" y="86" width="80" height="120" fill="#efe6d2" stroke="#2a2723" stroke-width="1.5"/>
+<text x="580" y="118" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">货物</text>
+<text x="580" y="146" font-size="16" fill="#5c554a" text-anchor="middle">瓷器</text>
+<text x="580" y="170" font-size="16" fill="#5c554a" text-anchor="middle">茶叶</text>
+<text x="580" y="194" font-size="16" fill="#5c554a" text-anchor="middle">香料</text>
+<rect x="60" y="236" width="560" height="120" fill="#e4d8bd" stroke="#a8874a" stroke-width="1.5"/>
+<text x="80" y="268" font-size="20" font-weight="700" fill="#2a2723">钱的去向</text>
+<text x="80" y="298" font-size="17" fill="#5c554a">税银与博买之利折成钱粮，由海船北上，转入中央财政；</text>
+<text x="80" y="326" font-size="17" fill="#5c554a">它与榷盐、市舶一起支撑军费与岁币，也把风险推给远洋航行。</text>
+<text x="80" y="348" font-size="16" fill="#8a8175">1087年泉州增置市舶司，是宋国家把海上贸易管到港口的一步</text>
+<text x="30" y="404" font-size="16" fill="#8a8175">示意图 · 据《宋史·食货志》市舶条与宋代海贸研究绘制</text>
+</svg>

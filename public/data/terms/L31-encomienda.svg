@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="50" font-size="24" font-weight="700" fill="#2a2723">委托监护制：谁向谁要贡赋</text>
+<text x="34" y="76" font-size="15" fill="#7a7264">1504年伊莎贝拉一世在伊斯帕尼奥拉推行 · 1509年规定不得世袭</text>
+<rect x="220" y="96" width="200" height="56" fill="#efe6d2" stroke="#a8874a" stroke-width="2"/>
+<text x="234" y="120" font-size="17" font-weight="700" fill="#2a2723">西班牙国王</text>
+<text x="234" y="142" font-size="13" fill="#7a7264">授予监护权，收取税金与军役</text>
+<path d="M320 152 L320 186" stroke="#2a2723" stroke-width="2"/>
+<path d="M312 178 L320 190 L328 178" fill="#2a2723"/>
+<text x="332" y="178" font-size="13" fill="#7a7264">委托</text>
+<rect x="220" y="192" width="200" height="56" fill="#efe6d2" stroke="#a8874a" stroke-width="2"/>
+<text x="234" y="216" font-size="17" font-weight="700" fill="#2a2723">监护人（殖民者）</text>
+<text x="234" y="238" font-size="13" fill="#7a7264">代管名义上「保护」原住民</text>
+<path d="M220 220 L120 220" stroke="#2a2723" stroke-width="2"/>
+<path d="M132 212 L116 220 L132 228" fill="#2a2723"/>
+<text x="42" y="206" font-size="14" font-weight="700" fill="#b5322b">征收贡赋</text>
+<text x="42" y="240" font-size="14" font-weight="700" fill="#b5322b">索取劳役</text>
+<text x="42" y="266" font-size="13" fill="#7a7264">实际多为强迫</text>
+<path d="M420 220 L520 220" stroke="#2a2723" stroke-width="2"/>
+<path d="M508 212 L524 220 L508 228" fill="#2a2723"/>
+<text x="470" y="206" font-size="14" font-weight="700" fill="#3d6b5e">保护与传教</text>
+<text x="452" y="240" font-size="13" fill="#7a7264">义务</text>
+<rect x="220" y="292" width="200" height="56" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="234" y="316" font-size="17" font-weight="700" fill="#2a2723">印第安人公社</text>
+<text x="234" y="338" font-size="13" fill="#7a7264">卡西克仍掌村社内部事务</text>
+<path d="M320 248 L320 288" stroke="#2a2723" stroke-width="2"/>
+<path d="M312 280 L320 292 L328 280" fill="#2a2723"/>
+<text x="332" y="274" font-size="13" fill="#7a7264">劳役与贡物</text>
+<rect x="34" y="292" width="150" height="56" fill="#fffdf8" stroke="#8a8175" stroke-width="1.8"/>
+<text x="46" y="316" font-size="14" font-weight="700" fill="#2a2723">1509年</text>
+<text x="46" y="338" font-size="13" fill="#7a7264">监护权不得世袭</text>
+<rect x="456" y="292" width="150" height="56" fill="#fffdf8" stroke="#8a8175" stroke-width="1.8"/>
+<text x="468" y="316" font-size="14" font-weight="700" fill="#2a2723">1512 / 1542年</text>
+<text x="468" y="338" font-size="13" fill="#7a7264">布尔戈斯法与新法</text>
+<text x="34" y="418" font-size="13" fill="#7a7264">示意图 · 据委托监护制相关法令与研究绘制 · 关系为示意</text>
+</svg>

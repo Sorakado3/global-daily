@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="8" y="8" width="624" height="424" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="30" y="46" font-size="26" font-weight="700" fill="#2a2723">科举：一条把读书人送进官场的通道</text>
+<rect x="40" y="86" width="120" height="58" fill="#efe6d2" stroke="#2a2723" stroke-width="1.5"/>
+<text x="100" y="112" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">县试</text>
+<text x="100" y="134" font-size="15" fill="#5c554a" text-anchor="middle">地方初试</text>
+<path d="M166 115 L196 115" stroke="#2a2723" stroke-width="2" fill="none"/>
+<path d="M186 108 L198 115 L186 122" stroke="#2a2723" stroke-width="2" fill="none"/>
+<rect x="204" y="86" width="120" height="58" fill="#efe6d2" stroke="#2a2723" stroke-width="1.5"/>
+<text x="264" y="112" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">州试</text>
+<text x="264" y="134" font-size="15" fill="#5c554a" text-anchor="middle">解试</text>
+<path d="M330 115 L360 115" stroke="#2a2723" stroke-width="2" fill="none"/>
+<path d="M350 108 L362 115 L350 122" stroke="#2a2723" stroke-width="2" fill="none"/>
+<rect x="368" y="86" width="120" height="58" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="428" y="112" font-size="19" font-weight="700" fill="#b5322b" text-anchor="middle">省试</text>
+<text x="428" y="134" font-size="15" fill="#5c554a" text-anchor="middle">礼部试</text>
+<path d="M494 115 L524 115" stroke="#2a2723" stroke-width="2" fill="none"/>
+<path d="M514 108 L526 115 L514 122" stroke="#2a2723" stroke-width="2" fill="none"/>
+<rect x="40" y="176" width="232" height="150" fill="#e4d8bd" stroke="#b5322b" stroke-width="1.5"/>
+<text x="60" y="208" font-size="21" font-weight="700" fill="#b5322b">中第之后</text>
+<text x="60" y="240" font-size="17" fill="#5c554a">授官、升迁，数年可至</text>
+<text x="60" y="266" font-size="17" fill="#5c554a">侍从、翰林之职</text>
+<text x="60" y="292" font-size="17" fill="#5c554a">士人与皇帝的政策绑定</text>
+<text x="60" y="314" font-size="15" fill="#8a8175">宋代进士每科录取不过数百人</text>
+<rect x="296" y="176" width="304" height="150" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="316" y="208" font-size="21" font-weight="700" fill="#2a2723">同时留下的空缺</text>
+<text x="316" y="240" font-size="17" fill="#5c554a">门阀被打破，但考试内容</text>
+<text x="316" y="266" font-size="17" fill="#5c554a">偏重经义文章</text>
+<text x="316" y="292" font-size="17" fill="#5c554a">理财、军政与技术的钻研</text>
+<text x="316" y="314" font-size="15" fill="#8a8175">长期让位于道德涵养</text>
+<text x="30" y="404" font-size="16" fill="#8a8175">示意图 · 据《宋史·选举志》与宋代科举制度研究绘制</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="50" font-size="24" font-weight="700" fill="#2a2723">托尔德西里亚斯条约：一条线分两块大陆</text>
+<text x="34" y="76" font-size="15" fill="#7a7264">1494年6月7日 · 西葡在教皇调解下瓜分新世界（示意）</text>
+<ellipse cx="320" cy="248" rx="252" ry="126" fill="#efe8d6" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M180 130 Q140 248 180 366 Q320 392 460 366 Q500 248 460 130 Q320 108 180 130 Z" fill="#efe7d2" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M205 136 Q180 248 205 360 Q320 380 435 360 Q460 248 435 136 Q320 116 205 136 Z" fill="#efe7d2" stroke="#2a2723" stroke-width="2.5"/>
+<line x1="252" y1="122" x2="252" y2="374" stroke="#b5322b" stroke-width="3.5" stroke-dasharray="10 7"/>
+<text x="238" y="398" font-size="15" font-weight="700" fill="#b5322b" text-anchor="middle">分界线</text>
+
+<circle cx="252" cy="150" r="6" fill="#2a2723"/>
+<text x="268" y="146" font-size="15" font-weight="700" fill="#2a2723">佛得角群岛</text>
+<text x="268" y="166" font-size="13" fill="#7a7264">线在其以西370里格</text>
+
+<circle cx="252" cy="252" r="6" fill="#2a2723"/>
+<text x="268" y="248" font-size="15" font-weight="700" fill="#2a2723">古巴、伊斯帕尼奥拉</text>
+<text x="268" y="268" font-size="13" fill="#7a7264">哥伦布最先抵达的岛</text>
+
+<rect x="70" y="196" width="130" height="60" fill="#fffdf8" stroke="#3b6a8f" stroke-width="1.8"/>
+<text x="84" y="222" font-size="17" font-weight="700" fill="#3b6a8f">西班牙</text>
+<text x="84" y="244" font-size="13" fill="#7a7264">美洲归西班牙</text>
+
+<rect x="440" y="196" width="130" height="60" fill="#fffdf8" stroke="#a8874a" stroke-width="1.8"/>
+<text x="454" y="222" font-size="17" font-weight="700" fill="#a8874a">葡萄牙</text>
+<text x="454" y="244" font-size="13" fill="#7a7264">东方与巴西归葡</text>
+
+<text x="34" y="418" font-size="13" fill="#7a7264">示意图 · 据1494年条约条款绘制 · 地理位置为示意，非精确比例</text>
+</svg>

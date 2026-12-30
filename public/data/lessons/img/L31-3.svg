@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1120" viewBox="0 0 720 1120" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1120" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1100" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="56" font-size="34" font-weight="700" fill="#2a2723">船、码头与货物：一次靠岸</text>
+<text x="36" y="92" font-size="20" fill="#6f6759">卡拉维尔帆船抵港：登记、卸货、装箱、验看（场景线描，原创）</text>
+
+<path d="M36 470 H684" stroke="#3b6a8f" stroke-width="1.6" opacity="0.4"/>
+<path d="M36 512 H684" stroke="#3b6a8f" stroke-width="1.4" opacity="0.32"/>
+<path d="M36 552 H684" stroke="#3b6a8f" stroke-width="1.2" opacity="0.24"/>
+<path d="M36 590 H684" stroke="#3b6a8f" stroke-width="1.1" opacity="0.18"/>
+<path d="M36 660 H684" stroke="#3b6a8f" stroke-width="1.1" opacity="0.14"/>
+<text x="40" y="460" font-size="18" fill="#6f6759">大西洋</text>
+
+<path d="M100 600 L110 500 L280 500 L290 600 Z" fill="#efe7d2" stroke="#2a2723" stroke-width="3"/>
+<path d="M106 556 H284" stroke="#2a2723" stroke-width="1.6"/>
+<line x1="196" y1="500" x2="196" y2="238" stroke="#2a2723" stroke-width="4"/>
+<path d="M196 244 L196 268 M196 268 L162 420 M196 268 L230 420" stroke="#2a2723" stroke-width="2" fill="none"/>
+<path d="M196 244 L138 286 L196 356 Z" fill="#f7e3dc" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M196 244 L138 286" stroke="#2a2723" stroke-width="1.6" fill="none"/>
+<path d="M196 244 L196 356" stroke="#2a2723" stroke-width="1.6" fill="none"/>
+<path d="M244 420 L272 500" stroke="#2a2723" stroke-width="3"/>
+<path d="M110 540 L92 496 L116 498 Z" fill="#e8d9b2" stroke="#2a2723" stroke-width="1.6"/>
+<path d="M280 540 L298 496 L274 498 Z" fill="#e8d9b2" stroke="#2a2723" stroke-width="1.6"/>
+<rect x="120" y="574" width="36" height="22" fill="none" stroke="#2a2723" stroke-width="2"/>
+<rect x="226" y="574" width="36" height="22" fill="none" stroke="#2a2723" stroke-width="2"/>
+<circle cx="138" cy="606" r="4" fill="#2a2723"/>
+<circle cx="244" cy="606" r="4" fill="#2a2723"/>
+<text x="60" y="212" font-size="21" font-weight="700" fill="#2a2723">三角主帆</text>
+<path d="M104 208 L186 236" stroke="#2a2723" stroke-width="1.4"/>
+<text x="300" y="252" font-size="17" fill="#6f6759">前帆挂法</text>
+<text x="300" y="276" font-size="17" fill="#6f6759">决定逆风性能</text>
+
+<rect x="460" y="440" width="210" height="180" fill="#efe7d2" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M460 440 L512 404 L670 440 Z" fill="#e8d9b2" stroke="#2a2723" stroke-width="2.5"/>
+<rect x="472" y="480" width="56" height="48" fill="#fffdf8" stroke="#2a2723" stroke-width="1.8"/>
+<rect x="542" y="480" width="56" height="48" fill="#fffdf8" stroke="#2a2723" stroke-width="1.8"/>
+<rect x="612" y="480" width="56" height="48" fill="#fffdf8" stroke="#2a2723" stroke-width="1.8"/>
+<rect x="472" y="552" width="56" height="44" fill="#f7e3dc" stroke="#2a2723" stroke-width="1.8"/>
+<rect x="542" y="552" width="56" height="44" fill="#f7e3dc" stroke="#2a2723" stroke-width="1.8"/>
+<rect x="612" y="552" width="56" height="44" fill="#f7e3dc" stroke="#2a2723" stroke-width="1.8"/>
+
+<rect x="286" y="598" width="400" height="20" fill="#e8d9b2" stroke="#2a2723" stroke-width="2"/>
+<line x1="320" y1="618" x2="320" y2="662" stroke="#2a2723" stroke-width="2.5"/>
+<line x1="420" y1="618" x2="420" y2="662" stroke="#2a2723" stroke-width="2.5"/>
+<line x1="540" y1="618" x2="540" y2="662" stroke="#2a2723" stroke-width="2.5"/>
+<line x1="640" y1="618" x2="640" y2="662" stroke="#2a2723" stroke-width="2.5"/>
+
+<circle cx="330" cy="556" r="12" fill="#efe7d2" stroke="#2a2723" stroke-width="2"/>
+<path d="M330 568 L330 598 M319 578 L330 572 L341 578 M330 598 L319 616 M330 598 L341 616" stroke="#2a2723" stroke-width="2" fill="none"/>
+<circle cx="330" cy="542" r="2.4" fill="#2a2723"/>
+<path d="M314 578 L306 596 L320 600 Z" fill="#f7e3dc" stroke="#2a2723" stroke-width="1.6"/>
+
+<circle cx="404" cy="558" r="11" fill="#8a8175" stroke="#2a2723" stroke-width="2"/>
+<path d="M404 569 L404 598 M394 578 L404 573 L414 578 M404 598 L394 616 M404 598 L414 616" stroke="#2a2723" stroke-width="2" fill="none"/>
+<rect x="416" y="556" width="24" height="26" fill="#efe7d2" stroke="#2a2723" stroke-width="1.8"/>
+
+<text x="100" y="700" font-size="19" font-weight="700" fill="#2a2723">轻快吃水浅</text>
+<text x="100" y="726" font-size="17" fill="#6f6759">两桅各带横帆与三角帆</text>
+<text x="330" y="700" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">记账人</text>
+<text x="330" y="726" font-size="16" fill="#6f6759" text-anchor="middle">入册才可完税</text>
+<text x="404" y="700" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">脚夫</text>
+<text x="470" y="700" font-size="19" font-weight="700" fill="#2a2723">栈桥仓库</text>
+<text x="470" y="726" font-size="17" fill="#5c554a">蔗糖桶、可可、棉布与烟草</text>
+<text x="470" y="752" font-size="17" fill="#5c554a">按特许商号分装、贴封、编号</text>
+
+<rect x="36" y="790" width="648" height="300" fill="#fffdf8" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="56" y="830" font-size="22" font-weight="700" fill="#2a2723">靠岸之后的四道关口</text>
+<circle cx="72" cy="872" r="16" fill="#b5322b"/>
+<text x="72" y="879" font-size="19" font-weight="700" fill="#fffdf8" text-anchor="middle">1</text>
+<text x="104" y="868" font-size="20" font-weight="700" fill="#2a2723">验船与登记</text>
+<text x="104" y="896" font-size="17" fill="#5c554a">船名、船员、货单与特许状逐项核对，缺一不得卸货</text>
+<circle cx="72" cy="938" r="16" fill="#b5322b"/>
+<text x="72" y="945" font-size="19" font-weight="700" fill="#fffdf8" text-anchor="middle">2</text>
+<text x="104" y="934" font-size="20" font-weight="700" fill="#2a2723">分货与抽成</text>
+<text x="104" y="962" font-size="17" fill="#5c554a">贵金属按约定比例分给王室、投资人、船长与船主</text>
+<circle cx="72" cy="1004" r="16" fill="#a8874a"/>
+<text x="72" y="1011" font-size="19" font-weight="700" fill="#fffdf8" text-anchor="middle">3</text>
+<text x="104" y="1000" font-size="20" font-weight="700" fill="#2a2723">劳动力折算</text>
+<text x="104" y="1028" font-size="17" fill="#5c554a">蔗糖与矿料背后是强制劳役与被贩运者，账上只记工钱</text>
+<circle cx="72" cy="1060" r="16" fill="#3d6b5e"/>
+<text x="72" y="1067" font-size="19" font-weight="700" fill="#fffdf8" text-anchor="middle">4</text>
+<text x="104" y="1056" font-size="20" font-weight="700" fill="#2a2723">留下或带走</text>
+<text x="104" y="1084" font-size="17" fill="#5c554a">船员返乡，货物上岸，港口成为常设的殖民节点</text>
+</svg>

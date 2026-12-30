@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="30" y="48" font-size="26" font-weight="700" fill="#2a2723">商路：欧亚大陆的货物与观念流动</text>
+<text x="30" y="74" font-size="15" fill="#7a7264">陆上丝路与海上香料路，把帝国连成一张网</text>
+<circle cx="95" cy="118" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="1.6"/>
+<text x="95" y="100" font-size="16" fill="#2a2723" text-anchor="middle">长安</text>
+<circle cx="215" cy="118" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="1.6"/>
+<text x="215" y="100" font-size="15" fill="#2a2723" text-anchor="middle">撒马尔罕·怛罗斯</text>
+<circle cx="340" cy="118" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="1.6"/>
+<text x="340" y="100" font-size="16" fill="#2a2723" text-anchor="middle">巴格达</text>
+<circle cx="460" cy="118" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="1.6"/>
+<text x="460" y="100" font-size="16" fill="#2a2723" text-anchor="middle">波斯湾</text>
+<circle cx="575" cy="118" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="1.6"/>
+<text x="575" y="100" font-size="16" fill="#2a2723" text-anchor="middle">印度洋</text>
+<path d="M106,118 L196,118" stroke="#b5322b" stroke-width="2.4" fill="none"/><path d="M189,112 L197,118 L189,124" stroke="#b5322b" stroke-width="2.4" fill="none"/>
+<path d="M226,118 L321,118" stroke="#b5322b" stroke-width="2.4" fill="none"/><path d="M314,112 L322,118 L314,124" stroke="#b5322b" stroke-width="2.4" fill="none"/>
+<path d="M351,118 L441,118" stroke="#b5322b" stroke-width="2.4" fill="none"/><path d="M434,112 L442,118 L434,124" stroke="#b5322b" stroke-width="2.4" fill="none"/>
+<path d="M471,118 L556,118" stroke="#b5322b" stroke-width="2.4" fill="none"/><path d="M549,112 L557,118 L549,124" stroke="#b5322b" stroke-width="2.4" fill="none"/>
+<text x="610" y="176" font-size="15" fill="#5c554a" text-anchor="end">香料、黄金、非洲奴隶</text>
+<path d="M340,126 C318,178 148,168 80,214" stroke="#8a8175" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+<path d="M73,205 L80,215 L87,205" stroke="#8a8175" stroke-width="2" fill="none"/>
+<circle cx="80" cy="222" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="1.6"/>
+<text x="80" y="254" font-size="16" fill="#2a2723" text-anchor="middle">巴格达</text>
+<circle cx="165" cy="222" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="1.6"/>
+<text x="165" y="254" font-size="15" fill="#2a2723" text-anchor="middle">大马士革</text>
+<circle cx="250" cy="222" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="1.6"/>
+<text x="250" y="254" font-size="15" fill="#2a2723" text-anchor="middle">亚历山大</text>
+<circle cx="335" cy="222" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="1.6"/>
+<text x="335" y="254" font-size="15" fill="#2a2723" text-anchor="middle">地中海</text>
+<circle cx="420" cy="222" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="1.6"/>
+<text x="420" y="254" font-size="15" fill="#2a2723" text-anchor="middle">威尼斯</text>
+<text x="420" y="272" font-size="15" fill="#2a2723" text-anchor="middle">君士坦丁堡</text>
+<circle cx="545" cy="222" r="7" fill="#b5322b" stroke="#2a2723" stroke-width="1.6"/>
+<text x="610" y="254" font-size="15" fill="#2a2723" text-anchor="end">斯堪的纳维亚</text>
+<text x="610" y="272" font-size="15" fill="#3b6a8f" text-anchor="end">阿拉伯银币北流</text>
+<path d="M91,222 L146,222" stroke="#b5322b" stroke-width="2.4" fill="none"/><path d="M139,216 L147,222 L139,228" stroke="#b5322b" stroke-width="2.4" fill="none"/>
+<path d="M176,222 L231,222" stroke="#b5322b" stroke-width="2.4" fill="none"/><path d="M224,216 L232,222 L224,228" stroke="#b5322b" stroke-width="2.4" fill="none"/>
+<path d="M261,222 L316,222" stroke="#b5322b" stroke-width="2.4" fill="none"/><path d="M309,216 L317,222 L309,228" stroke="#b5322b" stroke-width="2.4" fill="none"/>
+<path d="M346,222 L401,222" stroke="#b5322b" stroke-width="2.4" fill="none"/><path d="M394,216 L402,222 L394,228" stroke="#b5322b" stroke-width="2.4" fill="none"/>
+<path d="M431,222 L526,222" stroke="#b5322b" stroke-width="2.4" fill="none"/><path d="M519,216 L527,222 L519,228" stroke="#b5322b" stroke-width="2.4" fill="none"/>
+<text x="30" y="306" font-size="15" fill="#7a7264">图例</text>
+<circle cx="76" cy="301" r="5" fill="#b5322b" stroke="#2a2723" stroke-width="1.4"/>
+<text x="88" y="306" font-size="15" fill="#5c554a">城镇</text>
+<path d="M128,301 L150,301" stroke="#b5322b" stroke-width="2.2"/><path d="M146,296 L154,301 L146,306" stroke="#b5322b" stroke-width="2.2" fill="none"/>
+<text x="162" y="306" font-size="15" fill="#5c554a">商路方向</text>
+<path d="M238,301 L268,301" stroke="#8a8175" stroke-width="2.2" stroke-dasharray="6 4"/>
+<text x="276" y="306" font-size="15" fill="#5c554a">疾病、信仰同路</text>
+<text x="30" y="336" font-size="15" fill="#2a2723">东方输出：纸、丝绸、瓷器；西方输入：香料、黄金、玻璃器与非洲奴隶</text>
+<text x="30" y="362" font-size="15" fill="#5c554a">同一条商路也带走瘟疫与信仰：8—9世纪多次疫病与基督教、祆教、佛教皆循此传播</text>
+<text x="30" y="416" font-size="13" fill="#8a8175">示意图 · 依据史实绘制</text>
+</svg>

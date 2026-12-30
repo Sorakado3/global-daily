@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1150" viewBox="0 0 720 1150" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1150" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1130" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="60" font-size="34" font-weight="700" fill="#2a2723">两条时间轴</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">1346—1387年：西欧疫乱与元明鼎革并行</text>
+<rect x="40" y="126" width="640" height="470" fill="#efe6d2" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="162" font-size="24" font-weight="700" fill="#b5322b">欧洲</text>
+<path d="M120,182 L120,566" stroke="#8a8175" stroke-width="3"/>
+<circle cx="120" cy="196" r="9" fill="#b5322b"/>
+<text x="146" y="203" font-size="24" font-weight="700" fill="#2a2723">1346 黑海卡法被围，疫病随商船外传</text>
+<circle cx="120" cy="262" r="9" fill="#b5322b"/>
+<text x="146" y="269" font-size="24" font-weight="700" fill="#2a2723">1347 船只抵达西西里墨西拿</text>
+<circle cx="120" cy="328" r="9" fill="#b5322b"/>
+<text x="146" y="335" font-size="24" font-weight="700" fill="#2a2723">1348 佛罗伦萨、巴黎、伦敦相继沦陷</text>
+<circle cx="120" cy="394" r="9" fill="#b5322b"/>
+<text x="146" y="401" font-size="24" font-weight="700" fill="#2a2723">1349 鞭笞游行与对犹太人的屠杀</text>
+<circle cx="120" cy="460" r="9" fill="#b5322b"/>
+<text x="146" y="467" font-size="24" font-weight="700" fill="#2a2723">1351 英格兰首颁《劳工法令》压工资</text>
+<circle cx="120" cy="526" r="9" fill="#b5322b"/>
+<text x="146" y="533" font-size="24" font-weight="700" fill="#2a2723">1356 普瓦捷之战，法国国王被俘</text>
+<rect x="40" y="616" width="640" height="440" fill="#efe6d2" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="652" font-size="24" font-weight="700" fill="#3d6b5e">中国</text>
+<path d="M120,672 L120,1032" stroke="#8a8175" stroke-width="3"/>
+<circle cx="120" cy="694" r="9" fill="#3d6b5e"/>
+<text x="146" y="701" font-size="24" font-weight="700" fill="#2a2723">1344 黄河决白茅口，元廷征夫治河</text>
+<circle cx="120" cy="762" r="9" fill="#3d6b5e"/>
+<text x="146" y="769" font-size="24" font-weight="700" fill="#2a2723">1348 福建四郡大疫，饥荒蔓延</text>
+<circle cx="120" cy="830" r="9" fill="#3d6b5e"/>
+<text x="146" y="837" font-size="24" font-weight="700" fill="#2a2723">1351 黄陵冈出土独眼石人，红巾军起</text>
+<circle cx="120" cy="898" r="9" fill="#3d6b5e"/>
+<text x="146" y="905" font-size="24" font-weight="700" fill="#2a2723">1368 应天府称帝，大都陷落</text>
+<circle cx="120" cy="966" r="9" fill="#3d6b5e"/>
+<text x="146" y="973" font-size="24" font-weight="700" fill="#2a2723">1381 编黄册，一百一十户为一里</text>
+<path d="M40,1075 L680,1075" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="40" y="1105" font-size="17" fill="#7a7264">示意图 · 据《元史·五行志》《明史·食货志》及欧洲议会档案绘制</text>
+<text x="40" y="1132" font-size="17" fill="#7a7264">读图：上轴的疫乱三年告一段落，下轴的清算用了二十四年</text>
+</svg>

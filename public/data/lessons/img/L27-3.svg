@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1120" viewBox="0 0 720 1120" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1120" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1100" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="30" font-weight="700" fill="#2a2723">一座夜市与一座市集</text>
+<text x="40" y="94" font-size="18" fill="#5c554a">上：北宋汴京的街市；下：中世纪欧洲的城市市集与庄园（场景线描示意）</text>
+
+<rect x="34" y="120" width="652" height="452" fill="#efe6d2" stroke="#c9bfa6" stroke-width="1.5"/>
+<text x="54" y="150" font-size="24" font-weight="700" fill="#b5322b">汴京：夜市直至三更尽，五更又复开张</text>
+
+<rect x="90" y="200" width="130" height="230" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.5"/>
+<path d="M80 200 L155 172 L230 200 Z" fill="#e4d8bd" stroke="#2a2723" stroke-width="1.5"/>
+<text x="104" y="252" font-size="21" font-weight="700" fill="#2a2723">邸店</text>
+<text x="100" y="282" font-size="17" fill="#5c554a">客店兼货栈</text>
+<text x="100" y="306" font-size="17" fill="#5c554a">存货与汇兑</text>
+<rect x="110" y="330" width="90" height="48" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.5"/>
+<text x="132" y="360" font-size="17" fill="#2a2723">柜坊</text>
+
+<rect x="300" y="210" width="150" height="220" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.5"/>
+<path d="M290 210 L375 180 L460 210 Z" fill="#e4d8bd" stroke="#2a2723" stroke-width="1.5"/>
+<text x="316" y="258" font-size="21" font-weight="700" fill="#2a2723">彩楼欢门</text>
+<text x="316" y="288" font-size="17" fill="#5c554a">节庆彩棚</text>
+<text x="316" y="312" font-size="17" fill="#5c554a">酒楼门前</text>
+<rect x="320" y="340" width="110" height="56" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.5"/>
+<text x="336" y="364" font-size="17" fill="#2a2723">勾栏戏台</text>
+<text x="336" y="388" font-size="17" fill="#5c554a">说书、杂剧</text>
+
+<rect x="530" y="240" width="100" height="190" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.5"/>
+<path d="M520 240 L580 206 L640 240 Z" fill="#e4d8bd" stroke="#2a2723" stroke-width="1.5"/>
+<text x="544" y="290" font-size="21" font-weight="700" fill="#2a2723">脚店</text>
+<text x="536" y="320" font-size="17" fill="#5c554a">面食小店</text>
+<text x="536" y="344" font-size="17" fill="#5c554a">灯笼招客</text>
+
+<line x1="60" y1="452" x2="660" y2="452" stroke="#a8874a" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="520" y="444" font-size="17" fill="#a8874a">街道中线</text>
+<circle cx="250" cy="430" r="16" fill="none" stroke="#2a2723" stroke-width="2"/>
+<path d="M250 414 L250 446 M234 430 L266 430" stroke="#2a2723" stroke-width="1.5"/>
+<text x="228" y="482" font-size="17" fill="#2a2723">独轮车运货</text>
+<circle cx="470" cy="430" r="12" fill="none" stroke="#2a2723" stroke-width="2"/>
+<text x="450" y="482" font-size="17" fill="#2a2723">摊贩与行脚僧</text>
+
+<text x="60" y="524" font-size="17" fill="#2a2723">交易方式：铜钱与交子并用，牙侪报行市，邸店存货并代客交易</text>
+<text x="60" y="552" font-size="17" fill="#5c554a">官府设鼓报时，坊墙已拆，临街开店；行商与市民在同一空间里议价</text>
+
+<rect x="34" y="592" width="652" height="452" fill="#efe6d2" stroke="#c9bfa6" stroke-width="1.5"/>
+<text x="54" y="622" font-size="24" font-weight="700" fill="#3b6a8f">欧洲：特许状市场与庄园的账簿</text>
+
+<rect x="80" y="700" width="170" height="230" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.5"/>
+<path d="M70 700 L165 666 L260 700 Z" fill="#e4d8bd" stroke="#2a2723" stroke-width="1.5"/>
+<text x="96" y="756" font-size="21" font-weight="700" fill="#2a2723">行会作场</text>
+<text x="96" y="786" font-size="17" fill="#5c554a">工匠定标准</text>
+<text x="96" y="810" font-size="17" fill="#5c554a">学徒制度</text>
+<rect x="110" y="846" width="110" height="54" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.5"/>
+<text x="132" y="880" font-size="17" fill="#2a2723">特许状</text>
+
+<rect x="290" y="700" width="160" height="230" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.5"/>
+<path d="M280 700 L370 666 L460 700 Z" fill="#e4d8bd" stroke="#2a2723" stroke-width="1.5"/>
+<text x="306" y="756" font-size="21" font-weight="700" fill="#2a2723">领主城堡</text>
+<text x="306" y="786" font-size="17" fill="#5c554a">采邑与庄园法庭</text>
+<text x="306" y="810" font-size="17" fill="#5c554a">账簿记面包与酒</text>
+<text x="306" y="834" font-size="17" fill="#5c554a">及自留地</text>
+<rect x="316" y="856" width="110" height="54" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.5"/>
+<text x="330" y="880" font-size="17" fill="#2a2723">农具与犁</text>
+<text x="330" y="902" font-size="16" fill="#5c554a">铁器与役畜</text>
+
+<rect x="520" y="700" width="120" height="230" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.5"/>
+<path d="M510 700 L580 666 L650 700 Z" fill="#e4d8bd" stroke="#2a2723" stroke-width="1.5"/>
+<text x="536" y="756" font-size="21" font-weight="700" fill="#2a2723">教堂</text>
+<text x="534" y="786" font-size="17" fill="#5c554a">什一税</text>
+<text x="534" y="810" font-size="17" fill="#5c554a">圣徒遗物</text>
+<text x="534" y="834" font-size="17" fill="#5c554a">市集日集市</text>
+
+<text x="60" y="962" font-size="17" fill="#2a2723">交易方式：银币与实物并用，货物多按重量计价，城镇凭特许状取得市场权</text>
+<text x="60" y="988" font-size="17" fill="#5c554a">领主、教会、行会与城市各有账目；农奴赶集须按庄园规矩，付钱赎得进入</text>
+
+<line x1="60" y1="1000" x2="660" y2="1000" stroke="#8a8175" stroke-width="2"/>
+<text x="60" y="1024" font-size="17" fill="#2a2723">市集广场</text>
+<circle cx="150" cy="1018" r="11" fill="none" stroke="#2a2723" stroke-width="2"/>
+<text x="168" y="1024" font-size="17" fill="#2a2723">银币与磅秤</text>
+<circle cx="320" cy="1018" r="11" fill="none" stroke="#2a2723" stroke-width="2"/>
+<text x="338" y="1024" font-size="17" fill="#2a2723">驮马与货车</text>
+<circle cx="470" cy="1018" r="11" fill="none" stroke="#2a2723" stroke-width="2"/>
+<text x="488" y="1024" font-size="17" fill="#2a2723">赶集的农人</text>
+
+<text x="40" y="1082" font-size="17" fill="#8a8175">示意图 · 据《东京梦华录》卷二、卷三与中世纪城市特许状、庄园账簿等材料绘制</text>
+</svg>

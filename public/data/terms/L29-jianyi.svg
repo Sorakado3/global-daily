@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="48" font-size="24" font-weight="700" fill="#2a2723">检疫：把四十日变成一道闸门</text>
+<text x="32" y="74" font-size="15" fill="#7a7264">中世纪后期威尼斯与地中海港口的做法，后世称之为 quarantine</text>
+<rect x="40" y="104" width="130" height="64" fill="#dde8ee" stroke="#8a8175" stroke-width="1.8"/>
+<text x="105" y="132" font-size="19" fill="#2a2723" text-anchor="middle">海　面</text>
+<text x="105" y="155" font-size="14" fill="#5c554a" text-anchor="middle">自黑海驶来的船</text>
+<rect x="178" y="104" width="92" height="64" fill="#b5322b" opacity="0.25"/>
+<rect x="178" y="104" width="30" height="64" fill="#b5322b" opacity="0.3"/>
+<rect x="208" y="104" width="30" height="64" fill="#b5322b" opacity="0.3"/>
+<rect x="238" y="104" width="32" height="64" fill="#b5322b" opacity="0.3"/>
+<text x="224" y="192" font-size="15" fill="#7a7264" text-anchor="middle">四十日为限</text>
+<path d="M278,136 L300,136" stroke="#2a2723" stroke-width="2"/>
+<polygon points="300,130 316,136 300,142" fill="#2a2723"/>
+<rect x="324" y="104" width="276" height="64" fill="#efe6d2" stroke="#2a2723" stroke-width="1.8"/>
+<text x="462" y="130" font-size="19" fill="#2a2723" text-anchor="middle">隔离岛与检疫所</text>
+<text x="462" y="154" font-size="15" fill="#5c554a" text-anchor="middle">人货分开，染病者另置</text>
+<text x="32" y="228" font-size="18" font-weight="700" fill="#2a2723">疫后新出现的行政动作</text>
+<g fill="#efe6d2" stroke="#2a2723" stroke-width="1.8">
+<rect x="40" y="244" width="168" height="66" rx="4"/>
+<rect x="236" y="244" width="168" height="66" rx="4"/>
+<rect x="432" y="244" width="168" height="66" rx="4"/>
+</g>
+<text x="124" y="274" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">禁入港</text>
+<text x="124" y="298" font-size="14" fill="#5c554a" text-anchor="middle">外来船与来客受限</text>
+<text x="320" y="274" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">计数</text>
+<text x="320" y="298" font-size="14" fill="#5c554a" text-anchor="middle">登记死亡与病发</text>
+<text x="516" y="274" font-size="18" font-weight="700" fill="#2a2723" text-anchor="middle">隔离</text>
+<text x="516" y="298" font-size="14" fill="#5c554a" text-anchor="middle">活人与死者分开处置</text>
+<path d="M208,277 L236,277" stroke="#b5322b" stroke-width="2.4"/>
+<polygon points="236,271 248,277 236,283" fill="#b5322b"/>
+<path d="M404,277 L432,277" stroke="#b5322b" stroke-width="2.4"/>
+<polygon points="432,271 444,277 432,283" fill="#b5322b"/>
+<text x="32" y="348" font-size="16" fill="#2a2723">代价：商路被卡住，粮价飞涨，检疫城市与外港争夺生源</text>
+<text x="32" y="378" font-size="15" fill="#7a7264">遗产：城市第一次把死亡当作可统计、可管理的事务</text>
+<text x="32" y="406" font-size="15" fill="#7a7264">中国一侧则靠户籍、里甲与太医院，走的是另一条路</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="30" y="48" font-size="26" font-weight="700" fill="#2a2723">巡按使者：查理曼的巡回监察</text>
+<text x="30" y="74" font-size="15" fill="#7a7264">missi dominici：带着皇帝敕令巡回各地，逐项核查</text>
+<rect x="30" y="86" width="580" height="170" rx="8" fill="#f1ead8" stroke="#ded4bd" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="48" y="92" width="118" height="42" rx="4" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<text x="107" y="120" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">庄园</text>
+<rect x="190" y="92" width="118" height="42" rx="4" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<text x="249" y="120" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">修道院</text>
+<rect x="332" y="92" width="118" height="42" rx="4" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<text x="391" y="120" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">教区</text>
+<rect x="474" y="92" width="118" height="42" rx="4" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<text x="533" y="120" font-size="17" font-weight="700" fill="#2a2723" text-anchor="middle">城镇</text>
+<path d="M170,113 L180,113" stroke="#2a2723" stroke-width="2.4" fill="none"/><path d="M173,107 L181,113 L173,119" stroke="#2a2723" stroke-width="2.4" fill="none"/>
+<path d="M312,113 L322,113" stroke="#2a2723" stroke-width="2.4" fill="none"/><path d="M315,107 L323,113 L315,119" stroke="#2a2723" stroke-width="2.4" fill="none"/>
+<path d="M454,113 L464,113" stroke="#2a2723" stroke-width="2.4" fill="none"/><path d="M457,107 L465,113 L457,119" stroke="#2a2723" stroke-width="2.4" fill="none"/>
+<path d="M533,134 L533,178 Q533,196 515,196 L125,196 Q107,196 107,178 L107,146" stroke="#3b6a8f" stroke-width="2.4" fill="none"/>
+<path d="M100,152 L107,140 L114,152" stroke="#3b6a8f" stroke-width="2.4" fill="none"/>
+<circle cx="320" cy="196" r="34" fill="#f6f1e3" stroke="#a8874a" stroke-width="2"/>
+<text x="320" y="201" font-size="15" font-weight="700" fill="#2a2723" text-anchor="middle">巡按使者</text>
+<text x="432" y="190" font-size="15" fill="#5c554a" text-anchor="middle">巡回往返 · 定期巡查</text>
+<rect x="30" y="262" width="580" height="140" rx="4" fill="#efe6d2" stroke="#d9cfb8" stroke-width="1.6"/>
+<text x="48" y="290" font-size="17" font-weight="700" fill="#2a2723">巡按使者的核查清单</text>
+<circle cx="52" cy="311" r="3.4" fill="#b5322b"/>
+<text x="68" y="316" font-size="15" fill="#2a2723">赋税是否按章缴纳</text>
+<circle cx="52" cy="337" r="3.4" fill="#b5322b"/>
+<text x="68" y="342" font-size="15" fill="#2a2723">修道院账目是否属实</text>
+<circle cx="52" cy="363" r="3.4" fill="#b5322b"/>
+<text x="68" y="368" font-size="15" fill="#2a2723">桥梁道路是否修缮</text>
+<circle cx="338" cy="311" r="3.4" fill="#b5322b"/>
+<text x="354" y="316" font-size="15" fill="#2a2723">教会任命是否合规</text>
+<circle cx="338" cy="337" r="3.4" fill="#b5322b"/>
+<text x="354" y="342" font-size="15" fill="#2a2723">孤寡财产是否被侵占</text>
+<circle cx="338" cy="363" r="3.4" fill="#b5322b"/>
+<text x="354" y="368" font-size="15" fill="#2a2723">离去前留下书面报告呈交皇帝</text>
+<text x="48" y="392" font-size="15" fill="#5c554a">每到一处，先令众人宣誓核对账簿</text>
+<text x="30" y="416" font-size="13" fill="#8a8175">示意图 · 依据史实绘制</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="8" y="8" width="624" height="424" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="30" y="46" font-size="26" font-weight="700" fill="#2a2723">从坊市制到夜市：城市空间的两步</text>
+<rect x="40" y="80" width="270" height="250" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="175" y="112" font-size="21" font-weight="700" fill="#5c554a" text-anchor="middle">唐代：坊墙与市门</text>
+<rect x="66" y="140" width="90" height="70" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.5"/>
+<rect x="176" y="140" width="90" height="70" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.5"/>
+<text x="111" y="180" font-size="17" fill="#2a2723" text-anchor="middle">居住坊</text>
+<text x="221" y="180" font-size="17" fill="#2a2723" text-anchor="middle">里坊</text>
+<rect x="66" y="230" width="200" height="60" fill="#f7e3dc" stroke="#b5322b" stroke-width="1.5"/>
+<text x="166" y="256" font-size="17" fill="#2a2723" text-anchor="middle">东市·西市</text>
+<text x="166" y="278" font-size="15" fill="#5c554a" text-anchor="middle">按时辰开闭，官府设鼓报时</text>
+<text x="175" y="312" font-size="15" fill="#8a8175" text-anchor="middle">货物流通受空间与时间限制</text>
+<path d="M320 200 L350 200" stroke="#2a2723" stroke-width="3" fill="none"/>
+<path d="M340 192 L352 200 L340 208" stroke="#2a2723" stroke-width="3" fill="none"/>
+<rect x="360" y="80" width="250" height="250" fill="#efe6d2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="485" y="112" font-size="21" font-weight="700" fill="#b5322b" text-anchor="middle">宋代：街市与夜市</text>
+<rect x="386" y="140" width="100" height="66" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.5"/>
+<text x="436" y="180" font-size="17" fill="#2a2723" text-anchor="middle">临街开店</text>
+<rect x="500" y="140" width="90" height="66" fill="#f6f1e3" stroke="#2a2723" stroke-width="1.5"/>
+<text x="545" y="180" font-size="17" fill="#2a2723" text-anchor="middle">邸店</text>
+<rect x="386" y="226" width="204" height="66" fill="#f7e3dc" stroke="#b5322b" stroke-width="1.5"/>
+<text x="488" y="252" font-size="17" fill="#2a2723" text-anchor="middle">夜市与瓦舍</text>
+<text x="488" y="276" font-size="15" fill="#5c554a" text-anchor="middle">三更才罢，五更又开张</text>
+<text x="485" y="312" font-size="15" fill="#8a8175" text-anchor="middle">官禁一度，终成虚文</text>
+<rect x="40" y="346" width="570" height="60" fill="#e4d8bd" stroke="#a8874a" stroke-width="1.5"/>
+<text x="56" y="372" font-size="18" fill="#2a2723">空间的解放把消费时间延长，把交易从官定时段交给</text>
+<text x="56" y="398" font-size="18" fill="#2a2723">需求与信用，也让城市第一次有了自己的作息表。</text>
+<text x="30" y="428" font-size="16" fill="#8a8175">示意图 · 据《东京梦华录》卷二、卷三与唐宋市制研究绘制</text>
+</svg>

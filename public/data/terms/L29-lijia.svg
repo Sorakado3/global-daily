@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="48" font-size="24" font-weight="700" fill="#2a2723">里甲：十户一甲，十甲一里</text>
+<text x="32" y="74" font-size="15" fill="#7a7264">明洪武十四年（1381）起以一百一十户为一里</text>
+<rect x="228" y="96" width="184" height="54" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<text x="320" y="122" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">里（110户）</text>
+<text x="320" y="143" font-size="14" fill="#5c554a" text-anchor="middle">里长十年轮充</text>
+<path d="M320,150 L320,176" stroke="#8a8175" stroke-width="2"/>
+<path d="M120,176 L520,176" stroke="#8a8175" stroke-width="2"/>
+<path d="M320,176 L320,196" stroke="#8a8175" stroke-width="2"/>
+<text x="40" y="222" font-size="20" font-weight="700" fill="#2a2723">十甲</text>
+<text x="40" y="246" font-size="15" fill="#7a7264">每甲十户</text>
+<text x="40" y="268" font-size="15" fill="#7a7264">甲首轮充</text>
+<g fill="#efe6d2" stroke="#2a2723" stroke-width="1.8">
+<rect x="160" y="196" width="60" height="46" rx="4"/>
+<rect x="238" y="196" width="60" height="46" rx="4"/>
+<rect x="316" y="196" width="60" height="46" rx="4"/>
+<rect x="394" y="196" width="60" height="46" rx="4"/>
+<rect x="472" y="196" width="60" height="46" rx="4"/>
+</g>
+<text x="190" y="225" font-size="18" fill="#2a2723" text-anchor="middle">甲</text>
+<text x="268" y="225" font-size="18" fill="#2a2723" text-anchor="middle">甲</text>
+<text x="346" y="225" font-size="18" fill="#2a2723" text-anchor="middle">甲</text>
+<text x="424" y="225" font-size="18" fill="#2a2723" text-anchor="middle">甲</text>
+<text x="502" y="225" font-size="18" fill="#2a2723" text-anchor="middle">甲</text>
+<path d="M190,242 L190,268 M268,242 L268,268 M346,242 L346,268 M424,242 L424,268 M502,242 L502,268" stroke="#8a8175" stroke-width="1.6"/>
+<g fill="#f6f1e3" stroke="#b5322b" stroke-width="1.8">
+<rect x="172" y="268" width="36" height="30" rx="3"/>
+<rect x="250" y="268" width="36" height="30" rx="3"/>
+<rect x="328" y="268" width="36" height="30" rx="3"/>
+<rect x="406" y="268" width="36" height="30" rx="3"/>
+<rect x="484" y="268" width="36" height="30" rx="3"/>
+</g>
+<text x="190" y="289" font-size="15" fill="#2a2723" text-anchor="middle">户</text>
+<text x="268" y="289" font-size="15" fill="#2a2723" text-anchor="middle">户</text>
+<text x="346" y="289" font-size="15" fill="#2a2723" text-anchor="middle">户</text>
+<text x="424" y="289" font-size="15" fill="#2a2723" text-anchor="middle">户</text>
+<text x="502" y="289" font-size="15" fill="#2a2723" text-anchor="middle">户</text>
+<text x="32" y="336" font-size="16" fill="#2a2723">里甲之责：清查丁口、催征钱粮、调解纠纷</text>
+<text x="32" y="362" font-size="16" fill="#2a2723">十年一轮，轮到谁家，谁家当里长甲首</text>
+<text x="32" y="392" font-size="15" fill="#7a7264">连同黄册，鱼鳞图册，构成明初赋役的两根底账</text>
+</svg>

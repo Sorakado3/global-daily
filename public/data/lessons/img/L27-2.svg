@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1120" viewBox="0 0 720 1120" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1120" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1100" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="30" font-weight="700" fill="#2a2723">两种财政结构：钱从哪里来</text>
+<text x="40" y="94" font-size="18" fill="#5c554a">左：宋朝的田赋—榷利—市舶三层；右：欧洲的庄园自给—领主—城市特权</text>
+
+<rect x="34" y="120" width="316" height="880" fill="#efe6d2" stroke="#c9bfa6" stroke-width="1.5"/>
+<text x="54" y="156" font-size="24" font-weight="700" fill="#b5322b">宋：中央集权的现金财政</text>
+
+<rect x="58" y="182" width="268" height="78" fill="#f7e3dc" stroke="#b5322b" stroke-width="1.5"/>
+<text x="74" y="212" font-size="22" font-weight="700" fill="#2a2723">① 两税法田赋与徭役</text>
+<text x="74" y="238" font-size="16" fill="#5c554a">夏税秋税＋杂税，负担落在农民</text>
+
+<rect x="58" y="286" width="268" height="78" fill="#f7e3dc" stroke="#b5322b" stroke-width="1.5"/>
+<text x="74" y="316" font-size="22" font-weight="700" fill="#2a2723">② 榷利：盐、茶、酒专卖</text>
+<text x="74" y="342" font-size="16" fill="#5c554a">财政压舱石，由专卖与榷税取得</text>
+
+<rect x="58" y="390" width="268" height="78" fill="#f7e3dc" stroke="#b5322b" stroke-width="1.5"/>
+<text x="74" y="420" font-size="22" font-weight="700" fill="#2a2723">③ 商税与市舶</text>
+<text x="74" y="446" font-size="16" fill="#5c554a">泉州等处抽解博买，海运至京师</text>
+
+<path d="M192 480 L192 528" stroke="#b5322b" stroke-width="3" fill="none"/>
+<path d="M182 518 L192 530 L202 518" stroke="#b5322b" stroke-width="3" fill="none"/>
+
+<rect x="58" y="534" width="268" height="92" fill="#e4d8bd" stroke="#2a2723" stroke-width="1.5"/>
+<text x="74" y="562" font-size="22" font-weight="700" fill="#2a2723">三司与度支</text>
+<text x="74" y="590" font-size="16" fill="#5c554a">盐铁、度支、户部三分天下钱谷</text>
+<text x="74" y="612" font-size="16" fill="#5c554a">文官掌握，中枢直接收钱</text>
+
+<path d="M192 634 L192 678" stroke="#2a2723" stroke-width="3" fill="none"/>
+<path d="M182 668 L192 680 L202 668" stroke="#2a2723" stroke-width="3" fill="none"/>
+
+<rect x="58" y="684" width="268" height="60" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.5"/>
+<text x="74" y="710" font-size="21" font-weight="700" fill="#2a2723">养兵：禁军与边费</text>
+<text x="74" y="734" font-size="17" fill="#5c554a">重文抑武，军费占支出大部</text>
+
+<rect x="58" y="758" width="268" height="60" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.5"/>
+<text x="74" y="780" font-size="18" font-weight="700" fill="#2a2723">岁币：银十万两、绢二十万匹</text>
+<text x="74" y="804" font-size="17" fill="#5c554a">澶渊之盟（1004年）换来的和平</text>
+
+<rect x="58" y="832" width="268" height="60" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.5"/>
+<text x="74" y="858" font-size="21" font-weight="700" fill="#2a2723">官俸、赈灾与漕运</text>
+<text x="74" y="882" font-size="17" fill="#5c554a">养文官与漕粮，摊向百姓</text>
+
+<rect x="58" y="912" width="268" height="70" fill="#efe6d2" stroke="#c9bfa6" stroke-width="1.5"/>
+<text x="74" y="936" font-size="17" fill="#2a2723">承担者：纳赋的小民与</text>
+<text x="74" y="960" font-size="17" fill="#2a2723">承受额外摊派的农民</text>
+
+<rect x="370" y="120" width="316" height="880" fill="#efe6d2" stroke="#c9bfa6" stroke-width="1.5"/>
+<text x="390" y="156" font-size="23" font-weight="700" fill="#3b6a8f">欧洲：领主的多元拼合</text>
+
+<rect x="394" y="182" width="268" height="78" fill="#e2ebf2" stroke="#3b6a8f" stroke-width="1.5"/>
+<text x="410" y="212" font-size="22" font-weight="700" fill="#2a2723">① 庄园自给</text>
+<text x="410" y="238" font-size="16" fill="#5c554a">自营地与佃地，地租与劳役</text>
+
+<rect x="394" y="286" width="268" height="78" fill="#e2ebf2" stroke="#3b6a8f" stroke-width="1.5"/>
+<text x="410" y="316" font-size="22" font-weight="700" fill="#2a2723">② 什一税与教会地产</text>
+<text x="410" y="342" font-size="16" fill="#5c554a">修院自营庄园与什一税</text>
+
+<rect x="394" y="390" width="268" height="78" fill="#e2ebf2" stroke="#3b6a8f" stroke-width="1.5"/>
+<text x="410" y="420" font-size="22" font-weight="700" fill="#2a2723">③ 城镇特许费与关税</text>
+<text x="410" y="446" font-size="16" fill="#5c554a">市民为自治与市场权付费</text>
+
+<path d="M528 480 L528 528" stroke="#3b6a8f" stroke-width="3" fill="none"/>
+<path d="M518 518 L528 530 L538 518" stroke="#3b6a8f" stroke-width="3" fill="none"/>
+
+<rect x="394" y="534" width="268" height="92" fill="#e4d8bd" stroke="#2a2723" stroke-width="1.5"/>
+<text x="410" y="562" font-size="22" font-weight="700" fill="#2a2723">领主与王国的多层分账</text>
+<text x="410" y="590" font-size="16" fill="#5c554a">封君、封臣、城镇各收各的</text>
+<text x="410" y="612" font-size="16" fill="#5c554a">没有统一财政与预算</text>
+
+<path d="M528 634 L528 678" stroke="#2a2723" stroke-width="3" fill="none"/>
+<path d="M518 668 L528 680 L538 668" stroke="#2a2723" stroke-width="3" fill="none"/>
+
+<rect x="394" y="684" width="268" height="60" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.5"/>
+<text x="410" y="710" font-size="21" font-weight="700" fill="#2a2723">骑士与城堡的装备费</text>
+<text x="410" y="734" font-size="17" fill="#5c554a">采邑上的服役义务</text>
+
+<rect x="394" y="758" width="268" height="60" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.5"/>
+<text x="410" y="784" font-size="21" font-weight="700" fill="#2a2723">教会与城市的捐输</text>
+<text x="410" y="808" font-size="17" fill="#5c554a">赎罪券式的资源征集</text>
+
+<rect x="394" y="832" width="268" height="60" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.5"/>
+<text x="410" y="858" font-size="21" font-weight="700" fill="#2a2723">法庭、关税与赎金</text>
+<text x="410" y="882" font-size="17" fill="#5c554a">分散在多套法庭体系之中</text>
+
+<rect x="394" y="912" width="268" height="70" fill="#efe6d2" stroke="#c9bfa6" stroke-width="1.5"/>
+<text x="410" y="936" font-size="17" fill="#2a2723">承担者：交劳役与地租的</text>
+<text x="410" y="960" font-size="17" fill="#2a2723">以及购买自治的市民</text>
+
+<text x="40" y="1036" font-size="17" fill="#8a8175">示意图 · 据《宋史·食货志》《东京梦华录》与中世纪庄园账簿、城镇特许状等材料绘制</text>
+</svg>

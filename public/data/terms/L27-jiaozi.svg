@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="8" y="8" width="624" height="424" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="30" y="46" font-size="26" font-weight="700" fill="#2a2723">交子：一张由国家担保的信用券</text>
+<rect x="60" y="80" width="230" height="150" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="88" y="120" font-size="24" font-weight="700" fill="#b5322b">交子券面</text>
+<text x="88" y="152" font-size="17" fill="#5c554a">一界为一期，到期换新</text>
+<text x="88" y="178" font-size="17" fill="#5c554a">铜钱与交子并行流通</text>
+<text x="88" y="204" font-size="17" fill="#5c554a">凭券取现，市面通用</text>
+<path d="M300 120 L360 120" stroke="#2a2723" stroke-width="2.5" fill="none"/>
+<path d="M350 112 L362 120 L350 128" stroke="#2a2723" stroke-width="2.5" fill="none"/>
+<rect x="372" y="80" width="210" height="150" fill="#efe6d2" stroke="#2a2723" stroke-width="2"/>
+<text x="392" y="112" font-size="21" font-weight="700" fill="#2a2723">信任如何建立</text>
+<text x="392" y="146" font-size="17" fill="#5c554a">民间：十六家富户连保</text>
+<text x="392" y="172" font-size="17" fill="#5c554a">同色纸印造，编号暗记</text>
+<text x="392" y="198" font-size="17" fill="#5c554a">到期兑现，或有争讼</text>
+<path d="M477 232 L477 268" stroke="#2a2723" stroke-width="2.5" fill="none"/>
+<path d="M469 258 L477 270 L485 258" stroke="#2a2723" stroke-width="2.5" fill="none"/>
+<rect x="150" y="272" width="300" height="96" fill="#e4d8bd" stroke="#b5322b" stroke-width="2"/>
+<text x="172" y="306" font-size="22" font-weight="700" fill="#b5322b">官府接管（1023年成都交子务）</text>
+<text x="172" y="336" font-size="17" fill="#5c554a">统一印制、一界二十五万缗左右</text>
+<text x="172" y="360" font-size="17" fill="#5c554a">伪造与信用风险由国家承担</text>
+<text x="30" y="404" font-size="16" fill="#8a8175">示意图 · 据李焘《续资治通鉴长编》卷一百一与《宋史·食货志》绘制</text>
+</svg>
