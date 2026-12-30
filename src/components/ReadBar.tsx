@@ -105,7 +105,7 @@ export default function ReadBar({
                   type="button"
                   className={`rb-voice rb-online${voice.online.enabled ? ' is-active' : ''}`}
                   aria-pressed={voice.online.enabled}
-                  title="在线神经男声（需先配置 TTS Worker 地址）"
+                  title="在线语音：已连接时点此关闭；连接失败时点此换地址或关闭"
                   onClick={voice.online.onClick}
                 >
                   在线

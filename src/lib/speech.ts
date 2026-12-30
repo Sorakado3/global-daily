@@ -198,6 +198,8 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
   const zhVoices = useVoices();
   const [engine, setEngine] = useState<VoiceEngine>(() => readEngine());
   const [onlineUrl, setOnlineUrl] = useState(() => readOnlineUrl());
+  const [onlineFail, setOnlineFail] = useState('');
+  const onlineFailRef = useRef('');
   const engineRef = useRef(engine);
   engineRef.current = engine;
   const onlineUrlRef = useRef(onlineUrl);
@@ -328,6 +330,20 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
     }
   };
 
+  const markOnlineFail = () => {
+    onlineDown.current = true;
+    if (onlineFailRef.current) return;
+    let host = onlineUrlRef.current;
+    try {
+      host = new URL(onlineUrlRef.current).host || host;
+    } catch {
+      /* keep raw */
+    }
+    const msg = `在线语音连不上 ${host}，已改用本机语音；点「在线」可换地址或关闭`;
+    onlineFailRef.current = msg;
+    setOnlineFail(msg);
+  };
+
   const speakFrom = (i: number, forceSystem = false) => {
     const list = linesRef.current;
     if (i >= list.length) {
@@ -364,19 +380,19 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
           };
           a.onerror = () => {
             if (!alive()) return;
-            onlineDown.current = true;
+            markOnlineFail();
             speakFrom(i, true);
           };
           // 播放当前段的同时继续预取后面几段（第一段已在 start 时预取）
           prefetch(i + 1);
           void a.play().catch(() => {
             if (!alive()) return;
-            onlineDown.current = true;
+            markOnlineFail();
             speakFrom(i, true);
           });
         })
         .catch(() => {
-          onlineDown.current = true;
+          markOnlineFail();
           if (alive()) speakFrom(i, true);
         });
       return;
@@ -426,6 +442,7 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
     cancelSynth();
     cancelled.current = false;
     onlineDown.current = false;
+    if (onlineFailRef.current) { onlineFailRef.current = ''; setOnlineFail(''); }
     setSession(true);
     setPlaying(true);
     prefetch(at);
@@ -485,6 +502,7 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
     cancelSynth();
     cancelled.current = false;
     onlineDown.current = false;
+    if (onlineFailRef.current) { onlineFailRef.current = ''; setOnlineFail(''); }
     prefetch(at);
     window.setTimeout(() => {
       if (!cancelled.current) speakFrom(at);
@@ -498,6 +516,7 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
     setVoiceId(id);
     saveVoicePreset(id);
     onlineDown.current = false;
+    if (onlineFailRef.current) { onlineFailRef.current = ''; setOnlineFail(''); }
     if (playingRef.current) restartCurrent();
   };
 
@@ -540,32 +559,82 @@ export function useSpeech(lines: ScriptLine[], rate: number, storageKey?: string
   );
 
   const toggleOnline = () => {
-    if (engineRef.current === 'online') {
+    const closeOnline = () => {
       engineRef.current = 'system';
       setEngine('system');
+      onlineDown.current = false;
+      if (onlineFailRef.current) {
+        onlineFailRef.current = '';
+        setOnlineFail('');
+      }
       try {
         localStorage.setItem(ENGINE_KEY, 'system');
       } catch {
         /* ignore */
       }
       if (playingRef.current) restartCurrent();
+    };
+    const enableOnline = (url: string, saveUrl: boolean) => {
+      if (saveUrl) {
+        try {
+          localStorage.setItem(ONLINE_URL_KEY, url);
+        } catch {
+          /* ignore */
+        }
+        onlineUrlRef.current = url;
+        setOnlineUrl(url);
+      }
+      engineRef.current = 'online';
+      setEngine('online');
+      onlineDown.current = false;
+      if (onlineFailRef.current) {
+        onlineFailRef.current = '';
+        setOnlineFail('');
+      }
+      try {
+        localStorage.setItem(ENGINE_KEY, 'online');
+      } catch {
+        /* ignore */
+      }
+      if (playingRef.current) restartCurrent();
+    };
+    const askUrl = (message: string, initial: string): string | null => {
+      const input = window.prompt(message, initial);
+      if (input === null) return null;
+      const next = input.trim().replace(/\/+$/, '');
+      if (!next) return '';
+      return /^https?:\/\//i.test(next) ? next : `https://${next}`;
+    };
+    if (engineRef.current === 'online') {
+      // 已经能正常连接：再点一次 = 关闭在线语音
+      if (!onlineFailRef.current) {
+        closeOnline();
+        return;
+      }
+      // 在线失败后再点：让用户换地址（留空 = 关闭）
+      const next = askUrl('在线语音连不上。请输入你的 TTS 地址（例如 https://tts.你的域名；留空则关闭在线语音）：', onlineUrlRef.current);
+      if (next === null) return;
+      if (!next) {
+        closeOnline();
+        return;
+      }
+      enableOnline(next, true);
       return;
     }
-    const url = onlineUrlRef.current;
-    if (!url) return;
-    engineRef.current = 'online';
-    setEngine('online');
-    onlineDown.current = false;
-    try {
-      localStorage.setItem(ENGINE_KEY, 'online');
-    } catch {
-      /* ignore */
+    // 从系统语音切到在线：没有地址就先问
+    let url = onlineUrlRef.current;
+    if (!url) {
+      const next = askUrl('请输入你的 TTS 地址（例如 https://tts.你的域名）：', ONLINE_DEFAULT);
+      if (!next) return;
+      url = next;
+      enableOnline(url, true);
+      return;
     }
-    if (playingRef.current) restartCurrent();
+    enableOnline(url, false);
   };
 
   const voiceNote = engine === 'online'
-    ? (onlineUrl ? `在线神经语音：${ONLINE_VOICE[preset.id]}` : '未配置在线语音地址')
+    ? (onlineFail || (onlineUrl ? `在线神经语音：${ONLINE_VOICE[preset.id]}` : '未配置在线语音地址'))
     : !picked.voice
     ? '本机没有可用中文语音，将按计时逐段高亮'
     : picked.simulated
