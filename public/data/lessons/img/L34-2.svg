@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1080" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1060" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">三年之间：禁烟到条约</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">1839至1842年关键节点，右侧为条约的主要内容</text>
+<line x1="150" y1="150" x2="150" y2="960" stroke="#d9cfb8" stroke-width="3"/>
+<g font-size="19" font-weight="700" fill="#2a2723" text-anchor="end">
+<text x="132" y="150">1837年6月</text>
+<text x="132" y="210">1838年12月</text>
+<text x="132" y="270">1839年3月</text>
+<text x="132" y="330">1839年6月</text>
+<text x="132" y="390">1839年11月</text>
+<text x="132" y="450">1840年4月</text>
+<text x="132" y="510">1840年6月</text>
+<text x="132" y="570">1840年7月</text>
+<text x="132" y="630">1841年1月</text>
+<text x="132" y="690">1841年5月</text>
+<text x="132" y="750">1841年12月</text>
+<text x="132" y="810">1842年2月</text>
+<text x="132" y="870">1842年8月</text>
+</g>
+<g fill="#b5322b">
+<circle cx="150" cy="144" r="6"/><circle cx="150" cy="204" r="6"/><circle cx="150" cy="264" r="6"/><circle cx="150" cy="324" r="8"/><circle cx="150" cy="384" r="6"/><circle cx="150" cy="444" r="6"/><circle cx="150" cy="504" r="8"/><circle cx="150" cy="564" r="6"/><circle cx="150" cy="624" r="8"/><circle cx="150" cy="684" r="8"/><circle cx="150" cy="744" r="6"/><circle cx="150" cy="804" r="8"/><circle cx="150" cy="864" r="8"/>
+</g>
+<g font-size="18" fill="#2a2723">
+<text x="170" y="144">维多利亚女王即位</text>
+<text x="170" y="166" font-size="15" fill="#5c554a">十八岁，在位六十三年</text>
+<text x="170" y="204">道光帝下旨严禁鸦片</text>
+<text x="170" y="226" font-size="15" fill="#5c554a">林则徐受命赴粤</text>
+<text x="170" y="264">林则徐抵广州查烟</text>
+<text x="170" y="286" font-size="15" fill="#5c554a">封舱拿人，收缴烟土</text>
+<text x="170" y="324">虎门销烟，历时二十三天</text>
+<text x="170" y="346" font-size="15" fill="#5c554a">收缴约二百三十七万余斤</text>
+<text x="170" y="384">大沽口与虎门交火</text>
+<text x="170" y="406" font-size="15" fill="#5c554a">义律炮击白河口</text>
+<text x="170" y="444">英议会通过对华军费</text>
+<text x="170" y="466" font-size="15" fill="#5c554a">四月辩论，四月表决</text>
+<text x="170" y="504">英舰抵珠江口外</text>
+<text x="170" y="526" font-size="15" fill="#5c554a">一艘旗舰，四十余艘舰船</text>
+<text x="170" y="564">英军攻占定海</text>
+<text x="170" y="586" font-size="15" fill="#5c554a">浙东战端开启</text>
+<text x="170" y="624">虎门之战与穿鼻草约</text>
+<text x="170" y="646" font-size="15" fill="#5c554a">关天培殉国，割香港</text>
+<text x="170" y="684">三元里民众伏击英军</text>
+<text x="170" y="706" font-size="15" fill="#5c554a">一百零三乡壮丁参战</text>
+<text x="170" y="744">英军攻陷广州城北</text>
+<text x="170" y="766" font-size="15" fill="#5c554a">清廷换将，主和者当权</text>
+<text x="170" y="804">定海、镇江相继失守</text>
+<text x="170" y="826" font-size="15" fill="#5c554a">海龄兵败自焚</text>
+<text x="170" y="864">《南京条约》签订</text>
+<text x="170" y="886" font-size="15" fill="#5c554a">八月二十九日于皋华丽号</text>
+</g>
+<rect x="440" y="130" width="240" height="330" fill="#e9e2cf" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="458" y="162" font-size="21" font-weight="700" fill="#2a2723">《南京条约》要点</text>
+<text x="458" y="196" font-size="17" fill="#2a2723">割香港岛</text>
+<text x="458" y="226" font-size="17" fill="#2a2723">赔款二千一百万银元</text>
+<text x="458" y="256" font-size="17" fill="#2a2723">五口通商</text>
+<text x="458" y="276" font-size="15" fill="#5c554a">广州 厦门 福州 宁波 上海</text>
+<text x="458" y="308" font-size="17" fill="#2a2723">协定关税</text>
+<text x="458" y="338" font-size="17" fill="#2a2723">领事裁判权</text>
+<text x="458" y="368" font-size="17" fill="#2a2723">片面最惠国待遇</text>
+<text x="458" y="398" font-size="17" fill="#2a2723">英舰可在华驻兵</text>
+<rect x="440" y="490" width="240" height="190" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="458" y="522" font-size="21" font-weight="700" fill="#2a2723">条约之外</text>
+<text x="458" y="556" font-size="17" fill="#2a2723">1843年《虎门条约》</text>
+<text x="458" y="586" font-size="17" fill="#2a2723">1844年《望厦条约》</text>
+<text x="458" y="608" font-size="15" fill="#5c554a">美国援引最惠国条款</text>
+<text x="458" y="640" font-size="17" fill="#2a2723">1844年《黄埔条约》</text>
+<text x="458" y="662" font-size="15" fill="#5c554a">法国取得同等特权</text>
+<text x="40" y="960" font-size="17" fill="#8a8175">示意图 · 据《筹办夷务始末》与条约原文所记年月绘制</text>
+</svg>

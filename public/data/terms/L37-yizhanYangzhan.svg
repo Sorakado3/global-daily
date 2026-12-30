@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="52" font-size="26" font-weight="700" fill="#2a2723">以战养战</text>
+<text x="32" y="80" font-size="17" fill="#7a7264">占领区资源被搜刮外运，战争账单转嫁当地居民</text>
+<rect x="36" y="104" width="196" height="120" fill="#fbf7ec" stroke="#2a2723" stroke-width="2"/>
+<text x="56" y="136" font-size="21" font-weight="700" fill="#2a2723">中国占领区</text>
+<text x="56" y="166" font-size="18" fill="#2a2723">东北 · 华北 · 华中</text>
+<text x="56" y="192" font-size="16" fill="#5c554a">工厂、矿山、农田与劳力</text>
+<rect x="404" y="104" width="200" height="120" fill="#fbf7ec" stroke="#b5322b" stroke-width="2"/>
+<text x="424" y="136" font-size="21" font-weight="700" fill="#b5322b">日本本土</text>
+<text x="424" y="166" font-size="17" fill="#2a2723">本土工业与战争机器</text>
+<text x="424" y="192" font-size="16" fill="#5c554a">煤、粮、铁与劳动力</text>
+<path d="M236 164 L396 164" stroke="#b5322b" stroke-width="3.5"/>
+<path d="M400 164 l -14 -8 l 0 16 z" fill="#b5322b"/>
+<text x="252" y="150" font-size="18" font-weight="700" fill="#b5322b">搜刮与外运</text>
+<rect x="36" y="248" width="568" height="122" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.6"/>
+<text x="56" y="284" font-size="21" font-weight="700" fill="#2a2723">搜刮的三种形式</text>
+<text x="56" y="316" font-size="18" fill="#2a2723">物资：煤铁粮食盐棉，就地征收或强征</text>
+<text x="56" y="344" font-size="18" fill="#2a2723">金融：军票与伪钞控制占领区货币</text>
+<text x="32" y="418" font-size="15" fill="#7a7264">示意图 · 据战时经济资料绘制</text>
+</svg>

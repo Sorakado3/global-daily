@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="26" font-weight="700" fill="#2a2723">废藩置县：把藩变成府与县</text>
+<text x="36" y="78" font-size="15" fill="#7a7264">1869年版籍奉还，1871年正式废藩置县</text>
+<rect x="40" y="104" width="180" height="120" fill="#e8d9b2" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M40 128H220" stroke="#2a2723" stroke-width="2"/>
+<path d="M60 104V88M110 104V76M160 104V88M200 104V76" stroke="#2a2723" stroke-width="2.5" fill="none"/>
+<text x="130" y="152" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">藩</text>
+<text x="130" y="180" font-size="15" fill="#5c554a" text-anchor="middle">领地＋人口册</text>
+<text x="130" y="204" font-size="15" fill="#5c554a" text-anchor="middle">藩主世袭统治</text>
+<path d="M232 164H318" stroke="#b5322b" stroke-width="3.5" marker-end="url(#arr)"/>
+<text x="275" y="152" font-size="15" fill="#b5322b" text-anchor="middle">版籍奉还</text>
+<rect x="330" y="104" width="90" height="120" fill="#f0e6d4" stroke="#b5322b" stroke-width="2.5"/>
+<rect x="440" y="104" width="90" height="120" fill="#f0e6d4" stroke="#b5322b" stroke-width="2.5"/>
+<text x="375" y="152" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">府</text>
+<text x="485" y="152" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">县</text>
+<text x="375" y="180" font-size="15" fill="#5c554a" text-anchor="middle">中央任命</text>
+<text x="375" y="202" font-size="15" fill="#5c554a" text-anchor="middle">府知事</text>
+<text x="485" y="180" font-size="15" fill="#5c554a" text-anchor="middle">中央任命</text>
+<text x="485" y="202" font-size="15" fill="#5c554a" text-anchor="middle">县令</text>
+<path d="M375 236V268" stroke="#8a8175" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M485 236V268" stroke="#8a8175" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="40" y="276" width="560" height="96" fill="#f4efe2" stroke="#d9cfb8" stroke-width="2"/>
+<text x="60" y="306" font-size="17" fill="#2a2723">藩主被移居东京，只保留由中央发放的俸禄；</text>
+<text x="60" y="332" font-size="17" fill="#2a2723">幕藩体制就此终结，税收与任官直接归入中央。</text>
+<text x="60" y="358" font-size="17" fill="#8a8175">随后颁布赎地令，允许士族售地，但买者须能自耕。</text>
+<defs><marker id="arr" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0L9 3.5L0 7z" fill="#b5322b"/></marker></defs>
+<text x="36" y="410" font-size="14" fill="#8a8175">示意图 · 据1871年废藩置县令与赎地令绘制</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1080" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1060" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="64" font-size="34" fill="#2a2723" text-anchor="start" font-weight="700">1949至1957年：国家建构与冷战对抗的双线</text>
+<text x="40" y="100" font-size="20" fill="#8a8175" text-anchor="start" font-weight="400">左列为国际对抗，右列为国内建设，同一时间轴并行推进</text>
+<line x1="360" y1="140" x2="360" y2="980" stroke="#2a2723" stroke-width="2.4"/>
+<circle cx="360" cy="169" r="8" fill="#b5322b"/>
+<text x="320" y="176" font-size="22" fill="#b5322b" text-anchor="end" font-weight="700">1949.4</text>
+<text x="320" y="202" font-size="19" fill="#2a2723" text-anchor="end">北约成立，十二国结盟</text>
+<line x1="330" y1="169" x2="352" y2="169" stroke="#b5322b" stroke-width="1.4"/>
+<circle cx="360" cy="273" r="8" fill="#b5322b"/>
+<text x="320" y="280" font-size="22" fill="#b5322b" text-anchor="end" font-weight="700">1949.10</text>
+<text x="320" y="306" font-size="19" fill="#2a2723" text-anchor="end">中华人民共和国成立</text>
+<line x1="330" y1="273" x2="352" y2="273" stroke="#b5322b" stroke-width="1.4"/>
+<circle cx="360" cy="377" r="8" fill="#b5322b"/>
+<text x="320" y="384" font-size="22" fill="#b5322b" text-anchor="end" font-weight="700">1950.2</text>
+<text x="320" y="410" font-size="19" fill="#2a2723" text-anchor="end">中苏友好同盟互助条约签订</text>
+<line x1="330" y1="377" x2="352" y2="377" stroke="#b5322b" stroke-width="1.4"/>
+<circle cx="360" cy="481" r="8" fill="#b5322b"/>
+<text x="320" y="488" font-size="22" fill="#b5322b" text-anchor="end" font-weight="700">1950.10</text>
+<text x="320" y="514" font-size="19" fill="#2a2723" text-anchor="end">中国人民志愿军入朝</text>
+<line x1="330" y1="481" x2="352" y2="481" stroke="#b5322b" stroke-width="1.4"/>
+<circle cx="360" cy="585" r="8" fill="#b5322b"/>
+<text x="320" y="592" font-size="22" fill="#b5322b" text-anchor="end" font-weight="700">1954.4</text>
+<text x="320" y="618" font-size="19" fill="#2a2723" text-anchor="end">日内瓦会议开幕</text>
+<line x1="330" y1="585" x2="352" y2="585" stroke="#b5322b" stroke-width="1.4"/>
+<circle cx="360" cy="689" r="8" fill="#b5322b"/>
+<text x="320" y="696" font-size="22" fill="#b5322b" text-anchor="end" font-weight="700">1955.4</text>
+<text x="320" y="722" font-size="19" fill="#2a2723" text-anchor="end">万隆会议召开</text>
+<line x1="330" y1="689" x2="352" y2="689" stroke="#b5322b" stroke-width="1.4"/>
+<circle cx="360" cy="793" r="8" fill="#b5322b"/>
+<text x="320" y="800" font-size="22" fill="#b5322b" text-anchor="end" font-weight="700">1956.2</text>
+<text x="320" y="826" font-size="19" fill="#2a2723" text-anchor="end">苏共二十大作秘密报告</text>
+<line x1="330" y1="793" x2="352" y2="793" stroke="#b5322b" stroke-width="1.4"/>
+<circle cx="360" cy="169" r="8" fill="#a8874a"/>
+<text x="400" y="176" font-size="22" fill="#a8874a" text-anchor="start" font-weight="700">1950.4</text>
+<text x="400" y="202" font-size="19" fill="#2a2723">婚姻法公布施行</text>
+<line x1="368" y1="169" x2="392" y2="169" stroke="#a8874a" stroke-width="1.4"/>
+<circle cx="360" cy="273" r="8" fill="#a8874a"/>
+<text x="400" y="280" font-size="22" fill="#a8874a" text-anchor="start" font-weight="700">1950.6</text>
+<text x="400" y="306" font-size="19" fill="#2a2723">土地改革法公布</text>
+<line x1="368" y1="273" x2="392" y2="273" stroke="#a8874a" stroke-width="1.4"/>
+<circle cx="360" cy="377" r="8" fill="#a8874a"/>
+<text x="400" y="384" font-size="22" fill="#a8874a" text-anchor="start" font-weight="700">1951.5</text>
+<text x="400" y="410" font-size="19" fill="#2a2723">西藏和平解放</text>
+<line x1="368" y1="377" x2="392" y2="377" stroke="#a8874a" stroke-width="1.4"/>
+<circle cx="360" cy="481" r="8" fill="#a8874a"/>
+<text x="400" y="488" font-size="22" fill="#a8874a" text-anchor="start" font-weight="700">1953.7</text>
+<text x="400" y="514" font-size="19" fill="#2a2723">第一个五年计划启动，一汽奠基</text>
+<line x1="368" y1="481" x2="392" y2="481" stroke="#a8874a" stroke-width="1.4"/>
+<circle cx="360" cy="585" r="8" fill="#a8874a"/>
+<text x="400" y="592" font-size="22" fill="#a8874a" text-anchor="start" font-weight="700">1954.9</text>
+<text x="400" y="618" font-size="19" fill="#2a2723">第一届全国人民代表大会与宪法</text>
+<line x1="368" y1="585" x2="392" y2="585" stroke="#a8874a" stroke-width="1.4"/>
+<circle cx="360" cy="689" r="8" fill="#a8874a"/>
+<text x="400" y="696" font-size="22" fill="#a8874a" text-anchor="start" font-weight="700">1955.7</text>
+<text x="400" y="722" font-size="19" fill="#2a2723">一五计划主要指标超额完成</text>
+<line x1="368" y1="689" x2="392" y2="689" stroke="#a8874a" stroke-width="1.4"/>
+<circle cx="360" cy="793" r="8" fill="#a8874a"/>
+<text x="400" y="800" font-size="22" fill="#a8874a" text-anchor="start" font-weight="700">1956</text>
+<text x="400" y="826" font-size="19" fill="#2a2723">三大改造基本完成</text>
+<line x1="368" y1="793" x2="392" y2="793" stroke="#a8874a" stroke-width="1.4"/>
+<rect x="40" y="900" width="640" height="118" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<rect x="60" y="922" width="14" height="14" fill="#b5322b"/>
+<text x="86" y="936" font-size="18" fill="#2a2723" text-anchor="start" font-weight="400">国际对抗一线：冷战同盟、局部战争与外交突破</text>
+<rect x="60" y="956" width="14" height="14" fill="#a8874a"/>
+<text x="86" y="970" font-size="18" fill="#2a2723" text-anchor="start" font-weight="400">国内建设一线：法制、土地、计划与工业化</text>
+<text x="40" y="1046" font-size="17" fill="#8a8175" text-anchor="start" font-weight="400">示意图 · 据《中华人民共和国宪法》《土地改革法》《中苏条约》与新华社报道整理绘制</text>
+</svg>

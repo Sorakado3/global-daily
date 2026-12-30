@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="940" viewBox="0 0 720 940" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="940" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="920" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="60" font-size="34" font-weight="700" fill="#2a2723">驼峰航线：翻越喜马拉雅的空运</text>
+<text x="40" y="94" font-size="20" fill="#5c554a">1942—1945 · 中印之间的「空中生命线」</text>
+<rect x="44" y="118" width="632" height="152" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="64" y="152" font-size="24" font-weight="700" fill="#2a2723">为什么必须走空中</text>
+<text x="64" y="186" font-size="19" fill="#2a2723">滇缅公路全长约 960 公里，1942 年被日军切断，</text>
+<text x="64" y="214" font-size="19" fill="#2a2723">陆路补给随之中断；沿海港口与外航通道同样受日军封锁。</text>
+<text x="64" y="248" font-size="19" fill="#b5322b">驼峰航线于 1942 年 4 月开通，成为中国战区唯一的补给动脉。</text>
+<g stroke="#2a2723" stroke-width="2" fill="#fbf7ec">
+<path d="M300 316 L420 316 L400 338 L312 338 Z"/>
+<path d="M396 318 L470 286 L470 310 L406 332 Z"/>
+<path d="M300 316 L244 288 L244 310 L306 332 Z"/>
+<path d="M300 316 L312 338 L300 370 L288 338 Z"/>
+</g>
+<path d="M330 314 L320 286 L344 286 Z" fill="#2a2723"/>
+<circle cx="336" cy="370" r="9" fill="none" stroke="#2a2723" stroke-width="2"/>
+<circle cx="386" cy="370" r="9" fill="none" stroke="#2a2723" stroke-width="2"/>
+<text x="252" y="406" font-size="19" fill="#2a2723">C-54 运输机：1944年10月后成为主力</text>
+<path d="M20 700 L120 520 L200 620 L280 480 L360 600 L440 460 L520 590 L600 470 L700 560 L700 720 L20 720 Z" fill="#ded5bd" stroke="#2a2723" stroke-width="2"/>
+<path d="M120 520 L160 560 L200 620 M280 480 L320 530 L360 600 M440 460 L480 515 L520 590 M600 470 L640 510 L700 560" fill="none" stroke="#a08a5f" stroke-width="2"/>
+<path d="M40 720 Q 240 660, 360 676 T 700 648 L700 790 L40 790 Z" fill="#e3dcc8" stroke="#2a2723" stroke-width="1.6"/>
+<text x="58" y="752" font-size="19" fill="#2a2723">印度 · 汀江机场</text>
+<text x="556" y="752" font-size="19" fill="#2a2723">中国 · 昆明</text>
+<path d="M92 700 C 200 640, 300 580, 420 496" fill="none" stroke="#3b6a8f" stroke-width="3.5" stroke-dasharray="10 8"/>
+<path d="M432 506 l -16 -2 l 6 14 z" fill="#3b6a8f"/>
+<text x="126" y="452" font-size="18" font-weight="700" fill="#3b6a8f">穿越喜马拉雅与高黎贡山口</text>
+<rect x="44" y="806" width="632" height="88" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="64" y="836" font-size="24" font-weight="700" fill="#2a2723">代价与限度</text>
+<text x="64" y="866" font-size="18" fill="#2a2723">山地气象剧烈、多山道缺氧，运输机与机组损失惨重；</text>
+<text x="64" y="888" font-size="17" fill="#5c554a">空运吨位始终有限，无法替代海运与陆运的整体能力。</text>
+<text x="40" y="922" font-size="17" fill="#7a7264">示意图 · 据公开战史资料绘制</text>
+</svg>

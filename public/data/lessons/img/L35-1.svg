@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1120" viewBox="0 0 720 1120" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<defs>
+<marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8z" fill="#b5322b"/></marker>
+<marker id="at" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8z" fill="#3d6b5e"/></marker>
+</defs>
+<rect width="720" height="1120" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1100" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">三块舞台：东亚与中欧</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">1867年前后的日本、中欧与东亚大陆（方位示意，非等比地图）</text>
+
+<rect x="40" y="120" width="640" height="430" fill="#e4ebed" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="52" y="148" font-size="19" fill="#8a8175">东亚</text>
+<path d="M40 550L40 300L120 275L210 262L280 272L318 296L330 330L306 352L286 404L252 470L206 516L120 540L40 550Z" fill="#efe7d2" stroke="#8a8175" stroke-width="1.5"/>
+<path d="M332 318L366 300L378 336L348 358L330 342Z" fill="#efe7d2" stroke="#8a8175" stroke-width="1.5"/>
+<path d="M436 238C470 232 508 246 520 268C528 284 512 300 486 302C458 304 428 292 424 274C420 258 424 242 436 238Z" fill="#e0d3b6" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M398 338C412 332 426 342 424 356C422 370 406 378 396 370C386 362 388 344 398 338Z" fill="#e0d3b6" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M470 186C486 180 502 190 500 204C498 218 478 222 468 212C458 202 460 192 470 186Z" fill="#e0d3b6" stroke="#2a2723" stroke-width="1.8"/>
+<text x="600" y="300" font-size="19" fill="#3b6a8f">太平洋</text>
+<text x="356" y="230" font-size="19" fill="#3b6a8f">日本海</text>
+<text x="524" y="368" font-size="19" fill="#3b6a8f">黄海</text>
+<text x="120" y="420" font-size="21" fill="#6b6355">清</text>
+
+<circle cx="505" cy="262" r="6" fill="#b5322b"/><text x="518" y="252" font-size="19" fill="#2a2723">东京</text>
+<circle cx="487" cy="322" r="6" fill="#b5322b"/><text x="500" y="328" font-size="19" fill="#2a2723">大阪</text>
+<circle cx="408" cy="356" r="6" fill="#b5322b"/><text x="300" y="362" font-size="19" fill="#2a2723">长崎</text>
+<circle cx="378" cy="330" r="6" fill="#b5322b"/><text x="390" y="306" font-size="19" fill="#2a2723">汉城</text>
+<circle cx="212" cy="470" r="6" fill="#a8874a"/><text x="150" y="492" font-size="19" fill="#2a2723">上海</text>
+<circle cx="252" cy="286" r="6" fill="#a8874a"/><text x="196" y="272" font-size="19" fill="#2a2723">天津</text>
+
+<path d="M500 270C460 300 430 330 414 348" fill="none" stroke="#b5322b" stroke-width="3.5" marker-end="url(#ar)"/>
+<path d="M402 364C340 400 280 440 220 464" fill="none" stroke="#b5322b" stroke-width="3.5" marker-end="url(#ar)"/>
+<path d="M372 336C420 320 460 296 496 268" fill="none" stroke="#b5322b" stroke-width="3.5" marker-end="url(#ar)"/>
+<text x="52" y="524" font-size="17" fill="#b5322b">开港贸易与出兵朝鲜的路线（1860年代—1894年）</text>
+
+<rect x="40" y="600" width="640" height="410" fill="#e4ebed" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="52" y="628" font-size="19" fill="#8a8175">中欧</text>
+<path d="M40 1010L40 700L140 668L300 646L470 638L640 656L680 700L680 1010Z" fill="#efe7d2" stroke="#8a8175" stroke-width="1.5"/>
+<path d="M268 700L520 660L612 686L586 762L320 784L252 748Z" fill="#c9dbd3" stroke="#3d6b5e" stroke-width="1.8"/>
+<text x="430" y="700" font-size="20" fill="#2f5a4e">普鲁士</text>
+<path d="M300 828L580 806L640 900L640 1010L280 1010L268 900Z" fill="#e3d0ae" stroke="#8a8175" stroke-width="1.5"/>
+<text x="430" y="900" font-size="20" fill="#6b5a35">奥地利</text>
+<path d="M40 730L160 706L200 826L120 856L40 838Z" fill="#e0d3b6" stroke="#8a8175" stroke-width="1.5"/>
+<text x="86" y="790" font-size="20" fill="#6b6355">法国</text>
+<path d="M330 636L404 626L412 656L334 668Z" fill="#d8d2c2" stroke="#8a8175" stroke-width="1.5"/>
+<text x="371" y="653" font-size="17" fill="#6b6355" text-anchor="middle">丹麦</text>
+<text x="640" y="700" font-size="20" fill="#6b6355" text-anchor="end">俄罗斯</text>
+
+<circle cx="452" cy="688" r="6" fill="#3d6b5e"/><text x="468" y="664" font-size="19" fill="#2a2723">柏林</text>
+<circle cx="332" cy="748" r="6" fill="#3d6b5e"/><text x="286" y="742" font-size="19" fill="#2a2723">鲁尔</text>
+<circle cx="302" cy="800" r="6" fill="#3d6b5e"/><text x="258" y="812" font-size="19" fill="#2a2723">萨尔</text>
+<circle cx="430" cy="862" r="6" fill="#3d6b5e"/><text x="444" y="868" font-size="19" fill="#2a2723">维也纳</text>
+<circle cx="160" cy="726" r="6" fill="#3d6b5e"/><text x="96" y="718" font-size="19" fill="#2a2723">巴黎</text>
+
+<path d="M448 680C420 656 396 646 374 642" fill="none" stroke="#3d6b5e" stroke-width="3.5" marker-end="url(#at)"/>
+<path d="M452 696C452 760 448 820 436 852" fill="none" stroke="#3d6b5e" stroke-width="3.5" marker-end="url(#at)"/>
+<path d="M444 694C360 700 250 706 172 720" fill="none" stroke="#3d6b5e" stroke-width="3.5" marker-end="url(#at)"/>
+<text x="52" y="984" font-size="17" fill="#3d6b5e">普丹（1864）、普奥（1866）、普法（1870—1871）三次王朝战争的进军方向</text>
+
+<line x1="52" y1="1040" x2="180" y2="1040" stroke="#b5322b" stroke-width="4"/><text x="190" y="1046" font-size="17" fill="#2a2723">日本的扩张与贸易路线</text>
+<line x1="420" y1="1040" x2="548" y2="1040" stroke="#3d6b5e" stroke-width="4"/><text x="558" y="1046" font-size="17" fill="#2a2723">普鲁士的统一步骤</text>
+<text x="40" y="1090" font-size="17" fill="#8a8175">示意图 · 据明治政府文书、1871年德意志帝国疆界图与今地望绘制</text>
+</svg>

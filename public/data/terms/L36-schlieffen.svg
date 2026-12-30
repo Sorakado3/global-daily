@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="52" font-size="25" font-weight="700" fill="#2a2723">施里芬计划的两条腿</text>
+<text x="32" y="78" font-size="15" fill="#7a7264">1905 年草案，1914 年 8 月执行：先西后东，两周内击败法国</text>
+<rect x="32" y="104" width="240" height="150" fill="#fbf3e2" stroke="#a8874a" stroke-width="2"/>
+<text x="48" y="136" font-size="20" font-weight="700" fill="#2a2723">西线：主力右翼</text>
+<text x="48" y="166" font-size="15" fill="#5c554a">经比利时南下</text>
+<text x="48" y="192" font-size="15" fill="#5c554a">绕开法德正面防线</text>
+<text x="48" y="218" font-size="15" fill="#5c554a">目标：巴黎外围</text>
+<text x="48" y="242" font-size="15" fill="#b5322b">结果：补给线拉长</text>
+<rect x="320" y="104" width="240" height="150" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="336" y="136" font-size="20" font-weight="700" fill="#2a2723">东线：小股部队</text>
+<text x="336" y="166" font-size="15" fill="#5c554a">勉强牵制俄国</text>
+<text x="336" y="192" font-size="15" fill="#5c554a">依靠铁路运兵</text>
+<text x="336" y="218" font-size="15" fill="#5c554a">速度取决于运力</text>
+<text x="336" y="242" font-size="15" fill="#b5322b">结果：9 月马恩河受挫</text>
+<rect x="32" y="276" width="528" height="60" fill="none" stroke="#8a8175" stroke-width="2"/>
+<text x="48" y="302" font-size="16" fill="#2a2723">转折：1914 年 9 月马恩河反击后，德国被迫两线作战</text>
+<text x="48" y="326" font-size="16" fill="#5c554a">此后四年西线转为堑壕僵持，1915 年施里芬被免职</text>
+<rect x="32" y="352" width="528" height="54" fill="#fffdf8" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="48" y="378" font-size="16" font-weight="700" fill="#2a2723">核心赌注：俄国动员慢、法国不拼死</text>
+<text x="48" y="398" font-size="15" fill="#5c554a">两个前提都错了，于是速决战变成四年消耗战</text>
+<text x="32" y="428" font-size="13" fill="#8a8175">原创示意图 · 据施里芬计划文本与战史研究绘制</text>
+</svg>

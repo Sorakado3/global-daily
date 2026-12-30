@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="26" font-weight="700" fill="#2a2723">地税改革：从米价到国库</text>
+<text x="36" y="78" font-size="15" fill="#7a7264">1873年地税改定律：定产、折价、定率与征收责任</text>
+<rect x="36" y="104" width="132" height="96" fill="#f0e6d4" stroke="#2a2723" stroke-width="2.5"/>
+<text x="102" y="142" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">清丈定级</text>
+<text x="102" y="170" font-size="14" fill="#5c554a" text-anchor="middle">按土地与地目</text>
+<text x="102" y="190" font-size="14" fill="#5c554a" text-anchor="middle">评定等级</text>
+<path d="M172 152H228" stroke="#5c554a" stroke-width="2.5" marker-end="url(#a2)"/>
+<rect x="232" y="104" width="132" height="96" fill="#f0e6d4" stroke="#2a2723" stroke-width="2.5"/>
+<text x="298" y="142" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">按米价折算</text>
+<text x="298" y="170" font-size="14" fill="#5c554a" text-anchor="middle">实物变货币</text>
+<text x="298" y="190" font-size="14" fill="#5c554a" text-anchor="middle">丰歉须调整</text>
+<path d="M368 152H424" stroke="#5c554a" stroke-width="2.5" marker-end="url(#a2)"/>
+<rect x="428" y="104" width="132" height="96" fill="#e8d9b2" stroke="#b5322b" stroke-width="2.5"/>
+<text x="494" y="142" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">定率三成</text>
+<text x="494" y="170" font-size="14" fill="#5c554a" text-anchor="middle">税率约百分之三</text>
+<text x="494" y="190" font-size="14" fill="#5c554a" text-anchor="middle">按土地等级递减</text>
+<rect x="36" y="228" width="524" height="76" fill="#f4efe2" stroke="#d9cfb8" stroke-width="2"/>
+<text x="56" y="258" font-size="17" fill="#2a2723">征收责任落在土地所有人身上，交不出由村里人连带担保；</text>
+<text x="56" y="284" font-size="17" fill="#2a2723">国家由此拿到以货币计的稳定预算，可以养官、办学、修铁路。</text>
+<rect x="36" y="320" width="524" height="64" fill="#e9e2cf" stroke="#8a8175" stroke-width="1.5"/>
+<text x="56" y="348" font-size="16" fill="#2a2723">代价：米价连跌十余年，税额不变而实际负担上升，</text>
+<text x="56" y="372" font-size="16" fill="#2a2723">农民的不满此后汇入自由民权运动与地方议政的诉求。</text>
+<defs><marker id="a2" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0L9 3.5L0 7z" fill="#5c554a"/></marker></defs>
+<text x="36" y="410" font-size="14" fill="#8a8175">示意图 · 据1873年地税改定律相关条款绘制</text>
+</svg>

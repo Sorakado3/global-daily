@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1060" viewBox="0 0 720 1060" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1060" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1040" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="60" font-size="34" font-weight="700" fill="#2a2723">从九一八到投降书</text>
+<text x="40" y="94" font-size="20" fill="#5c554a">关键节点时间轴（1931—1945）</text>
+<line x1="118" y1="140" x2="118" y2="960" stroke="#2a2723" stroke-width="3"/>
+<g font-size="26" font-weight="700" fill="#b5322b">
+<text x="42" y="176">1931</text><text x="42" y="252">1936</text><text x="42" y="328">1937</text><text x="42" y="404">1938</text>
+<text x="42" y="480">1940</text><text x="42" y="556">1941</text><text x="42" y="632">1942</text><text x="42" y="708">1943</text>
+<text x="42" y="784">1944</text><text x="42" y="860">1945</text><text x="42" y="936">1945</text>
+</g>
+<g>
+<circle cx="118" cy="170" r="8" fill="#b5322b"/>
+<circle cx="118" cy="246" r="8" fill="#b5322b"/>
+<circle cx="118" cy="322" r="8" fill="#b5322b"/>
+<circle cx="118" cy="398" r="8" fill="#b5322b"/>
+<circle cx="118" cy="474" r="8" fill="#a8874a"/>
+<circle cx="118" cy="550" r="8" fill="#b5322b"/>
+<circle cx="118" cy="626" r="8" fill="#3b6a8f"/>
+<circle cx="118" cy="702" r="8" fill="#a8874a"/>
+<circle cx="118" cy="778" r="8" fill="#b5322b"/>
+<circle cx="118" cy="854" r="9" fill="#b5322b"/>
+<circle cx="118" cy="930" r="9" fill="#3d6b5e"/>
+</g>
+<g font-size="19" fill="#2a2723">
+<text x="148" y="166">九一八事变，日军占领东北全境</text>
+<text x="148" y="192" font-size="17" fill="#5c554a">建立伪满洲国；1933年退出国际联盟</text>
+<text x="148" y="242">西安事变，停止内战一致抗日的主张提出</text>
+<text x="148" y="318">七七事变；南京陷落与南京大屠杀</text>
+<text x="148" y="344" font-size="17" fill="#5c554a">淞沪会战三个月；年底转入相持</text>
+<text x="148" y="394">台儿庄战役；武汉会战</text>
+<text x="148" y="420" font-size="17" fill="#5c554a">平型关大捷与敌后战场扩大</text>
+<text x="148" y="470">百团大战，破袭铁路线三个半月</text>
+<text x="148" y="546">珍珠港事件，太平洋战争爆发</text>
+<text x="148" y="572" font-size="17" fill="#5c554a">中国战场并入全球同盟体系</text>
+<text x="148" y="622">驼峰航线开通，滇缅公路被切断</text>
+<text x="148" y="698">开罗会议：对日无条件投降写进公报</text>
+<text x="148" y="774">豫湘桂战役，国土大片沦陷</text>
+<text x="148" y="850" font-size="21" font-weight="700" fill="#b5322b">雅尔塔会议；广岛原子弹；苏联对日作战</text>
+<text x="148" y="876" font-size="17" fill="#5c554a">日本签署投降书；中国战区受降仪式在南京</text>
+<text x="148" y="926" font-size="21" font-weight="700" fill="#3d6b5e">联合国成立，中国为创始会员国</text>
+<text x="148" y="952" font-size="17" fill="#5c554a">安理会常任理事国席位落定，两极格局成形</text>
+</g>
+<text x="40" y="1024" font-size="17" fill="#7a7264">示意图 · 据《中国抗日战争史》等资料绘制</text>
+</svg>

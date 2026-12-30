@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="26" font-weight="700" fill="#2a2723">殖产兴业：国家示范，商人接手</text>
+<text x="36" y="78" font-size="15" fill="#7a7264">1870年代官营模范工厂，1880年起大多作价出售民间</text>
+<rect x="40" y="112" width="180" height="128" fill="#e8d9b2" stroke="#b5322b" stroke-width="2.5"/>
+<text x="130" y="150" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">官营工厂</text>
+<text x="130" y="180" font-size="15" fill="#5c554a" text-anchor="middle">造船、纺织机械</text>
+<text x="130" y="202" font-size="15" fill="#5c554a" text-anchor="middle">印刷与制铁</text>
+<text x="130" y="224" font-size="15" fill="#5c554a" text-anchor="middle">国家出资与技师</text>
+<path d="M232 176H304" stroke="#5c554a" stroke-width="2.5" marker-end="url(#a3)"/>
+<text x="268" y="164" font-size="15" fill="#5c554a" text-anchor="middle">示范</text>
+<rect x="308" y="112" width="150" height="128" fill="#f4efe2" stroke="#2a2723" stroke-width="2.5"/>
+<text x="383" y="150" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">工人与技术</text>
+<text x="383" y="180" font-size="15" fill="#5c554a" text-anchor="middle">学会造机器</text>
+<text x="383" y="202" font-size="15" fill="#5c554a" text-anchor="middle">成本与良率</text>
+<text x="383" y="224" font-size="15" fill="#5c554a" text-anchor="middle">在官营厂学会</text>
+<path d="M470 176H530" stroke="#5c554a" stroke-width="2.5" marker-end="url(#a3)"/>
+<rect x="470" y="264" width="130" height="104" fill="#f0e6d4" stroke="#3d6b5e" stroke-width="2.5"/>
+<text x="535" y="298" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">民间资本</text>
+<text x="535" y="326" font-size="15" fill="#5c554a" text-anchor="middle">作价购买工厂</text>
+<text x="535" y="348" font-size="15" fill="#5c554a" text-anchor="middle">自负盈亏</text>
+<path d="M470 232C470 252 500 258 520 264" fill="none" stroke="#5c554a" stroke-width="2.5" marker-end="url(#a3)"/>
+<text x="470" y="252" font-size="15" fill="#b5322b" text-anchor="middle">1880年出售</text>
+<rect x="40" y="268" width="380" height="100" fill="#f4efe2" stroke="#d9cfb8" stroke-width="2"/>
+<text x="60" y="298" font-size="17" fill="#2a2723">国家退到修铁路、发执照、办博览会与培养工程师；</text>
+<text x="60" y="324" font-size="17" fill="#2a2723">工业的骨架从官营转到商人手里，</text>
+<text x="60" y="350" font-size="17" fill="#2a2723">国家的作用变成筑路、通航与金融这些基础设施。</text>
+<defs><marker id="a3" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0L9 3.5L0 7z" fill="#5c554a"/></marker></defs>
+<text x="36" y="410" font-size="14" fill="#8a8175">示意图 · 据明治政府1870—1880年代工厂政策归纳绘制</text>
+</svg>

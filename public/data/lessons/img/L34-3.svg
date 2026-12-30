@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="64" font-size="34" font-weight="700" fill="#2a2723">银的两条流向：逆差、鸦片与赔款</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">贸易逆差如何变成财政问题，又如何变成农民的负担</text>
+<rect x="40" y="130" width="640" height="250" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="164" font-size="20" font-weight="700" fill="#2a2723">一、中国出口换回白银</text>
+<rect x="70" y="190" width="150" height="58" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.8"/>
+<text x="145" y="214" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">茶叶 生丝 瓷器</text>
+<text x="145" y="238" font-size="17" fill="#5c554a" text-anchor="middle">十三行经手出口</text>
+<path d="M225 219 L320 219" stroke="#3d6b5e" stroke-width="3.5" fill="none"/>
+<path d="M320 219 l -16 -8 l 0 16 z" fill="#3d6b5e"/>
+<rect x="330" y="190" width="140" height="58" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.8"/>
+<text x="400" y="214" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">白银流入</text>
+<text x="400" y="238" font-size="17" fill="#5c554a" text-anchor="middle">多来自美洲与欧洲</text>
+<path d="M475 219 L560 219" stroke="#3d6b5e" stroke-width="3.5" fill="none"/>
+<path d="M560 219 l -16 -8 l 0 16 z" fill="#3d6b5e"/>
+<text x="575" y="226" font-size="18" fill="#2a2723">粤海关征税</text>
+<text x="70" y="300" font-size="19" font-weight="700" fill="#2a2723">二、鸦片输入与白银外流</text>
+<rect x="70" y="316" width="150" height="52" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.8"/>
+<text x="145" y="340" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">印度鸦片</text>
+<text x="145" y="360" font-size="17" fill="#5c554a" text-anchor="middle">东印度公司专卖</text>
+<path d="M225 342 L320 342" stroke="#b5322b" stroke-width="3.5" fill="none"/>
+<path d="M320 342 l -16 -8 l 0 16 z" fill="#b5322b"/>
+<rect x="330" y="316" width="140" height="52" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.8"/>
+<text x="400" y="340" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">白银外流</text>
+<text x="400" y="360" font-size="17" fill="#5c554a" text-anchor="middle">换取烟土，年额不一</text>
+<path d="M475 342 L560 342" stroke="#b5322b" stroke-width="3.5" fill="none"/>
+<path d="M560 342 l -16 -8 l 0 16 z" fill="#b5322b"/>
+<text x="575" y="336" font-size="18" fill="#2a2723">银贵钱贱</text>
+<text x="575" y="358" font-size="17" fill="#5c554a">折银纳税加重</text>
+<rect x="40" y="405" width="640" height="250" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="440" font-size="20" font-weight="700" fill="#2a2723">三、赔款如何落到人身上</text>
+<rect x="70" y="462" width="160" height="56" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.8"/>
+<text x="150" y="486" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">战费与赔款</text>
+<text x="150" y="508" font-size="17" fill="#5c554a" text-anchor="middle">二千一百万银元</text>
+<path d="M235 490 L320 490" stroke="#a8874a" stroke-width="3.5" fill="none"/>
+<path d="M320 490 l -16 -8 l 0 16 z" fill="#a8874a"/>
+<rect x="330" y="462" width="160" height="56" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.8"/>
+<text x="410" y="486" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">摊派与加派</text>
+<text x="410" y="508" font-size="17" fill="#5c554a" text-anchor="middle">地丁 盐税 厘金</text>
+<path d="M495 490 L570 490" stroke="#a8874a" stroke-width="3.5" fill="none"/>
+<path d="M570 490 l -16 -8 l 0 16 z" fill="#a8874a"/>
+<text x="585" y="486" font-size="18" fill="#2a2723">农民</text>
+<text x="585" y="508" font-size="17" fill="#5c554a">实际缴纳者</text>
+<text x="70" y="566" font-size="18" font-weight="700" fill="#2a2723">鸦片输入箱数（学界估算，各家不一）</text>
+<rect x="66" y="578" width="42" height="44" fill="#8a8175"/>
+<rect x="128" y="594" width="42" height="28" fill="#a8874a"/>
+<rect x="190" y="580" width="42" height="42" fill="#b5322b"/>
+<text x="87" y="642" font-size="16" fill="#2a2723" text-anchor="middle">1820年代</text>
+<text x="149" y="642" font-size="16" fill="#2a2723" text-anchor="middle">1830年代</text>
+<text x="211" y="642" font-size="16" fill="#2a2723" text-anchor="middle">1839年</text>
+<text x="270" y="596" font-size="16" fill="#5c554a">约万余箱</text>
+<text x="270" y="618" font-size="16" fill="#5c554a">增至约三万箱</text>
+<text x="416" y="596" font-size="16" fill="#5c554a">输入量与价格因时而异，</text>
+<text x="416" y="618" font-size="16" fill="#5c554a">此处只示意增长趋势</text>
+<text x="40" y="700" font-size="20" font-weight="700" fill="#2a2723">四、谁来承担</text>
+<text x="70" y="730" font-size="18" fill="#2a2723">沿海商人：走私破产、被迫缴烟、行商垫付</text>
+<text x="70" y="758" font-size="18" fill="#2a2723">农民与手工业者：摊派、折银、物价腾贵</text>
+<text x="70" y="786" font-size="18" fill="#2a2723">军队：欠饷与裁撤，乡勇与团练自筹粮饷</text>
+<text x="70" y="814" font-size="18" fill="#2a2723">吸食者：健康、家庭与劳动力同时被耗损</text>
+<text x="40" y="960" font-size="17" fill="#8a8175">示意图 · 据清代奏折、条约文本与学界估算绘制，数字为约数</text>
+</svg>

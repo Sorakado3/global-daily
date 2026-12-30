@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="52" font-size="26" font-weight="700" fill="#2a2723">租借法案</text>
+<text x="32" y="80" font-size="17" fill="#7a7264">1941年3月11日签署成为法律的美国援外法案</text>
+<rect x="36" y="108" width="184" height="120" fill="#fbf7ec" stroke="#b5322b" stroke-width="2.5"/>
+<text x="56" y="142" font-size="22" font-weight="700" fill="#b5322b">美国</text>
+<text x="56" y="172" font-size="18" fill="#2a2723">工业产能与信用</text>
+<text x="56" y="200" font-size="17" fill="#5c554a">总额约 501 亿美元</text>
+<rect x="300" y="96" width="150" height="62" fill="#fbf7ec" stroke="#3b6a8f" stroke-width="2"/>
+<text x="316" y="134" font-size="19" font-weight="700" fill="#3b6a8f">英国</text>
+<rect x="300" y="168" width="150" height="62" fill="#fbf7ec" stroke="#3b6a8f" stroke-width="2"/>
+<text x="316" y="206" font-size="19" font-weight="700" fill="#3b6a8f">苏联</text>
+<rect x="300" y="240" width="150" height="62" fill="#fbf7ec" stroke="#a8874a" stroke-width="2"/>
+<text x="316" y="270" font-size="19" font-weight="700" fill="#a8874a">中国</text>
+<text x="316" y="292" font-size="15" fill="#5c554a">（约 16 亿美元）</text>
+<rect x="300" y="312" width="150" height="62" fill="#fbf7ec" stroke="#3d6b5e" stroke-width="2"/>
+<text x="316" y="350" font-size="19" font-weight="700" fill="#3d6b5e">法国等盟国</text>
+<path d="M224 168 L292 128" stroke="#3b6a8f" stroke-width="3"/>
+<path d="M296 128 l -12 -6 l 2 12 z" fill="#3b6a8f"/>
+<path d="M224 168 L292 198" stroke="#3b6a8f" stroke-width="3"/>
+<path d="M296 198 l -12 -2 l 8 10 z" fill="#3b6a8f"/>
+<path d="M224 168 L292 268" stroke="#a8874a" stroke-width="3.5"/>
+<path d="M296 268 l -12 -4 l 4 12 z" fill="#a8874a"/>
+<path d="M224 168 L292 340" stroke="#3d6b5e" stroke-width="3"/>
+<path d="M296 340 l -12 -2 l 8 10 z" fill="#3d6b5e"/>
+<text x="36" y="258" font-size="17" fill="#2a2723">军火 · 飞机 · 燃料 · 车辆</text>
+<text x="36" y="282" font-size="16" fill="#5c554a">经滇缅公路与驼峰航线入华</text>
+<text x="470" y="120" font-size="17" fill="#5c554a">换取：</text>
+<text x="470" y="146" font-size="17" fill="#2a2723">基地租用权</text>
+<text x="470" y="172" font-size="17" fill="#2a2723">与战略物资</text>
+<text x="32" y="418" font-size="15" fill="#7a7264">示意图 · 据美国国会法案资料绘制</text>
+</svg>

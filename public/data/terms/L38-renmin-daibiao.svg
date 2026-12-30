@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="52" font-size="24" fill="#2a2723" text-anchor="start" font-weight="700">人民代表大会制度的层级</text>
+<text x="34" y="78" font-size="15" fill="#8a8175" text-anchor="start" font-weight="400">公元1954年确立 · 权力自下而上产生</text>
+<rect x="200" y="106" width="240" height="52" fill="#e3d6b4" stroke="#2a2723" stroke-width="2"/>
+<text x="320" y="140" font-size="18" fill="#2a2723" text-anchor="middle" font-weight="700">选民：普选产生的成年公民</text>
+<path d="M320 158 L320 186" stroke="#2a2723" stroke-width="2"/>
+<path d="M320 186 l-6 -10 l12 0z" fill="#2a2723"/>
+<rect x="150" y="196" width="340" height="52" fill="#efe8d6" stroke="#2a2723" stroke-width="1.8"/>
+<text x="320" y="230" font-size="19" fill="#2a2723" text-anchor="middle" font-weight="700">地方与全国人民代表大会</text>
+<path d="M320 248 L320 276" stroke="#2a2723" stroke-width="2"/>
+<path d="M320 276 l-6 -10 l12 0z" fill="#2a2723"/>
+<rect x="60" y="286" width="250" height="52" fill="#efe8d6" stroke="#2a2723" stroke-width="1.8"/>
+<text x="185" y="320" font-size="18" fill="#2a2723" text-anchor="middle" font-weight="700">国家主席与全国人大常委会</text>
+<rect x="330" y="286" width="250" height="52" fill="#efe8d6" stroke="#2a2723" stroke-width="1.8"/>
+<text x="455" y="320" font-size="18" fill="#2a2723" text-anchor="middle" font-weight="700">国务院与两院</text>
+<rect x="34" y="358" width="572" height="46" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="52" y="386" font-size="17" fill="#2a2723" text-anchor="start" font-weight="400">1954 年宪法确立此结构，1954 年 9 月第一届全国人民代表大会第一次会议召开。</text>
+<text x="34" y="428" font-size="15" fill="#8a8175" text-anchor="start" font-weight="400">示意图 · 据《中华人民共和国宪法》与人民代表大会制度资料绘制</text>
+</svg>

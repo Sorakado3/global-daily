@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="52" font-size="26" font-weight="700" fill="#2a2723">白银外流：一次被掩盖的失衡</text>
+<text x="34" y="78" font-size="16" fill="#5c554a">出口顺差换来白银，鸦片贸易又把它抽走</text>
+<rect x="34" y="100" width="200" height="70" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.8"/>
+<text x="134" y="128" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">茶叶 生丝 瓷器</text>
+<text x="134" y="152" font-size="15" fill="#5c554a" text-anchor="middle">出口换回白银</text>
+<path d="M240 135 L330 135" stroke="#3d6b5e" stroke-width="3.5" fill="none"/>
+<path d="M330 135 l -15 -8 l 0 16 z" fill="#3d6b5e"/>
+<rect x="340" y="100" width="180" height="70" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.8"/>
+<text x="430" y="128" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">白银流入</text>
+<text x="430" y="152" font-size="15" fill="#5c554a" text-anchor="middle">国库与民间皆充裕</text>
+<rect x="34" y="210" width="200" height="70" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.8"/>
+<text x="134" y="238" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">鸦片输入</text>
+<text x="134" y="262" font-size="15" fill="#5c554a" text-anchor="middle">印度东岸运来</text>
+<path d="M240 245 L330 245" stroke="#b5322b" stroke-width="3.5" fill="none"/>
+<path d="M330 245 l -15 -8 l 0 16 z" fill="#b5322b"/>
+<rect x="340" y="210" width="180" height="70" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.8"/>
+<text x="430" y="238" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">白银外流</text>
+<text x="430" y="262" font-size="15" fill="#5c554a" text-anchor="middle">银贵钱贱</text>
+<rect x="34" y="316" width="486" height="70" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="52" y="344" font-size="17" font-weight="700" fill="#2a2723">后果：折银纳税的农民负担加重</text>
+<text x="52" y="370" font-size="15" fill="#5c554a">税要折成银子，银子少了，同样的税额要交更多实物</text>
+<text x="34" y="424" font-size="14" fill="#8a8175">示意图 · 据清代奏报与学界估算绘制，数字为约数</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1010" viewBox="0 0 720 1010" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1010" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="990" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="60" font-size="30" font-weight="700" fill="#2a2723">西线堑壕剖面与后勤</text>
+<text x="40" y="94" font-size="19" fill="#5c554a">1916—1918：交通壕、机枪位、毒气与补给线（约示意）</text>
+<rect x="40" y="126" width="640" height="450" fill="#eae3d0" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M 40 210 L 680 210" fill="none" stroke="#8a8175" stroke-width="2" stroke-dasharray="8 8"/>
+<text x="46" y="200" font-size="17" fill="#8a8175">地面线</text>
+<path d="M 40 210 L 40 470 L 680 470 L 680 210" fill="#d8cdb0" stroke="#2a2723" stroke-width="3"/>
+<path d="M 60 240 L 60 470 M 620 240 L 620 470" stroke="#2a2723" stroke-width="3"/>
+<rect x="90" y="300" width="176" height="130" fill="#f7e3dc" stroke="#b5322b" stroke-width="2.5"/>
+<text x="106" y="332" font-size="20" font-weight="700" fill="#b5322b">交通壕</text>
+<text x="106" y="362" font-size="17" fill="#5c554a">深约 2—3 米</text>
+<text x="106" y="390" font-size="17" fill="#5c554a">步兵待命与休息</text>
+<text x="106" y="418" font-size="17" fill="#5c554a">伤员后送通道</text>
+<rect x="288" y="300" width="162" height="130" fill="#fbf3e2" stroke="#a8874a" stroke-width="2.5"/>
+<text x="304" y="332" font-size="20" font-weight="700" fill="#a8874a">机枪位</text>
+<text x="304" y="362" font-size="17" fill="#5c554a">马克沁机枪</text>
+<text x="304" y="390" font-size="17" fill="#5c554a">每分钟数百发</text>
+<text x="304" y="418" font-size="17" fill="#5c554a">射程约 2 公里</text>
+<rect x="472" y="300" width="168" height="130" fill="#eef1ea" stroke="#3d6b5e" stroke-width="2.5"/>
+<text x="488" y="332" font-size="20" font-weight="700" fill="#3d6b5e">地下掩体</text>
+<text x="488" y="362" font-size="17" fill="#5c554a">圆木与铁皮支撑</text>
+<text x="488" y="390" font-size="17" fill="#5c554a">防毒面具与煤油灯</text>
+<text x="488" y="418" font-size="17" fill="#5c554a">炮击时段的躲避处</text>
+<path d="M 60 250 L 120 230 L 180 252 L 240 230 L 300 252" fill="none" stroke="#b5322b" stroke-width="3"/>
+<circle cx="90" cy="240" r="5" fill="#b5322b"/>
+<circle cx="150" cy="234" r="5" fill="#b5322b"/>
+<circle cx="210" cy="242" r="5" fill="#b5322b"/>
+<circle cx="270" cy="236" r="5" fill="#b5322b"/>
+<text x="330" y="246" font-size="18" fill="#b5322b">铁丝网与碎土带</text>
+<path d="M 240 210 L 240 300" stroke="#8a8175" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M 240 300 L 288 300" stroke="#8a8175" stroke-width="2"/>
+<text x="150" y="288" font-size="17" fill="#8a8175">侧翼交通壕</text>
+<rect x="40" y="600" width="640" height="340" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="640" font-size="22" font-weight="700" fill="#2a2723">从堑壕到后方：一条补给线</text>
+<rect x="62" y="664" width="132" height="86" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="78" y="696" font-size="19" font-weight="700" fill="#b5322b">连级补给</text>
+<text x="78" y="724" font-size="17" fill="#5c554a">粮食与弹药</text>
+<text x="78" y="746" font-size="17" fill="#5c554a">到前沿</text>
+<rect x="206" y="664" width="132" height="86" fill="#fbf3e2" stroke="#a8874a" stroke-width="2"/>
+<text x="222" y="696" font-size="19" font-weight="700" fill="#a8874a">旅部补给</text>
+<text x="222" y="724" font-size="17" fill="#5c554a">马匹与车辆</text>
+<text x="222" y="746" font-size="17" fill="#5c554a">向前转运</text>
+<rect x="350" y="664" width="132" height="86" fill="#fbf3e2" stroke="#a8874a" stroke-width="2"/>
+<text x="366" y="696" font-size="19" font-weight="700" fill="#a8874a">军械工厂</text>
+<text x="366" y="724" font-size="17" fill="#5c554a">炮弹与机枪</text>
+<text x="366" y="746" font-size="17" fill="#5c554a">昼夜开工</text>
+<rect x="494" y="664" width="164" height="86" fill="#eef1ea" stroke="#3d6b5e" stroke-width="2"/>
+<text x="510" y="696" font-size="19" font-weight="700" fill="#3d6b5e">后方城镇</text>
+<text x="510" y="724" font-size="17" fill="#5c554a">配给券与排队</text>
+<text x="510" y="746" font-size="17" fill="#5c554a">医院与新闻纸</text>
+<path d="M 62 778 L 620 778" stroke="#8a8175" stroke-width="2"/>
+<text x="62" y="808" font-size="17" fill="#5c554a">弹药自厂到线的速度，决定堑壕战能持续多久：1917年德军推行艾根堡口径</text>
+<text x="62" y="834" font-size="17" fill="#5c554a">迫击炮群攻击，在西线压制堑壕，使步兵有机会向前推进数百米到 1 公里。</text>
+<text x="62" y="872" font-size="17" fill="#5c554a">代价：1916—1917 年西线阵地地形的反复争夺，使双方阵地线平均每天</text>
+<text x="62" y="898" font-size="17" fill="#5c554a">只前进几米到几十米，弹药消耗与人力损失都以百万计。</text>
+<text x="40" y="994" font-size="16" fill="#8a8175">示意图 · 据战地回忆录、军械技术与补给研究绘制，非等比剖面</text>
+</svg>

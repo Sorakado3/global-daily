@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1100" viewBox="0 0 720 1100" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1100" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1080" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="60" font-size="30" font-weight="700" fill="#2a2723">从战争到革命再到和解</text>
+<text x="40" y="94" font-size="19" fill="#5c554a">1914—1919 因果流向（约示意）</text>
+<rect x="150" y="130" width="420" height="66" fill="#f7e3dc" stroke="#b5322b" stroke-width="2.5"/>
+<text x="176" y="158" font-size="21" font-weight="700" fill="#2a2723">1914.6.28 萨拉热窝刺杀</text>
+<text x="176" y="184" font-size="17" fill="#5c554a">七月危机 → 局部战争升级为总体战</text>
+<path d="M 360 196 L 360 232" stroke="#8a8175" stroke-width="3"/>
+<path d="M 352 226 L 360 236 L 368 226" fill="#8a8175"/>
+<rect x="150" y="238" width="420" height="66" fill="#fbf3e2" stroke="#a8874a" stroke-width="2.5"/>
+<text x="176" y="266" font-size="21" font-weight="700" fill="#2a2723">1914—1916 阵地与消耗</text>
+<text x="176" y="292" font-size="17" fill="#5c554a">施里芬计划落空 · 凡尔登 · 索姆河</text>
+<path d="M 360 304 L 360 340" stroke="#8a8175" stroke-width="3"/>
+<path d="M 352 334 L 360 344 L 368 334" fill="#8a8175"/>
+<rect x="150" y="342" width="420" height="66" fill="#fbf3e2" stroke="#a8874a" stroke-width="2.5"/>
+<text x="176" y="370" font-size="21" font-weight="700" fill="#2a2723">1917 战争与革命交织</text>
+<text x="176" y="396" font-size="17" fill="#5c554a">二月革命 · 美国参战 · 无限制潜艇战</text>
+<path d="M 360 408 L 360 444" stroke="#8a8175" stroke-width="3"/>
+<path d="M 352 438 L 360 448 L 368 438" fill="#8a8175"/>
+<rect x="150" y="446" width="420" height="66" fill="#f7e3dc" stroke="#b5322b" stroke-width="2.5"/>
+<text x="176" y="474" font-size="21" font-weight="700" fill="#2a2723">1917.11.7 十月革命</text>
+<text x="176" y="500" font-size="17" fill="#5c554a">苏维埃政权 · 1918 内战 · 战时共产主义</text>
+<path d="M 360 512 L 360 548" stroke="#8a8175" stroke-width="3"/>
+<path d="M 352 542 L 360 552 L 368 542" fill="#8a8175"/>
+<rect x="150" y="550" width="420" height="66" fill="#fbf3e2" stroke="#a8874a" stroke-width="2.5"/>
+<text x="176" y="578" font-size="21" font-weight="700" fill="#2a2723">1918 崩溃与停火</text>
+<text x="176" y="604" font-size="17" fill="#5c554a">德国革命 · 奥匈解体 · 11月11日停战</text>
+<path d="M 360 616 L 360 652" stroke="#8a8175" stroke-width="3"/>
+<path d="M 352 646 L 360 656 L 368 646" fill="#8a8175"/>
+<rect x="150" y="654" width="420" height="66" fill="#fbf3e2" stroke="#a8874a" stroke-width="2.5"/>
+<text x="176" y="682" font-size="21" font-weight="700" fill="#2a2723">1919 和解与清算</text>
+<text x="176" y="708" font-size="17" fill="#5c554a">凡尔赛和约 · 国际联盟 · 华盛顿体系</text>
+<rect x="40" y="760" width="640" height="300" fill="#fffdf8" stroke="#d9cfb8" stroke-width="2"/>
+<text x="62" y="800" font-size="22" font-weight="700" fill="#2a2723">三条并行的因果线</text>
+<rect x="62" y="820" width="190" height="220" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="78" y="852" font-size="19" font-weight="700" fill="#b5322b">战争机器</text>
+<text x="78" y="884" font-size="17" fill="#5c554a">动员令 → 铁路调度</text>
+<text x="78" y="912" font-size="17" fill="#5c554a">配给制 → 物价失控</text>
+<text x="78" y="940" font-size="17" fill="#5c554a">公用事业国有化</text>
+<text x="78" y="968" font-size="17" fill="#5c554a">债与税 → 战后清算</text>
+<text x="78" y="1010" font-size="17" fill="#5c554a">约 1000 万军人死亡</text>
+<rect x="264" y="820" width="190" height="220" fill="#fbf3e2" stroke="#a8874a" stroke-width="2"/>
+<text x="280" y="852" font-size="19" font-weight="700" fill="#a8874a">帝国崩解</text>
+<text x="280" y="884" font-size="17" fill="#5c554a">帝制退位 → 共和国</text>
+<text x="280" y="912" font-size="17" fill="#5c554a">民族自决 → 新国家</text>
+<text x="280" y="940" font-size="17" fill="#5c554a">国联与十四点</text>
+<text x="280" y="968" font-size="17" fill="#5c554a">五四与殖民地抗争</text>
+<text x="280" y="1010" font-size="17" fill="#5c554a">分治与新殖民主义</text>
+<rect x="466" y="820" width="192" height="220" fill="#eef1ea" stroke="#3d6b5e" stroke-width="2"/>
+<text x="482" y="852" font-size="19" font-weight="700" fill="#3d6b5e">社会重组</text>
+<text x="482" y="884" font-size="17" fill="#5c554a">妇女进入工厂</text>
+<text x="482" y="912" font-size="17" fill="#5c554a">工会与罢工</text>
+<text x="482" y="940" font-size="17" fill="#5c554a">饥荒与流散</text>
+<text x="482" y="968" font-size="17" fill="#5c554a">迷惘的一代</text>
+<text x="482" y="1010" font-size="17" fill="#5c554a">参政权与总动员</text>
+<text x="40" y="1084" font-size="16" fill="#8a8175">示意图 · 据公开年表与战时财政、社会统计绘制</text>
+</svg>

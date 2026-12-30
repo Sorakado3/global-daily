@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="52" font-size="26" font-weight="700" fill="#2a2723">三三制</text>
+<text x="32" y="80" font-size="17" fill="#7a7264">根据地政权中三类人员各占三分之一席位</text>
+<rect x="40" y="110" width="180" height="150" fill="#fbf7ec" stroke="#b5322b" stroke-width="2.5"/>
+<rect x="230" y="110" width="180" height="150" fill="#fbf7ec" stroke="#a8874a" stroke-width="2.5"/>
+<rect x="420" y="110" width="180" height="150" fill="#fbf7ec" stroke="#3d6b5e" stroke-width="2.5"/>
+<text x="60" y="150" font-size="22" font-weight="700" fill="#b5322b">共产党员</text>
+<text x="60" y="182" font-size="19" fill="#2a2723">约占三分之一</text>
+<text x="60" y="212" font-size="17" fill="#5c554a">起领导与骨干作用</text>
+<text x="250" y="150" font-size="22" font-weight="700" fill="#a8874a">进步分子</text>
+<text x="250" y="182" font-size="19" fill="#2a2723">约占三分之一</text>
+<text x="250" y="212" font-size="17" fill="#5c554a">吸收开明地主士绅</text>
+<text x="440" y="150" font-size="22" font-weight="700" fill="#3d6b5e">中间分子</text>
+<text x="440" y="182" font-size="19" fill="#2a2723">约占三分之一</text>
+<text x="440" y="212" font-size="17" fill="#5c554a">争取地主与富农</text>
+<rect x="40" y="290" width="560" height="100" fill="#e9e2cf" stroke="#2a2723" stroke-width="1.6"/>
+<text x="60" y="326" font-size="21" font-weight="700" fill="#2a2723">目的：扩大统一战线，巩固抗日民主政权</text>
+<text x="60" y="356" font-size="18" fill="#2a2723">配套减租减息与大生产，兼顾动员与负担</text>
+<text x="60" y="382" font-size="17" fill="#5c554a">让各抗日阶层都有代表，政权不归于任何一党</text>
+<text x="32" y="418" font-size="15" fill="#7a7264">示意图 · 据抗日根据地政权资料绘制</text>
+</svg>

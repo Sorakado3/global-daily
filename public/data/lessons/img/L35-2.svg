@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1150" viewBox="0 0 720 1150" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1150" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1130" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="62" font-size="34" font-weight="700" fill="#2a2723">1839—1901：三条并行的时钟</text>
+<text x="40" y="96" font-size="20" fill="#5c554a">日本（朱红）· 德意志（青）· 清与东亚（暗金）</text>
+<line x1="150" y1="150" x2="150" y2="1050" stroke="#d9cfb8" stroke-width="3"/>
+<g font-size="19" fill="#2a2723">
+<circle cx="150" cy="160" r="7" fill="#a8874a"/><text x="40" y="167" font-size="20" fill="#a8874a">1839</text><text x="176" y="167">鸦片战争爆发，清廷战败并开始向列强开放口岸</text>
+<circle cx="150" cy="210" r="7" fill="#b5322b"/><text x="40" y="217" font-size="20" fill="#b5322b">1853</text><text x="176" y="217">美国黑船驶入江户湾，日本被迫开港</text>
+<circle cx="150" cy="260" r="7" fill="#b5322b"/><text x="40" y="267" font-size="20" fill="#b5322b">1861</text><text x="176" y="267">倒幕运动兴起，京都朝廷与西南强藩联手</text>
+<circle cx="150" cy="310" r="7" fill="#3d6b5e"/><text x="40" y="317" font-size="20" fill="#3d6b5e">1862</text><text x="176" y="317">俾斯麦出任普鲁士首相，主张用铁与血解决问题</text>
+<circle cx="150" cy="360" r="7" fill="#3d6b5e"/><text x="40" y="367" font-size="20" fill="#3d6b5e">1864</text><text x="176" y="367">普丹战争获胜，普鲁士取得北德意志的领导地位</text>
+<circle cx="150" cy="410" r="7" fill="#3d6b5e"/><text x="40" y="417" font-size="20" fill="#3d6b5e">1866</text><text x="176" y="417">普奥战争七周而胜，北德意志联邦成立</text>
+<circle cx="150" cy="460" r="7" fill="#b5322b"/><text x="40" y="467" font-size="20" fill="#b5322b">1868</text><text x="176" y="467">戊辰战争结束，新政府发布五条誓文</text>
+<circle cx="150" cy="510" r="7" fill="#3d6b5e"/><text x="40" y="517" font-size="20" fill="#3d6b5e">1867</text><text x="176" y="517">北德意志联邦宪法生效，普鲁士国王任联邦主席</text>
+<circle cx="150" cy="560" r="7" fill="#b5322b"/><text x="40" y="567" font-size="20" fill="#b5322b">1871</text><text x="176" y="567">废藩置县完成，幕藩体制终结；同年德意志帝国成立</text>
+<circle cx="150" cy="610" r="7" fill="#b5322b"/><text x="40" y="617" font-size="20" fill="#b5322b">1873</text><text x="176" y="617">地税改革与征兵令同时落地</text>
+<circle cx="150" cy="660" r="7" fill="#b5322b"/><text x="40" y="667" font-size="20" fill="#b5322b">1876</text><text x="176" y="667">废刀令实施，武士佩刀之权被收回</text>
+<circle cx="150" cy="710" r="7" fill="#b5322b"/><text x="40" y="717" font-size="20" fill="#b5322b">1877</text><text x="176" y="717">西南战争爆发，翌年西乡隆盛死于鹿苑</text>
+<circle cx="150" cy="760" r="7" fill="#3d6b5e"/><text x="40" y="767" font-size="20" fill="#3d6b5e">1880</text><text x="176" y="767">德意志完成关税同盟并转向社会保险立法</text>
+<circle cx="150" cy="810" r="7" fill="#b5322b"/><text x="40" y="817" font-size="20" fill="#b5322b">1884</text><text x="176" y="817">柏林会议瓜分非洲；同年官营工厂开始出售给民间</text>
+<circle cx="150" cy="860" r="7" fill="#b5322b"/><text x="40" y="867" font-size="20" fill="#b5322b">1889</text><text x="176" y="867">明治宪法颁布，天皇主权与帝国议会并行</text>
+<circle cx="150" cy="910" r="7" fill="#a8874a"/><text x="40" y="917" font-size="20" fill="#a8874a">1894</text><text x="176" y="917">甲午战争爆发，日本在朝鲜与黄海同时进攻</text>
+<circle cx="150" cy="960" r="7" fill="#a8874a"/><text x="40" y="967" font-size="20" fill="#a8874a">1895</text><text x="176" y="967">马关条约签订，俄法德三国干涉 Japan 归还辽东</text>
+<circle cx="150" cy="1010" r="7" fill="#a8874a"/><text x="40" y="1017" font-size="20" fill="#a8874a">1901</text><text x="176" y="1017">辛丑条约签订，清廷主权进一步丧失</text>
+</g>
+<text x="40" y="1090" font-size="17" fill="#8a8175">示意图 · 据日本年号、普鲁士与德意志帝国编年及清季史料所记年份绘制</text>
+</svg>

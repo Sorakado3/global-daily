@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs><marker id="ah" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L9 3.5 L0 7 z" fill="#3d6b5e"/></marker></defs>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">荷兰东印度公司</text>
+<text x="36" y="78" font-size="14" fill="#7a7264">1602年特许成立 · 股份募集 · 亚洲采购与转口贸易</text>
+<circle cx="318" cy="228" r="68" fill="#e4e9e4" stroke="#3d6b5e" stroke-width="2"/>
+<text x="318" y="220" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">阿姆斯特丹</text>
+<text x="318" y="244" font-size="15" fill="#5c554a" text-anchor="middle">总部·交易所</text>
+<text x="318" y="264" font-size="15" fill="#5c554a" text-anchor="middle">股份与特许状</text>
+<path d="M380 194 C440 172 480 166 522 168" fill="none" stroke="#3d6b5e" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M256 268 C214 300 186 314 158 320" fill="none" stroke="#3d6b5e" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M368 282 C424 306 452 318 486 326" fill="none" stroke="#3d6b5e" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M296 294 C284 318 274 330 262 338" fill="none" stroke="#3d6b5e" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="536" cy="168" r="5" fill="#2a2723"/>
+<text x="536" y="150" font-size="17" fill="#2a2723" text-anchor="middle">巴达维亚</text>
+<text x="536" y="192" font-size="14" fill="#5c554a" text-anchor="middle">爪哇：糖、咖啡</text>
+<circle cx="142" cy="326" r="5" fill="#2a2723"/>
+<text x="106" y="308" font-size="17" fill="#2a2723" text-anchor="middle">好望角</text>
+<text x="106" y="350" font-size="14" fill="#5c554a" text-anchor="middle">补给与转口</text>
+<circle cx="500" cy="330" r="5" fill="#2a2723"/>
+<text x="516" y="316" font-size="17" fill="#2a2723" text-anchor="middle">摩鹿加</text>
+<text x="516" y="354" font-size="14" fill="#5c554a" text-anchor="middle">肉豆蔻与丁香</text>
+<circle cx="254" cy="344" r="5" fill="#2a2723"/>
+<text x="254" y="326" font-size="17" fill="#2a2723" text-anchor="middle">福建与台湾</text>
+<text x="254" y="368" font-size="14" fill="#5c554a" text-anchor="middle">生丝、瓷器采购</text>
+<line x1="36" y1="392" x2="604" y2="392" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="36" y="416" font-size="13" fill="#7a7264">示意图 · 据十七世纪荷兰东印度公司档案与贸易资料绘制</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="50" font-size="26" font-weight="700" fill="#2a2723">五口通商：五个新开的口岸</text>
+<text x="34" y="76" font-size="16" fill="#5c554a">此前只有广州一口对外贸易，条约后英商可自行到五处通商</text>
+<path d="M50 340 C150 330 250 300 340 258 C430 216 500 186 590 142" fill="none" stroke="#2a2723" stroke-width="2.5"/>
+<path d="M50 340 C150 330 250 300 340 258 C430 216 500 186 590 142 L600 138 L600 388 L40 388 Z" fill="#dde8ee"/>
+<circle cx="95" cy="332" r="9" fill="#b5322b"/>
+<text x="95" y="296" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">广州</text>
+<text x="95" y="314" font-size="14" fill="#5c554a" text-anchor="middle">原一口通商</text>
+<circle cx="235" cy="303" r="9" fill="#b5322b"/>
+<text x="235" y="266" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">厦门</text>
+<circle cx="330" cy="262" r="9" fill="#b5322b"/>
+<text x="330" y="224" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">福州</text>
+<circle cx="424" cy="220" r="9" fill="#b5322b"/>
+<text x="424" y="182" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">宁波</text>
+<circle cx="392" cy="236" r="6" fill="#8a8175"/>
+<text x="392" y="262" font-size="14" fill="#5c554a" text-anchor="middle">定海</text>
+<circle cx="545" cy="162" r="9" fill="#b5322b"/>
+<text x="545" y="122" font-size="20" font-weight="700" fill="#2a2723" text-anchor="middle">上海</text>
+<text x="34" y="406" font-size="15" fill="#5c554a">香港另作割让：1841年英军进占，1842年由条约确认</text>
+<text x="34" y="426" font-size="14" fill="#8a8175">示意图 · 据《南京条约》第二条绘制，非按比例</text>
+</svg>

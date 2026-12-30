@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="32" y="52" font-size="25" font-weight="700" fill="#2a2723">总体战：社会被拆成零件</text>
+<text x="32" y="78" font-size="15" fill="#7a7264">1914—1918 年，国家把全民纳入战争机器</text>
+<rect x="32" y="100" width="132" height="74" fill="#fbf3e2" stroke="#a8874a" stroke-width="2"/>
+<text x="46" y="130" font-size="17" font-weight="700" fill="#2a2723">人</text>
+<text x="46" y="154" font-size="14" fill="#5c554a">动员与劳役</text>
+<rect x="176" y="100" width="132" height="74" fill="#fbf3e2" stroke="#a8874a" stroke-width="2"/>
+<text x="190" y="130" font-size="17" font-weight="700" fill="#2a2723">物</text>
+<text x="190" y="154" font-size="14" fill="#5c554a">军需与运输</text>
+<rect x="320" y="100" width="132" height="74" fill="#f7e3dc" stroke="#b5322b" stroke-width="2"/>
+<text x="334" y="130" font-size="17" font-weight="700" fill="#2a2723">钱</text>
+<text x="334" y="154" font-size="14" fill="#5c554a">公债与配给</text>
+<rect x="464" y="100" width="132" height="74" fill="#eef1ea" stroke="#3d6b5e" stroke-width="2"/>
+<text x="478" y="130" font-size="17" font-weight="700" fill="#3d6b5e">信息</text>
+<text x="478" y="154" font-size="14" fill="#5c554a">审查与宣传</text>
+<path d="M 98 178 L 98 200 L 530 200 L 530 178" fill="none" stroke="#8a8175" stroke-width="2"/>
+<rect x="140" y="204" width="360" height="70" fill="#fffdf8" stroke="#2a2723" stroke-width="2.5"/>
+<text x="164" y="234" font-size="19" font-weight="700" fill="#2a2723">前线：持续产出炮弹与士兵</text>
+<text x="164" y="260" font-size="15" fill="#5c554a">堑壕、机枪阵地、炮兵阵地逐日消耗</text>
+<path d="M 320 274 L 320 300" stroke="#b5322b" stroke-width="3"/>
+<path d="M 312 294 L 320 304 L 328 294" fill="#b5322b"/>
+<rect x="140" y="304" width="360" height="70" fill="#f7e3dc" stroke="#b5322b" stroke-width="2.5"/>
+<text x="164" y="334" font-size="19" font-weight="700" fill="#b5322b">后方：物价、配给与牺牲</text>
+<text x="164" y="360" font-size="15" fill="#5c554a">1916—1917 年物价涨至战前约三倍</text>
+<path d="M 540 330 C 580 330 580 240 540 240" fill="none" stroke="#b5322b" stroke-width="2.5" stroke-dasharray="6 5"/>
+<path d="M 546 248 L 536 240 L 546 232" fill="#b5322b"/>
+<text x="32" y="400" font-size="15" fill="#5c554a">代价：约 1000 万军人死亡、2000 万人受伤，另有数百万平民死于饥饿与疾病</text>
+<text x="32" y="428" font-size="13" fill="#8a8175">原创示意图 · 据战时财政、社会统计与总体战研究绘制</text>
+</svg>

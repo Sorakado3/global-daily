@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="34" y="52" font-size="24" fill="#2a2723" text-anchor="start" font-weight="700">一边倒：1949至1955年的中国外交取向</text>
+<text x="34" y="78" font-size="15" fill="#8a8175" text-anchor="start" font-weight="400">冷战两极格局下新中国的结盟选择</text>
+<rect x="250" y="104" width="140" height="56" fill="#e3d6b4" stroke="#2a2723" stroke-width="2"/>
+<text x="320" y="140" font-size="20" fill="#2a2723" text-anchor="middle" font-weight="700">中国 1949—1955</text>
+<rect x="40" y="212" width="180" height="62" fill="#efe8d6" stroke="#2a2723" stroke-width="1.8"/>
+<text x="130.0" y="240" font-size="19" fill="#2a2723" text-anchor="middle" font-weight="700">苏联</text>
+<text x="130.0" y="264" font-size="15" fill="#8a8175" text-anchor="middle" font-weight="400">1950年缔结同盟条约</text>
+<rect x="40" y="300" width="180" height="62" fill="#efe8d6" stroke="#2a2723" stroke-width="1.8"/>
+<text x="130.0" y="328" font-size="19" fill="#2a2723" text-anchor="middle" font-weight="700">东欧与蒙古</text>
+<text x="130.0" y="352" font-size="15" fill="#8a8175" text-anchor="middle" font-weight="400">社会主义国家互助</text>
+<rect x="420" y="212" width="180" height="62" fill="#efe8d6" stroke="#2a2723" stroke-width="1.8"/>
+<text x="510.0" y="240" font-size="19" fill="#2a2723" text-anchor="middle" font-weight="700">亚非新兴国家</text>
+<text x="510.0" y="264" font-size="15" fill="#8a8175" text-anchor="middle" font-weight="400">1955年万隆求同存异</text>
+<rect x="420" y="300" width="180" height="62" fill="#e6dcd2" stroke="#2a2723" stroke-width="1.8"/>
+<text x="510.0" y="328" font-size="19" fill="#2a2723" text-anchor="middle" font-weight="700">美国与西欧</text>
+<text x="510.0" y="352" font-size="15" fill="#8a8175" text-anchor="middle" font-weight="400">对抗、封锁与孤立</text>
+<path d="M262 132 L212 200" stroke="#3d6b5e" stroke-width="2.6"/>
+<path d="M212 200 l8 -12 l10 6z" fill="#3d6b5e"/>
+<path d="M262 146 L212 292" stroke="#3d6b5e" stroke-width="2.6"/>
+<path d="M212 292 l8 -12 l10 6z" fill="#3d6b5e"/>
+<path d="M378 132 L428 200" stroke="#a8874a" stroke-width="2.6"/>
+<path d="M428 200 l-10 -6 l-8 12z" fill="#a8874a"/>
+<path d="M378 146 L428 292" stroke="#b5322b" stroke-width="2.6"/>
+<path d="M428 292 l-10 -6 l-8 12z" fill="#b5322b"/>
+<text x="320" y="196" font-size="19" fill="#2a2723" text-anchor="middle" font-weight="400">一边倒</text>
+<text x="34" y="404" font-size="15" fill="#8a8175" text-anchor="start" font-weight="400">示意图 · 据新中国外交史资料绘制，箭头表示主要靠拢或对立方向</text>
+</svg>

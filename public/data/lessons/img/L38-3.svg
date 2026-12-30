@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="980" viewBox="0 0 720 980" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="980" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="960" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="64" font-size="34" fill="#2a2723" text-anchor="start" font-weight="700">一五年代的工地：厂房、高炉与第一辆卡车</text>
+<text x="40" y="100" font-size="20" fill="#8a8175" text-anchor="start" font-weight="400">公元1953至1957年 · 以苏联援建工程为骨架的工业现场</text>
+<line x1="40" y1="140" x2="680" y2="140" stroke="#d9cfb8" stroke-width="1.5"/>
+<line x1="40" y1="780" x2="680" y2="780" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M150 780 L150 470 L186 470 L186 420 L214 420 L214 470 L250 470 L250 780 Z" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.4"/>
+<rect x="180" y="330" width="42" height="92" fill="#e9e2cf" stroke="#2a2723" stroke-width="2.2"/>
+<path d="M201 330 L201 250" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M201 250 C216 236 232 244 240 258" stroke="#8a8175" stroke-width="3" fill="none"/>
+<text x="150" y="806" font-size="18" fill="#2a2723" text-anchor="start" font-weight="700">钢铁高炉</text>
+<rect x="150" y="620" width="100" height="60" fill="none" stroke="#8a8175" stroke-width="1.6" stroke-dasharray="6 5"/>
+<text x="155" y="650" font-size="16" fill="#8a8175" text-anchor="start" font-weight="400">高炉炉体</text>
+<path d="M300 780 L300 560 L340 500 L470 500 L510 560 L510 780 Z" fill="#efe8d6" stroke="#2a2723" stroke-width="2.4"/>
+<path d="M340 500 L470 500 L510 560 L300 560" fill="none" stroke="#2a2723" stroke-width="2"/>
+<rect x="320" y="600" width="18" height="26" fill="none" stroke="#2a2723" stroke-width="1.4"/>
+<rect x="352" y="600" width="18" height="26" fill="none" stroke="#2a2723" stroke-width="1.4"/>
+<rect x="384" y="600" width="18" height="26" fill="none" stroke="#2a2723" stroke-width="1.4"/>
+<rect x="416" y="600" width="18" height="26" fill="none" stroke="#2a2723" stroke-width="1.4"/>
+<rect x="448" y="600" width="18" height="26" fill="none" stroke="#2a2723" stroke-width="1.4"/>
+<rect x="480" y="600" width="18" height="26" fill="none" stroke="#2a2723" stroke-width="1.4"/>
+<rect x="332" y="660" width="18" height="26" fill="none" stroke="#2a2723" stroke-width="1.4"/>
+<rect x="364" y="660" width="18" height="26" fill="none" stroke="#2a2723" stroke-width="1.4"/>
+<rect x="396" y="660" width="18" height="26" fill="none" stroke="#2a2723" stroke-width="1.4"/>
+<rect x="428" y="660" width="18" height="26" fill="none" stroke="#2a2723" stroke-width="1.4"/>
+<text x="352" y="492" font-size="18" fill="#2a2723" text-anchor="start" font-weight="700">厂房与车间锯齿形屋顶</text>
+<line x1="330" y1="500" x2="330" y2="560" stroke="#2a2723" stroke-width="1.4"/>
+<line x1="470" y1="500" x2="470" y2="560" stroke="#2a2723" stroke-width="1.4"/>
+<line x1="560" y1="780" x2="560" y2="430" stroke="#2a2723" stroke-width="3"/>
+<line x1="470" y1="430" x2="620" y2="430" stroke="#2a2723" stroke-width="2.4"/>
+<line x1="500" y1="430" x2="500" y2="486" stroke="#2a2723" stroke-width="1.4"/>
+<rect x="486" y="486" width="28" height="18" fill="none" stroke="#2a2723" stroke-width="1.6"/>
+<text x="524" y="412" font-size="18" fill="#2a2723" text-anchor="start" font-weight="700">塔吊与吊装</text>
+<rect x="128" y="700" width="112" height="40" fill="#e3d6b4" stroke="#2a2723" stroke-width="2.2"/>
+<path d="M240 700 L268 700 L286 720 L286 740 L240 740 Z" fill="#e3d6b4" stroke="#2a2723" stroke-width="2.2"/>
+<circle cx="160" cy="744" r="11" fill="none" stroke="#2a2723" stroke-width="2.2"/>
+<circle cx="264" cy="744" r="11" fill="none" stroke="#2a2723" stroke-width="2.2"/>
+<text x="150" y="688" font-size="18" fill="#2a2723" text-anchor="start" font-weight="700">国产载重汽车</text>
+<line x1="40" y1="800" x2="680" y2="800" stroke="#2a2723" stroke-width="1.6"/>
+<line x1="50" y1="794" x2="50" y2="808" stroke="#2a2723" stroke-width="1.6"/>
+<line x1="96" y1="794" x2="96" y2="808" stroke="#2a2723" stroke-width="1.6"/>
+<line x1="142" y1="794" x2="142" y2="808" stroke="#2a2723" stroke-width="1.6"/>
+<line x1="188" y1="794" x2="188" y2="808" stroke="#2a2723" stroke-width="1.6"/>
+<line x1="234" y1="794" x2="234" y2="808" stroke="#2a2723" stroke-width="1.6"/>
+<line x1="280" y1="794" x2="280" y2="808" stroke="#2a2723" stroke-width="1.6"/>
+<line x1="326" y1="794" x2="326" y2="808" stroke="#2a2723" stroke-width="1.6"/>
+<line x1="372" y1="794" x2="372" y2="808" stroke="#2a2723" stroke-width="1.6"/>
+<line x1="418" y1="794" x2="418" y2="808" stroke="#2a2723" stroke-width="1.6"/>
+<line x1="464" y1="794" x2="464" y2="808" stroke="#2a2723" stroke-width="1.6"/>
+<line x1="510" y1="794" x2="510" y2="808" stroke="#2a2723" stroke-width="1.6"/>
+<line x1="556" y1="794" x2="556" y2="808" stroke="#2a2723" stroke-width="1.6"/>
+<line x1="602" y1="794" x2="602" y2="808" stroke="#2a2723" stroke-width="1.6"/>
+<line x1="648" y1="794" x2="648" y2="808" stroke="#2a2723" stroke-width="1.6"/>
+<text x="520" y="822" font-size="17" fill="#8a8175" text-anchor="start" font-weight="400">专用铁路与运料线</text>
+<circle cx="320" cy="734" r="7" fill="none" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M320 742 L320 760" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M312 750 L328 750" stroke="#2a2723" stroke-width="1.6"/>
+<circle cx="346" cy="740" r="7" fill="none" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M346 748 L346 766" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M338 756 L354 756" stroke="#2a2723" stroke-width="1.6"/>
+<circle cx="372" cy="732" r="7" fill="none" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M372 740 L372 758" stroke="#2a2723" stroke-width="1.8"/>
+<path d="M364 748 L380 748" stroke="#2a2723" stroke-width="1.6"/>
+<text x="300" y="796" font-size="17" fill="#2a2723" text-anchor="start" font-weight="700">工地上的建设者</text>
+<rect x="40" y="856" width="640" height="80" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="60" y="884" font-size="18" fill="#2a2723" text-anchor="start" font-weight="400">工程以国防、能源、机械、化工为主，部分采用苏联设计、设备与技术。</text>
+<text x="60" y="912" font-size="18" fill="#2a2723" text-anchor="start" font-weight="400">现场以自力更生与劳动竞赛为动员方式，重工业建设同时向内地展开。</text>
+<text x="40" y="962" font-size="17" fill="#8a8175" text-anchor="start" font-weight="400">示意图 · 据“一五”计划工程史料与老照片线描绘制</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1150" viewBox="0 0 720 1150" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1150" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1130" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<defs><marker id="ah" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 z" fill="#8a8175"/></marker></defs>
+<text x="40" y="60" font-size="36" font-weight="700" fill="#2a2723">1643年的欧亚舞台</text>
+<text x="40" y="94" font-size="20" fill="#5c554a">中国的土地约束，欧洲的煤矿与殖民地，以及白银的两条去路</text>
+<rect x="30" y="120" width="660" height="640" fill="#e6ecec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="46" y="152" font-size="17" fill="#5c554a">大 西 洋</text>
+<text x="440" y="612" font-size="17" fill="#5c554a">印 度 洋</text>
+<text x="622" y="662" font-size="17" fill="#5c554a">太平洋</text>
+<path d="M40 215 L120 200 L142 300 L112 430 L88 545 L40 575 Z" fill="#e9e2cf" stroke="#8a8175" stroke-width="2"/>
+<path d="M205 215 L330 195 L410 185 L530 175 L645 195 L688 235 L692 330 L670 420 L640 470 L560 500 L480 480 L420 445 L350 420 L300 380 L232 362 L205 300 Z" fill="#e9e2cf" stroke="#8a8175" stroke-width="2"/>
+<path d="M300 380 L420 445 L398 520 L338 600 L288 552 Z" fill="#e9e2cf" stroke="#8a8175" stroke-width="2"/>
+<ellipse cx="666" cy="296" rx="13" ry="28" fill="#e9e2cf" stroke="#8a8175" stroke-width="2"/>
+<ellipse cx="639" cy="352" rx="7" ry="13" fill="#e9e2cf" stroke="#8a8175" stroke-width="1.6"/>
+<circle cx="672" cy="432" r="7" fill="#e9e2cf" stroke="#8a8175" stroke-width="1.6"/>
+<ellipse cx="590" cy="468" rx="24" ry="11" fill="#e9e2cf" stroke="#8a8175" stroke-width="1.6"/>
+<path d="M92 306 C150 292 200 284 244 278" fill="none" stroke="#a8874a" stroke-width="2.4" stroke-dasharray="9 6" marker-end="url(#ah)"/>
+<path d="M118 330 C300 372 480 418 660 434" fill="none" stroke="#a8874a" stroke-width="2.4" stroke-dasharray="9 6" marker-end="url(#ah)"/>
+<path d="M582 318 C470 296 360 284 272 278" fill="none" stroke="#b5322b" stroke-width="2" stroke-dasharray="4 5" marker-end="url(#ah)"/>
+<path d="M240 292 C420 336 512 412 566 460" fill="none" stroke="#3d6b5e" stroke-width="2" stroke-dasharray="9 6" marker-end="url(#ah)"/>
+<path d="M660 296 C640 308 622 314 604 320" fill="none" stroke="#a8874a" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ah)"/>
+<circle cx="75" cy="300" r="6" fill="#2a2723"/><text x="44" y="282" font-size="17" fill="#2a2723" text-anchor="start">美洲银矿</text><circle cx="228" cy="232" r="6" fill="#2a2723"/><text x="228" y="214" font-size="17" fill="#2a2723" text-anchor="middle">伦敦</text><circle cx="268" cy="258" r="6" fill="#2a2723"/><text x="276" y="250" font-size="17" fill="#2a2723" text-anchor="end">阿姆斯特丹</text><circle cx="206" cy="296" r="6" fill="#2a2723"/><text x="196" y="318" font-size="17" fill="#2a2723" text-anchor="end">纽卡斯尔·煤</text><circle cx="300" cy="300" r="6" fill="#2a2723"/><text x="302" y="336" font-size="17" fill="#2a2723" text-anchor="middle">威斯特伐利亚</text><circle cx="556" cy="236" r="6" fill="#2a2723"/><text x="552" y="220" font-size="17" fill="#2a2723" text-anchor="middle">北京</text><circle cx="604" cy="212" r="6" fill="#2a2723"/><text x="600" y="192" font-size="17" fill="#2a2723" text-anchor="middle">朝鲜</text><circle cx="663" cy="292" r="6" fill="#2a2723"/><text x="650" y="272" font-size="17" fill="#2a2723" text-anchor="end">日本·长崎</text><circle cx="588" cy="320" r="6" fill="#2a2723"/><text x="580" y="304" font-size="17" fill="#2a2723" text-anchor="end">江南·松江</text><circle cx="598" cy="352" r="6" fill="#2a2723"/><text x="588" y="346" font-size="17" fill="#2a2723" text-anchor="end">景德镇</text><circle cx="641" cy="348" r="6" fill="#2a2723"/><text x="634" y="380" font-size="17" fill="#2a2723" text-anchor="end">台湾</text><circle cx="556" cy="400" r="6" fill="#2a2723"/><text x="548" y="424" font-size="17" fill="#2a2723" text-anchor="end">月港·漳州</text><circle cx="508" cy="420" r="6" fill="#2a2723"/><text x="500" y="446" font-size="17" fill="#2a2723" text-anchor="end">澳门</text><circle cx="672" cy="432" r="6" fill="#2a2723"/><text x="664" y="458" font-size="17" fill="#2a2723" text-anchor="end">马尼拉</text><circle cx="576" cy="464" r="6" fill="#2a2723"/><text x="578" y="498" font-size="17" fill="#2a2723" text-anchor="middle">巴达维亚</text><circle cx="340" cy="588" r="6" fill="#2a2723"/><text x="340" y="616" font-size="17" fill="#2a2723" text-anchor="middle">好望角</text><text x="150" y="352" font-size="17" fill="#a8874a">白银西运</text><text x="392" y="500" font-size="17" fill="#a8874a">白银经马尼拉入华</text><text x="330" y="262" font-size="17" fill="#b5322b">丝瓷西运</text><text x="330" y="412" font-size="17" fill="#3d6b5e">东印度公司商路</text><text x="646" y="366" font-size="16" fill="#a8874a">日银</text><rect x="30" y="790" width="660" height="238" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="52" y="824" font-size="22" font-weight="700" fill="#2a2723">图例</text>
+<rect x="52" y="846" width="34" height="5" fill="#a8874a"/>
+<text x="100" y="853" font-size="19" fill="#2a2723">白银流向：美洲与日本流向中国与欧洲</text>
+<rect x="52" y="884" width="34" height="5" fill="#b5322b"/>
+<text x="100" y="891" font-size="19" fill="#2a2723">中国丝、瓷、茶西运欧洲</text>
+<rect x="52" y="922" width="34" height="5" fill="#3d6b5e"/>
+<text x="100" y="929" font-size="19" fill="#2a2723">荷兰东印度公司自欧洲通往亚洲据点</text>
+<rect x="52" y="962" width="34" height="5" fill="#8a8175"/>
+<text x="100" y="969" font-size="19" fill="#2a2723">圆点为城市、港口与矿场位置</text>
+<text x="52" y="1002" font-size="17" fill="#7a7264">注：图为示意，位置与航线经过压缩，不按比例。</text>
+<line x1="40" y1="1060" x2="680" y2="1060" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="40" y="1092" font-size="17" fill="#7a7264">示意图 · 据彭慕兰《大分流》、十七世纪航海与贸易资料绘制</text>
+</svg>
