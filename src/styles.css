@@ -4412,3 +4412,58 @@ html[data-theme="dark"] .voice-voice.voice-online.is-active { background: #f1e9d
 .map-svg.is-dense .atlas-node:hover .node-label { opacity: 1; }
 .dock { -webkit-backdrop-filter: blur(10px) saturate(1.2); backdrop-filter: blur(10px) saturate(1.2); }
 .tl-row { content-visibility: auto; contain-intrinsic-size: auto 250px; }
+
+/* ── 学习进度：本地存储不可用提示 + 备份/恢复弹层（v37） ── */
+.progress-meta-right { display: inline-flex; align-items: center; gap: 12px; }
+.progress-backup {
+  appearance: none; border: 0; background: none; padding: 0; cursor: pointer;
+  font: inherit; font-size: 11px; letter-spacing: 0.08em; color: var(--ink-2);
+  text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line-strong);
+}
+.progress-backup:hover { color: var(--ink); }
+.storage-warn {
+  margin: 10px 0 4px; padding: 10px 12px; border-radius: 10px;
+  border: 1px solid rgba(181, 50, 43, 0.35); background: rgba(181, 50, 43, 0.07);
+  font-size: 12px; line-height: 1.65; color: var(--ink-2);
+  display: flex; flex-wrap: wrap; gap: 2px 8px; align-items: baseline;
+}
+.storage-warn b { color: #b5322b; }
+.storage-warn button {
+  appearance: none; border: 0; background: none; padding: 0; cursor: pointer;
+  font: inherit; color: var(--ink); font-weight: 700; text-decoration: underline; text-underline-offset: 3px;
+}
+.prog-backdrop {
+  position: fixed; inset: 0; z-index: 320; display: flex; align-items: center; justify-content: center;
+  padding: 16px; background: rgba(15, 13, 11, 0.6); -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px);
+}
+.prog-modal {
+  position: relative; width: min(100%, 480px); max-height: 86vh; overflow-y: auto;
+  background: var(--paper); color: var(--ink); border: 1px solid var(--line-strong);
+  border-radius: 18px; padding: 22px 20px 18px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.38);
+}
+.prog-close {
+  position: absolute; top: 10px; right: 10px; width: 34px; height: 34px; border-radius: 50%;
+  border: 1px solid var(--line); background: rgba(255, 255, 255, 0.5); color: var(--ink);
+  font-size: 20px; line-height: 1; cursor: pointer;
+}
+.prog-kicker { font-size: 11px; letter-spacing: 0.16em; color: var(--muted); }
+.prog-modal h3 { margin: 6px 0 8px; font-family: var(--serif); font-size: 20px; line-height: 1.35; font-weight: 700; }
+.prog-tip { font-size: 12.5px; line-height: 1.75; color: var(--ink-2); margin: 0 0 10px; }
+.prog-tip-2 { margin-top: 14px; color: var(--muted); font-size: 12px; }
+.prog-label { display: block; font-size: 11px; letter-spacing: 0.12em; color: var(--muted); margin: 12px 0 5px; }
+.prog-code {
+  width: 100%; box-sizing: border-box; resize: vertical; border: 1px solid var(--line-strong);
+  border-radius: 10px; background: rgba(255, 255, 255, 0.55); color: var(--ink);
+  padding: 9px 10px; font: 12px/1.5 ui-monospace, Menlo, Consolas, monospace; word-break: break-all;
+}
+.prog-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.prog-btn {
+  appearance: none; border: 1px solid var(--ink); background: var(--ink); color: var(--paper);
+  border-radius: 99px; padding: 7px 15px; font: inherit; font-size: 12.5px; cursor: pointer;
+}
+.prog-btn.ghost { background: transparent; color: var(--ink); border-color: var(--line-strong); }
+.prog-btn:disabled { opacity: 0.4; cursor: default; }
+.prog-msg { font-size: 12.5px; line-height: 1.6; color: #2f6b46; margin: 8px 0 0; }
+html[data-theme="dark"] .prog-code { background: rgba(255, 255, 255, 0.07); }
+html[data-theme="dark"] .prog-close { background: rgba(255, 255, 255, 0.08); }
+html[data-theme="dark"] .prog-msg { color: #8fd0a4; }

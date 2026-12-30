@@ -23,7 +23,7 @@ import AtlasPage from './pages/AtlasPage';
 import QuizPage from './pages/QuizPage';
 import type { AtlasData, IssueData, Lane, Lesson, NewsIndexItem, TimelineData } from './lib/data';
 import { displayNoOf, loadAtlas, loadIssue, loadNewsIndex, loadTimeline } from './lib/data';
-import { getLevel, loadSet, saveSet, setLevel as persistLevel, type Level } from './lib/store';
+import { getLevel, loadSet, loadSetBackups, saveSet, setLevel as persistLevel, type Level } from './lib/store';
 
 interface BootData {
   timeline: TimelineData;
@@ -80,6 +80,87 @@ export default function App() {
   const sandSeq = useRef(0);
   const timers = useRef<number[]>([]);
   const sheetTimer = useRef<number | null>(null);
+
+  const learnedRef = useRef(learned);
+  const favsRef = useRef(favs);
+  learnedRef.current = learned;
+  favsRef.current = favs;
+
+  // 启动时从 IndexedDB 找回备份：华为浏览器等若清掉 localStorage，进度仍可恢复
+  useEffect(() => {
+    let alive = true;
+    loadSetBackups()
+      .then((bak) => {
+        if (!alive || !bak) return;
+        if (bak.learned && bak.learned.length) {
+          setLearned((prev) => {
+            const next = new Set(prev);
+            let changed = false;
+            for (const id of bak.learned!) {
+              if (!next.has(id)) {
+                next.add(id);
+                changed = true;
+              }
+            }
+            if (!changed) return prev;
+            saveSet('learned', next);
+            return next;
+          });
+        }
+        if (bak.favs && bak.favs.length) {
+          setFavs((prev) => {
+            const next = new Set(prev);
+            let changed = false;
+            for (const id of bak.favs!) {
+              if (!next.has(id)) {
+                next.add(id);
+                changed = true;
+              }
+            }
+            if (!changed) return prev;
+            saveSet('favs', next);
+            return next;
+          });
+        }
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, []);
+
+  // 离开/切到后台时再写一次：部分手机浏览器异步落盘，快速关页会丢掉刚写入的 localStorage
+  useEffect(() => {
+    const flush = () => {
+      try {
+        saveSet('learned', learnedRef.current);
+        saveSet('favs', favsRef.current);
+      } catch {
+        /* 忽略 */
+      }
+    };
+    const onVis = () => {
+      if (document.visibilityState === 'hidden') flush();
+    };
+    window.addEventListener('pagehide', flush);
+    window.addEventListener('beforeunload', flush);
+    document.addEventListener('visibilitychange', onVis);
+    return () => {
+      window.removeEventListener('pagehide', flush);
+      window.removeEventListener('beforeunload', flush);
+      document.removeEventListener('visibilitychange', onVis);
+    };
+  }, []);
+
+  // 请求浏览器把站点数据视为持久数据，降低被自动清理的概率（支持的浏览器才生效）
+  useEffect(() => {
+    try {
+      const st = navigator.storage as StorageManager | undefined;
+      if (st && typeof st.persist === 'function') void st.persist().catch(() => {});
+    } catch {
+      /* 忽略 */
+    }
+  }, []);
 
   const clearTimers = useCallback(() => {
     timers.current.forEach((t) => window.clearTimeout(t));
@@ -248,6 +329,20 @@ export default function App() {
     persistLevel(l);
   };
 
+  const restoreProgress = (lIds: string[], fIds: string[]) => {
+    const valid = new Set(sortedLessons.map((l) => l.id));
+    setLearned(() => {
+      const next = new Set(lIds.filter((id) => valid.has(id)));
+      saveSet('learned', next);
+      return next;
+    });
+    setFavs(() => {
+      const next = new Set(fIds.filter((id) => valid.has(id)));
+      saveSet('favs', next);
+      return next;
+    });
+  };
+
   const openByNumber = (lessonNo: number) => {
     const lesson = sortedLessons.find((l) => l.lesson === lessonNo);
     if (lesson) setOpenLessonId(lesson.id);
@@ -341,6 +436,7 @@ export default function App() {
                 timeline={data.timeline}
                 learned={learned}
                 favs={favs}
+                onRestoreProgress={restoreProgress}
                 onOpenLesson={(lesson) => openLesson(lesson.id)}
               />
             )}

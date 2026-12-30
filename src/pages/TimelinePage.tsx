@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { ArrowDownUp, ArrowRight, Check, Search, Star, X } from 'lucide-react';
 import Masthead from '../components/Masthead';
 import CivMotif from '../components/CivMotif';
@@ -11,9 +12,40 @@ import { observeLive } from '../hooks/useLive';
 
 type Period = TimelineData['periods'][number];
 import { hexToRgba } from '../lib/color';
+import { storageWorks } from '../lib/store';
 import { fxMeta, lessonFx } from '../lib/civFx';
 
 const CN_NUM = ['壹', '贰', '叁', '肆', '伍', '陆', '柒', '捌', '玖', '拾'];
+
+/* 学习进度备份码：可复制带走，换浏览器或清理站数据后粘贴恢复 */
+function encodeProgress(learned: Set<string>, favs: Set<string>): string {
+  try {
+    const payload = { v: 1, l: [...learned].sort(), f: [...favs].sort() };
+    const bytes = new TextEncoder().encode(JSON.stringify(payload));
+    let bin = '';
+    bytes.forEach((b) => {
+      bin += String.fromCharCode(b);
+    });
+    return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  } catch {
+    return '';
+  }
+}
+
+function decodeProgress(code: string): { l: string[]; f: string[] } | null {
+  try {
+    const s = code.trim().replace(/-/g, '+').replace(/_/g, '/');
+    const pad = s.length % 4 ? '='.repeat(4 - (s.length % 4)) : '';
+    const bin = atob(s + pad);
+    const bytes = Uint8Array.from(bin, (c) => c.charCodeAt(0));
+    const obj = JSON.parse(new TextDecoder().decode(bytes));
+    if (!obj || obj.v !== 1 || !Array.isArray(obj.l) || !Array.isArray(obj.f)) return null;
+    const clean = (arr: unknown[]) => arr.filter((x): x is string => typeof x === 'string');
+    return { l: clean(obj.l), f: clean(obj.f) };
+  } catch {
+    return null;
+  }
+}
 
 function yearShort(year: number): string {
   if (year > 0) return `前${year}`;
@@ -164,10 +196,11 @@ interface Props {
   timeline: TimelineData;
   learned: Set<string>;
   favs: Set<string>;
+  onRestoreProgress?: (learned: string[], favs: string[]) => void;
   onOpenLesson: (lesson: Lesson) => void;
 }
 
-export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: Props) {
+export default function TimelinePage({ timeline, learned, favs, onRestoreProgress, onOpenLesson }: Props) {
   const { periods, lanes, lessons } = timeline;
   const [laneFilter, setLaneFilter] = useState<string>('all');
   const [eraFilter, setEraFilter] = useState<string>('all');
@@ -177,6 +210,51 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
   const [query, setQuery] = useState('');
   // 默认由近及远（最新在前）；切换后由远及近。课号始终由 year 固定，不受排序影响
   const [order, setOrder] = useState<'desc' | 'asc'>('desc');
+
+  const [backupOpen, setBackupOpen] = useState(false);
+  const [backupCode, setBackupCode] = useState('');
+  const [pasteCode, setPasteCode] = useState('');
+  const [backupMsg, setBackupMsg] = useState('');
+
+  const openBackup = () => {
+    setBackupCode(encodeProgress(learned, favs));
+    setPasteCode('');
+    setBackupMsg('');
+    setBackupOpen(true);
+  };
+
+  const copyBackup = async () => {
+    try {
+      await navigator.clipboard.writeText(backupCode);
+      setBackupMsg('已复制。请粘贴到备忘录、微信收藏或发给自己保存。');
+    } catch {
+      setBackupMsg('无法自动复制：请长按上面文本框全选后复制。');
+    }
+  };
+
+  const applyRestore = () => {
+    const parsed = decodeProgress(pasteCode);
+    if (!parsed) {
+      setBackupMsg('备份码无效或未粘贴完整，请再检查一下。');
+      return;
+    }
+    if (!onRestoreProgress) {
+      setBackupMsg('当前页面不支持恢复，请刷新后重试。');
+      return;
+    }
+    onRestoreProgress(parsed.l, parsed.f);
+    setBackupCode(encodeProgress(new Set(parsed.l), new Set(parsed.f)));
+    setBackupMsg(`已恢复：已学 ${parsed.l.length} 课，收藏 ${parsed.f.length} 课。`);
+  };
+
+  useEffect(() => {
+    if (!backupOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setBackupOpen(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [backupOpen]);
 
   const sorted = useMemo(
     () => [...lessons].sort((a, b) => a.year - b.year || a.lesson - b.lesson),
@@ -344,8 +422,13 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
       <div className="progress-wrap stagger-in" style={{ ['--i' as string]: 2 }}>
         <div className="progress-meta">
           <span className="eyebrow">学习进度</span>
-          <span>
-            已探索 <b>{pctShown}%</b>
+          <span className="progress-meta-right">
+            <span>
+              已探索 <b>{pctShown}%</b>
+            </span>
+            <button type="button" className="progress-backup" onClick={openBackup}>
+              备份进度
+            </button>
           </span>
         </div>
         <div className="progress-track" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100}>
@@ -369,6 +452,17 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
           </div>
         </div>
       </div>
+
+      {!storageWorks() && (
+        <div className="storage-warn" role="alert">
+          <b>此浏览器没有保存本地数据</b>
+          <span>（无痕模式，或关闭了 Cookie / 网站数据）——标记的已学课程下次进入会丢。</span>
+          <button type="button" onClick={openBackup}>
+            备份 / 恢复进度
+          </button>
+          <span>或在浏览器设置里允许本站保存 Cookie 与网站数据。</span>
+        </div>
+      )}
 
       {nextLesson && (
         <button type="button" className="continue-card has-orrery" data-spot onClick={() => onOpenLesson(nextLesson)}>
@@ -582,6 +676,74 @@ export default function TimelinePage({ timeline, learned, favs, onOpenLesson }: 
             </section>
           ))}
       </div>
+
+      {backupOpen && createPortal(
+        <div
+          className="prog-backdrop"
+          role="dialog"
+          aria-modal="true"
+          aria-label="备份学习进度"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setBackupOpen(false);
+          }}
+        >
+          <div className="prog-modal">
+            <button type="button" className="prog-close" onClick={() => setBackupOpen(false)} aria-label="关闭">
+              ×
+            </button>
+            <div className="prog-kicker">学习进度备份</div>
+            <h3>换浏览器、清理数据后也能找回进度</h3>
+            <p className="prog-tip">
+              下面这串是备份码，包含已学 {learned.size} 课、收藏 {favs.size} 课。复制后存到备忘录或发给自己；
+              在新页面粘贴即可恢复。
+            </p>
+            <label className="prog-label" htmlFor="prog-code-out">
+              我的备份码
+            </label>
+            <textarea
+              id="prog-code-out"
+              className="prog-code"
+              readOnly
+              rows={3}
+              value={backupCode}
+              onFocus={(e) => e.currentTarget.select()}
+            />
+            <div className="prog-row">
+              <button type="button" className="prog-btn" onClick={copyBackup}>
+                复制备份码
+              </button>
+              <button type="button" className="prog-btn ghost" onClick={() => setBackupCode(encodeProgress(learned, favs))}>
+                刷新备份码
+              </button>
+            </div>
+            <label className="prog-label" htmlFor="prog-code-in">
+              粘贴备份码恢复
+            </label>
+            <textarea
+              id="prog-code-in"
+              className="prog-code"
+              rows={3}
+              value={pasteCode}
+              onChange={(e) => setPasteCode(e.target.value)}
+              placeholder="把之前保存的备份码粘贴到这里"
+            />
+            <div className="prog-row">
+              <button type="button" className="prog-btn" onClick={applyRestore} disabled={!pasteCode.trim()}>
+                恢复进度
+              </button>
+            </div>
+            {backupMsg && (
+              <p className="prog-msg" role="status">
+                {backupMsg}
+              </p>
+            )}
+            <p className="prog-tip prog-tip-2">
+              华为浏览器如果每次退出都清空网站数据，可在「设置 → 隐私 → 清除浏览数据」里取消自动清理，
+              把本站加入书签后从书签打开，并在离开前点一次「备份进度」。
+            </p>
+          </div>
+        </div>
+        , document.body)}
 
       <p className="footnote">共 {sorted.length} 课 · 数据本地缓存，可离线阅读</p>
     </div>
