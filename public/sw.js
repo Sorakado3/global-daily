@@ -1,5 +1,5 @@
 /* 世界历史长卷 Service Worker —— 离线可读、数据每日自动更新 */
-const VERSION = 'v33';
+const VERSION = 'v34';
 const SHELL_CACHE = `global-daily-shell-${VERSION}`;
 const DATA_CACHE = `global-daily-data-${VERSION}`;
 const BASE = new URL(self.location.href).pathname.replace(/sw\.js$/, '');
@@ -42,6 +42,22 @@ self.addEventListener('fetch', (event) => {
           return res;
         })
         .catch(() => caches.match(`${BASE}index.html`).then((r) => r || caches.match(BASE))),
+    );
+    return;
+  }
+
+  // 晚报 JSON：网络优先（每日更新，避免首屏显示旧一期），失败回退缓存
+  const isNews = url.pathname.startsWith(`${BASE}data/news/`);
+  if (isNews) {
+    event.respondWith(
+      caches.open(DATA_CACHE).then((cache) =>
+        fetch(req)
+          .then((res) => {
+            if (res && res.ok) cache.put(req, res.clone()).catch(() => {});
+            return res;
+          })
+          .catch(() => cache.match(req)),
+      ),
     );
     return;
   }
