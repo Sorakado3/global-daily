@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">封控：四种工具与它的代价</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">2020年起被多国采用的一组防疫措施</text>
+
+<g>
+<rect x="36" y="96" width="278" height="84" fill="#e9e2cf" stroke="#a8874a" stroke-width="1.6"/>
+<text x="52" y="124" font-size="18" font-weight="700" fill="#2a2723">交通与出行的切断</text>
+<text x="52" y="150" font-size="14" fill="#5c554a">关闭离汉通道、航线停飞、</text>
+<text x="52" y="170" font-size="14" fill="#5c554a">城市间道路设卡</text>
+
+<rect x="326" y="96" width="278" height="84" fill="#e9e2cf" stroke="#a8874a" stroke-width="1.6"/>
+<text x="342" y="124" font-size="18" font-weight="700" fill="#2a2723">聚集活动的取消</text>
+<text x="342" y="150" font-size="14" fill="#5c554a">学校停课、演出与赛事取消、</text>
+<text x="342" y="170" font-size="14" fill="#5c554a">宗教与商业场所限流</text>
+
+<rect x="36" y="192" width="278" height="84" fill="#e9e2cf" stroke="#a8874a" stroke-width="1.6"/>
+<text x="52" y="220" font-size="18" font-weight="700" fill="#2a2723">接触者追踪与隔离</text>
+<text x="52" y="246" font-size="14" fill="#5c554a">健康码、行程码、集中方舱</text>
+<text x="52" y="266" font-size="14" fill="#5c554a">与居家隔离</text>
+
+<rect x="326" y="192" width="278" height="84" fill="#e9e2cf" stroke="#a8874a" stroke-width="1.6"/>
+<text x="342" y="220" font-size="18" font-weight="700" fill="#2a2723">强制与半强制的边界</text>
+<text x="342" y="246" font-size="14" fill="#5c554a">居家令、罚款、紧急状态</text>
+<text x="342" y="266" font-size="14" fill="#5c554a">与违宪审查</text>
+</g>
+
+<rect x="36" y="290" width="568" height="116" fill="#f0e0d6" stroke="#b5322b" stroke-width="1.6"/>
+<text x="52" y="318" font-size="18" font-weight="700" fill="#b5322b">代价落在谁身上</text>
+<text x="52" y="344" font-size="14" fill="#5c554a">餐饮、零售、旅游、家政与零工的生计；</text>
+<text x="52" y="366" font-size="14" fill="#5c554a">无法远程的岗位；无法上网与无人照看的学生；</text>
+<text x="52" y="388" font-size="14" fill="#5c554a">无法承担隔离期房租的移民与外籍劳工。</text>
+
+<text x="36" y="428" font-size="12" fill="#8a8175">示意图 · 据各国公开防疫措施与相关研究归纳绘制</text>
+</svg>

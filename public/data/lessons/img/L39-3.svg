@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1150" viewBox="0 0 720 1150" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1150" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1130" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="58" font-size="30" font-weight="700" fill="#2a2723">改革的双层结构</text>
+<text x="40" y="90" font-size="18" fill="#5c554a">上层：价格与要素市场逐步形成；下层：户籍、土地与劳动力仍被分割</text>
+
+<rect x="40" y="118" width="640" height="452" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="58" y="152" font-size="21" font-weight="700" fill="#3d6b5e">上层 · 要素与价格的市场化</text>
+
+<rect x="62" y="176" width="240" height="66" fill="none" stroke="#8a8175" stroke-width="2"/>
+<text x="182" y="204" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">计划内价格</text>
+<text x="182" y="228" font-size="16" fill="#5c554a" text-anchor="middle">牌价、统购统销</text>
+<rect x="418" y="176" width="240" height="66" fill="none" stroke="#b5322b" stroke-width="2"/>
+<rect x="474" y="180" width="128" height="30" fill="#fbf7ec"/>
+<text x="538" y="204" font-size="19" font-weight="700" fill="#b5322b" text-anchor="middle">计划外市场</text>
+<text x="538" y="228" font-size="16" fill="#5c554a" text-anchor="middle">议价、超额加价</text>
+<path d="M 302 209 L 418 209" stroke="#a8874a" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="360" y="196" font-size="17" font-weight="700" fill="#8a6a2e" text-anchor="middle">双轨制</text>
+
+<rect x="62" y="278" width="240" height="66" fill="none" stroke="#8a8175" stroke-width="2"/>
+<text x="182" y="306" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">统收统支</text>
+<text x="182" y="330" font-size="16" fill="#5c554a" text-anchor="middle">财政包干：多收多留</text>
+<rect x="418" y="278" width="240" height="66" fill="none" stroke="#b5322b" stroke-width="2"/>
+<rect x="486" y="282" width="104" height="30" fill="#fbf7ec"/>
+<text x="538" y="306" font-size="19" font-weight="700" fill="#b5322b" text-anchor="middle">分税制</text>
+<text x="538" y="330" font-size="16" fill="#5c554a" text-anchor="middle">中央与地方按税种划分</text>
+<path d="M 302 311 L 418 311" stroke="#a8874a" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="360" y="298" font-size="17" font-weight="700" fill="#8a6a2e" text-anchor="middle">1994年</text>
+
+<rect x="62" y="380" width="240" height="66" fill="none" stroke="#8a8175" stroke-width="2"/>
+<text x="182" y="408" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">单一公有制</text>
+<text x="182" y="432" font-size="16" fill="#5c554a" text-anchor="middle">统包统销、终身雇佣</text>
+<rect x="418" y="380" width="240" height="66" fill="none" stroke="#b5322b" stroke-width="2"/>
+<rect x="462" y="384" width="152" height="30" fill="#fbf7ec"/>
+<text x="538" y="408" font-size="19" font-weight="700" fill="#b5322b" text-anchor="middle">多种所有制</text>
+<text x="538" y="432" font-size="16" fill="#5c554a" text-anchor="middle">股份制、公司制、个体经济</text>
+<path d="M 302 413 L 418 413" stroke="#a8874a" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="360" y="404" font-size="16" font-weight="700" fill="#8a6a2e" text-anchor="middle">1992年后</text>
+
+<rect x="62" y="482" width="240" height="66" fill="none" stroke="#8a8175" stroke-width="2"/>
+<text x="182" y="510" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">自给自足</text>
+<text x="182" y="534" font-size="16" fill="#5c554a" text-anchor="middle">国内循环为主</text>
+<rect x="418" y="482" width="240" height="66" fill="none" stroke="#b5322b" stroke-width="2"/>
+<rect x="466" y="486" width="146" height="30" fill="#fbf7ec"/>
+<text x="538" y="510" font-size="19" font-weight="700" fill="#b5322b" text-anchor="middle">世界工厂</text>
+<text x="538" y="534" font-size="16" fill="#5c554a" text-anchor="middle">2001年入世，嵌入全球供应链</text>
+<path d="M 302 515 L 418 515" stroke="#a8874a" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="360" y="506" font-size="16" font-weight="700" fill="#8a6a2e" text-anchor="middle">对外开放</text>
+
+<rect x="40" y="592" width="640" height="300" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="58" y="626" font-size="21" font-weight="700" fill="#8a8175">下层 · 仍未被市场化的分割</text>
+
+<rect x="62" y="648" width="196" height="100" fill="none" stroke="#8a8175" stroke-width="2"/>
+<text x="160" y="678" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">户籍制度</text>
+<text x="160" y="704" font-size="16" fill="#5c554a" text-anchor="middle">农业户口与城镇户口</text>
+<text x="160" y="728" font-size="16" fill="#5c554a" text-anchor="middle">分开登记、教育与社保</text>
+
+<rect x="272" y="648" width="196" height="100" fill="none" stroke="#8a8175" stroke-width="2"/>
+<text x="370" y="678" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">集体土地</text>
+<text x="370" y="704" font-size="16" fill="#5c554a" text-anchor="middle">家庭承包经营权</text>
+<text x="370" y="728" font-size="16" fill="#5c554a" text-anchor="middle">与征地、补偿、流转</text>
+
+<rect x="482" y="648" width="176" height="100" fill="none" stroke="#8a8175" stroke-width="2"/>
+<text x="570" y="678" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">劳动力</text>
+<text x="570" y="704" font-size="16" fill="#5c554a" text-anchor="middle">农民工与国企职工</text>
+<text x="570" y="728" font-size="16" fill="#5c554a" text-anchor="middle">同工不同酬</text>
+
+<path d="M 160 752 L 160 790 L 370 790 L 370 752" fill="none" stroke="#b5322b" stroke-width="2.5"/>
+<path d="M 370 790 L 570 790 L 570 752" fill="none" stroke="#b5322b" stroke-width="2.5"/>
+<rect x="242" y="806" width="256" height="60" fill="none" stroke="#b5322b" stroke-width="2"/>
+<text x="370" y="832" font-size="19" font-weight="700" fill="#b5322b" text-anchor="middle">增长的另一面</text>
+<text x="370" y="854" font-size="16" fill="#5c554a" text-anchor="middle">城乡分割与内部不平等</text>
+
+<rect x="40" y="912" width="640" height="196" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="58" y="944" font-size="20" font-weight="700" fill="#2a2723">读图提示</text>
+<text x="58" y="976" font-size="17" fill="#2a2723">上排四组对照：每一格左为改革前的安排，右为此后形成的安排</text>
+<text x="58" y="1004" font-size="17" fill="#2a2723">下排三格是仍未被市场机制打通的三处制度分割</text>
+<text x="58" y="1032" font-size="17" fill="#2a2723">1994年分税制后中央财政收入占比由22.0%升至55.7%</text>
+<text x="58" y="1060" font-size="17" fill="#2a2723">2020年城镇人口9.02亿，城镇化率63.89%；户籍人口城镇化率仅45.4%</text>
+<text x="58" y="1088" font-size="17" fill="#8a8175">示意图 · 据《中国统计年鉴》、国家统计局与《人民论坛》公开资料绘制</text>
+</svg>

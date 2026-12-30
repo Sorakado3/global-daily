@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1000" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="980" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="64" font-size="34" font-weight="700" fill="#2a2723">从封控到生成式人工智能</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">2019—2023年关键节点与因果链</text>
+
+<line x1="352" y1="140" x2="352" y2="800" stroke="#2a2723" stroke-width="3"/>
+<g>
+<circle cx="352" cy="160" r="11" fill="#b5322b"/>
+<text x="330" y="152" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">2019年12月</text>
+<text x="330" y="178" font-size="17" fill="#5c554a" text-anchor="end">武汉报告不明肺炎聚集</text>
+<circle cx="352" cy="220" r="11" fill="#b5322b"/>
+<text x="374" y="212" font-size="24" font-weight="700" fill="#2a2723">2020年1月12日</text>
+<text x="374" y="238" font-size="17" fill="#5c554a">病毒基因序列公开发布</text>
+<circle cx="352" cy="280" r="11" fill="#b5322b"/>
+<text x="330" y="272" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">2020年1月30日</text>
+<text x="330" y="298" font-size="17" fill="#5c554a" text-anchor="end">列为国际关注的突发公共卫生事件</text>
+<circle cx="352" cy="340" r="11" fill="#b5322b"/>
+<text x="374" y="332" font-size="24" font-weight="700" fill="#2a2723">2020年3月11日</text>
+<text x="374" y="358" font-size="17" fill="#5c554a">世卫组织定性为大流行</text>
+<circle cx="352" cy="400" r="11" fill="#a8874a"/>
+<text x="330" y="392" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">2020年4月</text>
+<text x="330" y="418" font-size="17" fill="#5c554a" text-anchor="end">国际货币基金组织预计全球萎缩3%</text>
+<circle cx="352" cy="460" r="11" fill="#a8874a"/>
+<text x="374" y="452" font-size="24" font-weight="700" fill="#2a2723">2020年12月11日</text>
+<text x="374" y="478" font-size="17" fill="#5c554a">美国批准首款疫苗紧急使用</text>
+<circle cx="352" cy="520" r="11" fill="#a8874a"/>
+<text x="330" y="512" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">2021年1月</text>
+<text x="330" y="538" font-size="17" fill="#5c554a" text-anchor="end">10亿剂疫苗里程碑，分配不均</text>
+<circle cx="352" cy="580" r="11" fill="#3b6a8f"/>
+<text x="374" y="572" font-size="24" font-weight="700" fill="#2a2723">2021年11月26日</text>
+<text x="374" y="598" font-size="17" fill="#5c554a">奥密克戎被列为关切变异株</text>
+<circle cx="352" cy="640" r="11" fill="#3b6a8f"/>
+<text x="330" y="632" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">2022年2月24日</text>
+<text x="330" y="658" font-size="17" fill="#5c554a" text-anchor="end">俄罗斯对乌克兰发动全面军事行动</text>
+<circle cx="352" cy="700" r="11" fill="#3b6a8f"/>
+<text x="374" y="692" font-size="24" font-weight="700" fill="#2a2723">2022年8月9日</text>
+<text x="374" y="718" font-size="17" fill="#5c554a">美国芯片与科学法案签署</text>
+<circle cx="352" cy="760" r="11" fill="#3d6b5e"/>
+<text x="330" y="752" font-size="24" font-weight="700" fill="#2a2723" text-anchor="end">2022年11月30日</text>
+<text x="330" y="778" font-size="17" fill="#5c554a" text-anchor="end">生成式人工智能对话工具公开发布</text>
+<circle cx="352" cy="820" r="11" fill="#3d6b5e"/>
+<text x="374" y="812" font-size="24" font-weight="700" fill="#2a2723">2023年5月5日</text>
+<text x="374" y="838" font-size="17" fill="#5c554a">疫情紧急状态结束，转入常态监测</text>
+</g>
+
+<rect x="40" y="866" width="640" height="86" fill="#efe7d2" stroke="#d9cfb8" stroke-width="2"/>
+<text x="60" y="898" font-size="17" fill="#2a2723">三条并行的因果线：公共卫生（红） · 财政与供应链（金）</text>
+<text x="60" y="924" font-size="17" fill="#2a2723">战争与科技竞争（蓝） · 技术落地与常态化（绿）</text>
+<text x="60" y="944" font-size="17" fill="#5c554a">颜色只表示分组，不代表严重程度；年份以公历计</text>
+
+<line x1="40" y1="966" x2="680" y2="966" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="40" y="988" font-size="17" fill="#8a8175">示意图 · 据世界卫生组织时间线与国际货币基金组织报告绘制</text>
+</svg>

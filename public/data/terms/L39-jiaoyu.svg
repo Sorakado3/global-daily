@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="8" y="8" width="624" height="424" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="28" y="48" font-size="28" font-weight="700" fill="#2a2723">价格双轨制</text>
+<text x="28" y="76" font-size="16" fill="#5c554a">同一商品并行两套价格：计划内牌价与计划外议价</text>
+
+<rect x="34" y="112" width="238" height="120" fill="none" stroke="#8a8175" stroke-width="2"/>
+<text x="153" y="148" font-size="21" font-weight="700" fill="#2a2723" text-anchor="middle">计划内</text>
+<text x="153" y="178" font-size="18" fill="#5c554a" text-anchor="middle">国家牌价 · 定量供应</text>
+<text x="153" y="208" font-size="17" fill="#5c554a" text-anchor="middle">农产品、基础工业品</text>
+<rect x="368" y="112" width="238" height="120" fill="none" stroke="#b5322b" stroke-width="2"/>
+<text x="487" y="148" font-size="21" font-weight="700" fill="#b5322b" text-anchor="middle">计划外</text>
+<text x="487" y="178" font-size="18" fill="#5c554a" text-anchor="middle">市场议价 · 议价供应</text>
+<text x="487" y="208" font-size="17" fill="#5c554a" text-anchor="middle">放开部分与新增供给</text>
+<path d="M 272 172 L 368 172" stroke="#a8874a" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="320" y="152" font-size="16" font-weight="700" fill="#8a6a2e" text-anchor="middle">套利空间</text>
+<text x="320" y="256" font-size="16" fill="#5c554a" text-anchor="middle">价差即寻租</text>
+<rect x="34" y="276" width="572" height="76" fill="none" stroke="#3d6b5e" stroke-width="2"/>
+<text x="320" y="308" font-size="18" font-weight="700" fill="#3d6b5e" text-anchor="middle">1988年闯关失败 → 1993年粮价放开 → 1994年汇率并轨</text>
+<text x="320" y="336" font-size="16" fill="#5c554a" text-anchor="middle">双轨制在九十年代中期逐步并轨退出</text>
+<text x="28" y="416" font-size="15" fill="#8a8175">示意图 · 据价格双轨制相关经济史资料绘制</text>
+</svg>

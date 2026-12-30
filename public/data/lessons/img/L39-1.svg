@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1020" viewBox="0 0 720 1020" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1020" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1000" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="58" font-size="30" font-weight="700" fill="#2a2723">开放的地理梯度</text>
+<text x="40" y="90" font-size="17" fill="#5c554a">1978—2001：先特区、后沿海城市、再沿江与内地 · 节点按方位摆放，非等比地图</text>
+<rect x="40" y="112" width="640" height="580" fill="#fbf7ec" stroke="#d9cfb8" stroke-width="1.5"/>
+<path d="M 62 148 Q 92 200 72 252 Q 56 304 82 356 Q 104 404 88 464 Q 74 522 104 574 Q 124 616 114 660" fill="none" stroke="#3b6a8f" stroke-width="4"/>
+<text x="56" y="138" font-size="17" font-weight="700" fill="#3b6a8f">海</text>
+<text x="668" y="138" font-size="17" font-weight="700" fill="#8a8175" text-anchor="end">北</text>
+<path d="M 112 172 Q 200 182 300 198 Q 420 214 540 240 Q 630 260 676 296" fill="none" stroke="#8a8175" stroke-width="2.5" stroke-dasharray="8 7"/>
+<path d="M 114 212 Q 222 228 332 248 Q 452 272 562 300 Q 642 320 678 356" fill="none" stroke="#8a8175" stroke-width="2.5" stroke-dasharray="8 7"/>
+<path d="M 117 262 Q 232 282 352 306 Q 472 332 582 364 Q 652 388 682 422" fill="none" stroke="#8a8175" stroke-width="2.5" stroke-dasharray="8 7"/>
+<path d="M 122 330 Q 242 352 362 380 Q 482 408 592 442 Q 656 466 682 504" fill="none" stroke="#8a8175" stroke-width="2.5" stroke-dasharray="8 7"/>
+
+<path d="M 185 452 Q 222 424 262 386 Q 296 352 326 320" fill="none" stroke="#b5322b" stroke-width="3" stroke-dasharray="9 6"/>
+<path d="M 190 460 Q 330 440 420 300 Q 462 232 494 166" fill="none" stroke="#a8874a" stroke-width="3" stroke-dasharray="4 6"/>
+
+<circle cx="185" cy="452" r="9" fill="#b5322b" stroke="#b5322b" stroke-width="3"/>
+<text x="176" y="458" font-size="21" font-weight="700" fill="#b5322b" text-anchor="end">深圳</text>
+<circle cx="200" cy="420" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="194" y="415" font-size="20" font-weight="700" fill="#2a2723" text-anchor="end">蛇口</text>
+<circle cx="215" cy="388" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="209" y="384" font-size="20" font-weight="700" fill="#2a2723" text-anchor="end">珠海</text>
+<circle cx="262" cy="386" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="272" y="410" font-size="20" font-weight="700" fill="#2a2723">汕头</text>
+<circle cx="326" cy="320" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="340" y="300" font-size="20" font-weight="700" fill="#2a2723">厦门</text>
+<circle cx="250" cy="342" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="262" y="338" font-size="20" font-weight="700" fill="#2a2723">福州</text>
+<circle cx="295" cy="285" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="307" y="281" font-size="20" font-weight="700" fill="#2a2723">温州</text>
+<circle cx="355" cy="262" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="367" y="258" font-size="20" font-weight="700" fill="#2a2723">义乌</text>
+<circle cx="428" cy="240" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="440" y="222" font-size="20" font-weight="700" fill="#2a2723">连云港</text>
+<circle cx="545" cy="192" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="557" y="188" font-size="20" font-weight="700" fill="#2a2723">青岛</text>
+<circle cx="618" cy="148" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="630" y="144" font-size="20" font-weight="700" fill="#2a2723">大连</text>
+<circle cx="496" cy="158" r="9" fill="#a8874a" stroke="#a8874a" stroke-width="3"/>
+<text x="484" y="146" font-size="21" font-weight="700" fill="#8a6a2e" text-anchor="end">上海浦东</text>
+
+<rect x="40" y="716" width="640" height="132" fill="none" stroke="#d9cfb8" stroke-width="1.5"/>
+<circle cx="72" cy="746" r="8" fill="#b5322b"/>
+<text x="90" y="752" font-size="17" fill="#2a2723">1980年经济特区：深圳、珠海、汕头、厦门</text>
+<circle cx="72" cy="778" r="7" fill="#f6f1e3" stroke="#2a2723" stroke-width="3"/>
+<text x="90" y="784" font-size="17" fill="#2a2723">1984年沿海开放城市与1988年海南建省办特区</text>
+<circle cx="72" cy="810" r="8" fill="#a8874a"/>
+<text x="90" y="816" font-size="17" fill="#2a2723">1990年开发开放上海浦东：开放进入腹地</text>
+<line x1="62" y1="834" x2="112" y2="834" stroke="#b5322b" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="122" y="840" font-size="17" fill="#2a2723">南线：四个特区一线展开</text>
+<line x1="352" y1="834" x2="402" y2="834" stroke="#a8874a" stroke-width="3" stroke-dasharray="4 6"/>
+<text x="412" y="840" font-size="17" fill="#2a2723">北线：沿海南北推进至浦东</text>
+<text x="40" y="890" font-size="17" fill="#2a2723">1978年深圳国内生产总值2.7亿元，2020年为2.77万亿元</text>
+<text x="40" y="920" font-size="17" fill="#2a2723">1982年6月特区和非特区之间拉起铁丝网管理线，史称「二线」</text>
+<text x="40" y="950" font-size="17" fill="#2a2723">同年两万基建工程兵南下深圳；1985年国贸大厦三天建一层楼</text>
+<text x="40" y="988" font-size="16" fill="#8a8175">示意图 · 据《广东省情网》「印象深圳」摄影作品与新华社报道绘制</text>
+</svg>

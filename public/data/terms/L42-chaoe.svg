@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="10" y="10" width="620" height="420" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="36" y="52" font-size="24" font-weight="700" fill="#2a2723">超额死亡：看不见的那一半</text>
+<text x="36" y="76" font-size="14" fill="#7a7264">世卫组织估计 2020—2021 年约 1490 万人直接或间接死于疫情</text>
+
+<rect x="60" y="120" width="330" height="86" fill="#e9e2cf" stroke="#8a8175" stroke-width="1.6"/>
+<text x="80" y="152" font-size="18" font-weight="700" fill="#2a2723">官方通报死亡</text>
+<text x="80" y="180" font-size="15" fill="#5c554a">仅计入经检测确认并按国别规则登记的死亡</text>
+<text x="80" y="200" font-size="15" fill="#5c554a">受检测能力与登记标准影响，各国差异极大</text>
+
+<rect x="60" y="230" width="330" height="86" fill="#f0e0d6" stroke="#b5322b" stroke-width="1.6"/>
+<text x="80" y="262" font-size="18" font-weight="700" fill="#b5322b">超额死亡</text>
+<text x="80" y="290" font-size="15" fill="#5c554a">把因疫情而本不该发生的死亡也算进去</text>
+<text x="80" y="310" font-size="15" fill="#5c554a">绕开各国检测能力与死因登记差异</text>
+
+<rect x="430" y="120" width="174" height="196" fill="#efe7d2" stroke="#a8874a" stroke-width="1.6"/>
+<text x="448" y="150" font-size="17" font-weight="700" fill="#2a2723">区域分布</text>
+<text x="448" y="180" font-size="15" fill="#5c554a">东南亚</text>
+<text x="448" y="204" font-size="15" fill="#5c554a">欧洲</text>
+<text x="448" y="228" font-size="15" fill="#5c554a">美洲</text>
+<text x="448" y="262" font-size="16" font-weight="700" fill="#a8874a">合计约 84%</text>
+<text x="448" y="292" font-size="14" fill="#7a7264">按性别计</text>
+<text x="448" y="314" font-size="14" fill="#5c554a">男性高于女性</text>
+
+<rect x="36" y="344" width="568" height="54" fill="#f6f1e3" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="52" y="368" font-size="15" fill="#2a2723">数字之间的差距不是统计误差，而是制度能力的差距：</text>
+<text x="52" y="390" font-size="15" fill="#2a2723">谁测得出、谁登记得准，谁的死亡才被世界看见。</text>
+
+<text x="36" y="424" font-size="12" fill="#8a8175">示意图 · 据世界卫生组织 2022 年 5 月超额死亡估计绘制</text>
+</svg>

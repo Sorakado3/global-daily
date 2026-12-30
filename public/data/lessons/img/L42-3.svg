@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1180" viewBox="0 0 720 1180" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="720" height="1180" fill="#f6f1e3"/>
+<rect x="10" y="10" width="700" height="1160" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="40" y="64" font-size="34" font-weight="700" fill="#2a2723">变局的三层结构</text>
+<text x="40" y="98" font-size="20" fill="#5c554a">成本由谁承担，收益流向谁</text>
+
+<rect x="40" y="130" width="640" height="300" fill="#efe7d2" stroke="#d9cfb8" stroke-width="2"/>
+<text x="60" y="166" font-size="26" font-weight="700" fill="#b5322b">第一层 · 公共卫生的账</text>
+<text x="60" y="200" font-size="18" fill="#2a2723">世卫组织估计：2020—2021年与疫情相关的超额死亡约1490万</text>
+<text x="60" y="228" font-size="18" fill="#2a2723">其中84%集中在东南亚、欧洲与美洲</text>
+
+<rect x="60" y="250" width="290" height="160" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.6"/>
+<text x="78" y="280" font-size="20" font-weight="700" fill="#2a2723">最先被压平的是谁</text>
+<text x="78" y="310" font-size="17" fill="#2a2723">餐饮、零售、旅游、</text>
+<text x="78" y="334" font-size="17" fill="#2a2723">家政、零工</text>
+<text x="78" y="364" font-size="17" fill="#5c554a">失业与停工最先落在这里</text>
+<text x="78" y="390" font-size="17" fill="#5c554a">收入低、无储蓄、无远程条件</text>
+
+<rect x="370" y="250" width="290" height="160" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.6"/>
+<text x="388" y="280" font-size="20" font-weight="700" fill="#2a2723">最先被保住的是谁</text>
+<text x="388" y="310" font-size="17" fill="#2a2723">远程办公的、白领的、</text>
+<text x="388" y="334" font-size="17" fill="#2a2723">有储蓄的、有保险的</text>
+<text x="388" y="364" font-size="17" fill="#5c554a">复苏期的资产价格抬升</text>
+<text x="388" y="390" font-size="17" fill="#5c554a">同样先落在这批人身上</text>
+
+<rect x="40" y="452" width="640" height="300" fill="#efe7d2" stroke="#d9cfb8" stroke-width="2"/>
+<text x="60" y="488" font-size="26" font-weight="700" fill="#a8874a">第二层 · 财政与供应链的账</text>
+<text x="60" y="522" font-size="18" fill="#2a2723">各国以巨额公共支出托住就业与资产，代价是负债与通胀</text>
+<text x="60" y="550" font-size="18" fill="#2a2723">供应链从「及时」改写为「以防万一」，冗余从成本变成资产</text>
+
+<rect x="60" y="572" width="290" height="160" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.6"/>
+<text x="78" y="602" font-size="20" font-weight="700" fill="#2a2723">国家之间</text>
+<text x="78" y="632" font-size="17" fill="#2a2723">先进芯片与设备成为</text>
+<text x="78" y="656" font-size="17" fill="#2a2723">出口管制与补贴的对象</text>
+<text x="78" y="686" font-size="17" fill="#5c554a">技术不再只是商品，</text>
+<text x="78" y="712" font-size="17" fill="#5c554a">而是可被切断的战略资源</text>
+
+<rect x="370" y="572" width="290" height="160" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.6"/>
+<text x="388" y="602" font-size="20" font-weight="700" fill="#2a2723">普通人之间</text>
+<text x="388" y="632" font-size="17" fill="#2a2723">物价上涨先冲抵低薪</text>
+<text x="388" y="656" font-size="17" fill="#2a2723">家庭的固定收入</text>
+<text x="388" y="686" font-size="17" fill="#5c554a">通胀的分配后果</text>
+<text x="388" y="712" font-size="17" fill="#5c554a">比失业更慢、更持久</text>
+
+<rect x="40" y="774" width="640" height="300" fill="#efe7d2" stroke="#d9cfb8" stroke-width="2"/>
+<text x="60" y="810" font-size="26" font-weight="700" fill="#3d6b5e">第三层 · 观念与信任的账</text>
+<text x="60" y="844" font-size="18" fill="#2a2723">同一套防疫规则，在不同社会被读成不同含义</text>
+<text x="60" y="872" font-size="18" fill="#2a2723">科学共识与阴谋论争夺同一条信息通道</text>
+
+<rect x="60" y="894" width="290" height="160" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.6"/>
+<text x="78" y="924" font-size="20" font-weight="700" fill="#2a2723">被修复的</text>
+<text x="78" y="954" font-size="17" fill="#2a2723">公共卫生被视为</text>
+<text x="78" y="978" font-size="17" fill="#2a2723">国家安全的一部分</text>
+<text x="78" y="1008" font-size="17" fill="#5c554a">口罩、检测、疫苗储备</text>
+<text x="78" y="1034" font-size="17" fill="#5c554a">从福利变成国防开支</text>
+
+<rect x="370" y="894" width="290" height="160" fill="#f6f1e3" stroke="#8a8175" stroke-width="1.6"/>
+<text x="388" y="924" font-size="20" font-weight="700" fill="#2a2723">被侵蚀的</text>
+<text x="388" y="954" font-size="17" fill="#2a2723">对机构的信任、</text>
+<text x="388" y="978" font-size="17" fill="#2a2723">对专家的耐心</text>
+<text x="388" y="1008" font-size="17" fill="#5c554a">承诺被反复修订，</text>
+<text x="388" y="1034" font-size="17" fill="#5c554a">解释权成为稀缺资源</text>
+
+<line x1="40" y1="1104" x2="680" y2="1104" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="40" y="1136" font-size="17" fill="#8a8175">示意图 · 据世界卫生组织超额死亡估计与公开财政数据归纳绘制</text>
+</svg>

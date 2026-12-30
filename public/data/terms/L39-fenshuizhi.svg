@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif">
+<rect width="640" height="440" fill="#f6f1e3"/>
+<rect x="8" y="8" width="624" height="424" fill="none" stroke="#d9cfb8" stroke-width="2"/>
+<text x="28" y="48" font-size="28" font-weight="700" fill="#2a2723">分税制</text>
+<text x="28" y="76" font-size="16" fill="#5c554a">1994年划分中央与地方收入：中央财力回升，地方竞争加剧</text>
+
+<rect x="34" y="112" width="264" height="150" fill="none" stroke="#b5322b" stroke-width="2"/>
+<text x="166" y="148" font-size="21" font-weight="700" fill="#b5322b" text-anchor="middle">中央财政收入</text>
+<text x="166" y="184" font-size="20" fill="#2a2723" text-anchor="middle">22.0% → 55.7%</text>
+<text x="166" y="214" font-size="17" fill="#5c554a" text-anchor="middle">1993年 → 1994年占比</text>
+<text x="166" y="240" font-size="16" fill="#5c554a" text-anchor="middle">增值税、消费税归中央</text>
+<rect x="342" y="112" width="264" height="150" fill="none" stroke="#3d6b5e" stroke-width="2"/>
+<text x="474" y="148" font-size="21" font-weight="700" fill="#3d6b5e" text-anchor="middle">地方可用财力</text>
+<text x="474" y="184" font-size="18" fill="#2a2723" text-anchor="middle">所得税共享 + 转移支付</text>
+<text x="474" y="214" font-size="17" fill="#5c554a" text-anchor="middle">支出责任仍多留地方</text>
+<text x="474" y="240" font-size="16" fill="#5c554a" text-anchor="middle">招商、办园区、寻土地</text>
+<path d="M 298 187 L 342 187" stroke="#a8874a" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="34" y="288" width="572" height="80" fill="none" stroke="#8a8175" stroke-width="2"/>
+<text x="320" y="320" font-size="19" font-weight="700" fill="#2a2723" text-anchor="middle">后果：财政激励转向投资与土地</text>
+<text x="320" y="348" font-size="16" fill="#5c554a" text-anchor="middle">增长加速，同时带来地区差距、地方债与土地财政</text>
+<text x="28" y="416" font-size="15" fill="#8a8175">示意图 · 据《中国税网》分税制改革资料与国家统计数据绘制</text>
+</svg>
